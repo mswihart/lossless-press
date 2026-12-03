@@ -145,6 +145,11 @@ def age_label(h):
     return f"{int(h * 60) or 1}m" if h < 1 else f"{int(h)}h" if h < 48 else f"{int(h // 24)}d"
 
 
+def support(text):
+    """A plain link to the Ko-fi page: no widget, no script."""
+    return f'<a class="kofi" href="https://ko-fi.com/{html.escape(KOFI, True)}" rel="noreferrer">{html.escape(text)}</a>'
+
+
 def link(href, text, extra=""):
     return f'<a href="{html.escape(href, True)}" rel="noreferrer"{extra}>{text}</a>'  # same tab: Back returns here
 
@@ -160,6 +165,10 @@ def line(s):
 
 # The masthead's 80s terminal face (DEC VT320), fetched only for the letters it uses.
 FONT = "https://fonts.googleapis.com/css2?family=VT323&amp;text=Lossless%20Press&amp;display=swap"
+# Cloudflare Web Analytics: cookie-free visit counts. The token is public (it is in the page); empty turns it off.
+BEACON = ""
+# Ko-fi page name (the part after ko-fi.com/); empty hides the support links.
+KOFI = "losslesspress"
 
 HOW = (("How we source", "We read about two hundred outlets: newspapers, magazines, wire services, blogs and journals. "
         "Every two hours we pull each one's latest headlines."),
@@ -210,6 +219,7 @@ footer{color:var(--off);font-size:10px}
 .intro>summary:hover,.intro[open]>summary,.how>summary:hover,.how[open]>summary{color:var(--ink)}
 .intro>div{display:grid;gap:8px;margin-top:10px;max-width:60ch;text-transform:none;letter-spacing:0}
 .intro>div>p{margin:0 0 2px;color:var(--ink);font-size:12px;line-height:1.6}
+a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer a.kofi{color:var(--off)}footer a.kofi:hover{color:var(--ink)}
 .how p{margin:6px 0 0;font-size:11px;line-height:1.6;letter-spacing:0;text-transform:none}
 /* Reader marks: signal stays on, noise goes grey. */
 a[data-id]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
@@ -366,6 +376,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
     body.append('<h1>Lossless Press</h1>'
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p>'
                 + "".join(f'<details class="how"><summary>{t}</summary><p>{html.escape(x)}</p></details>' for t, x in HOW)
+                + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
                 + '</div></details></header>'
                 f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal</span></p>')
     if banner:
@@ -377,18 +388,24 @@ def render(ranked, preview, banner_id, now, fragment, pct):
             body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
     body.append(f'<footer>Updates every two hours. Tap a story’s wave to mark it signal, then noise. Long-press a headline for more. Readers’ marks set each story’s score and the cycle’s signal percent.'
                 + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
+                + (f'<br>{support("Support Lossless Press on Ko-fi")}' if KOFI else "")
                 + f'</footer></main><script>{JS}</script>')
     head = ('<title>Lossless Press</title><meta name="claude:viewport-fit-sides" content="cover">'
             f'<link rel="stylesheet" href="{FONT}"><style>{CSS}</style>')
     if fragment:
         return head + "".join(body)
     sha = base64.b64encode(hashlib.sha256(JS.encode()).digest()).decode()
-    csp = (f"default-src 'none'; script-src 'sha256-{sha}'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
-           "font-src https://fonts.gstatic.com; connect-src 'self'; base-uri 'none'; form-action 'none'")
+    beacon, cf_script, cf_connect = "", "", ""
+    if BEACON:
+        beacon = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
+                  f'data-cf-beacon=\'{{"token": "{html.escape(BEACON, True)}"}}\'></script>')
+        cf_script, cf_connect = " https://static.cloudflareinsights.com", " https://cloudflareinsights.com"
+    csp = (f"default-src 'none'; script-src 'sha256-{sha}'{cf_script}; style-src 'unsafe-inline' https://fonts.googleapis.com; "
+           f"font-src https://fonts.gstatic.com; connect-src 'self'{cf_connect}; base-uri 'none'; form-action 'none'")
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             f'<meta http-equiv="Content-Security-Policy" content="{csp}">'
-            '<meta name="referrer" content="no-referrer">' + head + "</head><body>" + "".join(body) + "</body></html>")
+            '<meta name="referrer" content="no-referrer">' + head + "</head><body>" + "".join(body) + beacon + "</body></html>")
 
 
 def main():
