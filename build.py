@@ -169,6 +169,17 @@ FONT = "https://fonts.googleapis.com/css2?family=VT323&amp;text=Lossless%20Press
 BEACON = ""
 # Ko-fi page name (the part after ko-fi.com/); empty hides the support links.
 KOFI = "losslesspress"
+# The Ko-fi link at the right of the "What is this?" row: a pixel cup in the masthead's terminal style,
+# its steam flickering; "Support" appears beside it on hover or keyboard focus.
+CUP = ('<a class="cup" href="https://ko-fi.com/{0}" rel="noreferrer" title="Support Lossless Press on Ko-fi" '
+       'aria-label="Support Lossless Press on Ko-fi"><span>Support</span>'
+       '<svg viewBox="0 0 13 12" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true">'
+       '<g class="st"><rect x="4" y="0" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/></g>'
+       '<g class="st s2"><rect x="7" y="0" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/></g>'
+       '<rect x="1" y="4" width="10" height="1"/><rect x="1" y="5" width="1" height="4"/><rect x="10" y="5" width="1" height="4"/>'
+       '<rect x="2" y="9" width="8" height="1"/><rect x="2" y="6" width="8" height="3" opacity=".35"/>'
+       '<rect x="11" y="5" width="1" height="1"/><rect x="12" y="6" width="1" height="2"/><rect x="11" y="8" width="1" height="1"/>'
+       '<rect x="0" y="11" width="13" height="1"/></svg></a>')
 
 HOW = (("How we source", "We read about two hundred outlets: newspapers, magazines, wire services, blogs and journals. "
         "Every two hours we pull each one's latest headlines."),
@@ -219,6 +230,13 @@ footer{color:var(--off);font-size:10px}
 .intro>summary:hover,.intro[open]>summary,.how>summary:hover,.how[open]>summary{color:var(--ink)}
 .intro>div{display:grid;gap:8px;margin-top:10px;max-width:60ch;text-transform:none;letter-spacing:0}
 .intro>div>p{margin:0 0 2px;color:var(--ink);font-size:12px;line-height:1.6}
+.intro{grid-row:2;grid-column:1}
+.cup{grid-row:2;grid-column:1;justify-self:end;align-self:start;display:flex;align-items:center;gap:8px;margin-top:-3px;
+color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.cup:hover,.cup:focus-visible{color:var(--ink);text-decoration:none}
+.cup svg{display:block;width:22px;height:20px}.cup span{opacity:0;transition:opacity .15s}.cup:hover span,.cup:focus-visible span{opacity:1}
+.cup .st{animation:steam 1.6s steps(1) infinite}.cup .s2{animation-delay:.8s}@keyframes steam{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cup .st{animation:none}}
 a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer a.kofi{color:var(--off)}footer a.kofi:hover{color:var(--ink)}
 .how p{margin:6px 0 0;font-size:11px;line-height:1.6;letter-spacing:0;text-transform:none}
 /* Reader marks: signal stays on, noise goes grey. */
@@ -377,7 +395,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p>'
                 + "".join(f'<details class="how"><summary>{t}</summary><p>{html.escape(x)}</p></details>' for t, x in HOW)
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
-                + '</div></details></header>'
+                + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
                 f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal</span></p>')
     if banner:
         body.append(f'<section class="b"><ul>{line(banner)}</ul></section>')
