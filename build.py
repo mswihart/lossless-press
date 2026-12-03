@@ -231,10 +231,10 @@ footer{color:var(--off);font-size:10px}
 .intro>div{display:grid;gap:8px;margin-top:10px;max-width:60ch;text-transform:none;letter-spacing:0}
 .intro>div>p{margin:0 0 2px;color:var(--ink);font-size:12px;line-height:1.6}
 .intro{grid-row:2;grid-column:1}
-.cup{grid-row:2;grid-column:1;justify-self:end;align-self:start;display:flex;align-items:center;gap:8px;margin-top:-3px;
+.cup{grid-row:2;grid-column:1;justify-self:end;align-self:start;display:flex;align-items:center;gap:6px;margin-top:0;
 color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .cup:hover,.cup:focus-visible{color:var(--ink);text-decoration:none}
-.cup svg{display:block;width:22px;height:20px}.cup span{opacity:0;transition:opacity .15s}.cup:hover span,.cup:focus-visible span{opacity:1}
+.cup svg{display:block;width:13px;height:12px}.cup span{opacity:0;transition:opacity .15s}.cup:hover span,.cup:focus-visible span{opacity:1}
 .cup .st{animation:steam 1.6s steps(1) infinite}.cup .s2{animation-delay:.8s}@keyframes steam{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.cup .st{animation:none}}
 a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer a.kofi{color:var(--off)}footer a.kofi:hover{color:var(--ink)}
