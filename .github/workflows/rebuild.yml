@@ -1,0 +1,62 @@
+# Every two hours: fetch stories and readers' marks, tag new stories, rebuild the page, publish it,
+# then save what the site has learned (attrs/tags/vocab/votes) back to this repository for the next run.
+name: Rebuild
+
+on:
+  schedule:
+    - cron: "7 */2 * * *"   # minute 7 of every second hour (UTC); GitHub may start it a few minutes late
+  workflow_dispatch:         # the "Run workflow" button, for an update right now
+
+concurrency:
+  group: rebuild
+  cancel-in-progress: false
+
+permissions:
+  contents: write            # to commit the learned state back
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LP_VOTES_URL: https://press.lossless-news.workers.dev/api/votes
+      CLOUDFLARE_ACCOUNT_ID: 2cb6c25d8e01f6830f241e20aff2ca5e   # not a secret
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch stories and readers' marks
+        env:
+          LP_EXPORT_TOKEN: ${{ secrets.LP_EXPORT_TOKEN }}
+        run: python fetch.py
+
+      - name: Tag new stories (skipped without a Workers AI token)
+        env:
+          CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          if [ -n "$CF_API_TOKEN" ]; then python tagger.py; else echo "No CF_API_TOKEN secret; skipping tags."; fi
+
+      - name: Build the page
+        run: python build.py
+
+      - name: Publish to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4.171.0 deploy
+
+      - name: Save what the site learned
+        run: |
+          git config user.name "lossless-press-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add attrs.json tags.json vocab.json votes.json
+          if git diff --cached --quiet; then echo "Nothing new to save."; exit 0; fi
+          git commit -m "Rebuild $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

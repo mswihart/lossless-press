@@ -1,0 +1,418 @@
+"""Turn items.json into the Lossless Press page (site/index.html).
+
+Standard library only. Stories are grouped across sources, sorted into the
+four sections, scored and ranked by learn.py (readers'
+marks, no curator), then rendered as one static page with one small script.
+
+While approvals.txt is missing or empty, the page is a preview with every
+story. If it lists headline ids (one per line, the banner marked with a
+leading * to pin it), only those headlines are published. Otherwise the banner is
+the story with the highest signal rating, so it changes as readers mark stories.
+"""
+import argparse
+import base64
+import hashlib
+import html
+import json
+import math
+import re
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import learn
+
+HERE = Path(__file__).parent
+SECTIONS = {"culture": "Arts & Culture", "domestic": "Domestic News",
+            "international": "International News", "tech": "Tech & Business"}
+PER_SECTION, MAX_AGE_H = 10, 240  # headlines shown per section, most signal first
+
+# A headline's own words can move it out of its source's usual section.
+KEYWORDS = {
+    "international": "ukraine russia russian china chinese beijing israel israeli gaza iran nato europe european eu "
+                     "britain british uk london france french germany german spain spanish india japan korea taiwan "
+                     "mexico canada syria venezuela africa afghan afghanistan putin zelensky netanyahu starmer macron "
+                     "brussels foreign palestine palestinian war iran iranian ukrainian lebanon",
+    "tech": "ai nvidia huang compute data openai anthropic google apple microsoft meta amazon nvidia tesla musk startup tech chip chips crypto "
+            "bitcoin stock stocks market markets economy inflation earnings bank billion trillion ipo software robot "
+            "robots science quantum energy oil spacex tiktok",
+    "culture": "film movie hollywood music album book books novel art artist church catholic christian evangelicals "
+               "evangelical pope faith god religion theology netflix oscar celebrity culture family marriage dating "
+               "poetry museum",
+}
+KEYWORDS = {k: set(v.split()) for k, v in KEYWORDS.items()}
+STOP = set("about after again against also amid among before being between could does down during from have here "
+           "into just more most much over says said should some than that their them then there these they this "
+           "those through under until upon very what when where which while will with would your year years".split())
+
+
+def when(s):
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s)
+    except (TypeError, ValueError):
+        try:
+            d = datetime.fromisoformat(s.strip().replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def clean(title, source):
+    """Plain text headline and the outlet to credit."""
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", title))).strip()
+    m = re.search(r"\s\(([^()]+)\)$", t)  # Memeorandum: "Headline (Author/Outlet)"
+    if m and source in ("Memeorandum", "Techmeme"):
+        return t[:m.start()].strip(), m.group(1).rpartition("/")[2].strip()
+    if source in ("Google News", "AP", "Reuters"):  # "Headline - Publisher"
+        head, sep, pub = t.rpartition(" - ")
+        if sep:
+            return head, pub
+    return t, source
+
+
+def words(t):
+    return {w for w in re.findall(r"[a-z0-9']+", t.lower()) if len(w) > 3 and w not in STOP}
+
+
+def same_story(a, b):
+    shared = len(a & b)
+    return shared >= 3 or (shared >= 2 and shared / len(a | b) >= 0.3)
+
+
+def load(now):
+    conf = json.loads((HERE / "sources.json").read_text(encoding="utf-8"))
+    sources = {s["name"]: s for s in conf["sources"]}
+    never = {n.lower() for n in conf.get("never", [])}
+    feeds = json.loads((HERE / "items.json").read_text(encoding="utf-8"))["feeds"]
+    items = []
+    for f in feeds:
+        src = sources.get(f["name"])
+        if not src:
+            continue
+        for it in f["items"]:
+            link, date = it.get("link") or "", when(it.get("date"))
+            if not link.startswith(("https://", "http://")) or not it.get("title"):
+                continue
+            age = (now - date).total_seconds() / 3600 if date else MAX_AGE_H / 2
+            if age > MAX_AGE_H:
+                continue
+            title, credit = clean(it["title"], src["name"])
+            host = (urlsplit(link).hostname or "").removeprefix("www.")
+            if credit.lower() in never or any(host == n or host.endswith("." + n) for n in never):
+                continue
+            items.append({"id": hashlib.sha1(link.encode()).hexdigest()[:8], "title": title, "credit": credit,
+                          "source": src["name"], "link": link, "age": max(age, 0), "words": words(title),
+                          "signal": src.get("signal", False) or title.endswith("..."),  # cut-off titles only rank
+                          "home": src["section"]})
+    return feeds, items
+
+
+def stories(items):
+    """Group items that tell the same story; each story keeps its best shown item."""
+    groups = []
+    for it in sorted(items, key=lambda i: i["age"]):
+        g = next((g for g in groups if same_story(g[0]["words"], it["words"])), None)
+        (g.append(it) if g else groups.append([it]))
+    out = []
+    for g in groups:
+        shown = [i for i in g if not i["signal"]]
+        if not shown:
+            continue
+        lead = shown[0]
+        seen, also = {lead["source"]}, []
+        for i in shown[1:]:  # the same story elsewhere, one link per outlet
+            if i["source"] not in seen:
+                seen.add(i["source"])
+                also.append({"credit": i["credit"], "link": i["link"]})
+        reach = len({i["source"] for i in g})
+        fresh = math.exp(-lead["age"] / 18)
+        every = set(re.findall(r"[a-z0-9]+", lead["title"].lower()))
+        hit = next((s for s in KEYWORDS if every & KEYWORDS[s]), None)
+        out.append({**lead, "reach": reach, "score": reach + 2 * fresh, "also": also, "section": hit or lead["home"]})
+    return sorted(out, key=lambda s: -s["score"])
+
+
+def approved_ids():
+    p = HERE / "approvals.txt"
+    lines = [l.strip() for l in p.read_text(encoding="utf-8").splitlines() if l.strip()] if p.exists() else []
+    return {l.lstrip("*") for l in lines}, next((l[1:] for l in lines if l.startswith("*")), None)
+
+
+def age_label(h):
+    return f"{int(h * 60) or 1}m" if h < 1 else f"{int(h)}h" if h < 48 else f"{int(h // 24)}d"
+
+
+def link(href, text, extra=""):
+    return f'<a href="{html.escape(href, True)}" rel="noopener noreferrer" target="_blank"{extra}>{text}</a>'
+
+
+def line(s):
+    e = html.escape
+    meta = e(s["credit"]) + (f" +{s['reach'] - 1}" if s["reach"] > 1 else "") + " · " + age_label(s["age"])
+    also = "".join(f"<li>{link(a['link'], e(a['credit']))}</li>" for a in s["also"])
+    return (f'<li data-s="{s["s"]}">'
+            f'{link(s["link"], f"{e(s["title"])} <span class=\"m\">{meta}</span>", f" data-id=\"{s["id"]}\"")}'
+            + (f'<ul class="also" hidden>{also}</ul>' if also else "") + "</li>")
+
+
+# The masthead's 80s terminal face (DEC VT320), fetched only for the letters it uses.
+FONT = "https://fonts.googleapis.com/css2?family=VT323&amp;text=Lossless%20Press&amp;display=swap"
+
+HOW = (("How we source", "We read about two hundred outlets: newspapers, magazines, wire services, blogs and journals. "
+        "Every two hours we pull each one's latest headlines."),
+       ("How we filter", "Every story has traits, like its outlet, its topic and the style of its headline. When you "
+        "mark a story, the site learns to weigh traits towards signal or noise. New stories are selected by their "
+        "traits, the site evolves over time to pick out the signal from the noise."))
+WHO = ("For people who quit the feed but still want to know what happened. Every two hours we gather about two hundred "
+       "sources and separate the stories into signal and noise. Tap a story's wave once for signal, twice for noise. "
+       "Your marks teach it.")
+CSS = """
+/* One column, one monospace face. Black is on, grey is off. */
+:root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;
+--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+--term:"VT323",var(--mono);color-scheme:light}
+/* Dark mode is the same page inverted. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font:13px/1.5 var(--mono);-webkit-text-size-adjust:100%}
+.w{max-width:34rem;margin:0 auto;padding-block:28px 48px;
+padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+display:grid;gap:36px}
+header{display:grid;gap:6px}
+h1{font:400 clamp(52px,16vw,84px)/.85 var(--term);margin:0;letter-spacing:-.01em;position:relative}
+/* Now and then the masthead glitches: a canvas copy takes its place for about a second. */
+h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;height:calc(100% + .4em);pointer-events:none}
+.pre{grid-area:1/1;color:var(--off);font-size:11px;margin:0}
+[hidden]{display:none!important}
+/* The cycle's signal percent, with its waveform: static when the cycle is noisy, a clean wave when it is signal. */
+.dial{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:0;color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.dial b{color:var(--ink);font-weight:400}
+.wave{display:block;width:100%;height:28px;min-width:0;color:var(--ink)}
+h2{font:inherit;font-size:17px;color:var(--off);margin:0 0 10px;letter-spacing:.04em}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+a{color:var(--ink);text-decoration:none;display:block;transition:transform .08s}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:active{transform:translateY(1px) scale(.995)}
+a:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.m{color:var(--off);font-size:11px;white-space:nowrap}
+.b a{font-size:19px;line-height:1.3;font-weight:700;text-transform:uppercase;text-wrap:balance}
+.b .m{display:block;margin-top:6px;text-transform:none;font-weight:400}
+section+section{border-top:1px solid var(--rule);padding-top:24px}
+footer{color:var(--off);font-size:10px}
+/* "What is this?" under the masthead: one grey line, closed; it opens to what the page is and how it works. */
+.intro,.how{color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.intro summary,.how summary{cursor:pointer;width:max-content;list-style:none}
+.intro summary::-webkit-details-marker,.how summary::-webkit-details-marker{display:none}
+.intro>summary::after,.how>summary::after{content:" +"}.intro[open]>summary::after,.how[open]>summary::after{content:" \\2212"}
+.intro>summary:hover,.intro[open]>summary,.how>summary:hover,.how[open]>summary{color:var(--ink)}
+.intro>div{display:grid;gap:8px;margin-top:10px;max-width:60ch;text-transform:none;letter-spacing:0}
+.intro>div>p{margin:0 0 2px;color:var(--ink);font-size:12px;line-height:1.6}
+.how p{margin:6px 0 0;font-size:11px;line-height:1.6;letter-spacing:0;text-transform:none}
+/* Reader marks: signal stays on, noise goes grey. */
+a[data-id]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+a[data-mark="noise"]{color:var(--off)}
+/* Each story's wave: its crowd rating at rest (clean = signal, static = noise); a tap marks it. */
+section>ul>li{grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
+.wv{grid-area:1/2;align-self:start;flex:none;width:36px;height:20px;margin-top:1px;padding:0;border:0;background:none;
+color:var(--off);-webkit-backface-visibility:hidden;backface-visibility:hidden;touch-action:manipulation}
+.wv canvas{display:block;width:100%;height:100%}
+.wv[data-mark="signal"]{color:var(--ink)}
+.wv:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
+.b .wv{width:48px;height:26px}
+/* Long-press turns the headline over like a card; its back holds the options. */
+section>ul{perspective:1200px}
+section>ul>li{display:grid;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+section>ul>li>a,.bk{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.bk{grid-column:1/-1}
+section>ul>li.f{transform:rotateX(180deg)}
+section>ul>li.f>a,section>ul>li.f>.wv,section>ul>li:not(.f)>.bk{pointer-events:none}
+.bk{transform:rotateX(180deg);display:grid;gap:10px;align-content:start;padding:12px;border:1px solid var(--ink);background:var(--paper)}
+.bk p{margin:0}.bk ul{gap:6px}.bk ul a{color:var(--ink)}
+.k{display:flex;gap:6px}
+button{flex:1;font:inherit;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);background:none;
+border:1px solid var(--ink);padding:11px 0;cursor:pointer;transition:transform .08s}
+button:active{transform:translateY(1px) scale(.98)}
+button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+@media (prefers-reduced-motion:reduce){a,button,section>ul>li{transition:none}a:active,button:active{transform:none}}
+"""
+
+
+# Tapping a story's wave marks it signal, then noise, then clears. Long-press (or right-click,
+# or "m" on a focused headline) turns the card over for the same marks plus share.
+# Marks live in this browser and, where the page has a shared store, in one record
+# per reader there; on the real site they also go to /api/vote (worker/index.js); learn.py turns everyone's marks into each story's score.
+JS = """(()=>{
+const K="lp-marks",KEEP=7776e6,now=Date.now();let marks={};try{marks=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+for(const k in marks){const m=marks[k];if(typeof m==="string")marks[k]={v:m,t:now};else if(!m||!m.v||now-m.t>KEEP)delete marks[k]}
+let store=null,busy=false,again=false;
+const push=async()=>{if(!store)return;if(busy){again=true;return}busy=true;
+ try{await store.set({m:marks})}catch(e){if(e&&e.code==="invalid_argument")store=null}
+ busy=false;if(again){again=false;push()}};
+const keep=()=>{try{localStorage.setItem(K,JSON.stringify(marks))}catch(e){}};
+const save=()=>{keep();push()};
+const api=!window.claude&&location.protocol==="https:"?"/api/vote":null;
+const send=id=>{if(!api)return;const m=marks[id];fetch(api,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id,v:m?m.v:""}),keepalive:true}).catch(()=>{})};
+const W=new Map(),vis=new Set();let f=0,on=false,lt=0;
+const tgt=w=>{const m=(marks[w.a.dataset.id]||{}).v;return m==="signal"?[1,1]:m==="noise"?[0,.8]:[+w.a.parentElement.dataset.s||0,.45]};
+const draw=w=>{const{c,x}=w,cw=c.clientWidth,ch=c.clientHeight,d=devicePixelRatio||1,k=still.matches?1:.2,[tp,ta]=tgt(w),amp=ta+w.h*.3;
+ if(c.width!==Math.round(cw*d)){c.width=Math.round(cw*d);c.height=Math.round(ch*d)}
+ w.p+=(tp-w.p)*k;w.g+=(amp-w.g)*k;x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,cw,ch);
+ x.strokeStyle=getComputedStyle(w.b).color;x.lineWidth=1.25;x.lineJoin="round";x.beginPath();
+ for(let i=0;i<=cw;i+=2){const r=Math.sin(i*12.9898+f*78.233)*43758.5453,n=(r-Math.floor(r))*2-1,
+  y=ch/2+(ch/2-1.5)*w.g*(w.p*Math.sin(i/4-f*.25)+(1-w.p)*n);i?x.lineTo(i,y):x.moveTo(i,y)}
+ x.stroke();return Math.abs(tp-w.p)+Math.abs(amp-w.g)>.01};
+const loop=t=>{if(!vis.size){on=false;return}if(t-lt>=50){lt=t;if(!still.matches)f++;let moving=false;
+ for(const w of vis)moving=draw(w)||moving;if(still.matches&&!moving){on=false;return}}requestAnimationFrame(loop)};
+const kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
+const io=new IntersectionObserver(es=>{for(const e of es){const w=W.get(e.target.previousElementSibling);
+ if(w)e.isIntersecting?vis.add(w):vis.delete(w)}kick()});
+const NEXT={signal:"noise",noise:""},SAY={signal:"Marked signal. Tap to mark noise",noise:"Marked noise. Tap to clear"};
+const paint=a=>{const m=marks[a.dataset.id],w=W.get(a);if(m)a.dataset.mark=m.v;else delete a.dataset.mark;
+ if(w){if(m)w.b.dataset.mark=m.v;else delete w.b.dataset.mark;w.b.setAttribute("aria-label",m?SAY[m.v]:"Tap to mark signal");kick()}};
+const paintAll=()=>document.querySelectorAll("a[data-id]").forEach(paint);paintAll();
+(async()=>{try{const c=window.claude;if(!c||!c.use)return;const[db,u]=await Promise.all([c.use("db"),c.use("user")]);
+ if(!db||!u)return;const id=await u.id();if(!id)return;const ref=db.doc("votes/"+id),snap=await ref.get();
+ const r=(snap.exists&&snap.data().m)||{};let mine=false;
+ for(const k in marks)if(!r[k]||r[k].v!==marks[k].v)mine=true;
+ for(const k in r){const m=r[k],t=Number(m&&m.t)||0;if(!marks[k]&&(m.v==="signal"||m.v==="noise")&&now-t<KEEP)marks[k]={v:m.v,t}}
+ store=ref;keep();paintAll();if(mine)push()}catch(e){}})();
+const sw=document.createElement("label");sw.hidden=true;sw.innerHTML='<input type="checkbox" switch>';document.body.append(sw);
+const tick=()=>{try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}sw.click()};
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
+const still=matchMedia("(prefers-reduced-motion: reduce)");
+document.querySelectorAll("a[data-id]").forEach(a=>{const b=el("button","wv"),c=document.createElement("canvas");b.type="button";b.append(c);
+ const w={a,b,c,x:c.getContext("2d"),p:+a.parentElement.dataset.s||0,g:.45,h:0};W.set(a,w);a.after(b);io.observe(b);paint(a);
+ b.addEventListener("click",e=>{e.stopPropagation();const id=a.dataset.id,v=(marks[id]||{}).v,n=v?NEXT[v]:"signal";
+  if(n)marks[id]={v:n,t:Date.now()};else delete marks[id];save();send(id);paint(a);tick()});
+ b.addEventListener("pointerenter",()=>{w.h=1;kick()});b.addEventListener("pointerleave",()=>{w.h=0;kick()})});
+let cur=null,timer,fired=false,sx=0,sy=0;
+const close=()=>{if(!cur)return;const a=cur,li=a.parentElement,bk=li.querySelector(".bk");cur=null;
+ li.classList.remove("f");a.focus({preventScroll:true});
+ if(still.matches)bk.remove();else li.addEventListener("transitionend",()=>{if(!li.classList.contains("f"))bk.remove()},{once:true})};
+const open=a=>{if(cur===a)return;close();cur=a;const li=a.parentElement;li.querySelectorAll(".bk").forEach(n=>n.remove());
+ const bk=el("div","bk"),k=el("div","k");bk.setAttribute("role","group");bk.setAttribute("aria-label","Options for this headline");
+ for(const m of["signal","noise"]){const b=el("button","",m);b.setAttribute("aria-pressed",(marks[a.dataset.id]||{}).v===m);
+  b.addEventListener("click",()=>{const id=a.dataset.id;if((marks[id]||{}).v===m)delete marks[id];else marks[id]={v:m,t:Date.now()};save();send(id);paint(a);tick();close()});k.append(b)}
+ const s=el("button","","share"),r=el("button","","back");
+ s.addEventListener("click",async()=>{try{await navigator.share({title:a.firstChild.textContent.trim(),url:a.href});close()}catch(err){
+  if(err&&err.name==="AbortError")return;try{await navigator.clipboard.writeText(a.firstChild.textContent.trim()+" "+a.href);s.textContent="copied"}catch(e){s.textContent="can't copy"}}});
+ r.addEventListener("click",close);k.append(s,r);bk.append(k);
+ const also=li.querySelector(".also");if(also){const u=also.cloneNode(true);u.hidden=false;u.removeAttribute("class");bk.append(el("p","m","Also at"),u)}
+ li.append(bk);requestAnimationFrame(()=>requestAnimationFrame(()=>li.classList.add("f")));k.firstChild.focus({preventScroll:true})};
+const stop=()=>clearTimeout(timer);
+document.addEventListener("pointerdown",e=>{const a=e.target.closest("a[data-id]");if(!a||e.button>0)return;
+ fired=false;sx=e.clientX;sy=e.clientY;timer=setTimeout(()=>{fired=true;tick();open(a)},450)});
+["pointerup","pointercancel","scroll"].forEach(n=>addEventListener(n,stop,true));
+addEventListener("pointermove",e=>{if(Math.hypot(e.clientX-sx,e.clientY-sy)>10)stop()},true);
+document.addEventListener("click",e=>{if(fired&&e.target.closest("a[data-id]")){e.preventDefault();e.stopPropagation();fired=false}},true);
+document.addEventListener("click",e=>{if(cur&&!e.target.closest(".bk"))close()});
+document.addEventListener("contextmenu",e=>{const a=e.target.closest("a[data-id]");if(a){e.preventDefault();stop();open(a)}});
+document.addEventListener("keydown",e=>{const a=document.activeElement;if(e.key==="Escape")close();else if(e.key==="m"&&a&&a.matches("a[data-id]"))open(a)});
+const cv=document.querySelector(".wave"),cx=cv.getContext("2d");let ph=0,last=0,seen=true;
+const wave=t=>{if(t-last<40&&t)return;last=t;const w=cv.clientWidth,h=cv.clientHeight,d=devicePixelRatio||1,p=+cv.dataset.p;
+ if(cv.width!==Math.round(w*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
+ cx.setTransform(d,0,0,d,0,0);cx.clearRect(0,0,w,h);cx.strokeStyle=getComputedStyle(cv).color;cx.lineWidth=1.25;cx.lineJoin="round";
+ cx.beginPath();ph+=.12;for(let x=0;x<=w;x+=2){const y=h/2+(h/2-2)*(p*.85*Math.sin(x/11-ph)+.5*(1-p)*(1-p)*(Math.random()*2-1));x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()};
+const run=t=>{if(!seen||still.matches)return;wave(t);requestAnimationFrame(run)};
+new IntersectionObserver(([e])=>{const was=seen;seen=e.isIntersecting;if(seen&&!was)requestAnimationFrame(run)}).observe(cv);
+wave(0);requestAnimationFrame(run);
+// The masthead glitch, every 8 to 14 seconds while it is on screen, in four beats: a one-frame flicker,
+// bands of the word tear sideways over a faint echo, blocks scramble and a scanline drops, then a cursor
+// sweeps left to right and repairs it. The real text stays in the page; it only hides while a copy plays.
+{const h=document.querySelector("h1"),T=1400,STEP=55,TXT="Lossless Press";let c=null;
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const play=done=>{const fs=parseFloat(getComputedStyle(h).fontSize),L=h.clientHeight,d=devicePixelRatio||1,pad=.2*fs;
+ if(L>fs*1.2)return done();
+ if(!c){c=document.createElement("canvas");c.setAttribute("aria-hidden","true");h.append(c)}
+ c.width=Math.round(h.clientWidth*d);c.height=Math.round((L+2*pad)*d);
+ const W=c.width,H=c.height,x=c.getContext("2d"),src=document.createElement("canvas"),s=src.getContext("2d");
+ src.width=W;src.height=H;s.font="400 "+fs*d+"px VT323";if("letterSpacing" in s)s.letterSpacing=-.01*fs*d+"px";
+ s.fillStyle=getComputedStyle(document.documentElement).getPropertyValue("--ink").trim()||"#0a0a0a";
+ const m=s.measureText(TXT),A=m.fontBoundingBoxAscent,D=m.fontBoundingBoxDescent;
+ s.fillText(TXT,0,A?pad*d+(L*d-A-D)/2+A:H*.72);
+ const r=rng(Date.now()),b=Math.max(2,Math.round(fs*d/13)),rows=Math.ceil(H/b),cols=Math.ceil(W/b);
+ const bands=Array.from({length:2+r()*3|0},()=>({y:r()*rows|0,h:1+r()*3|0,s:(r()<.5?-1:1)*(2+r()*6)}));
+ const echo=(r()<.5?-1:1)*(2+r()*3|0),t0=performance.now();
+ const blit=(sx,sy,w,hh,dx,dy)=>{x.clearRect(dx,dy,w,hh);x.drawImage(src,sx,sy,w,hh,dx,dy,w,hh)};
+ const end=()=>{x.clearRect(0,0,W,H);h.classList.remove("g");done()};
+ const frame=()=>{const t=(performance.now()-t0)/T;if(t>=1||still.matches)return end();
+  const e=t<.04?.6:t<.14?0:t<.3?(t-.14)/.16:1,sweep=t<.6?0:Math.round((t-.6)/.4*cols)*b,j=rng(r()*1e9|0);
+  x.clearRect(0,0,W,H);
+  if(e>.3){x.globalAlpha=.16*e;x.drawImage(src,echo*b,0);x.globalAlpha=1}
+  x.drawImage(src,0,0);
+  for(const k of bands){const o=Math.round(k.s*e*(.6+.4*j()))*b;
+   if(o)blit(0,k.y*b,W,k.h*b,o,k.y*b),x.clearRect(o>0?0:W+o,k.y*b,Math.abs(o),k.h*b)}
+  for(let y=0;y<rows;y++)for(let i=0;i<cols;i++)if(j()<.05*e)blit(Math.max(0,i+(j()*9|0)-4)*b,y*b,b,b,i*b,y*b);
+  if(j()<e*.7)x.clearRect(0,(j()*rows|0)*b,W,Math.max(1,b/2|0));
+  if(sweep){blit(0,0,sweep,H,0,0);x.fillStyle=s.fillStyle;x.globalAlpha=.5;x.fillRect(Math.min(sweep,W-b),0,Math.max(1,b/3|0),H);x.globalAlpha=1}
+  h.classList.add("g");setTimeout(frame,STEP)};
+ frame()};
+const tick=()=>{const q=h.getBoundingClientRect();if(still.matches||document.hidden||q.bottom<0||q.top>innerHeight)return setTimeout(tick,2000);
+ play(()=>setTimeout(tick,8000+Math.random()*6000))};
+document.fonts.load("84px VT323",TXT).then(()=>setTimeout(tick,1500),()=>{})}
+})();"""
+
+
+def render(ranked, preview, banner_id, now, fragment, pct):
+    # The banner is the story readers' marks rate highest; a starred id in approvals.txt pins one instead.
+    banner = next((s for s in ranked if s["id"] == banner_id), None) or \
+             max(ranked, key=lambda s: (s["s"], s["score"]), default=None)
+    body = ['<main class="w"><header>']
+    if preview:
+        body.append(f'<p class="pre">{html.escape(preview)}</p>')
+    body.append('<h1>Lossless Press</h1>'
+                f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p>'
+                + "".join(f'<details class="how"><summary>{t}</summary><p>{html.escape(x)}</p></details>' for t, x in HOW)
+                + '</div></details></header>'
+                f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal</span></p>')
+    if banner:
+        body.append(f'<section class="b"><ul>{line(banner)}</ul></section>')
+    for key, name in SECTIONS.items():
+        picked = sorted((s for s in ranked if s is not banner and s["section"] == key), key=lambda s: -s["s"])
+        if picked:
+            rows = "".join(line(s) for s in picked[:PER_SECTION])
+            body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
+    body.append(f'<footer>Updates every two hours. Tap a story’s wave to mark it signal, then noise. Long-press a headline for more. Readers’ marks set each story’s score and the cycle’s signal percent.'
+                + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
+                + f'</footer></main><script>{JS}</script>')
+    head = ('<title>Lossless Press</title><meta name="claude:viewport-fit-sides" content="cover">'
+            f'<link rel="stylesheet" href="{FONT}"><style>{CSS}</style>')
+    if fragment:
+        return head + "".join(body)
+    sha = base64.b64encode(hashlib.sha256(JS.encode()).digest()).decode()
+    csp = (f"default-src 'none'; script-src 'sha256-{sha}'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
+           "font-src https://fonts.gstatic.com; connect-src 'self'; base-uri 'none'; form-action 'none'")
+    return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+            f'<meta http-equiv="Content-Security-Policy" content="{csp}">'
+            '<meta name="referrer" content="no-referrer">' + head + "</head><body>" + "".join(body) + "</body></html>")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=str(HERE / "site" / "index.html"))
+    ap.add_argument("--fragment", action="store_true", help="page body only, for hosts that add their own <head>")
+    args = ap.parse_args()
+    now = datetime.now(timezone.utc)
+    feeds, items = load(now)
+    ranked = stories(items)
+    learned, _ = learn.place(ranked)
+    ok, banner_id = approved_ids()
+    if ok:
+        ranked = [s for s in ranked if s["id"] in ok]
+    preview = None  # no "Preview" label: the page goes out with every story unless approvals.txt narrows it
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    pct = learn.cycle(ranked)
+    out.write_text(render(ranked, preview, banner_id, now, args.fragment, pct), encoding="utf-8")
+    failed = [f["name"] for f in feeds if not f["ok"]]
+    print(f"{len(ranked)} stories, {pct}% signal, {learned} attributes with weights, from {len(feeds) - len(failed)}/{len(feeds)} feeds -> {out}")
+    if failed:
+        print("failed:", ", ".join(failed))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,1243 @@
+{
+ "_note": "Mirrors the Wire Desk Sources sheet. 'section' is where a source's stories land unless a headline's words place it elsewhere. 'signal' sources only help rank stories; they are not shown. X is curated by hand and has no feed. 'never' lists outlets that are never shown, by site or by name, even when another feed links to them. Entries marked untested were added Dec 3 without a live check; fetch.py reports any that fail.",
+ "never": [
+  "thefp.com",
+  "The Free Press",
+  "dailywire.com",
+  "The Daily Wire",
+  "Daily Wire"
+ ],
+ "sources": [
+  {
+   "name": "Google Trends",
+   "url": "https://trends.google.com/trending/rss?geo=US",
+   "section": "domestic",
+   "signal": true
+  },
+  {
+   "name": "Memeorandum",
+   "url": "https://www.memeorandum.com/feed.xml",
+   "section": "domestic"
+  },
+  {
+   "name": "Techmeme",
+   "url": "https://www.techmeme.com/feed.xml",
+   "section": "tech"
+  },
+  {
+   "name": "Hacker News",
+   "url": "https://hnrss.org/frontpage",
+   "section": "tech",
+   "signal": true
+  },
+  {
+   "name": "New Right Poast",
+   "url": "https://newrightpoast.substack.com/feed",
+   "section": "culture",
+   "signal": true
+  },
+  {
+   "name": "Google News",
+   "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+   "section": "domestic"
+  },
+  {
+   "name": "Reddit",
+   "url": "https://www.reddit.com/r/popular/.rss",
+   "section": "culture",
+   "signal": true
+  },
+  {
+   "name": "Polymarket",
+   "url": "https://gamma-api.polymarket.com/markets",
+   "section": "domestic",
+   "signal": true,
+   "format": "json"
+  },
+  {
+   "name": "Kalshi",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets",
+   "section": "domestic",
+   "signal": true,
+   "format": "json"
+  },
+  {
+   "name": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/feed/",
+   "section": "domestic"
+  },
+  {
+   "name": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/search.rss?conditions%5Btype%5D%5B%5D=PRESDOCU",
+   "section": "domestic"
+  },
+  {
+   "name": "Daily Caller",
+   "url": "https://dailycaller.com/feed/",
+   "section": "domestic"
+  },
+  {
+   "name": "The Federalist",
+   "url": "https://thefederalist.com/feed/",
+   "section": "domestic"
+  },
+  {
+   "name": "Free Beacon",
+   "url": "https://freebeacon.com/feed/",
+   "section": "domestic"
+  },
+  {
+   "name": "Breitbart",
+   "url": "https://feeds.feedburner.com/breitbart",
+   "section": "domestic"
+  },
+  {
+   "name": "Zero Hedge",
+   "url": "https://feeds.feedburner.com/zerohedge/feed",
+   "section": "tech"
+  },
+  {
+   "name": "New York Post",
+   "url": "https://nypost.com/feed/",
+   "section": "domestic"
+  },
+  {
+   "name": "Daily Mail",
+   "url": "https://www.dailymail.co.uk/news/index.rss",
+   "section": "international"
+  },
+  {
+   "name": "UnHerd",
+   "url": "https://unherd.com/feed/",
+   "section": "culture"
+  },
+  {
+   "name": "Spiked",
+   "url": "https://www.spiked-online.com/feed/",
+   "section": "culture"
+  },
+  {
+   "name": "Semafor",
+   "url": "https://www.semafor.com/rss.xml",
+   "section": "international"
+  },
+  {
+   "name": "Axios",
+   "url": "https://api.axios.com/feed/",
+   "section": "domestic"
+  },
+  {
+   "name": "AP",
+   "url": "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en",
+   "section": "domestic"
+  },
+  {
+   "name": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en",
+   "section": "international"
+  },
+  {
+   "name": "Joe Lonsdale",
+   "url": "https://blog.joelonsdale.com/feed",
+   "section": "tech"
+  },
+  {
+   "name": "Palladium",
+   "url": "https://www.palladiummag.com/feed/",
+   "section": "tech"
+  },
+  {
+   "name": "American Affairs",
+   "url": "https://americanaffairsjournal.org/feed/",
+   "section": "tech"
+  },
+  {
+   "name": "Arena",
+   "url": "https://arenamagazine.substack.com/feed",
+   "section": "tech"
+  },
+  {
+   "name": "Compact",
+   "url": "https://www.compactmag.com/rss",
+   "section": "culture"
+  },
+  {
+   "name": "The American Mind",
+   "url": "https://americanmind.org/feed/",
+   "section": "domestic"
+  },
+  {
+   "name": "IM-1776",
+   "url": "https://im1776.com/feed/",
+   "section": "culture"
+  },
+  {
+   "name": "Postliberal Order",
+   "url": "https://www.postliberalorder.com/feed",
+   "section": "culture"
+  },
+  {
+   "name": "The American Conservative",
+   "url": "https://www.theamericanconservative.com/feed/",
+   "section": "international"
+  },
+  {
+   "name": "Chronicles",
+   "url": "https://chroniclesmagazine.org/feed/",
+   "section": "culture"
+  },
+  {
+   "name": "The American Postliberal",
+   "url": "https://www.americanpostliberal.com/feed",
+   "section": "culture"
+  },
+  {
+   "name": "The European Conservative",
+   "url": "https://europeanconservative.com/feed/",
+   "section": "international"
+  },
+  {
+   "name": "First Things",
+   "url": "https://www.firstthings.com/rss",
+   "section": "culture"
+  },
+  {
+   "name": "Mere Orthodoxy",
+   "url": "https://mereorthodoxy.com/feed",
+   "section": "culture"
+  },
+  {
+   "name": "Law & Liberty",
+   "url": "https://lawliberty.org/feed/",
+   "section": "domestic"
+  },
+  {
+   "name": "The New Atlantis",
+   "url": "https://www.thenewatlantis.com/feed",
+   "section": "tech"
+  },
+  {
+   "name": "Public Discourse",
+   "url": "https://www.thepublicdiscourse.com/feed/",
+   "section": "culture"
+  },
+  {
+   "name": "Quanta",
+   "url": "https://www.quantamagazine.org/feed/",
+   "section": "tech"
+  },
+  {
+   "name": "Atlas Obscura",
+   "url": "https://www.atlasobscura.com/feeds/latest",
+   "section": "culture"
+  },
+  {
+   "name": "NPR",
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "The Hill",
+   "url": "https://thehill.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Politico",
+   "url": "https://rss.politico.com/politics-news.xml",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "RealClearPolitics",
+   "url": "https://www.realclearpolitics.com/index.xml",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "National Review",
+   "url": "https://www.nationalreview.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "The Atlantic",
+   "url": "https://www.theatlantic.com/feed/all/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "The Dispatch",
+   "url": "https://thedispatch.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Reason",
+   "url": "https://reason.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "The Nation",
+   "url": "https://www.thenation.com/feed/?post_type=article",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Mother Jones",
+   "url": "https://www.motherjones.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Vox",
+   "url": "https://www.vox.com/rss/index.xml",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Washington Examiner",
+   "url": "https://www.washingtonexaminer.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Washington Times",
+   "url": "https://www.washingtontimes.com/rss/headlines/news/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/latest/rss/main",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "ABC News",
+   "url": "https://abcnews.go.com/abcnews/topstories",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "NBC News",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/news",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Fox News",
+   "url": "https://moxie.foxnews.com/google-publisher/latest.xml",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "CNN",
+   "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "New York Times",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Washington Post",
+   "url": "https://feeds.washingtonpost.com/rss/national",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "ProPublica",
+   "url": "https://www.propublica.org/feeds/propublica/main",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "The Intercept",
+   "url": "https://theintercept.com/feed/?rss",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Slate",
+   "url": "https://slate.com/feeds/all.rss",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Christian Science Monitor",
+   "url": "https://rss.csmonitor.com/feeds/all",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "SCOTUSblog",
+   "url": "https://www.scotusblog.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Lawfare",
+   "url": "https://www.lawfaremedia.org/feeds/articles",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "City Journal",
+   "url": "https://www.city-journal.org/feed",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "The Bulwark",
+   "url": "https://www.thebulwark.com/feed",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Washington Monthly",
+   "url": "https://washingtonmonthly.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "American Prospect",
+   "url": "https://prospect.org/api/rss/all.rss",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Jacobin",
+   "url": "https://jacobin.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Current Affairs",
+   "url": "https://www.currentaffairs.org/feed",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "RedState",
+   "url": "https://redstate.com/feed",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Townhall",
+   "url": "https://townhall.com/rss/columnists/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Daily Signal",
+   "url": "https://www.dailysignal.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Newsmax",
+   "url": "https://www.newsmax.com/rss/Newsfront/16/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "The Spectator World",
+   "url": "https://thespectator.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Stateline",
+   "url": "https://stateline.org/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Bloomberg Politics",
+   "url": "https://feeds.bloomberg.com/politics/news.rss",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Hot Air",
+   "url": "https://hotair.com/feed",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Mediaite",
+   "url": "https://www.mediaite.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Notus",
+   "url": "https://www.notus.org/feed",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Roll Call",
+   "url": "https://rollcall.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "NewsNation",
+   "url": "https://www.newsnationnow.com/feed/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "Deseret News",
+   "url": "https://www.deseret.com/arc/outboundfeeds/rss/",
+   "section": "domestic",
+   "untested": true
+  },
+  {
+   "name": "BBC World",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "The Guardian World",
+   "url": "https://www.theguardian.com/world/rss",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "DW",
+   "url": "https://rss.dw.com/rdf/rss-en-all",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "France 24",
+   "url": "https://www.france24.com/en/rss",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Japan Times",
+   "url": "https://www.japantimes.co.jp/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "South China Morning Post",
+   "url": "https://www.scmp.com/rss/91/feed",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Times of Israel",
+   "url": "https://www.timesofisrael.com/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/rss",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com/rss/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Meduza",
+   "url": "https://meduza.io/rss/en/all",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Moscow Times",
+   "url": "https://www.themoscowtimes.com/rss/news",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Foreign Policy",
+   "url": "https://foreignpolicy.com/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Foreign Affairs",
+   "url": "https://www.foreignaffairs.com/rss.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "War on the Rocks",
+   "url": "https://warontherocks.com/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "The Diplomat",
+   "url": "https://thediplomat.com/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Defense One",
+   "url": "https://www.defenseone.com/rss/all/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Responsible Statecraft",
+   "url": "https://responsiblestatecraft.org/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "The Economist",
+   "url": "https://www.economist.com/international/rss.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Sky News World",
+   "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "The Telegraph",
+   "url": "https://www.telegraph.co.uk/rss.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "The Spectator",
+   "url": "https://www.spectator.co.uk/feed",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Le Monde",
+   "url": "https://www.lemonde.fr/en/rss/une.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Euronews",
+   "url": "https://www.euronews.com/rss",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Politico Europe",
+   "url": "https://www.politico.eu/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "ABC Australia",
+   "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "CBC World",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Africanews",
+   "url": "https://www.africanews.com/feed/rss",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "MercoPress",
+   "url": "https://en.mercopress.com/rss",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Rest of World",
+   "url": "https://restofworld.org/feed/latest",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/rss/feed/nar",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Hong Kong Free Press",
+   "url": "https://hongkongfp.com/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Asia Times",
+   "url": "https://asiatimes.com/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Dawn",
+   "url": "https://www.dawn.com/feeds/home",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Arab News",
+   "url": "https://www.arabnews.com/rss.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Brussels Signal",
+   "url": "https://brusselssignal.eu/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "UN News",
+   "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Irish Times",
+   "url": "https://www.irishtimes.com/arc/outboundfeeds/feed-world/?outputType=xml",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Korea Herald",
+   "url": "https://www.koreaherald.com/rss/newsAll",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/rss",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Buenos Aires Times",
+   "url": "https://www.batimes.com.ar/feed",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Mail & Guardian",
+   "url": "https://mg.co.za/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Premium Times Nigeria",
+   "url": "https://www.premiumtimesng.com/feed",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Notes from Poland",
+   "url": "https://notesfrompoland.com/feed/",
+   "section": "international",
+   "untested": true
+  },
+  {
+   "name": "Ars Technica",
+   "url": "https://feeds.arstechnica.com/arstechnica/index",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/rss/index.xml",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Wired",
+   "url": "https://www.wired.com/feed/rss",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "404 Media",
+   "url": "https://www.404media.co/rss/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Stratechery",
+   "url": "https://stratechery.com/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "The Register",
+   "url": "https://www.theregister.com/headlines.atom",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/feeds/feed.rss",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Lobsters",
+   "url": "https://lobste.rs/rss",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Simon Willison",
+   "url": "https://simonwillison.net/atom/everything/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "MarketWatch",
+   "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Financial Times",
+   "url": "https://www.ft.com/rss/home",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Fortune",
+   "url": "https://fortune.com/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Business Insider",
+   "url": "https://feeds.businessinsider.com/custom/all",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Marginal Revolution",
+   "url": "https://marginalrevolution.com/feed",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Calculated Risk",
+   "url": "https://www.calculatedriskblog.com/feeds/posts/default",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Noahpinion",
+   "url": "https://www.noahpinion.blog/feed",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "SemiAnalysis",
+   "url": "https://semianalysis.com/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "SpaceNews",
+   "url": "https://spacenews.com/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Space.com",
+   "url": "https://www.space.com/feeds/all",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Science",
+   "url": "https://www.science.org/rss/news_current.xml",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "New Scientist",
+   "url": "https://www.newscientist.com/feed/home/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "STAT",
+   "url": "https://www.statnews.com/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Phys.org",
+   "url": "https://phys.org/rss-feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Astral Codex Ten",
+   "url": "https://www.astralcodexten.com/feed",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/rss.xml",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Platformer",
+   "url": "https://www.platformer.news/rss/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/rssindex",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Electrek",
+   "url": "https://electrek.co/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Hackaday",
+   "url": "https://hackaday.com/blog/feed/",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "Slashdot",
+   "url": "https://rss.slashdot.org/Slashdot/slashdotMain",
+   "section": "tech",
+   "untested": true
+  },
+  {
+   "name": "The New Yorker",
+   "url": "https://www.newyorker.com/feed/everything",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Aeon",
+   "url": "https://aeon.co/feed.rss",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Literary Hub",
+   "url": "https://lithub.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The Paris Review",
+   "url": "https://www.theparisreview.org/blog/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Hyperallergic",
+   "url": "https://hyperallergic.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "ARTnews",
+   "url": "https://www.artnews.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Pitchfork",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Rolling Stone",
+   "url": "https://www.rollingstone.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Variety",
+   "url": "https://variety.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "IndieWire",
+   "url": "https://www.indiewire.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The Ringer",
+   "url": "https://www.theringer.com/rss/index.xml",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Open Culture",
+   "url": "https://www.openculture.com/feed",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The Marginalian",
+   "url": "https://www.themarginalian.org/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Commonweal",
+   "url": "https://www.commonwealmagazine.org/rss.xml",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Catholic News Agency",
+   "url": "https://www.catholicnewsagency.com/rss/news.xml",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "National Catholic Register",
+   "url": "https://www.ncregister.com/rss",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Religion News Service",
+   "url": "https://religionnews.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Christianity Today",
+   "url": "https://www.christianitytoday.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The Point",
+   "url": "https://thepointmag.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Dezeen",
+   "url": "https://www.dezeen.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Kottke",
+   "url": "https://feeds.kottke.org/main",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Colossal",
+   "url": "https://www.thisiscolossal.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Smithsonian",
+   "url": "https://www.smithsonianmag.com/rss/latest_articles/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Public Domain Review",
+   "url": "https://publicdomainreview.org/rss.xml",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Eater",
+   "url": "https://www.eater.com/rss/index.xml",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/espn/rss/news",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Tablet",
+   "url": "https://www.tabletmag.com/feed",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Quillette",
+   "url": "https://quillette.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The Critic",
+   "url": "https://thecritic.co.uk/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Engelsberg Ideas",
+   "url": "https://engelsbergideas.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The New Criterion",
+   "url": "https://newcriterion.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Front Porch Republic",
+   "url": "https://www.frontporchrepublic.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Harper's",
+   "url": "https://harpers.org/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "n+1",
+   "url": "https://www.nplusonemag.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The Baffler",
+   "url": "https://thebaffler.com/feed",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "America Magazine",
+   "url": "https://www.americamagazine.org/rss.xml",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Vulture",
+   "url": "https://www.vulture.com/rss/index.xml",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Book Riot",
+   "url": "https://bookriot.com/feed/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "The Art Newspaper",
+   "url": "https://www.theartnewspaper.com/rss.xml",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Classic FM",
+   "url": "https://www.classicfm.com/rss/",
+   "section": "culture",
+   "untested": true
+  },
+  {
+   "name": "Image Journal",
+   "url": "https://imagejournal.org/feed/",
+   "section": "culture",
+   "untested": true
+  }
+ ]
+}

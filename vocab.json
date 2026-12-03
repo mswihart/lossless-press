@@ -1,0 +1,7920 @@
+{
+"tags": {
+"topic:politics": {
+"state": "active",
+"seen": 750,
+"last": 1796337022.5352712
+},
+"topic:economy": {
+"state": "active",
+"seen": 92,
+"last": 1796337022.5352712
+},
+"topic:war-foreign": {
+"state": "active",
+"seen": 23,
+"last": 1796337022.5352712
+},
+"topic:tech": {
+"state": "active",
+"seen": 233,
+"last": 1796337022.5352712
+},
+"topic:faith": {
+"state": "active",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"topic:arts": {
+"state": "active",
+"seen": 96,
+"last": 1796337022.5352712
+},
+"topic:culture-war": {
+"state": "active",
+"seen": 205,
+"last": 1796337022.5352712
+},
+"topic:crime": {
+"state": "active",
+"seen": 78,
+"last": 1796337022.5352712
+},
+"topic:science": {
+"state": "active",
+"seen": 234,
+"last": 1796337022.5352712
+},
+"topic:other": {
+"state": "active",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"tone:calm": {
+"state": "active",
+"seen": 827,
+"last": 1796337022.5352712
+},
+"tone:urgent": {
+"state": "active",
+"seen": 44,
+"last": 1796337022.5352712
+},
+"tone:outraged": {
+"state": "active",
+"seen": 30,
+"last": 1796337022.5352712
+},
+"tone:mocking": {
+"state": "active",
+"seen": 821,
+"last": 1796337022.5352712
+},
+"basis:fact": {
+"state": "active",
+"seen": 1456,
+"last": 1796337022.5352712
+},
+"basis:analysis": {
+"state": "active",
+"seen": 93,
+"last": 1796337022.5352712
+},
+"basis:opinion": {
+"state": "active",
+"seen": 171,
+"last": 1796337022.5352712
+},
+"basis:rumor": {
+"state": "active",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"stakes:local": {
+"state": "active",
+"seen": 857,
+"last": 1796337022.5352712
+},
+"stakes:national": {
+"state": "active",
+"seen": 250,
+"last": 1796337022.5352712
+},
+"stakes:global": {
+"state": "active",
+"seen": 615,
+"last": 1796337022.5352712
+},
+"newness:breaking": {
+"state": "active",
+"seen": 706,
+"last": 1796337022.5352712
+},
+"newness:developing": {
+"state": "active",
+"seen": 1015,
+"last": 1796337022.5352712
+},
+"newness:followup": {
+"state": "active",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"newness:evergreen": {
+"state": "active",
+"seen": 0,
+"last": 0
+},
+"focus:ideas": {
+"state": "active",
+"seen": 254,
+"last": 1796337022.5352712
+},
+"focus:people": {
+"state": "active",
+"seen": 1468,
+"last": 1796337022.5352712
+},
+"style:plain": {
+"state": "active",
+"seen": 1205,
+"last": 1796337022.5352712
+},
+"style:question": {
+"state": "active",
+"seen": 199,
+"last": 1796337022.5352712
+},
+"style:quote": {
+"state": "active",
+"seen": 109,
+"last": 1796337022.5352712
+},
+"style:clickbait": {
+"state": "active",
+"seen": 209,
+"last": 1796337022.5352712
+},
+"depth:quick": {
+"state": "active",
+"seen": 40,
+"last": 1796337022.5352712
+},
+"depth:standard": {
+"state": "active",
+"seen": 1582,
+"last": 1796337022.5352712
+},
+"depth:long": {
+"state": "active",
+"seen": 100,
+"last": 1796337022.5352712
+},
+"ceo": {
+"state": "candidate",
+"seen": 10,
+"last": 1796337022.5352712
+},
+"hearing": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"security": {
+"state": "candidate",
+"seen": 30,
+"last": 1796337022.5352712
+},
+"pardon": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"commutation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"class": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"british": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"visit": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"state": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"permit": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bill": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"lover": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"intelligence": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"ambassador": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"summons": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"subpoena": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"committee": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"abuse": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"nuns": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"execution": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"gunman": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"peace": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"prize": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"court": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"bans": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"attack": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"shopping": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"lawsuit": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"journalist": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"smuggling": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"chip": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"startup": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"gaza": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"troops": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mission": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"investing": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"buffett": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"russia": {
+"state": "candidate",
+"seen": 18,
+"last": 1796337022.5352712
+},
+"ukraine": {
+"state": "candidate",
+"seen": 10,
+"last": 1796337022.5352712
+},
+"embassy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"syria": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"saudi arabia": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"yemen": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"israel": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"netanyahu": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"ethiopia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"abiy ahmed": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bitcoin": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"encryption": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"tesla": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"testimony": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"pope": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"west bank": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"trump": {
+"state": "candidate",
+"seen": 27,
+"last": 1796337022.5352712
+},
+"panetta": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"us army": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jordan": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"christmas": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"france": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"warren": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"hughes": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rubio": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"putin": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"merger": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"amazon": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"blue origin": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nsa": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"billionaires": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wealth": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"bipartisan": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"law": {
+"state": "candidate",
+"seen": 26,
+"last": 1796337022.5352712
+},
+"reform": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"savings": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"accounts": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rates": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"naval": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"claim": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cheese": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tradition": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"unesco": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"ai": {
+"state": "candidate",
+"seen": 63,
+"last": 1796337022.5352712
+},
+"warning": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"upgrade": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cybersecurity": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"bishops": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"deportations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"supreme court": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"art": {
+"state": "candidate",
+"seen": 26,
+"last": 1796337022.5352712
+},
+"exhibitions": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"new york": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"books": {
+"state": "candidate",
+"seen": 11,
+"last": 1796337022.5352712
+},
+"deals": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"discounts": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"second amendment": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"food": {
+"state": "candidate",
+"seen": 17,
+"last": 1796337022.5352712
+},
+"ultraprocessed": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"definition": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"video game": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"grand theft auto": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"intimacy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"celebrities": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"photos": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"event": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"funding": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"deal": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"deadline": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pentagon": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"report": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"exclusive": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sports": {
+"state": "candidate",
+"seen": 40,
+"last": 1796337022.5352712
+},
+"tv": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"announcement": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"executive": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"story": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"changing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"royals": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"question": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"celebrity": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"scandal": {
+"state": "candidate",
+"seen": 11,
+"last": 1796337022.5352712
+},
+"notes": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"congress": {
+"state": "candidate",
+"seen": 10,
+"last": 1796337022.5352712
+},
+"capital": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"chile": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"argentina": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"weiss": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ice": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"protest": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"gun": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"capacity": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"manchester": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"relegation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nvidia": {
+"state": "candidate",
+"seen": 9,
+"last": 1796337022.5352712
+},
+"military": {
+"state": "candidate",
+"seen": 16,
+"last": 1796337022.5352712
+},
+"midterms": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pet": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sitter": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"healthcare": {
+"state": "candidate",
+"seen": 14,
+"last": 1796337022.5352712
+},
+"uk": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"energy": {
+"state": "candidate",
+"seen": 8,
+"last": 1796337022.5352712
+},
+"school": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"choice": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"book": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"tour": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"medicare": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"option": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"china": {
+"state": "candidate",
+"seen": 23,
+"last": 1796337022.5352712
+},
+"investment": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"jobs": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"brightest": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"addiction": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"government": {
+"state": "candidate",
+"seen": 54,
+"last": 1796337022.5352712
+},
+"memory": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"armenia": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"price": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"increase": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"vatican": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"influence": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"venezuela": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"exile": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"politics": {
+"state": "candidate",
+"seen": 127,
+"last": 1796337022.5352712
+},
+"war": {
+"state": "candidate",
+"seen": 23,
+"last": 1796337022.5352712
+},
+"meta": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"device": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"game": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"release": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"coalition": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"appointment": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"saudi": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"spain": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"election": {
+"state": "candidate",
+"seen": 26,
+"last": 1796337022.5352712
+},
+"ford": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"car": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"health": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"cost": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"accident": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"highway": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"regulation": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"gifts": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"people": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"defense": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"credit": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"case": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"attacks": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"news": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"bulletin": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"google": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"schools": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"bread": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"floods": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ads": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nasa": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"probe": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"netflix": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"adaptation": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"un": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"hunger": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"motorola": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"phone": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"indonesia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"violence": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"guns": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"helix": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mattress": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"climate change": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"cryptography": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"entertainment": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"finance": {
+"state": "candidate",
+"seen": 15,
+"last": 1796337022.5352712
+},
+"advertising": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"electric vehicles": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"beauty": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"biology": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"evolution": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"geology": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mergers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"education": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"innovation": {
+"state": "candidate",
+"seen": 9,
+"last": 1796337022.5352712
+},
+"business": {
+"state": "candidate",
+"seen": 28,
+"last": 1796337022.5352712
+},
+"human rights": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"legislation": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"banks": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"data": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"robotics": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"measurement": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"catalysts": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"awards": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"publicists": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nominations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"politician": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"response": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"midterm": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"senate": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"democrats": {
+"state": "candidate",
+"seen": 13,
+"last": 1796337022.5352712
+},
+"music": {
+"state": "candidate",
+"seen": 27,
+"last": 1796337022.5352712
+},
+"star": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"year": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"lovers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"town": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mansion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"parking": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ethics": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"conscience": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"valuation": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"offer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"employees": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"correspondent": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sneaky": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jewelry": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"endorsement": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"loan": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"facility": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"actress": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"producer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"referee": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"money": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"climate": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"target": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hockey": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"player": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"title": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mathematics": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"self-assembling": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"materials": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cops": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fbi": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"tardigrades": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mars": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"self-driving": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dune": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"popcorn": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"spacex": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"eeoc": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mayor": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"training": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"union": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"workers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"block": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"politicians": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"insult": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"vaccines": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"religion": {
+"state": "candidate",
+"seen": 20,
+"last": 1796337022.5352712
+},
+"free speech": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"streaming": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"immigration": {
+"state": "candidate",
+"seen": 25,
+"last": 1796337022.5352712
+},
+"movies": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"alliances": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"luxury": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"charity": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"automotive": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"capitalism": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"culture": {
+"state": "candidate",
+"seen": 29,
+"last": 1796337022.5352712
+},
+"coming of age": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"film festival": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"technology": {
+"state": "candidate",
+"seen": 9,
+"last": 1796337022.5352712
+},
+"sponsors": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"trade": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"reunion": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"emergency": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"rescue": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"science": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"metals": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stock": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"travel": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"diplomacy": {
+"state": "candidate",
+"seen": 22,
+"last": 1796337022.5352712
+},
+"safety": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"gaming": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"sustainability": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"conflict": {
+"state": "candidate",
+"seen": 15,
+"last": 1796337022.5352712
+},
+"social": {
+"state": "candidate",
+"seen": 9,
+"last": 1796337022.5352712
+},
+"geopolitics": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"reshapes": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"matter": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nominates": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"supreme": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tax": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"auction": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"buying": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dip": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"router": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sale": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jumanji": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"launch": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"opposition": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"situations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"raises": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"archaeologists": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tombs": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"senators": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"budget": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"minister": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"transcript": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"deniers": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"youtube": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pile-up": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"injured": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"apologise": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jibes": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"karl": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rove": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"microscopy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"crystal": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"media": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"criticism": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"history": {
+"state": "candidate",
+"seen": 26,
+"last": 1796337022.5352712
+},
+"discovery": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"accountability": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"expulsion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"alliance": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"community": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"funeral": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"review": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"film": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"economy": {
+"state": "candidate",
+"seen": 21,
+"last": 1796337022.5352712
+},
+"industry": {
+"state": "candidate",
+"seen": 9,
+"last": 1796337022.5352712
+},
+"humanitarian": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"humor": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"research": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"threats": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"performance": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"theft": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"admission": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"formula1": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"racing": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"stabbing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"senator": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"speech": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"indigenous": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"restitution": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"cheating": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gold": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"cancer": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"cryopreservation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"medicine": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"medieval": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"author": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"contractor": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"aesthetic": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"director": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"president": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"operation": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"iran": {
+"state": "candidate",
+"seen": 16,
+"last": 1796337022.5352712
+},
+"marriage": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"career": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"affair": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"power": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"space": {
+"state": "candidate",
+"seen": 16,
+"last": 1796337022.5352712
+},
+"exploration": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"cricket": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"competition": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"police": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"policy": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"death": {
+"state": "candidate",
+"seen": 14,
+"last": 1796337022.5352712
+},
+"legacy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"activism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"justice": {
+"state": "candidate",
+"seen": 11,
+"last": 1796337022.5352712
+},
+"threat": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"party": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"crypto": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"crime": {
+"state": "candidate",
+"seen": 8,
+"last": 1796337022.5352712
+},
+"transportation": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"water": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"electrolysis": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dengue": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"virus": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"racism": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"sisters": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"freedom": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"native": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"americans": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stocks": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"date": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pregnancy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jungle": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lepen": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"palestine": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"troubles": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"backstory": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"show": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"premiere": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"congressman": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"message": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"woman": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"scorpion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"desert": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"coffee": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"agents": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hardware": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"collaboration": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"market": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"record": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"nomination": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"product": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"environment": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"complaint": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"memorabilia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"handshake": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"disease": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"paper": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"trail": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sanctions": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"welfare": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"holiday": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"christianity": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"democrat": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"transgender": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"insurrection": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"investigation": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"epstein": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"console": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cancel": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fiscal": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"enterprise": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hacking": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"ransom": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"human": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rights": {
+"state": "candidate",
+"seen": 10,
+"last": 1796337022.5352712
+},
+"detection": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"praise": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"siri": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"publishers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pm modi": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"women": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"sarcophagus": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"egypt": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"update": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cryptocurrency": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"corruption": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"tungsten": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"afi awards": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"films": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"glass": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"indicator": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"extortion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mexico": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dealers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"disability": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"nato": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"affairs": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"murders": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ozzy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"concert": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"executive order": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"us troops": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"donation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hanukkah": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stamps": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"exhibition": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"volvo": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"india": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"infrastructure": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"cuba": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"revolution": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"uncrustables": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sales": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"microdrama": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rnc": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"memo": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nigeria": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"cost crisis": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"melania trump": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fashion": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"candidate": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wake forest": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"football": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"apple": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"malware": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pharma": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"prices": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"europe": {
+"state": "candidate",
+"seen": 12,
+"last": 1796337022.5352712
+},
+"society": {
+"state": "candidate",
+"seen": 13,
+"last": 1796337022.5352712
+},
+"internet": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"law enforcement": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"family": {
+"state": "candidate",
+"seen": 10,
+"last": 1796337022.5352712
+},
+"management": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"foreign policy": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"animals": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"elections": {
+"state": "candidate",
+"seen": 16,
+"last": 1796337022.5352712
+},
+"documentary": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"journalism": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"years": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"eu": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"conservatives": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"migration": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"venture capital": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"shutdown": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"sullivan": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rivalry": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"optimism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"advice": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"rescue mission": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"projects": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"sarcasm": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"royal": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ruby": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gems": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"probation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fray": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"blockade": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"prediction": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nominees": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"xi": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"insecurity": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"export": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"windows": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"source": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"risk": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lunch": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"service": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"splec": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"leader": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"cognition": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"nsc": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"strategy": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"brits": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"door": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"centers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ieee": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"partnership": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"commodities": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"alaska": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tourism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"aliens": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"voltron": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"conservation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"solar": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"comedy": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"interpol": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"regulations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"south-korea": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"japan": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"erdogan": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"turkey": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"live": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"senegal": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"migrants": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"royal family": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"king charles": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"aws": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"databases": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"salvadoran soldiers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"haiti": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"security council": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"health ai": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fraud": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"minnesota": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"video games": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dei": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"insanity": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"christians": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"prosecution": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"microsoft": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"data center": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"chevron": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"drilling": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"drone attacks": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hospital": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"south dakota": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"byd": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ev factory": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"adc": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"governance": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"settlements": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"candidates": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"demographics": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"population": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"leadership": {
+"state": "candidate",
+"seen": 8,
+"last": 1796337022.5352712
+},
+"locks": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cars": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"customer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"behavior": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"software": {
+"state": "candidate",
+"seen": 8,
+"last": 1796337022.5352712
+},
+"university": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"philanthropy": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"border": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"museum": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"real estate": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"grants": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"linux": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"tutorial": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"steam": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"impeachment": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"bank": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"deportation": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"paranormal": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"future": {
+"state": "candidate",
+"seen": 8,
+"last": 1796337022.5352712
+},
+"korea": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"poverty": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"sexual misconduct": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"slavery": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"spotify": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"censorship": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"regime change": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"terrorism": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"deployment": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"green": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"discrimination": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"correctness": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"posts": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"filmmaker": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"return": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"controller": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ban": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"murder": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"driver": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"unemployment": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"claims": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"petrol": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"document": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"labor": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"movement": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jobless": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"center": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gift": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"artist": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"borrower": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"design": {
+"state": "candidate",
+"seen": 8,
+"last": 1796337022.5352712
+},
+"trend": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"trauma": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"survivors": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"xi-kim": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nobel": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rape": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"child": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"flu": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cases": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"asylum": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"department": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"scammer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"buyers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fertility": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"awareness": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rand": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"paul": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lawmakers": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"cotton": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"overseas": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"development": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"construction": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"kyiv": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"public": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"progress": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"heartland": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wada": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"doping": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"code": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"scapegoat": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"american": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"identity": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"decline": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"america": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"recipe": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"clock": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"geneva": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"switzerland": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"slate": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"pears": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"crossword": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"polo": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sex": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"relaxation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stink": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rational": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"edition": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"universities": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"liberal": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stars": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"winter": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"brightness": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gambling": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"new-york": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"biotech": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"global": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"strengthen": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"non-inflationary": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ballroom": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"convention": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gallerist": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bischof": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"inequality": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"tech": {
+"state": "candidate",
+"seen": 21,
+"last": 1796337022.5352712
+},
+"announcements": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"exoplanets": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"poland": {
+"state": "candidate",
+"seen": 6,
+"last": 1796337022.5352712
+},
+"anthropic": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ipo": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"imprisonment": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"interior": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"weather": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"storm": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"lawyer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jail": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"wall": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"royalty": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"disaster": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"chaos": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"divorce": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"rifle": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"movie": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"brexit": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"award": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"literature": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"nuclear": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"fusion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"poetry": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"anniversary": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"predictions": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"photography": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"project": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"joke": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"information": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sponsored": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"job": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"vm": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"plants": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"treatment": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"scale": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gta": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dominatrix": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"city": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fda": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"prisoners": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"church": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"debt": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"aid": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"agreement": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"electric": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"vehicles": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"billionaire": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"robots": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"phenomena": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"party politics": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"toys": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"programming": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"antisemitism": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"fisheries": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pacific": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"libya": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bangladesh": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"best-of": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pakistan": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"asia": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"connectivity": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"renaissance": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"recall": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"swinery": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"aaron": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"coworker": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"911": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jazz": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gop": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"judges": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"chimps": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"grenada": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"truth": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"karachi": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"generations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"electoral": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"college": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"flock": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"surveillance": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"socialists": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"democracy": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"animal rights": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"punishment": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"olympics": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"scams": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"social media": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"usa": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"south africa": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"school shootings": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"laws": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gerrymandering": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cyber": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"marketing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"work": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"glasses": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bugs": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"earbuds": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"heritage": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"designations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"palindrome": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dns": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"shooting": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mall": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"el-nino": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fines": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sindh": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"taiwan": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"le-pen": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"limits": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"danger": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tumble": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"shadowboxing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nfl": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"missiles": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"zoo": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lions": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dance": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wages": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"north-korea": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"policies": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"vaccine": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"trial": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"renewables": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"public-art": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"airport": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"oil": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"africa": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"genomics": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"successor": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rumors": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fortune": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"transparency": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"germany": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"change": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"traffic": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"procession": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"students": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"antartica": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"building": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"easier": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"meloni": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tolkien": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"west": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"brussels": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bomb": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"beachboys": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"soundtrack": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"imams": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"americanmuslims": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"electoralcollege": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"characterai": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"brand": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"forecast": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"globaltemperatures": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"milestone": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"jdvance": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"postevangelical": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"colleges": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"elnino": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"scotus": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"michelangelo": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mining": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"copper": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"amd": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ryzen": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cpu": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"migrant workers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stock market": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"life purpose": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tool": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"terminal browser": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"churches": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"anglican seminary": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dark age": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ancient way": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"atlantic conference": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"family life": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"seafarers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sudan": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gaming handheld": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"asus": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"electric vehicle": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"charging": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"priest": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sex abuse": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"kaliningrad": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"prince harry": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"reconfiguration": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"soccer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"player voice": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"permitting overhaul": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"greece": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"emergency shelter": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"white elephant": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"immunitybio": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"brain tumor": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"friars": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sexual abuse": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"architect": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"hospitals": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tabnet": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"intranet": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ratification": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gatekeeping": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cement": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ya": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"romance": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"novels": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"expert": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"humanity": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"permission": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"liturgy": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"catholicism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pollock": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"krasner": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"share": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"era": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"math": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"upper": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bound": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"homework": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"classrooms": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"boyfriend": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"promotion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ex": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cheated": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"manager": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"opioid": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"deadly": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"satellite": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"network": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"el": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nino": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"los": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"angeles": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"kings": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"homes": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"industrial": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"fantasy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bestselling": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"invention": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"battery": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mental health": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"puppies": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"official": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"camera": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"podcast": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"interview": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"foreign agent": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lieutenant governor": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"war on children": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"measles death": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"house buying": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cortisol": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sports betting": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nvidia scandal": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"science documentaries": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"space travel": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"saint francis xavier": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"low traffic zones": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"holiday romance": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"starlink rival": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"journalist detained": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"air quality": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ai-powered toys": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rfk jr investigation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"longevity": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"australia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nepal": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"north korea": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"faith": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"arts": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"writing": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"adoption": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"shelter": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"drama": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"workplace": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"equilibrium": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bestsellers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fiction": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ethology": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"novel": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mature": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sovereign": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nightmare": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"statement": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"el nino": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"officials": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wildlife": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"crossing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hegemony": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"icc": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"myanmar": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"basketball": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"venture": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"temperature": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"banking": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"giving": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cover": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"system": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"success": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"electronics": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"storytelling": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cat": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"southkorea": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"crash": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"plane": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bizarre": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"quoting": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"sarah": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stalin": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"socialism": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"leftist": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"insane": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"parents": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"affordability": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"enjoy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"amnesty": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"denial": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gambia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"firm": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"street": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ceramic": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"j-10c": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hasina": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"beef": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"macron": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"brazil": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"canada": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"mercosur": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"boca": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"trophy": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"miami": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"lobster": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"connections": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"malaysia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cloud": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"temperatures": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"records": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"openai": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hong kong": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"activist": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"basel": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"moscow": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"threads": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hedgehog": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nz": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hamas": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"oppose": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"diagnosis": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"de": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lights": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dream": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"english": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"grief": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"antenna": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"after": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"barbara": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"approval": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rating": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"love": {
+"state": "candidate",
+"seen": 4,
+"last": 1796337022.5352712
+},
+"franco": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"weapon": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"row": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"assault": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"leaders": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"cycling": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"subsea": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dem": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"primary": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"video": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"chemistry": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"obituary": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nature": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"publishing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dataset": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"uniparty": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"opinion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"files": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nixos": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"specialisation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"architecture": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"pressley": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"weapons": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wireguard": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"warfare": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"suv": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"resignation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gomez": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gender": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"steel": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rebuild": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"kim": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"populist": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rogan": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"empire": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"liberty": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"horses": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"euthanasia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mill": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fraggle rock": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"binance": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"designers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"inspiration": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"life change": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pigments": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"summit": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"championships": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"paper tiger": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"children": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"exercise": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mercy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"colombia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"camel": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fossil": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"artificial intelligence": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"warren buffett": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"blue economy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"datasette": {
+"state": "candidate",
+"seen": 3,
+"last": 1796337022.5352712
+},
+"dystopia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wallaroos": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"contracts": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"genocide": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"gilded age": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"historian": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"thanksgiving": {
+"state": "candidate",
+"seen": 7,
+"last": 1796337022.5352712
+},
+"leftovers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dark energy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"universe": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"illegal aliens": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"taxpayer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"health insurance": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"affordable": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"marsh": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sandpaper": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"remaniacs": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"swivel-eyed": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"saffron": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"farmers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jensen": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"huang": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"joost": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"vandebrug": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"itinerary": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"orrdo": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"italy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"teachers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dezeen": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lamp": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lisa": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nandy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"curriculum": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pantone": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"color": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"jeffrey": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"layoff": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"staff": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gymnast": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"chef": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hillary": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dirty": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"international": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"exception": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"investigations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"memoir": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mlb": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lockout": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"satellites": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wood": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"flood": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"flight": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hemp": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gummies": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"freeze": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"doors": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"locked": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"metro": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pipeline": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"control": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"van": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"hollen": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"housing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"restaurants": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"glitch": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"abortion": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"hold": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"careers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"secrets": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"prague": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"map": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sovereignty": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"markets": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"patience": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"islam": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"republic": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"remix": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"proof": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"drinks": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"challenge": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"equality": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"fun": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tragedy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"protection": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"historical": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"figure": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"garden": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"messaging": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"team": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sociology": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"man": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"collectivism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"epic": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fury": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"character": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"craving": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pro-life": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"student": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hotel": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"maybach": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"designer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"store": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fined": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"plan": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lands": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tariffs": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"spending": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"invasion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"meaning": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"soldier": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"idiotic": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"act": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"degree": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"states": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"incarceration": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"end": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"roundtable": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sheikh": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"visa": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"talent": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"primacy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cartels": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"philosophy": {
+"state": "candidate",
+"seen": 5,
+"last": 1796337022.5352712
+},
+"alienation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"redaction": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"webp": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"opera": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"altruism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"duterte": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"philippines": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"elites": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cuisine": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"spirit": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"genetics": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"missile": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"language": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"spirituality": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"alcohol": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"unionism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"right": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"celebrations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"joan": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"warrior": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"campus": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sexual": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"assaults": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"burnham": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"female": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"virgin": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"drone": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lords": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"eggshells": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"strength": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ships": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"seabirds": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"second": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"light": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"shock": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"waves": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ice-age": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"covid": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rainforest": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"savannah": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hong": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"kong": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cyberattacks": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wine": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cave": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"justices": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"beer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"depth": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"theater": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"organization": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"algorithm": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"schumer": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"interest rates": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"confusion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"recreation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"outcry": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"elon musk": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"extradition": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fontaine": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"barenton": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"advertisements": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"postliberals": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"huw edwards": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"baffler": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"is this it": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"josh dunsterville": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"no surrender": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"websites": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sally rooney": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"originalism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"networks": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"morality": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"holocaust": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"values": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lake": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"local": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"action": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"missing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"displaced": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dictator": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"left": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"permitting": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"roots": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"care": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"paradigm": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"coding": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"prayer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"assistant": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"chimpanzee": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"kratom": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lobby": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"transport": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ride-hailing": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"drivers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"detainees": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"birth": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"lawyers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"federal": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"facebook": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"benefits": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"thread": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"open": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fundraiser": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hero": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ideology": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"middle-east": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"newsletter": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nationalism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sexuality": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hope": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pedophilia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"happiness": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"foreign-policy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stained glass": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wooden stools": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"russian drones": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"waymo": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"twain": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"alberta": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"stories": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"aipac": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"noted": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cyber journalism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"physical world": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"poem": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"infinite": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rouvali": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"blind hero": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"french resistance": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sleep": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"meaning of life": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"elizabeth jane howard": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cazalet chronicles": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pacific destiny": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"waters": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"empires": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"osssie": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"orbital operations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"school competition": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ai-invented poems": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"liminality": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"megachurches": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"episcopalians": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"biographer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"revenge": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"detains": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"conservatism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jumps": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ike": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"critics": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"us-china": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tensions": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"commerce": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cart": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"striving": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"blind": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"praying": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"teen": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"shawn": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"fain": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wikipedia": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"editors": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"interests": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nonprofit": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"donate": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"editor": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"bites": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hostage": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"defend": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"failure": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"songs": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"polygamist": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"king": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"algorithms": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cooperation": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"loyalty": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"immanuel": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mandate": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"rabbits": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"debate": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"evangelicals": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"riemann": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sqlite": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"utils": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"diy": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"executions": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"prisons": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lawsuits": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"shareholder": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"proposals": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"chips": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"servers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"revenue": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gig workers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"communist party": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"corporate bonds": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"naval port": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"security aid": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"currency vigilance": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cool japan fund": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"energy ties": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"agri ties": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"air trunk": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"japan expansion": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"humanoids summit": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wallabies": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"islanders": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"academic journals": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"impact factors": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"research school": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nih": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"preprints": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"quantum computers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cephalopods": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"big brains": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hhs": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"human studies": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"refugee camps": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"hepatitis c": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"clinical trials": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"global south": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ai illustrations": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"image models": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"prompt engineering": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lost species": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"journalists": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sources": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lost masterpiece": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"psychological suffering": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"creativity": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"texas": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"speaker of the house": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"book review contest": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"sodium-ion batteries": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"meaningful life": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"war room": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"space defense": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"week in review": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"clinical ai engineer": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"following the money": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"energy of thought": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"civil strife": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"gustave fayet": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cartoonists on politics": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"amy wax": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"john eastman": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"us": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"goodness": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"meghan ogieblyn": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mary": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"scandalous": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"unknown": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"survive": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"nabokov": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"reader": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"cenk uygur": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"ro khanna": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"tim marshall": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"secret": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"london": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"emptiness": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"jupiter": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"moon": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"marc bloch": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"courage": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"lina ghotmeh": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"pretendian": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"wars": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"young voters": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"idealism": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"apart": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"house": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"palimpsest": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"soldiers": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"george washington": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"national": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"gratitude": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"self": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"mind": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"dark": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"thought": {
+"state": "candidate",
+"seen": 2,
+"last": 1796337022.5352712
+},
+"gibran": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"luck": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"world": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+},
+"individual": {
+"state": "candidate",
+"seen": 1,
+"last": 1796337022.5352712
+}
+},
+"families": {
+"topic": "active",
+"tone": "active",
+"basis": "active",
+"stakes": "active",
+"newness": "active",
+"focus": "active",
+"style": "active",
+"depth": "active"
+},
+"evolved": 1796337022.5352712
+}

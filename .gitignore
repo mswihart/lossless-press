@@ -1,0 +1,10 @@
+# Rebuilt every run
+site/
+items.json
+# Local tool files
+.wrangler/
+node_modules/
+__pycache__/
+*.log
+.env
+.dev.vars

@@ -1,0 +1,107 @@
+"""Pull every feed in sources.json and write items.json.
+
+Standard library only. Run every two hours:  python3 fetch.py && python3 build.py
+"""
+import json
+import os
+import re
+import sys
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+from xml.etree import ElementTree
+
+HERE = Path(__file__).parent
+AGENT = "LosslessPress/0.1 (+feed reader)"
+MAX_BYTES = 5_000_000
+PER_FEED = 15
+
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": AGENT})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read(MAX_BYTES).decode(r.headers.get_content_charset() or "utf-8", "replace")
+
+
+def local(tag):
+    return tag.rsplit("}", 1)[-1]
+
+
+def parse_xml(text):
+    root = ElementTree.fromstring(text.encode())
+    out = []
+    for el in root.iter():
+        if local(el.tag) not in ("item", "entry"):
+            continue
+        f = {local(c.tag): c for c in el}
+        link = f.get("link")
+        href = (link.get("href") or link.text) if link is not None else None
+        date = next((f[k].text for k in ("pubDate", "published", "updated", "date") if k in f), None)
+        title = f["title"].text if "title" in f else None
+        out.append({"title": title, "link": href, "date": date})
+    return out
+
+
+def parse_loose(text):
+    """For feeds with broken XML: pull fields with patterns instead."""
+    def field(block, *names):
+        for n in names:
+            m = re.search(rf"<(?:\w+:)?{n}[^>]*?(?:href=\"([^\"]+)\")?[^>]*>(.*?)</(?:\w+:)?{n}>", block, re.S)
+            if m:
+                return m.group(1) or re.sub(r"^<!\[CDATA\[|\]\]>$", "", m.group(2).strip())
+        return None
+    blocks = re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", text, re.S)
+    return [{"title": field(b, "title"), "link": field(b, "link"),
+             "date": field(b, "pubDate", "published", "updated", "date")} for b in blocks]
+
+
+def pull(src):
+    out = {"name": src["name"], "url": src["url"], "ok": False, "error": None, "items": []}
+    try:
+        text = get(src["url"])
+        if src.get("format") == "json":
+            json.loads(text)  # markets: reachability only for now
+            out["ok"] = True
+            return out
+        try:
+            items = parse_xml(text)
+        except ElementTree.ParseError:
+            items = parse_loose(text)
+        out["items"] = [i for i in items if i["title"] and i["link"]][:PER_FEED]
+        out["ok"] = bool(out["items"])
+        out["error"] = None if out["ok"] else "no items"
+    except Exception as e:  # one bad feed never stops the run
+        out["error"] = type(e).__name__
+    return out
+
+
+def pull_votes():
+    """Download readers' marks from the vote endpoint (worker/index.js) into votes.json, if configured."""
+    url, token = os.environ.get("LP_VOTES_URL", ""), os.environ.get("LP_EXPORT_TOKEN", "")
+    if not (url.startswith("https://") and token):
+        return
+    try:
+        req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token, "User-Agent": "lossless-press"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            votes = json.loads(r.read(20_000_000))
+        if isinstance(votes, dict):
+            (HERE / "votes.json").write_text(json.dumps(votes), encoding="utf-8")
+            print(f"{len(votes)} readers' marks")
+    except Exception as e:  # the page still builds with the last marks
+        print(f"votes unavailable: {type(e).__name__}")
+
+
+def main():
+    pull_votes()
+    sources = json.loads((HERE / "sources.json").read_text(encoding="utf-8"))["sources"]
+    with ThreadPoolExecutor(8) as pool:
+        feeds = list(pool.map(pull, sources))
+    data = {"fetched": datetime.now(timezone.utc).isoformat(timespec="seconds"), "feeds": feeds}
+    (HERE / "items.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    bad = [f["name"] for f in feeds if not f["ok"]]
+    print(f"{len(feeds) - len(bad)}/{len(feeds)} feeds ok", *(["failed: " + ", ".join(bad)] if bad else []), sep="\n")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
