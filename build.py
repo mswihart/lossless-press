@@ -146,7 +146,7 @@ def age_label(h):
 
 
 def link(href, text, extra=""):
-    return f'<a href="{html.escape(href, True)}" rel="noopener noreferrer" target="_blank"{extra}>{text}</a>'
+    return f'<a href="{html.escape(href, True)}" rel="noreferrer"{extra}>{text}</a>'  # same tab: Back returns here
 
 
 def line(s):
