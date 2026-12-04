@@ -211,7 +211,6 @@ h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;h
 .dial{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:0;color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .dial b{color:var(--ink);font-weight:400}
 .wave{display:block;width:100%;height:48px;min-width:0;color:var(--ink)}
-.dial>span{white-space:nowrap}
 h2{font:inherit;font-size:17px;color:var(--off);margin:0 0 10px;letter-spacing:.04em}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 a{color:var(--ink);text-decoration:none;display:block;transition:transform .08s}
@@ -345,13 +344,6 @@ document.addEventListener("keydown",e=>{const a=document.activeElement;if(e.key=
 {const nx=document.querySelector(".nx"),nb=document.querySelector(".next");if(nx&&nb){const P=72e5,OFF=9e5;
  const fm=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",timeZoneName:"short"});
  const set=()=>{nb.textContent=fm.format(Math.ceil((Date.now()-OFF)/P)*P+OFF)};set();nx.hidden=false;setInterval(set,3e4)}}
-// The cycle text is sized to exactly the width of "Press" in the masthead; the wave takes the rest of the row.
-{const h=document.querySelector("h1"),d=document.querySelector(".dial>span");
- const fit=()=>{const t=h.firstChild,i=t&&t.nodeType===3?t.data.indexOf("Press"):-1;if(i<0)return;
-  const r=document.createRange();r.setStart(t,i);r.setEnd(t,i+5);const pw=r.getBoundingClientRect().width;
-  d.style.fontSize="";d.style.width="max-content";const nat=d.getBoundingClientRect().width,fs=parseFloat(getComputedStyle(d).fontSize);
-  if(!pw||!nat)return;d.style.fontSize=Math.max(8,fs*pw/nat*.995)+"px";d.style.width=pw+"px"};
- fit();document.fonts.ready.then(fit);addEventListener("resize",fit)}
 const cv=document.querySelector(".wave"),cx=cv.getContext("2d");let ph=0,last=0,seen=true;
 const wave=t=>{if(t-last<40&&t)return;last=t;const w=cv.clientWidth,h=cv.clientHeight,d=devicePixelRatio||1,p=+cv.dataset.p;
  if(cv.width!==Math.round(w*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
