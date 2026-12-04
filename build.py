@@ -213,6 +213,8 @@ h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;h
 .dial{display:grid;grid-template-columns:calc(var(--mast) * 3.12) 1fr;align-items:center;gap:12px;margin:0;color:var(--off);font-size:10px;letter-spacing:.04em;text-transform:uppercase}
 .dial b{color:var(--ink);font-weight:400}.dial>span{justify-self:end;text-align:right;white-space:nowrap}
 @media (max-width:400px){.dial{gap:8px;font-size:9px;letter-spacing:.02em}}
+/* Wider screens set the masthead on one line, so the wave runs on to the cycle text instead. */
+@media (min-width:600px){.dial{grid-template-columns:1fr auto;gap:20px}}
 .wave{display:block;width:100%;height:48px;min-width:0;color:var(--ink)}
 h2{font:inherit;font-size:17px;color:var(--off);margin:0 0 10px;letter-spacing:.04em}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
