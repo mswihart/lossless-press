@@ -64,7 +64,7 @@ def main():
     cf = account()
     _, items = build.load(datetime.now(timezone.utc))
     titles = sorted({it["title"] for it in items})
-    vectors, tokens, failed = {}, 0, 0
+    vectors, tokens, failed, last = {}, 0, 0, ""
     for i in range(0, len(titles), BATCH):
         part = titles[i:i + BATCH]
         for attempt in range(3):
@@ -74,13 +74,18 @@ def main():
                 tokens += used or 0
                 break
             except urllib.error.HTTPError as e:
+                last = f"HTTP {e.code}: {e.read()[:300]!r}"
                 if e.code in (401, 403):
-                    sys.exit(f"embed unavailable: HTTP {e.code}")
+                    sys.exit(f"embed unavailable: {last}")
                 time.sleep(2 * (attempt + 1))
-            except (urllib.error.URLError, RuntimeError, ValueError, KeyError, TypeError, TimeoutError):
+            except (urllib.error.URLError, RuntimeError, ValueError, KeyError, TypeError, TimeoutError) as e:
+                last = f"{type(e).__name__}: {str(e)[:300]}"
                 time.sleep(2 * (attempt + 1))
         else:
             failed += len(part)
+            if failed == len(part) and not vectors:  # the first batch failed three times: say why, stop early
+                print("first batch failed:", last)
+                break
     VECTORS.write_text(json.dumps({"model": MODEL, "dims": DIMS, "t": time.time(), "by_title": vectors}),
                        encoding="utf-8")
     print(f"{len(vectors)} headlines embedded, {failed} failed; tokens {tokens}")
