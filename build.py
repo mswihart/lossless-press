@@ -202,14 +202,17 @@ body{background:var(--paper);color:var(--ink);font:13px/1.5 var(--mono);-webkit-
 padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
 display:grid;gap:36px}
 header{display:grid;gap:6px}
-h1{font:400 clamp(52px,16vw,84px)/.85 var(--term);margin:0;letter-spacing:-.01em;position:relative}
+:root{--mast:clamp(52px,16vw,84px)}
+h1{font:400 var(--mast)/.85 var(--term);margin:0;letter-spacing:-.01em;position:relative}
 /* Now and then the masthead glitches: a canvas copy takes its place for about a second. */
 h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;height:calc(100% + .4em);pointer-events:none}
 .pre{grid-area:1/1;color:var(--off);font-size:11px;margin:0}
 [hidden]{display:none!important}
 /* The cycle's signal percent, with its waveform: static when the cycle is noisy, a clean wave when it is signal. */
-.dial{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:0;color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
-.dial b{color:var(--ink);font-weight:400}
+/* The wave is exactly as wide as "Lossless" above it (8 VT323 letters at .39em each); the cycle text sits at the right. */
+.dial{display:grid;grid-template-columns:calc(var(--mast) * 3.12) 1fr;align-items:center;gap:12px;margin:0;color:var(--off);font-size:10px;letter-spacing:.04em;text-transform:uppercase}
+.dial b{color:var(--ink);font-weight:400}.dial>span{justify-self:end;text-align:right;white-space:nowrap}
+@media (max-width:400px){.dial{gap:8px;font-size:9px;letter-spacing:.02em}}
 .wave{display:block;width:100%;height:48px;min-width:0;color:var(--ink)}
 h2{font:inherit;font-size:17px;color:var(--off);margin:0 0 10px;letter-spacing:.04em}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
