@@ -421,6 +421,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
             f'<link rel="stylesheet" href="{FONT}"><style>{CSS}</style>')
     if fragment:
         return head + "".join(body)
+    head = APP_HEAD + head
     sha = base64.b64encode(hashlib.sha256(JS.encode()).digest()).decode()
     beacon, cf_script, cf_connect = "", "", ""
     if BEACON:
@@ -428,11 +429,60 @@ def render(ranked, preview, banner_id, now, fragment, pct):
                   f'data-cf-beacon=\'{{"token": "{html.escape(BEACON, True)}"}}\'></script>')
         cf_script, cf_connect = " https://static.cloudflareinsights.com", " https://cloudflareinsights.com"
     csp = (f"default-src 'none'; script-src 'sha256-{sha}'{cf_script}; style-src 'unsafe-inline' https://fonts.googleapis.com; "
-           f"font-src https://fonts.gstatic.com; connect-src 'self'{cf_connect}; base-uri 'none'; form-action 'none'")
+           f"font-src https://fonts.gstatic.com; connect-src 'self'{cf_connect}; img-src 'self'; manifest-src 'self'; "
+           "base-uri 'none'; form-action 'none'")
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             f'<meta http-equiv="Content-Security-Policy" content="{csp}">'
             '<meta name="referrer" content="no-referrer">' + head + "</head><body>" + "".join(body) + beacon + "</body></html>")
+
+
+# Home-screen app: a manifest, icons and the tags that point to them, written next to index.html on every build.
+APP_HEAD = ('<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" href="/icon-192.png">'
+            '<link rel="apple-touch-icon" href="/apple-touch-icon.png">'
+            '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">'
+            '<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">'
+            '<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">'
+            '<meta name="apple-mobile-web-app-title" content="Lossless">')
+MANIFEST = {"name": "Lossless Press", "short_name": "Lossless", "description": WHO,
+            "start_url": "/", "scope": "/", "display": "standalone",
+            "background_color": "#0a0a0a", "theme_color": "#0a0a0a",
+            "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+                      {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+                      {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
+
+
+def icon_cells(n=32):
+    """The icon's lit cells: one clean period of the page's signal wave, in the masthead's pixel style,
+    kept inside the middle 60% so a phone's round or squircle mask never clips it."""
+    lit, prev = set(), None
+    for x in range(7, 25):
+        y = round(n / 2 - 5 * math.sin(2 * math.pi * (x - 7) / 17))
+        for yy in range(min(y, prev), max(y, prev) + 1) if prev is not None else [y]:
+            lit.add((x, yy))
+        lit.add((x, y))
+        prev = y
+    return lit
+
+
+def icon_png(size, n=32):
+    """A size x size PNG (white wave on black), written with the standard library only."""
+    import struct, zlib
+    lit, rows = icon_cells(n), bytearray()
+    for py in range(size):
+        cy = py * n // size
+        rows.append(0)
+        for px in range(size):
+            rows += b"\xff\xff\xff" if (px * n // size, cy) in lit else b"\x0a\x0a\x0a"
+    chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d) & 0xffffffff)
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", size, size, 8, 2, 0, 0, 0))
+            + chunk(b"IDAT", zlib.compress(bytes(rows), 9)) + chunk(b"IEND", b""))
+
+
+def write_app_files(folder):
+    (folder / "manifest.webmanifest").write_text(json.dumps(MANIFEST, ensure_ascii=False), encoding="utf-8")
+    for name, size in (("icon-192.png", 192), ("icon-512.png", 512), ("apple-touch-icon.png", 180)):
+        (folder / name).write_bytes(icon_png(size))
 
 
 def main():
@@ -452,6 +502,8 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)
     out.write_text(render(ranked, preview, banner_id, now, args.fragment, pct), encoding="utf-8")
+    if not args.fragment:
+        write_app_files(out.parent)
     failed = [f["name"] for f in feeds if not f["ok"]]
     print(f"{len(ranked)} stories, {pct}% signal, {learned} attributes with weights, from {len(feeds) - len(failed)}/{len(feeds)} feeds -> {out}")
     if failed:
