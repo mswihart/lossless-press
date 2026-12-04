@@ -210,7 +210,7 @@ h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;h
 /* The cycle's signal percent, with its waveform: static when the cycle is noisy, a clean wave when it is signal. */
 .dial{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin:0;color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .dial b{color:var(--ink);font-weight:400}
-.wave{display:block;width:100%;height:28px;min-width:0;color:var(--ink)}
+.wave{display:block;width:100%;height:48px;min-width:0;color:var(--ink)}
 h2{font:inherit;font-size:17px;color:var(--off);margin:0 0 10px;letter-spacing:.04em}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 a{color:var(--ink);text-decoration:none;display:block;transition:transform .08s}
@@ -218,7 +218,7 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 a:active{transform:translateY(1px) scale(.995)}
 a:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
 .m{color:var(--off);font-size:11px;white-space:nowrap}
-.b a{font-size:19px;line-height:1.3;font-weight:700;text-transform:uppercase;text-wrap:balance}
+.b a{font-size:clamp(23px,6.6vw,30px);line-height:1.2;font-weight:700;text-transform:uppercase;text-wrap:balance}
 .b .m{display:block;margin-top:6px;text-transform:none;font-weight:400}
 section+section{border-top:1px solid var(--rule);padding-top:24px}
 footer{color:var(--off);font-size:10px}
@@ -249,7 +249,7 @@ color:var(--off);-webkit-backface-visibility:hidden;backface-visibility:hidden;t
 .wv canvas{display:block;width:100%;height:100%}
 .wv[data-mark="signal"]{color:var(--ink)}
 .wv:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
-.b .wv{width:48px;height:26px}
+.b .wv{margin-top:6px}
 /* Long-press turns the headline over like a card; its back holds the options. */
 section>ul{perspective:1200px}
 section>ul>li{display:grid;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
