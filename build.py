@@ -186,9 +186,9 @@ HOW = (("How we source", "We read about two hundred outlets: newspapers, magazin
        ("How we filter", "Every story has traits, like its outlet, its topic and the style of its headline. When you "
         "mark a story, the site learns to weigh traits towards signal or noise. New stories are selected by their "
         "traits, the site evolves over time to pick out the signal from the noise."))
-WHO = ("For people who quit the feed but still want to know what happened. Every two hours we gather about two hundred "
-       "sources and separate the stories into signal and noise. Tap a story's wave once for signal, twice for noise. "
-       "Your marks teach it.")
+WHO = ("The signal, separated from the noise. Every two hours we read two hundred sources and pull out what actually "
+       "matters, without the outrage, the clickbait or the endless scroll. Tap a story's wave once for signal, twice "
+       "for noise. Every tap sharpens the page for everyone.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
 :root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;
