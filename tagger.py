@@ -85,26 +85,36 @@ def account():
 
 
 USED = {"in": 0, "out": 0}  # tokens this run, printed so the free allowance can be watched
+NOTES = []  # why answers were dropped, for --sample
 
 
-def ask(cf, system, prompt, sch, model=None):
+def ask(cf, system, prompt, sch, model=None, max_tokens=1200):
     """One Workers AI call in JSON mode. The model may still miss the schema, so callers check what comes back."""
     body = {"messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
-            "response_format": {"type": "json_schema", "json_schema": sch}, "max_tokens": 4096, "temperature": 0}
+            "response_format": {"type": "json_schema", "json_schema": sch}, "max_tokens": max_tokens, "temperature": 0}
     req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{cf[0]}/ai/run/{model or MODEL}",
                                  data=json.dumps(body).encode(), method="POST",
                                  headers={"Authorization": f"Bearer {cf[1]}", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        out = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            out = json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403):
+            raise
+        raise RuntimeError(f"HTTP {e.code}: {e.read()[:300]!r}") from None
     if not out.get("success"):
         raise RuntimeError("; ".join(str(e.get("message", e)) for e in out.get("errors", [])) or "failed")
     usage = out["result"].get("usage") or {}
     USED["in"] += usage.get("prompt_tokens", 0) or 0
     USED["out"] += usage.get("completion_tokens", 0) or 0
-    res = out["result"]["response"]
-    res = res if isinstance(res, dict) else json.loads(res)
+    res = out["result"].get("response")
+    if isinstance(res, str):
+        try:
+            res = json.loads(res)
+        except ValueError:
+            raise ValueError(f"not JSON: {res[:300]!r}") from None
     if not isinstance(res, dict):
-        raise RuntimeError("not an object")
+        raise RuntimeError(f"not an object: {str(out['result'])[:300]!r}")
     return res
 
 
@@ -148,16 +158,20 @@ def tag_new(cf, stories, vocab, now, model=None):
         except FAILED as e:
             if getattr(e, "code", 0) in (401, 403):  # a bad token won't fix itself mid-run
                 raise
+            NOTES.append(f"{type(e).__name__}: {str(e)[:300]}")
             missed += len(part)
             continue
         if not isinstance(got, list):
+            NOTES.append(f"stories is not a list: {str(got)[:300]}")
             missed += len(part)
             continue
         for t in got:
-            if not isinstance(t, dict) or not isinstance(t.get("n"), int) or not 1 <= t["n"] <= len(part) or \
-                    any(t.get(f) not in v for f, v in families.items()):
+            n = t.get("n") if isinstance(t, dict) else None
+            n = int(n) if isinstance(n, str) and n.isdigit() else n
+            if not isinstance(n, int) or not 1 <= n <= len(part) or any(t.get(f) not in v for f, v in families.items()):
+                NOTES.append(f"off-schema: {str(t)[:300]}")
                 continue  # off-schema answers are dropped; the story is tried again next run
-            t["id"] = part[t["n"] - 1]["id"]
+            t["id"] = part[n - 1]["id"]
             free = []
             for x in [x for x in t.get("tags") or [] if isinstance(x, str)][:3]:
                 x = resolve(re.sub(r"\s+", " ", x.strip().lower()), vocab["tags"])
@@ -248,6 +262,8 @@ def sample(cf, current, n, model):
         print(f'\n{s["title"]}  [{s["credit"]}]\n  old: {short(old[s["id"]])}\n  new: {short(got.get(s["id"], [])) or "(missed)"}'
               f'  {[x for x in got.get(s["id"], []) if ":" not in x]}')
     print(f"\n{len(got)}/{len(pick)} labelled with {model or MODEL}; tokens in {USED['in']}, out {USED['out']}")
+    for x in NOTES[:10]:
+        print("dropped:", x)
 
 
 def main():
