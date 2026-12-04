@@ -347,6 +347,13 @@ document.addEventListener("keydown",e=>{const a=document.activeElement;if(e.key=
 {const nx=document.querySelector(".nx"),nb=document.querySelector(".next");if(nx&&nb){const P=72e5,OFF=9e5;
  const fm=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",timeZoneName:"short"});
  const set=()=>{nb.textContent=fm.format(Math.ceil((Date.now()-OFF)/P)*P+OFF)};set();nx.hidden=false;setInterval(set,3e4)}}
+// Coming back to the page (home-screen app or a background tab): if a newer cycle has been published since it
+// loaded, reload so the reader sees it. iPhone home-screen apps have no pull-to-refresh, so this is the refresh.
+{const built=document.querySelector("main").dataset.built;let at=Date.now();
+ const fresh=async()=>{if(window.claude||document.hidden||Date.now()-at<6e4)return;at=Date.now();
+  try{const t=await(await fetch("/",{cache:"no-store"})).text(),m=t.match(/data-built="([^"]+)"/);
+   if(m&&built&&m[1]!==built)location.reload()}catch(e){}};
+ document.addEventListener("visibilitychange",fresh);addEventListener("pageshow",e=>{if(e.persisted)fresh()})}
 const cv=document.querySelector(".wave"),cx=cv.getContext("2d");let ph=0,last=0,seen=true;
 const wave=t=>{if(t-last<40&&t)return;last=t;const w=cv.clientWidth,h=cv.clientHeight,d=devicePixelRatio||1,p=+cv.dataset.p;
  if(cv.width!==Math.round(w*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
@@ -396,7 +403,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
     # The banner is the story readers' marks rate highest; a starred id in approvals.txt pins one instead.
     banner = next((s for s in ranked if s["id"] == banner_id), None) or \
              max(ranked, key=lambda s: (s["s"], s["score"]), default=None)
-    body = ['<main class="w"><header>']
+    body = [f'<main class="w" data-built="{now.strftime("%Y-%m-%dT%H:%M:%SZ")}"><header>']
     if preview:
         body.append(f'<p class="pre">{html.escape(preview)}</p>')
     body.append('<h1>Lossless Press</h1>'
