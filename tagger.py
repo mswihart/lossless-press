@@ -283,19 +283,26 @@ def judge(tags, vocab, now):
     return changed
 
 
-def sample(cf, current, n, model):
-    """Label n headlines that already have labels with today's rules, print old beside new, save nothing."""
+def sample(cf, current, n, models):
+    """Label n headlines that already have labels with today's rules (one or more models, comma-separated),
+    print old beside new, save nothing."""
     old = learn.read(learn.TAGS, {})
     pool = [s for s in current if s["id"] in old]
     pick = pool[::max(len(pool) // n, 1)][:n]
-    got, missed = tag_new(cf, pick, load_vocab(), time.time(), model)
     short = lambda terms: " ".join(x.split(":")[1] for x in terms if ":" in x)
+    runs = {}
+    for m in (models or MODEL).split(","):
+        USED.update({"in": 0, "out": 0})
+        NOTES.clear()
+        runs[m] = tag_new(cf, pick, load_vocab(), time.time(), m)[0]
+        print(f"{len(runs[m])}/{len(pick)} labelled with {m}; tokens in {USED['in']}, out {USED['out']}")
+        for x in NOTES[:5]:
+            print("  dropped:", x)
     for s in pick:
-        print(f'\n{s["title"]}  [{s["credit"]}]\n  old: {short(old[s["id"]])}\n  new: {short(got.get(s["id"], [])) or "(missed)"}'
-              f'  {[x for x in got.get(s["id"], []) if ":" not in x]}')
-    print(f"\n{len(got)}/{len(pick)} labelled with {model or MODEL}; tokens in {USED['in']}, out {USED['out']}")
-    for x in NOTES[:10]:
-        print("dropped:", x)
+        print(f'\n{s["title"]}  [{s["credit"]}]\n  {"old":6s} {short(old[s["id"]])}')
+        for m, got in runs.items():
+            print(f'  {m.split("/")[-1][:6]:6s} {short(got.get(s["id"], [])) or "(missed)"}  '
+                  f'{[x for x in got.get(s["id"], []) if ":" not in x]}')
 
 
 def main():
