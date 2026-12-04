@@ -339,6 +339,11 @@ document.addEventListener("click",e=>{if(fired&&e.target.closest("a[data-id]")){
 document.addEventListener("click",e=>{if(cur&&!e.target.closest(".bk"))close()});
 document.addEventListener("contextmenu",e=>{const a=e.target.closest("a[data-id]");if(a){e.preventDefault();stop();open(a)}});
 document.addEventListener("keydown",e=>{const a=document.activeElement;if(e.key==="Escape")close();else if(e.key==="m"&&a&&a.matches("a[data-id]"))open(a)});
+// When the next cycle should be live, in New York time: rebuilds start at :07 past each even UTC hour
+// (.github/workflows/rebuild.yml) and are published a few minutes later, so this shows :15.
+{const nx=document.querySelector(".nx"),nb=document.querySelector(".next");if(nx&&nb){const P=72e5,OFF=9e5;
+ const fm=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",timeZoneName:"short"});
+ const set=()=>{nb.textContent=fm.format(Math.ceil((Date.now()-OFF)/P)*P+OFF)};set();nx.hidden=false;setInterval(set,3e4)}}
 const cv=document.querySelector(".wave"),cx=cv.getContext("2d");let ph=0,last=0,seen=true;
 const wave=t=>{if(t-last<40&&t)return;last=t;const w=cv.clientWidth,h=cv.clientHeight,d=devicePixelRatio||1,p=+cv.dataset.p;
  if(cv.width!==Math.round(w*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
@@ -396,7 +401,8 @@ def render(ranked, preview, banner_id, now, fragment, pct):
                 + "".join(f'<details class="how"><summary>{t}</summary><p>{html.escape(x)}</p></details>' for t, x in HOW)
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
                 + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
-                f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal</span></p>')
+                f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal'
+                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></p>')
     if banner:
         body.append(f'<section class="b"><ul>{line(banner)}</ul></section>')
     for key, name in SECTIONS.items():
