@@ -1,0 +1,35 @@
+# Try the tagger on a sample of current headlines and print old labels beside new ones. Saves nothing.
+# Run with:  gh workflow run tag-sample.yml -f n=30  (add -f model=@cf/... to try another model)
+name: Tag sample
+
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: "How many headlines"
+        default: "30"
+      model:
+        description: "Workers AI model (blank for the tagger's own)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Fetch stories
+        run: python fetch.py
+      - name: Label a sample
+        env:
+          CF_ACCOUNT_ID: 2cb6c25d8e01f6830f241e20aff2ca5e
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          N: ${{ inputs.n }}
+          MODEL: ${{ inputs.model }}
+        run: python tagger.py --sample "$N" $MODEL
