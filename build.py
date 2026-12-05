@@ -340,11 +340,42 @@ def link(href, text, extra=""):
     return f'<a href="{html.escape(href, True)}" rel="noreferrer"{extra}>{text}</a>'  # same tab: Back returns here
 
 
+# Each story's wave is its signal, measured at the source: taller the more independent outlets carry it,
+# cleaner the calmer and more factual the reporting (tagger labels and loud headline words), quicker the fresher.
+LOUD_TAGS = {"tone:outraged", "tone:mocking", "basis:rumor", "style:clickbait"}
+EDGY_TAGS = {"tone:urgent", "style:question", "topic:culture-war"}
+_TAGS = {}
+
+
+def signal_shape(s):
+    """(height 0-1, clarity 0-1, speed 0-1, label) for a story's wave."""
+    if not _TAGS:
+        _TAGS.update(learn.read(learn.TAGS, {}) or {"": []})
+    tags = set(_TAGS.get(s["id"], []))
+    n = max(s["reach"], 1)
+    # What kind of signal it is, loudest first. Clarity: how clean the wave runs.
+    if tags & LOUD_TAGS or s["words"] & learn.LOUD:
+        word, clarity = "loud", 0.2
+    elif "basis:opinion" in tags:
+        word, clarity = "opinion", 0.6
+    elif tags & {"basis:analysis", "depth:long"}:
+        word, clarity = "analysis", 0.95
+    elif n == 1:
+        word, clarity = "single source", 0.7
+    else:
+        word, clarity = "confirmed", 1.0 if tags else 0.9
+    clarity = max(0.05, clarity - 0.2 * len(tags & EDGY_TAGS))
+    height = 0.35 + 0.65 * min(1.0, math.log(n) / math.log(25))
+    speed = math.exp(-s["age"] / 12)
+    return height, clarity, speed, f"{n} outlet{'s' if n > 1 else ''} · {word}"
+
+
 def line(s):
     e = html.escape
+    height, clarity, speed, label = signal_shape(s)
     meta = e(s["credit"]) + (f" +{s['reach'] - 1}" if s["reach"] > 1 else "") + " · " + age_label(s["age"])
     also = "".join(f"<li>{link(a['link'], e(a['credit']))}</li>" for a in s["also"])
-    return ('<li>'
+    return (f'<li data-a="{height:.2f}" data-c="{clarity:.2f}" data-v="{speed:.2f}" data-l="{e(label, True)}">'
             f'{link(s["link"], f"{e(s["title"])} <span class=\"m\">{meta}</span>", f" data-id=\"{s["id"]}\"")}'
             + (f'<ul class="also" hidden>{also}</ul>' if also else "") + "</li>")
 
@@ -372,8 +403,9 @@ HOW = (("How we source", "We read about two hundred outlets: newspapers, magazin
        ("How we filter", "A story rises when many independent outlets are covering it, when it's new, and when it's "
         "reported calmly and factually. Coverage of the same event is gathered into one headline, and the \"+25\" "
         "beside the outlet's name counts the others carrying it. Rage-bait, rumor and clickbait sink."),
-       ("How to use it", "Tap a headline to read it at the source. Press and hold one to share it or see who else "
-        "carries it. On your phone, \"Add to Home Screen\" makes Lossless an app."))
+       ("How to read it", "Each story's wave is its signal. It runs taller the more outlets carry the story, cleaner "
+        "the calmer the reporting, and quicker the fresher it is. Tap a wave to see who else carries the story, share "
+        "it, or mark it signal or noise. On your phone, \"Add to Home Screen\" makes Lossless an app."))
 WHO = ("The signal, separated from the noise. Every two hours we read two hundred sources and surface the stories "
        "they agree matter, without the outrage, the clickbait or the endless scroll.")
 CSS = """
@@ -434,13 +466,26 @@ a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer
 /* Reader marks: signal stays on, noise goes grey. */
 a[data-id]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 a[data-mark="noise"]{color:var(--off)}
+/* Each story's wave is its signal: height = how widely carried, clarity = how calmly reported, motion = how fresh.
+   It tunes in as it scrolls into view; a tap rings it and turns the card over. */
+section>ul>li{grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
+.wv{grid-area:1/2;align-self:start;box-sizing:content-box;width:40px;height:20px;padding:12px 10px;margin:-11px -10px -12px;border:0;background:none;cursor:pointer;flex:none;
+color:var(--off);transition:color .25s,transform .12s;-webkit-backface-visibility:hidden;backface-visibility:hidden;
+touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.wv canvas{display:block;width:100%;height:100%}
+.wv:hover,.wv[data-mark="signal"],.wv:focus-visible{color:var(--ink)}
+.wv:active{transform:scale(.92)}
+.wv:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.b .wv{width:48px;height:26px;margin-top:-4px}
+.mt{display:flex;align-items:center;gap:12px;margin:0;color:var(--ink);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.mt canvas{flex:none;width:112px;height:30px}
 /* Long-press turns the headline over like a card; its back holds the options. */
 section>ul{perspective:1200px}
 section>ul>li{display:grid;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 section>ul>li>a,.bk{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .bk{grid-column:1/-1}
 section>ul>li.f{transform:rotateX(180deg)}
-section>ul>li.f>a,section>ul>li:not(.f)>.bk{pointer-events:none}
+section>ul>li.f>a,section>ul>li.f>.wv,section>ul>li:not(.f)>.bk{pointer-events:none}
 .bk{transform:rotateX(180deg);display:grid;gap:10px;align-content:start;padding:12px;border:1px solid var(--ink);background:var(--paper)}
 .bk p{margin:0}.bk ul{gap:6px}.bk ul a{color:var(--ink)}
 .k{display:flex;gap:6px}
@@ -448,7 +493,7 @@ button{flex:1;font:inherit;font-size:11px;letter-spacing:.04em;text-transform:up
 border:1px solid var(--ink);padding:11px 0;cursor:pointer;transition:transform .08s}
 button:active{transform:translateY(1px) scale(.98)}
 button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-@media (prefers-reduced-motion:reduce){a,button,section>ul>li{transition:none}a:active,button:active{transform:none}}
+@media (prefers-reduced-motion:reduce){a,button,.wv,section>ul>li{transition:none}a:active,button:active{transform:none}}
 """
 
 
@@ -466,7 +511,9 @@ const keep=()=>{try{localStorage.setItem(K,JSON.stringify(marks))}catch(e){}};
 const save=()=>{keep();push()};
 const api=!window.claude&&location.protocol==="https:"?"/api/vote":null;
 const send=id=>{if(!api)return;const m=marks[id];fetch(api,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id,v:m?m.v:""}),keepalive:true}).catch(()=>{})};
-const paint=a=>{const m=marks[a.dataset.id];if(m)a.dataset.mark=m.v;else delete a.dataset.mark};
+const W=new Map(),vis=new Set(),X=new Set();let kick=()=>{};
+const paint=a=>{const m=marks[a.dataset.id],w=W.get(a);if(m)a.dataset.mark=m.v;else delete a.dataset.mark;
+ if(w){w.m=m?m.v:"";if(m)w.b.dataset.mark=m.v;else delete w.b.dataset.mark;kick()}};
 const paintAll=()=>document.querySelectorAll("a[data-id]").forEach(paint);paintAll();
 (async()=>{try{const c=window.claude;if(!c||!c.use)return;const[db,u]=await Promise.all([c.use("db"),c.use("user")]);
  if(!db||!u)return;const id=await u.id();if(!id)return;const ref=db.doc("votes/"+id),snap=await ref.get();
@@ -478,6 +525,34 @@ const sw=document.createElement("label");sw.hidden=true;sw.innerHTML='<input typ
 const tick=()=>{try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}sw.click()};
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
 const still=matchMedia("(prefers-reduced-motion: reduce)");
+// The waves. Each eases toward its target (a spring), so every change glides: tuning in, hover, marks, the tap's ring.
+const goal=w=>{let A=w.A,C=w.C;if(w.m==="signal"){C=1;A=Math.max(A,.6)}else if(w.m==="noise"){C=0;A=.22}
+ if(w.hov){A=Math.min(1,A+.15);C=Math.min(1,C+.3)}return w.on?[A,C]:[.12,0]};
+const draw=w=>{const c=w.c,cw=c.clientWidth,ch=c.clientHeight;if(!cw)return false;const d=devicePixelRatio||1,x=w.x,calm=still.matches;
+ if(c.width!==Math.round(cw*d)){c.width=Math.round(cw*d);c.height=Math.round(ch*d)}
+ const[tA,tC]=goal(w),k=calm?1:.13;w.a+=(tA-w.a)*k;w.cl+=(tC-w.cl)*k;w.u=Math.max(0,w.u-(calm?1:.045));
+ if(!calm)w.ph+=.04+.22*w.V;
+ const col=getComputedStyle(w.b).color,mid=ch/2,room=mid-2.5,cyc=cw/(Math.PI*3.5),fl=Math.floor(w.ph*5);
+ x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,cw,ch);x.strokeStyle=col;x.lineJoin=x.lineCap="round";
+ x.lineWidth=w.m==="signal"?1.6:1.3;x.shadowColor=col;x.shadowBlur=w.hov||w.m==="signal"||w.u>0?2+7*w.u:0;x.beginPath();
+ for(let i=0;i<=cw;i+=1.5){const r=Math.sin(i*12.9898+fl*78.233)*43758.5453,n=(r-Math.floor(r))*2-1,sn=Math.sin(i/cyc-w.ph),
+  q=i/cw-(1-w.u),ring=w.u*Math.exp(-q*q/.012)*Math.sin(i/2.2);
+  const y=Math.max(-1,Math.min(1,(w.cl*sn+(1-w.cl)*n)*w.a+ring*.8));i?x.lineTo(i,mid+room*y):x.moveTo(i,mid+room*y)}
+ x.stroke();return Math.abs(tA-w.a)+Math.abs(tC-w.cl)>.01||w.u>0};
+let lt=0,on=false;
+const loop=t=>{if(!vis.size&&!X.size){on=false;return}if(t-lt>=40){lt=t;let moving=false;
+ for(const w of vis)moving=draw(w)||moving;for(const w of X){if(w.c.isConnected)moving=draw(w)||moving;else X.delete(w)}
+ if(still.matches&&!moving){on=false;return}}requestAnimationFrame(loop)};
+kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
+// Scrolled into view, a wave tunes in from faint static to its signal, one row after another.
+const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(e.target.previousElementSibling);if(!w)continue;
+ if(e.isIntersecting){vis.add(w);if(!w.on)setTimeout(()=>{w.on=true;kick()},still.matches?0:120+70*n++)}else vis.delete(w)}kick()});
+document.querySelectorAll("a[data-id]").forEach(a=>{const li=a.parentElement,b=el("button","wv"),c=document.createElement("canvas");
+ b.type="button";b.append(c);b.setAttribute("aria-label",(li.dataset.l||"Signal")+". Who else carries it, share, mark");
+ const w={a,b,c,x:c.getContext("2d"),A:+li.dataset.a||.4,C:+li.dataset.c||.6,V:+li.dataset.v||.3,a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
+ W.set(a,w);a.after(b);io.observe(b);paint(a);
+ b.addEventListener("click",e=>{e.stopPropagation();w.u=1;tick();kick();setTimeout(()=>open(a),still.matches?0:170)});
+ b.addEventListener("pointerenter",()=>{w.hov=true;kick()});b.addEventListener("pointerleave",()=>{w.hov=false;kick()})});
 let cur=null,timer,fired=false,sx=0,sy=0;
 const close=()=>{if(!cur)return;const a=cur,li=a.parentElement,bk=li.querySelector(".bk");cur=null;
  li.classList.remove("f");a.focus({preventScroll:true});
@@ -489,7 +564,10 @@ const open=a=>{if(cur===a)return;close();cur=a;const li=a.parentElement;li.query
  const s=el("button","","share"),r=el("button","","back");
  s.addEventListener("click",async()=>{try{await navigator.share({title:a.firstChild.textContent.trim(),url:a.href});close()}catch(err){
   if(err&&err.name==="AbortError")return;try{await navigator.clipboard.writeText(a.firstChild.textContent.trim()+" "+a.href);s.textContent="copied"}catch(e){s.textContent="can't copy"}}});
- r.addEventListener("click",close);k.append(s,r);bk.append(k);
+ r.addEventListener("click",close);k.append(s,r);
+ const w=W.get(a);if(w){const mt=el("p","mt"),mc=document.createElement("canvas");mt.append(mc,el("span","",li.dataset.l||""));bk.append(mt);
+  X.add({...w,b:mt,c:mc,x:mc.getContext("2d"),on:true,hov:true,u:1,a:.12,cl:0});kick()}
+ bk.append(k);
  const also=li.querySelector(".also");if(also){const u=also.cloneNode(true);u.hidden=false;u.removeAttribute("class");bk.append(el("p","m","Also at"),u)}
  li.append(bk);requestAnimationFrame(()=>requestAnimationFrame(()=>li.classList.add("f")));k.firstChild.focus({preventScroll:true})};
 const stop=()=>clearTimeout(timer);
@@ -579,7 +657,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
         if picked:
             rows = "".join(line(s) for s in picked[:PER_SECTION])
             body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
-    body.append(f'<footer>Updates every two hours. Press and hold a headline for more.'
+    body.append(f'<footer>Updates every two hours. A story’s wave is its signal: taller when widely carried, cleaner when calmly reported. Tap one for more.'
                 + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
                 + (f'<br>{support("Support Lossless Press on Ko-fi")}' if KOFI else "")
                 + f'</footer></main><script>{JS}</script>')
