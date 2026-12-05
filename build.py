@@ -456,7 +456,10 @@ border:1px solid var(--ink);padding:11px 0;cursor:pointer;transition:transform .
 .k button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .k button[data-v="signal"][aria-pressed="true"]{background:var(--sig);border-color:var(--sig)}
 .k button[data-v="noise"][aria-pressed="true"]{background:var(--noi);border-color:var(--noi)}
-@media (prefers-reduced-motion:reduce){a,.wv,.k button,section>ul>li{transition:none}a:active,.wv:active,.k button:active{transform:none}}
+/* Easter egg: switch to light mode at the very bottom of the page and someone gets a flashlight in the face. */
+.egg{position:fixed;inset:0;z-index:9;display:grid;place-items:center;background:rgba(0,0,0,.88);opacity:0;transition:opacity .35s;cursor:pointer}
+.egg.on{opacity:1}.egg img{display:block;width:min(92vw,480px);height:auto;max-height:92vh;object-fit:contain}
+@media (prefers-reduced-motion:reduce){a,.wv,.k button,section>ul>li,.egg{transition:none}a:active,.wv:active,.k button:active{transform:none}}
 """
 
 
@@ -606,6 +609,16 @@ const play=done=>{const fs=parseFloat(getComputedStyle(h).fontSize),L=h.clientHe
 const tick=()=>{const q=h.getBoundingClientRect();if(still.matches||document.hidden||q.bottom<0||q.top>innerHeight)return setTimeout(tick,2000);
  play(()=>setTimeout(tick,8000+Math.random()*6000))};
 document.fonts.load("84px VT323",TXT).then(()=>setTimeout(tick,1500),()=>{})}
+// Easter egg: turn on light mode while at the very bottom of the page, and a flashlight lights up a face.
+// The picture only loads when it is shown; a tap, a key or scrolling away puts it away.
+{let egg=null;const bottom=()=>innerHeight+scrollY>=document.documentElement.scrollHeight-60;
+ const hide=()=>{if(!egg)return;const e=egg;egg=null;e.classList.remove("on");setTimeout(()=>e.remove(),still.matches?0:350)};
+ const show=()=>{if(egg||!bottom())return;egg=document.createElement("div");egg.className="egg";
+  const i=new Image();i.src="/flashlight.jpg";i.alt="A startled man lit from below by a flashlight";i.onerror=hide;egg.append(i);
+  egg.addEventListener("click",hide);document.body.append(egg);requestAnimationFrame(()=>requestAnimationFrame(()=>egg&&egg.classList.add("on")))};
+ matchMedia("(prefers-color-scheme: light)").addEventListener("change",e=>{if(e.matches&&!document.documentElement.dataset.theme)show()});
+ new MutationObserver(()=>{if(document.documentElement.dataset.theme==="light")show()}).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+ addEventListener("keydown",e=>{if(e.key==="Escape")hide()});addEventListener("scroll",()=>{if(egg&&!bottom())hide()},{passive:true})}
 })();"""
 
 
@@ -750,6 +763,7 @@ def write_app_files(folder):
     for name, size in (("icon-192.png", 192), ("icon-512.png", 512), ("apple-touch-icon.png", 180)):
         (folder / name).write_bytes(icon_png(size))
     (folder / "card.png").write_bytes(card_png())
+    (folder / "flashlight.jpg").write_bytes((HERE / "art" / "flashlight.jpg").read_bytes())  # the light-mode easter egg
 
 
 def main():
