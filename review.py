@@ -102,7 +102,8 @@ def apply(ranked, shown, pairs, same, filed, banner_id):
             if s["section"] != to and s["id"] not in gone and s["id"] != banner_id and all(m[0] is not s for m in moves):
                 moves.append((s, to))
     if len(moves) > MAX_CHANGES:
-        print(f"review: set aside {len(moves)} moves: too many to be right")
+        print(f"review: set aside {len(moves)} moves: too many to be right:",
+              "; ".join(f"{m[0]['title'][:60]} -> {m[1]}" for m in moves))
         moves = []
     for s, to in moves:
         changes.append({"move": s["title"], "from": s["section"], "to": to})
