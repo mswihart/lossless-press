@@ -439,7 +439,24 @@ touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 a[data-mark="noise"]{color:var(--off)}  /* a story the reader marked noise goes grey */
 .wv:active{transform:scale(.92)}
 .b>ul>li{grid-template-columns:minmax(0,1fr)}  /* the main headline stands alone, no wave */
-@media (prefers-reduced-motion:reduce){a,.wv{transition:none}a:active,.wv:active{transform:none}}
+/* Long-press a headline and it turns over like a card; its back holds signal, noise, share and back. */
+a[data-id]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+section>ul{perspective:1200px}
+section>ul>li{transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+section>ul>li>a,.bk{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.wv{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.bk{grid-column:1/-1}
+section>ul>li.f{transform:rotateX(180deg)}
+section>ul>li.f>a,section>ul>li.f>.wv,section>ul>li:not(.f)>.bk{pointer-events:none}
+.bk{transform:rotateX(180deg);display:grid;align-content:center;padding:12px;border:1px solid var(--ink);background:var(--paper)}
+.k{display:flex;gap:6px}
+.k button{flex:1;font:inherit;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);background:none;
+border:1px solid var(--ink);padding:11px 0;cursor:pointer;transition:transform .08s}
+.k button:active{transform:translateY(1px) scale(.98)}
+.k button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.k button[data-v="signal"][aria-pressed="true"]{background:var(--sig);border-color:var(--sig)}
+.k button[data-v="noise"][aria-pressed="true"]{background:var(--noi);border-color:var(--noi)}
+@media (prefers-reduced-motion:reduce){a,.wv,.k button,section>ul>li{transition:none}a:active,.wv:active,.k button:active{transform:none}}
 """
 
 
@@ -495,13 +512,42 @@ const loop=t=>{if(!vis.size){on=false;return}if(t-lt>=40){lt=t;let moving=false;
 const kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
 const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(e.target);if(!w)continue;
  if(e.isIntersecting){vis.add(w);if(!w.on)setTimeout(()=>{w.on=true;kick()},still.matches?0:120+70*n++)}else vis.delete(w)}kick()});
+// Set a story's mark ("" clears it), from its wave or its card: save, send, repaint, nudge the live percent.
+const L=new Map();
+const mark=(a,v)=>{const id=a.dataset.id,was=marks[id];if(v)marks[id]={v,t:Date.now()};else delete marks[id];
+ const sent=save(id),w=L.get(a);if(w){paint(w);w.u=1;kick()}else if(v)a.dataset.mark=v;else delete a.dataset.mark;
+ tick();nudge(was,marks[id]);if(sent)sent.then(()=>pull(true))};
 document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=document.createElement("button"),c=document.createElement("canvas");
  b.type="button";b.className="wv";b.append(c);a.after(b);
  const w={id:a.dataset.id,link:a,b,c,x:c.getContext("2d"),a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
- W.set(b,w);io.observe(b);paint(w);
- b.addEventListener("click",()=>{const n=NEXT[w.m],was=marks[w.id];if(n)marks[w.id]={v:n,t:Date.now()};else delete marks[w.id];
-  const sent=save(w.id);paint(w);w.u=1;tick();kick();nudge(was,marks[w.id]);if(sent)sent.then(()=>pull(true))});
+ W.set(b,w);L.set(a,w);io.observe(b);paint(w);
+ b.addEventListener("click",()=>mark(a,NEXT[w.m]));
  b.addEventListener("pointerenter",()=>{w.hov=true;kick()});b.addEventListener("pointerleave",()=>{w.hov=false;kick()})});
+{const a=document.querySelector(".b a[data-id]"),m=a&&marks[a.dataset.id];if(m)a.dataset.mark=m.v}
+// Long-press a headline (or right-click it, or press "m" on it) and its card turns over: signal, noise, share, back.
+{const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
+ let cur=null,timer,fired=false,sx=0,sy=0;
+ const close=()=>{if(!cur)return;const a=cur,li=a.parentElement,bk=li.querySelector(".bk");cur=null;
+  li.classList.remove("f");a.focus({preventScroll:true});
+  if(still.matches)bk.remove();else li.addEventListener("transitionend",()=>{if(!li.classList.contains("f"))bk.remove()},{once:true})};
+ const open=a=>{if(cur===a)return;close();cur=a;const li=a.parentElement;li.querySelectorAll(".bk").forEach(n=>n.remove());
+  const bk=el("div","bk"),k=el("div","k");bk.setAttribute("role","group");bk.setAttribute("aria-label","Options for this headline");
+  for(const m of["signal","noise"]){const b=el("button","",m);b.type="button";b.dataset.v=m;b.setAttribute("aria-pressed",(marks[a.dataset.id]||{}).v===m);
+   b.addEventListener("click",()=>{mark(a,(marks[a.dataset.id]||{}).v===m?"":m);close()});k.append(b)}
+  const s=el("button","","share"),r=el("button","","back");s.type=r.type="button";
+  s.addEventListener("click",async()=>{const t=a.firstChild.textContent.trim();try{await navigator.share({title:t,url:a.href});close()}catch(err){
+   if(err&&err.name==="AbortError")return;try{await navigator.clipboard.writeText(t+" "+a.href);s.textContent="copied"}catch(e){s.textContent="can't copy"}}});
+  r.addEventListener("click",close);k.append(s,r);bk.append(k);
+  li.append(bk);requestAnimationFrame(()=>requestAnimationFrame(()=>li.classList.add("f")));k.firstChild.focus({preventScroll:true})};
+ const stop=()=>clearTimeout(timer);
+ document.addEventListener("pointerdown",e=>{const a=e.target.closest("a[data-id]");if(!a||e.button>0)return;
+  fired=false;sx=e.clientX;sy=e.clientY;timer=setTimeout(()=>{fired=true;tick();open(a)},450)});
+ ["pointerup","pointercancel","scroll"].forEach(n=>addEventListener(n,stop,true));
+ addEventListener("pointermove",e=>{if(Math.hypot(e.clientX-sx,e.clientY-sy)>10)stop()},true);
+ document.addEventListener("click",e=>{if(fired&&e.target.closest("a[data-id]")){e.preventDefault();e.stopPropagation();fired=false}},true);
+ document.addEventListener("click",e=>{if(cur&&!e.target.closest(".bk"))close()});
+ document.addEventListener("contextmenu",e=>{const a=e.target.closest("a[data-id]");if(a){e.preventDefault();stop();open(a)}});
+ document.addEventListener("keydown",e=>{const a=document.activeElement;if(e.key==="Escape")close();else if(e.key==="m"&&a&&a.matches("a[data-id]"))open(a)})}
 // When the next cycle should be live, in New York time: rebuilds start at :07 past each even UTC hour
 // (.github/workflows/rebuild.yml) and are published a few minutes later, so this shows :15.
 {const nx=document.querySelector(".nx"),nb=document.querySelector(".next");if(nx&&nb){const P=72e5,OFF=9e5;
@@ -583,7 +629,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
         if picked:
             rows = "".join(line(s) for s in picked[:PER_SECTION])
             body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
-    body.append(f'<footer>Updates every two hours. Tap a story’s wave to mark it signal, again for noise.'
+    body.append(f'<footer>Updates every two hours. Tap a story’s wave to mark it signal, again for noise. Hold a headline to share it.'
                 + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
                 + (f'<br>{support("Support Lossless Press on Ko-fi")}' if KOFI else "")
                 + f'</footer></main><script>{JS}</script>')
