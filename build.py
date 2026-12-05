@@ -429,7 +429,9 @@ section>ul>li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1
 border:0;background:none;cursor:pointer;color:var(--off);transition:color .25s,transform .12s;
 touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .wv canvas{display:block;width:100%;height:100%}
-.wv:hover{color:var(--ink)}
+.wv:hover,.wv[data-mark="signal"]{color:var(--ink)}
+.wv:focus-visible{outline:1px solid var(--ink);outline-offset:-6px}
+a[data-mark="noise"]{color:var(--off)}  /* a story the reader marked noise goes grey */
 .wv:active{transform:scale(.92)}
 .b>ul>li{grid-template-columns:minmax(0,1fr)}  /* the main headline stands alone, no wave */
 @media (prefers-reduced-motion:reduce){a,.wv{transition:none}a:active,.wv:active{transform:none}}
@@ -441,17 +443,28 @@ JS = """(()=>{
 const sw=document.createElement("label");sw.hidden=true;sw.innerHTML='<input type="checkbox" switch>';document.body.append(sw);
 const tick=()=>{try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}sw.click()};
 const still=matchMedia("(prefers-reduced-motion: reduce)");
+// Readers' marks: tap a wave for signal, again for noise, again to clear. Kept in this browser and sent to the vote
+// endpoint (worker/index.js); each rebuild, learn.py lets everyone's marks nudge the ranking and the cycle's signal.
+const K="lp-marks",KEEP=7776e6,now=Date.now();let marks={};try{marks=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+for(const k in marks){const m=marks[k];if(!m||!m.v||now-m.t>KEEP)delete marks[k]}
+const api=!window.claude&&location.protocol==="https:"?"/api/vote":null;
+const save=id=>{try{localStorage.setItem(K,JSON.stringify(marks))}catch(e){}
+ if(api){const m=marks[id];fetch(api,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id,v:m?m.v:""}),keepalive:true}).catch(()=>{})}};
+const NEXT={"":"signal",signal:"noise",noise:""},
+ SAY={"":"Mark signal","signal":"Marked signal. Tap to mark noise","noise":"Marked noise. Tap to clear"};
+const paint=w=>{const m=(marks[w.id]||{}).v||"";w.m=m;
+ for(const n of[w.link,w.b])if(m)n.dataset.mark=m;else delete n.dataset.mark;w.b.setAttribute("aria-label",SAY[m])};
 // The waves: Lossless's mark beside each story, gently alive. Each eases toward its target, so every change glides:
 // tuning in as it scrolls into view, brightening on hover, and the ring that runs through it when tapped.
 const W=new Map(),vis=new Set();
-const goal=w=>w.on?[w.hov?.7:.55,1]:[.12,0];
+const goal=w=>{if(!w.on)return[.12,0];const h=w.hov?.15:0;return w.m==="signal"?[.75+h,1]:w.m==="noise"?[.22+h,0]:[.55+h,1]};
 const draw=w=>{const c=w.c,cw=c.clientWidth,ch=c.clientHeight;if(!cw)return false;const d=devicePixelRatio||1,x=w.x,calm=still.matches;
  if(c.width!==Math.round(cw*d)){c.width=Math.round(cw*d);c.height=Math.round(ch*d)}
  const[tA,tC]=goal(w),k=calm?1:.13;w.a+=(tA-w.a)*k;w.cl+=(tC-w.cl)*k;w.u=Math.max(0,w.u-(calm?1:.045));
  if(!calm)w.ph+=.1;
  const col=getComputedStyle(w.b).color,mid=ch/2,room=mid-2.5,cyc=cw/(Math.PI*3.5),fl=Math.floor(w.ph*5);
  x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,cw,ch);x.strokeStyle=col;x.lineJoin=x.lineCap="round";
- x.lineWidth=1.3;x.shadowColor=col;x.shadowBlur=w.hov||w.u>0?2+7*w.u:0;x.beginPath();
+ x.lineWidth=w.m==="signal"?1.6:1.3;x.shadowColor=col;x.shadowBlur=w.hov||w.m==="signal"||w.u>0?2+7*w.u:0;x.beginPath();
  for(let i=0;i<=cw;i+=1.5){const r=Math.sin(i*12.9898+fl*78.233)*43758.5453,n=(r-Math.floor(r))*2-1,sn=Math.sin(i/cyc-w.ph),
   q=i/cw-(1-w.u),ring=w.u*Math.exp(-q*q/.012)*Math.sin(i/2.2);
   const y=Math.max(-1,Math.min(1,(w.cl*sn+(1-w.cl)*n)*w.a+ring*.8));i?x.lineTo(i,mid+room*y):x.moveTo(i,mid+room*y)}
@@ -463,9 +476,11 @@ const kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
 const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(e.target);if(!w)continue;
  if(e.isIntersecting){vis.add(w);if(!w.on)setTimeout(()=>{w.on=true;kick()},still.matches?0:120+70*n++)}else vis.delete(w)}kick()});
 document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=document.createElement("button"),c=document.createElement("canvas");
- b.type="button";b.className="wv";b.tabIndex=-1;b.setAttribute("aria-hidden","true");b.append(c);a.after(b);
- const w={b,c,x:c.getContext("2d"),a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false};W.set(b,w);io.observe(b);
- b.addEventListener("click",()=>{w.u=1;tick();kick()});
+ b.type="button";b.className="wv";b.append(c);a.after(b);
+ const w={id:a.dataset.id,link:a,b,c,x:c.getContext("2d"),a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
+ W.set(b,w);io.observe(b);paint(w);
+ b.addEventListener("click",()=>{const n=NEXT[w.m];if(n)marks[w.id]={v:n,t:Date.now()};else delete marks[w.id];
+  save(w.id);paint(w);w.u=1;tick();kick()});
  b.addEventListener("pointerenter",()=>{w.hov=true;kick()});b.addEventListener("pointerleave",()=>{w.hov=false;kick()})});
 // When the next cycle should be live, in New York time: rebuilds start at :07 past each even UTC hour
 // (.github/workflows/rebuild.yml) and are published a few minutes later, so this shows :15.
@@ -544,7 +559,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
         if picked:
             rows = "".join(line(s) for s in picked[:PER_SECTION])
             body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
-    body.append(f'<footer>Updates every two hours.'
+    body.append(f'<footer>Updates every two hours. Tap a story’s wave to mark it signal, again for noise.'
                 + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
                 + (f'<br>{support("Support Lossless Press on Ko-fi")}' if KOFI else "")
                 + f'</footer></main><script>{JS}</script>')
