@@ -15,6 +15,7 @@ import hashlib
 import html
 import json
 import math
+import operator
 import re
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -110,12 +111,140 @@ def load(now):
     return feeds, items
 
 
-def stories(items):
-    """Group items that tell the same story; each story keeps its best shown item."""
-    groups = []
+# Meaning fingerprints from embed.py (unit vectors, one per headline). Without them, headline words decide.
+VECTORS = HERE / "vectors.json"
+SAME_T = 0.74              # centred fingerprints this close (cosine) tell the same story
+SHORT_W, SHORT_T = 4, 0.90  # headlines under 4 words must be this close to join anything
+WORDS_T = 0.66             # sharing key words is enough when the meaning is at least this close
+NEAR_K, NEAR_MIN, HOME_W = 12, 0.30, 0.6  # section: the home sections of a story's 12 nearest headlines, and its own
+
+
+def load_vectors(max_age_h=6):
+    """Fingerprints by headline, if embed.py ran recently; otherwise none.
+
+    Raw fingerprints all point roughly the same way (any two headlines look ~0.8 alike), so the average
+    fingerprint of the run is subtracted: what is left is what sets each headline apart, and unrelated
+    headlines come out near 0 while reports of the same event stay above ~0.75.
+    """
+    try:
+        d = json.loads(VECTORS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if datetime.now(timezone.utc).timestamp() - d.get("t", 0) > max_age_h * 3600:
+        return {}
+    return centered(d.get("by_title", {}))
+
+
+def centered(raw):
+    if not raw:
+        return {}
+    n, dims = len(raw), len(next(iter(raw.values())))
+    mean = [0.0] * dims
+    for v in raw.values():
+        mean = list(map(operator.add, mean, v))
+    mean = [x / n for x in mean]
+    out = {}
+    for t, v in raw.items():
+        c = list(map(operator.sub, v, mean))
+        size = math.sqrt(dot(c, c)) or 1.0
+        out[t] = [x / size for x in c]
+    return out
+
+
+def dot(a, b):
+    return sum(map(operator.mul, a, b))
+
+
+def group_by_meaning(items):
+    """Greedy grouping, newest first: an item joins the story whose fingerprint centroid it is closest to,
+    if close enough, or one it shares key headline words with if the meaning is at least roughly close;
+    items without a fingerprint fall back to shared words alone. A second pass then joins stories whose
+    centroids match (the same event told two ways: "Fort Hood shooter" / "Nidal Hasan")."""
+    groups = []  # [items, sum vector or None, its length, every item short]
     for it in sorted(items, key=lambda i: i["age"]):
-        g = next((g for g in groups if same_story(g[0]["words"], it["words"])), None)
-        (g.append(it) if g else groups.append([it]))
+        v, best, short = it.get("vec"), None, len(it["words"]) < SHORT_W  # "Thanksgiving" alone says too little
+        if v:
+            best_sim = -1.0
+            for g in groups:
+                if g[1] is None:
+                    continue
+                sim = dot(g[1], v) / g[2]
+                need = SHORT_T if short or g[3] else SAME_T
+                if sim < need and sim >= WORDS_T and not short and not g[3] \
+                        and same_story(g[0][0]["words"], it["words"]):
+                    need = WORDS_T  # shared key words, and meaning close enough to trust them
+                if sim >= need and sim > best_sim:
+                    best, best_sim = g, sim
+        if best is None:
+            best = next((g for g in groups if (g[1] is None or not v) and same_story(g[0][0]["words"], it["words"])), None)
+        if best is None:
+            groups.append([[it], list(v) if v else None, 1.0, short])
+            continue
+        best[0].append(it)
+        best[3] = best[3] and short
+        if v:
+            best[1] = [a + b for a, b in zip(best[1], v)] if best[1] is not None else list(v)
+            best[2] = math.sqrt(dot(best[1], best[1])) or 1.0
+    return [g[0] for g in merge_close(groups)]
+
+
+def merge_close(groups):
+    """Join groups whose centroids are as close as SAME_T (single pass, union-find)."""
+    vec = [i for i, g in enumerate(groups) if g[1] is not None and not g[3]]
+    unit = {i: [x / groups[i][2] for x in groups[i][1]] for i in vec}
+    root = list(range(len(groups)))
+
+    def find(i):
+        while root[i] != i:
+            root[i] = root[root[i]]
+            i = root[i]
+        return i
+    for n, i in enumerate(vec):
+        for j in vec[n + 1:]:
+            if dot(unit[i], unit[j]) >= SAME_T:
+                root[find(j)] = find(i)
+    merged = {}
+    for i, g in enumerate(groups):
+        r = find(i)
+        if r in merged:
+            m = merged[r]
+            m[0].extend(g[0])
+            if g[1] is not None:
+                m[1] = list(map(operator.add, m[1], g[1])) if m[1] is not None else list(g[1])
+        else:
+            merged[r] = [list(g[0]), list(g[1]) if g[1] is not None else None, g[2], g[3]]
+    for m in merged.values():
+        m[0].sort(key=lambda i: i["age"])  # newest item first, as before
+    return list(merged.values())
+
+
+def section_by_meaning(lead, items, homes):
+    """The section the closest headlines' outlets usually file under, with the lead outlet's own section counted
+    HOME_W times: outlets' habits, not a keyword list, decide where a story goes. Meaning tells politics from
+    culture but not one country from another, so a story only goes to U.S. News if a U.S. outlet carries it
+    (homes: the sections of the outlets that do)."""
+    v = lead.get("vec")
+    if not v:
+        return None
+    if len(lead["words"]) < SHORT_W:  # "Thanksgiving" alone is too vague to move: it stays where its outlet files it
+        return lead["home"]
+    near = sorted(((dot(v, it["vec"]), it["home"]) for it in items
+                   if it.get("vec") and it["source"] != lead["source"] and not it["signal"]), reverse=True)[:NEAR_K]
+    votes = {lead["home"]: HOME_W}
+    for sim, home in near:  # only how much closer than NEAR_MIN a neighbour is counts: vague headlines stay home
+        if sim > NEAR_MIN:
+            votes[home] = votes.get(home, 0) + sim - NEAR_MIN
+    if "domestic" not in homes:
+        votes.pop("domestic", None)
+    return max(votes, key=votes.get) if votes else lead["home"]
+
+
+def stories(items, vectors=None):
+    """Group items that tell the same story; each story keeps its best shown item."""
+    vectors = load_vectors() if vectors is None else vectors
+    for it in items:
+        it["vec"] = vectors.get(it["title"])
+    groups = group_by_meaning(items)
     out = []
     for g in groups:
         shown = [i for i in g if not i["signal"]]
@@ -129,9 +258,12 @@ def stories(items):
                 also.append({"credit": i["credit"], "link": i["link"]})
         reach = len({i["source"] for i in g})
         fresh = math.exp(-lead["age"] / 18)
-        every = set(re.findall(r"[a-z0-9]+", lead["title"].lower()))
-        hit = next((s for s in KEYWORDS if every & KEYWORDS[s]), None)
-        out.append({**lead, "reach": reach, "score": reach + 2 * fresh, "also": also, "section": hit or lead["home"]})
+        section = section_by_meaning(lead, items, {i["home"] for i in g if not i["signal"]})
+        if section is None:  # no fingerprint: the headline's own words can still move it
+            every = set(re.findall(r"[a-z0-9]+", lead["title"].lower()))
+            section = next((s for s in KEYWORDS if every & KEYWORDS[s]), None) or lead["home"]
+        out.append({**{k: x for k, x in lead.items() if k != "vec"}, "reach": reach, "score": reach + 2 * fresh,
+                    "also": also, "section": section})
     return sorted(out, key=lambda s: -s["score"])
 
 

@@ -37,6 +37,13 @@ jobs:
           LP_EXPORT_TOKEN: ${{ secrets.LP_EXPORT_TOKEN }}
         run: python fetch.py
 
+      - name: Meaning fingerprints (skipped without a Workers AI token; the page falls back to headline words)
+        env:
+          CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          if [ -n "$CF_API_TOKEN" ]; then python embed.py || echo "Fingerprints unavailable; grouping by words."; fi
+
       - name: Tag new stories (skipped without a Workers AI token)
         env:
           CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
