@@ -535,8 +535,8 @@ def render(ranked, preview, banner_id, now, fragment, pct):
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p>'
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
                 + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
-                f'<p class="dial"><canvas class="wave" data-p="0.65" aria-hidden="true"></canvas>'
-                '<span><span class="nx" hidden>Next cycle <b class="next"></b></span></span></p>')
+                f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal'
+                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></p>')
     if banner:
         body.append(f'<section class="b"><ul>{line(banner)}</ul></section>')
     for key, name in SECTIONS.items():
