@@ -78,7 +78,7 @@ newness: breaking (just happened) | developing (new turn in an ongoing story) | 
 focus: ideas (arguments, policies, discoveries, trends) | people (what a named person did or said, celebrities, personal stories)
 style: plain | question (the headline is a question) | quote (built around a quotation) | clickbait (teases or withholds the point: "you won't believe", "this one trick", "here's why", numbered lists)
 depth: quick (a brief item, deal, live update or video) | standard (a news report) | long (essay, feature, investigation, review)
-where the events happen: us (inside the United States) | abroad (outside the United States, with no U.S. role) | both (the U.S. and another country, e.g. U.S. strikes, talks or trade with it)
+where the people and events are (not the topic, not the outlet's country): us (inside the United States) | abroad (in another country, with no U.S. role: a British actor, an Australian sports team, a Kenyan election) | both (the U.S. and another country together, e.g. U.S. strikes, talks or trade with it). When unsure, both
 
 Most headlines are tone calm, style plain and depth standard. Choose another value only when the headline's words clearly show it. Judge every headline on its own words; the headlines around it do not matter.
 Also give zero to three free tags: short lowercase phrases (one to three words) for what the story is about that the attributes miss, such as a place, field or event. Reuse a known tag whenever one fits.

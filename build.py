@@ -273,11 +273,10 @@ def stories(items, vectors=None, where=None):
         if section is None:  # no fingerprint: the headline's own words can still move it
             every = set(re.findall(r"[a-z0-9]+", lead["title"].lower()))
             section = next((s for s in KEYWORDS if every & KEYWORDS[s]), None) or lead["home"]
-        place = next((where[i["id"]] for i in g if i["id"] in where), None)  # the tagger knows the country
-        if place == "abroad" and section == "domestic":
+        # Meaning can't tell one country from another; the tagger's "where" label can. It is trusted one way
+        # only (a small model calls too much "us"): "abroad" moves a story out of U.S. News, never into it.
+        if section == "domestic" and any(where.get(i["id"]) == "abroad" for i in g):
             section = "international"
-        elif place == "us" and section == "international":
-            section = "domestic"
         out.append({**{k: x for k, x in lead.items() if k != "vec"}, "reach": reach, "score": reach + 2 * fresh,
                     "also": also, "section": section})
     return sorted(out, key=lambda s: -s["score"])
