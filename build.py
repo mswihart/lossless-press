@@ -661,11 +661,16 @@ def grid_png(lit, cols, rows_, cell, faint=lambda px, py: False):
 
 def icon_png(size, n=32):
     lit = icon_cells(n)
+
+    def axis(px, py):  # the oscilloscope's centre line, as on the card: grey dashes through the wave's middle
+        u, v = px * n / size, py * n / size
+        return 16.3 <= v < 16.7 and 6.25 <= u < 25.75 and (u - 6.25) % 3 < 1.5
+
     if size % n == 0:
-        return grid_png(lit, n, n, size // n)
+        return grid_png(lit, n, n, size // n, axis)
     # Sizes that aren't a multiple of the grid: sample each pixel's cell.
     return grid_png({(x, y) for x in range(size) for y in range(size) if (x * n // size, y * n // size) in lit},
-                    size, size, 1)
+                    size, size, 1, axis)
 
 
 # Link preview (og:image): the icon's wave over the name in 5x7 pixel letters, 1200x630.
