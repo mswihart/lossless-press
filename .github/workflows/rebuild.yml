@@ -57,7 +57,14 @@ jobs:
       - name: Publish to Cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: npx --yes wrangler@4.171.0 deploy
+        # Cloudflare's API sometimes times out for a few minutes; try again before giving up.
+        run: |
+          for try in 1 2 3; do
+            npx --yes wrangler@4.171.0 deploy && exit 0
+            echo "Publish attempt $try failed; retrying."
+            sleep $((try * 60))
+          done
+          exit 1
 
       - name: Save what the site learned
         run: |
