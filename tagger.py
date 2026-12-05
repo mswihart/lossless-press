@@ -1,7 +1,7 @@
 """A small model tags each new headline; the tag list grows and prunes itself.
 
-Every story gets one value in each of eight attributes (topic, tone, basis,
-stakes, newness, focus, style, depth) plus up to three free tags of the
+Every story gets one value in each of nine attributes (topic, tone, basis,
+stakes, newness, focus, style, depth, where) plus up to three free tags of the
 model's own. Free tags start as candidates and don't count toward scores until
 the vocabulary promotes them. Once a day the vocabulary evolves:
 
@@ -48,6 +48,7 @@ FAMILIES = {
     "focus": ["ideas", "people"],
     "style": ["plain", "question", "quote", "clickbait"],
     "depth": ["quick", "standard", "long"],
+    "where": ["us", "abroad", "both"],  # build.py uses this to split U.S. News from International
 }
 # Values the model sometimes answers with instead of one on the list, and the list value they mean.
 SAME = {"topic": {"health": "science", "environment": "science", "climate": "science", "space": "science",
@@ -56,7 +57,9 @@ SAME = {"topic": {"health": "science", "environment": "science", "climate": "sci
                   "music": "arts", "books": "arts", "film": "arts", "religion": "faith", "diplomacy": "war-foreign",
                   "war": "war-foreign", "foreign": "war-foreign", "law": "politics", "government": "politics",
                   "technology": "tech", "ai": "tech"},
-        "style": {"interview": "plain", "list": "clickbait"}}
+        "style": {"interview": "plain", "list": "clickbait"},
+        "where": {"usa": "us", "u.s.": "us", "united states": "us", "domestic": "us", "america": "us",
+                  "foreign": "abroad", "international": "abroad", "world": "abroad", "global": "abroad"}}
 TAG = re.compile(r"^[a-z0-9][a-z0-9 -]{0,28}[a-z0-9]$")  # free tags: 1-3 plain lowercase words
 DAY = 86400
 PROMOTE_STORIES, PROMOTE_MARKS, PROMOTE_LEAN = 5, 3.0, 0.3  # recurs, has marks, and marks lean one way
@@ -75,6 +78,7 @@ newness: breaking (just happened) | developing (new turn in an ongoing story) | 
 focus: ideas (arguments, policies, discoveries, trends) | people (what a named person did or said, celebrities, personal stories)
 style: plain | question (the headline is a question) | quote (built around a quotation) | clickbait (teases or withholds the point: "you won't believe", "this one trick", "here's why", numbered lists)
 depth: quick (a brief item, deal, live update or video) | standard (a news report) | long (essay, feature, investigation, review)
+where the events happen: us (inside the United States) | abroad (outside the United States, with no U.S. role) | both (the U.S. and another country, e.g. U.S. strikes, talks or trade with it)
 
 Most headlines are tone calm, style plain and depth standard. Choose another value only when the headline's words clearly show it. Judge every headline on its own words; the headlines around it do not matter.
 Also give zero to three free tags: short lowercase phrases (one to three words) for what the story is about that the attributes miss, such as a place, field or event. Reuse a known tag whenever one fits.
@@ -156,8 +160,10 @@ FAILED = (urllib.error.URLError, RuntimeError, ValueError, KeyError, TypeError, 
 def load_vocab():
     v = learn.read(learn.VOCAB, {})
     v.setdefault("tags", {})
-    v.setdefault("families", {f: "active" for f in FAMILIES})
-    for f, values in FAMILIES.items():  # the eight attributes start active; votes can retire their values
+    v.setdefault("families", {})
+    for f in FAMILIES:  # attributes start active (including ones added later); votes can retire their values
+        v["families"].setdefault(f, "active")
+    for f, values in FAMILIES.items():
         for x in values:
             v["tags"].setdefault(f"{f}:{x}", {"state": "active", "seen": 0, "last": 0})
     return v
