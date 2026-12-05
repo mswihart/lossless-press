@@ -74,6 +74,26 @@ def clean(title, source):
     return t, source
 
 
+# One outlet under its different names, so a story counts each outlet once however many feeds carry it
+# (a Reuters story in the Reuters feed, Google News and Techmeme is one outlet, not three).
+OUTLET_ALIASES = {"associated press": "ap", "wsj": "wall street journal"}
+
+
+def outlet(credit):
+    """A key for the outlet behind a credit: "The New York Times" = "New York Times", "Bloomberg.com" =
+    "Bloomberg Politics", "AP News" = "Associated Press", "BBC World" = "BBC"."""
+    k = re.sub(r"\s+", " ", credit.lower()).strip()
+    k = re.sub(r"^the ", "", k)
+    k = re.sub(r"\.(com|org|net|co\.uk)$", "", k)
+    k = OUTLET_ALIASES.get(k, k)
+    while True:
+        short = re.sub(r" (news|world|politics)$", "", k)
+        if short == k or not short:
+            break
+        k = short
+    return OUTLET_ALIASES.get(k, k)
+
+
 def words(t):
     return {w for w in re.findall(r"[a-z0-9']+", t.lower()) if len(w) > 3 and w not in STOP}
 
@@ -262,12 +282,15 @@ def stories(items, vectors=None, where=None):
         if not shown:
             continue
         lead = shown[0]
-        seen, also = {lead["source"]}, []
-        for i in shown[1:]:  # the same story elsewhere, one link per outlet
-            if i["source"] not in seen:
-                seen.add(i["source"])
+        # The same story elsewhere, one link per outlet. An outlet's own feed beats an aggregator's copy of it.
+        direct = sorted(shown[1:], key=lambda i: outlet(i["source"]) != outlet(i["credit"]))
+        seen, also = {outlet(lead["credit"])}, []
+        for i in direct:
+            if outlet(i["credit"]) not in seen:
+                seen.add(outlet(i["credit"]))
                 also.append({"credit": i["credit"], "link": i["link"]})
-        reach = len({i["source"] for i in g})
+        also.sort(key=lambda a: [i["link"] for i in shown].index(a["link"]))  # back to newest first
+        reach = len({outlet(i["credit"]) for i in g})  # independent outlets, not feeds
         fresh = math.exp(-lead["age"] / 18)
         section = section_by_meaning(lead, items, {i["home"] for i in g if not i["signal"]})
         if section is None:  # no fingerprint: the headline's own words can still move it

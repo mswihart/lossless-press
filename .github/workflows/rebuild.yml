@@ -66,4 +66,11 @@ jobs:
           git add attrs.json tags.json vocab.json votes.json
           if git diff --cached --quiet; then echo "Nothing new to save."; exit 0; fi
           git commit -m "Rebuild $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          # Someone may have pushed a change while this ran: put this run's save on top of it and try again.
+          # Only the bot writes these four files, so the rebase has nothing to conflict with.
+          for try in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            echo "Push attempt $try failed; retrying."
+            sleep $((try * 10))
+          done
+          exit 1
