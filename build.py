@@ -373,12 +373,12 @@ MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
          "Everyone’s marks nudge the order and help separate the signal from the noise.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
-:root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;
+:root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;--sig:#0fa47a;--noi:#e8435a;
 --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
 --term:"VT323",var(--mono);color-scheme:light}
 /* Dark mode is the same page inverted. */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;color-scheme:dark}
 body{background:var(--paper);color:var(--ink);font:13px/1.5 var(--mono);-webkit-text-size-adjust:100%}
 .w{max-width:34rem;margin:0 auto;padding-block:28px 48px;
 padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
@@ -432,7 +432,9 @@ section>ul>li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1
 border:0;background:none;cursor:pointer;color:var(--off);transition:color .25s,transform .12s;
 touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .wv canvas{display:block;width:100%;height:100%}
-.wv:hover,.wv[data-mark="signal"]{color:var(--ink)}
+.wv:hover{color:var(--ink)}
+/* A reader's own marks, and only those, in colour: mint for signal, watermelon for noise. */
+.wv[data-mark="signal"]{color:var(--sig)}.wv[data-mark="noise"]{color:var(--noi)}
 .wv:focus-visible{outline:1px solid var(--ink);outline-offset:-6px}
 a[data-mark="noise"]{color:var(--off)}  /* a story the reader marked noise goes grey */
 .wv:active{transform:scale(.92)}
