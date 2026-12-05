@@ -367,7 +367,9 @@ CUP = ('<a class="cup" href="https://ko-fi.com/{0}" rel="noreferrer" title="Supp
        '<rect x="0" y="11" width="13" height="1"/></svg></a>')
 
 WHO = ("Every two hours we read about two hundred news outlets and gather each story under one headline. "
-       "A story rises when many independent outlets carry it, and the +12 beside an outlet counts the others.")
+       "A story rises when many independent outlets carry it; the +12 beside an outlet counts the others.")
+MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
+         "Everyone’s marks nudge the order and set the percent under the masthead: how much of this cycle looks like signal.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
 :root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;
@@ -547,7 +549,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
     if preview:
         body.append(f'<p class="pre">{html.escape(preview)}</p>')
     body.append('<h1>Lossless Press</h1>'
-                f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p>'
+                f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p><p>{html.escape(MARKS)}</p>'
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
                 + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
                 f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal'
