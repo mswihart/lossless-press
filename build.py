@@ -342,12 +342,10 @@ def link(href, text, extra=""):
 
 def line(s):
     e = html.escape
-    label = f"Carried by {s['reach']} outlets" if s["reach"] > 1 else "1 outlet"
     meta = e(s["credit"]) + (f" +{s['reach'] - 1}" if s["reach"] > 1 else "") + " · " + age_label(s["age"])
-    also = "".join(f"<li>{link(a['link'], e(a['credit']))}</li>" for a in s["also"])
-    return (f'<li data-l="{e(label, True)}">'
+    return ('<li>'
             f'{link(s["link"], f"{e(s["title"])} <span class=\"m\">{meta}</span>", f" data-id=\"{s["id"]}\"")}'
-            + (f'<ul class="also" hidden>{also}</ul>' if also else "") + "</li>")
+            + "</li>")
 
 
 # The masthead's 80s terminal face (DEC VT320), fetched only for the letters it uses.
@@ -425,122 +423,50 @@ color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 @media (prefers-reduced-motion:reduce){.cup .st{animation:none}}
 a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer a.kofi{color:var(--off)}footer a.kofi:hover{color:var(--ink)}
 .how p{margin:6px 0 0;font-size:11px;line-height:1.6;letter-spacing:0;text-transform:none}
-/* Reader marks: signal stays on, noise goes grey. */
-a[data-id]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
-a[data-mark="noise"]{color:var(--off)}
-/* Each story's wave: Lossless's mark, gently alive. It tunes in as it scrolls into view; a tap rings it and
-   turns the card over (who else carries the story, share, signal, noise). */
-section>ul>li{grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
-.wv{grid-area:1/2;align-self:start;box-sizing:content-box;width:40px;height:20px;padding:12px 10px;margin:-11px -10px -12px;border:0;background:none;cursor:pointer;flex:none;
-color:var(--off);transition:color .25s,transform .12s;-webkit-backface-visibility:hidden;backface-visibility:hidden;
+/* Each story's wave: Lossless's mark, gently alive. It tunes in as it scrolls into view and rings when tapped. */
+section>ul>li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
+.wv{grid-area:1/2;align-self:start;box-sizing:content-box;width:40px;height:20px;padding:12px 10px;margin:-11px -10px -12px;
+border:0;background:none;cursor:pointer;color:var(--off);transition:color .25s,transform .12s;
 touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .wv canvas{display:block;width:100%;height:100%}
-.wv:hover,.wv[data-mark="signal"],.wv:focus-visible{color:var(--ink)}
+.wv:hover{color:var(--ink)}
 .wv:active{transform:scale(.92)}
-.wv:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
 .b>ul>li{grid-template-columns:minmax(0,1fr)}  /* the main headline stands alone, no wave */
-.mt{display:flex;align-items:center;gap:12px;margin:0;color:var(--ink);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
-.mt canvas{flex:none;width:112px;height:30px}
-/* Long-press turns the headline over like a card; its back holds the options. */
-section>ul{perspective:1200px}
-section>ul>li{display:grid;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-section>ul>li>a,.bk{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden}
-.bk{grid-column:1/-1}
-section>ul>li.f{transform:rotateX(180deg)}
-section>ul>li.f>a,section>ul>li.f>.wv,section>ul>li:not(.f)>.bk{pointer-events:none}
-.bk{transform:rotateX(180deg);display:grid;gap:10px;align-content:start;padding:12px;border:1px solid var(--ink);background:var(--paper)}
-.bk p{margin:0}.bk ul{gap:6px}.bk ul a{color:var(--ink)}
-.k{display:flex;gap:6px}
-button{flex:1;font:inherit;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);background:none;
-border:1px solid var(--ink);padding:11px 0;cursor:pointer;transition:transform .08s}
-button:active{transform:translateY(1px) scale(.98)}
-button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-@media (prefers-reduced-motion:reduce){a,button,.wv,section>ul>li{transition:none}a:active,button:active{transform:none}}
+@media (prefers-reduced-motion:reduce){a,.wv{transition:none}a:active,.wv:active{transform:none}}
 """
 
 
-# Long-press a headline (or right-click, or "m" when it is focused) to turn the card over: signal, noise, share.
-# Marks live in this browser and, where the page has a shared store, in one record
-# per reader there; on the real site they also go to /api/vote (worker/index.js); learn.py turns everyone's marks into each story's score.
+# The page's one script: the waves, the next-cycle time, refresh on return, and the masthead glitch.
 JS = """(()=>{
-const K="lp-marks",KEEP=7776e6,now=Date.now();let marks={};try{marks=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
-for(const k in marks){const m=marks[k];if(typeof m==="string")marks[k]={v:m,t:now};else if(!m||!m.v||now-m.t>KEEP)delete marks[k]}
-let store=null,busy=false,again=false;
-const push=async()=>{if(!store)return;if(busy){again=true;return}busy=true;
- try{await store.set({m:marks})}catch(e){if(e&&e.code==="invalid_argument")store=null}
- busy=false;if(again){again=false;push()}};
-const keep=()=>{try{localStorage.setItem(K,JSON.stringify(marks))}catch(e){}};
-const save=()=>{keep();push()};
-const api=!window.claude&&location.protocol==="https:"?"/api/vote":null;
-const send=id=>{if(!api)return;const m=marks[id];fetch(api,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id,v:m?m.v:""}),keepalive:true}).catch(()=>{})};
-const W=new Map(),vis=new Set(),X=new Set();let kick=()=>{};
-const paint=a=>{const m=marks[a.dataset.id],w=W.get(a);if(m)a.dataset.mark=m.v;else delete a.dataset.mark;
- if(w){w.m=m?m.v:"";if(m)w.b.dataset.mark=m.v;else delete w.b.dataset.mark;kick()}};
-const paintAll=()=>document.querySelectorAll("a[data-id]").forEach(paint);paintAll();
-(async()=>{try{const c=window.claude;if(!c||!c.use)return;const[db,u]=await Promise.all([c.use("db"),c.use("user")]);
- if(!db||!u)return;const id=await u.id();if(!id)return;const ref=db.doc("votes/"+id),snap=await ref.get();
- const r=(snap.exists&&snap.data().m)||{};let mine=false;
- for(const k in marks)if(!r[k]||r[k].v!==marks[k].v)mine=true;
- for(const k in r){const m=r[k],t=Number(m&&m.t)||0;if(!marks[k]&&(m.v==="signal"||m.v==="noise")&&now-t<KEEP)marks[k]={v:m.v,t}}
- store=ref;keep();paintAll();if(mine)push()}catch(e){}})();
 const sw=document.createElement("label");sw.hidden=true;sw.innerHTML='<input type="checkbox" switch>';document.body.append(sw);
 const tick=()=>{try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}sw.click()};
-const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
 const still=matchMedia("(prefers-reduced-motion: reduce)");
-// The waves. Each eases toward its target (a spring), so every change glides: tuning in, hover, marks, the tap's ring.
-const goal=w=>{let A=w.A,C=w.C;if(w.m==="signal"){C=1;A=Math.max(A,.6)}else if(w.m==="noise"){C=0;A=.22}
- if(w.hov){A=Math.min(1,A+.15);C=Math.min(1,C+.3)}return w.on?[A,C]:[.12,0]};
+// The waves: Lossless's mark beside each story, gently alive. Each eases toward its target, so every change glides:
+// tuning in as it scrolls into view, brightening on hover, and the ring that runs through it when tapped.
+const W=new Map(),vis=new Set();
+const goal=w=>w.on?[w.hov?.7:.55,1]:[.12,0];
 const draw=w=>{const c=w.c,cw=c.clientWidth,ch=c.clientHeight;if(!cw)return false;const d=devicePixelRatio||1,x=w.x,calm=still.matches;
  if(c.width!==Math.round(cw*d)){c.width=Math.round(cw*d);c.height=Math.round(ch*d)}
  const[tA,tC]=goal(w),k=calm?1:.13;w.a+=(tA-w.a)*k;w.cl+=(tC-w.cl)*k;w.u=Math.max(0,w.u-(calm?1:.045));
- if(!calm)w.ph+=.04+.22*w.V;
+ if(!calm)w.ph+=.1;
  const col=getComputedStyle(w.b).color,mid=ch/2,room=mid-2.5,cyc=cw/(Math.PI*3.5),fl=Math.floor(w.ph*5);
  x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,cw,ch);x.strokeStyle=col;x.lineJoin=x.lineCap="round";
- x.lineWidth=w.m==="signal"?1.6:1.3;x.shadowColor=col;x.shadowBlur=w.hov||w.m==="signal"||w.u>0?2+7*w.u:0;x.beginPath();
+ x.lineWidth=1.3;x.shadowColor=col;x.shadowBlur=w.hov||w.u>0?2+7*w.u:0;x.beginPath();
  for(let i=0;i<=cw;i+=1.5){const r=Math.sin(i*12.9898+fl*78.233)*43758.5453,n=(r-Math.floor(r))*2-1,sn=Math.sin(i/cyc-w.ph),
   q=i/cw-(1-w.u),ring=w.u*Math.exp(-q*q/.012)*Math.sin(i/2.2);
   const y=Math.max(-1,Math.min(1,(w.cl*sn+(1-w.cl)*n)*w.a+ring*.8));i?x.lineTo(i,mid+room*y):x.moveTo(i,mid+room*y)}
  x.stroke();return Math.abs(tA-w.a)+Math.abs(tC-w.cl)>.01||w.u>0};
 let lt=0,on=false;
-const loop=t=>{if(!vis.size&&!X.size){on=false;return}if(t-lt>=40){lt=t;let moving=false;
- for(const w of vis)moving=draw(w)||moving;for(const w of X){if(w.c.isConnected)moving=draw(w)||moving;else X.delete(w)}
+const loop=t=>{if(!vis.size){on=false;return}if(t-lt>=40){lt=t;let moving=false;for(const w of vis)moving=draw(w)||moving;
  if(still.matches&&!moving){on=false;return}}requestAnimationFrame(loop)};
-kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
-// Scrolled into view, a wave tunes in from faint static to its signal, one row after another.
-const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(e.target.previousElementSibling);if(!w)continue;
+const kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
+const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(e.target);if(!w)continue;
  if(e.isIntersecting){vis.add(w);if(!w.on)setTimeout(()=>{w.on=true;kick()},still.matches?0:120+70*n++)}else vis.delete(w)}kick()});
-document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const li=a.parentElement,b=el("button","wv"),c=document.createElement("canvas");
- b.type="button";b.append(c);b.setAttribute("aria-label","More: who else carries this story, share, mark");
- const w={a,b,c,x:c.getContext("2d"),A:.55,C:1,V:.3,a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
- W.set(a,w);a.after(b);io.observe(b);paint(a);
- b.addEventListener("click",e=>{e.stopPropagation();w.u=1;tick();kick();setTimeout(()=>open(a),still.matches?0:170)});
+document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=document.createElement("button"),c=document.createElement("canvas");
+ b.type="button";b.className="wv";b.tabIndex=-1;b.setAttribute("aria-hidden","true");b.append(c);a.after(b);
+ const w={b,c,x:c.getContext("2d"),a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false};W.set(b,w);io.observe(b);
+ b.addEventListener("click",()=>{w.u=1;tick();kick()});
  b.addEventListener("pointerenter",()=>{w.hov=true;kick()});b.addEventListener("pointerleave",()=>{w.hov=false;kick()})});
-let cur=null,timer,fired=false,sx=0,sy=0;
-const close=()=>{if(!cur)return;const a=cur,li=a.parentElement,bk=li.querySelector(".bk");cur=null;
- li.classList.remove("f");a.focus({preventScroll:true});
- if(still.matches)bk.remove();else li.addEventListener("transitionend",()=>{if(!li.classList.contains("f"))bk.remove()},{once:true})};
-const open=a=>{if(cur===a)return;close();cur=a;const li=a.parentElement;li.querySelectorAll(".bk").forEach(n=>n.remove());
- const bk=el("div","bk"),k=el("div","k");bk.setAttribute("role","group");bk.setAttribute("aria-label","Options for this headline");
- for(const m of["signal","noise"]){const b=el("button","",m);b.setAttribute("aria-pressed",(marks[a.dataset.id]||{}).v===m);
-  b.addEventListener("click",()=>{const id=a.dataset.id;if((marks[id]||{}).v===m)delete marks[id];else marks[id]={v:m,t:Date.now()};save();send(id);paint(a);tick();close()});k.append(b)}
- const s=el("button","","share"),r=el("button","","back");
- s.addEventListener("click",async()=>{try{await navigator.share({title:a.firstChild.textContent.trim(),url:a.href});close()}catch(err){
-  if(err&&err.name==="AbortError")return;try{await navigator.clipboard.writeText(a.firstChild.textContent.trim()+" "+a.href);s.textContent="copied"}catch(e){s.textContent="can't copy"}}});
- r.addEventListener("click",close);k.append(s,r);
- const w=W.get(a);if(w){const mt=el("p","mt"),mc=document.createElement("canvas");mt.append(mc,el("span","",li.dataset.l||""));bk.append(mt);
-  X.add({...w,b:mt,c:mc,x:mc.getContext("2d"),on:true,hov:true,u:1,a:.12,cl:0});kick()}
- bk.append(k);
- const also=li.querySelector(".also");if(also){const u=also.cloneNode(true);u.hidden=false;u.removeAttribute("class");bk.append(el("p","m","Also at"),u)}
- li.append(bk);requestAnimationFrame(()=>requestAnimationFrame(()=>li.classList.add("f")));k.firstChild.focus({preventScroll:true})};
-const stop=()=>clearTimeout(timer);
-document.addEventListener("pointerdown",e=>{const a=e.target.closest("a[data-id]");if(!a||e.button>0)return;
- fired=false;sx=e.clientX;sy=e.clientY;timer=setTimeout(()=>{fired=true;tick();open(a)},450)});
-["pointerup","pointercancel","scroll"].forEach(n=>addEventListener(n,stop,true));
-addEventListener("pointermove",e=>{if(Math.hypot(e.clientX-sx,e.clientY-sy)>10)stop()},true);
-document.addEventListener("click",e=>{if(fired&&e.target.closest("a[data-id]")){e.preventDefault();e.stopPropagation();fired=false}},true);
-document.addEventListener("click",e=>{if(cur&&!e.target.closest(".bk"))close()});
-document.addEventListener("contextmenu",e=>{const a=e.target.closest("a[data-id]");if(a){e.preventDefault();stop();open(a)}});
-document.addEventListener("keydown",e=>{const a=document.activeElement;if(e.key==="Escape")close();else if(e.key==="m"&&a&&a.matches("a[data-id]"))open(a)});
 // When the next cycle should be live, in New York time: rebuilds start at :07 past each even UTC hour
 // (.github/workflows/rebuild.yml) and are published a few minutes later, so this shows :15.
 {const nx=document.querySelector(".nx"),nb=document.querySelector(".next");if(nx&&nb){const P=72e5,OFF=9e5;
@@ -618,7 +544,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
         if picked:
             rows = "".join(line(s) for s in picked[:PER_SECTION])
             body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
-    body.append(f'<footer>Updates every two hours. Tap a story’s wave to see who else carries it.'
+    body.append(f'<footer>Updates every two hours.'
                 + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
                 + (f'<br>{support("Support Lossless Press on Ko-fi")}' if KOFI else "")
                 + f'</footer></main><script>{JS}</script>')
