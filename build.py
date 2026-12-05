@@ -344,7 +344,7 @@ def line(s):
     e = html.escape
     meta = e(s["credit"]) + (f" +{s['reach'] - 1}" if s["reach"] > 1 else "") + " · " + age_label(s["age"])
     also = "".join(f"<li>{link(a['link'], e(a['credit']))}</li>" for a in s["also"])
-    return (f'<li data-s="{s["s"]}">'
+    return ('<li>'
             f'{link(s["link"], f"{e(s["title"])} <span class=\"m\">{meta}</span>", f" data-id=\"{s["id"]}\"")}'
             + (f'<ul class="also" hidden>{also}</ul>' if also else "") + "</li>")
 
@@ -372,8 +372,8 @@ HOW = (("How we source", "We read about two hundred outlets: newspapers, magazin
        ("How we filter", "A story rises when many independent outlets are covering it, when it's new, and when it's "
         "reported calmly and factually. Coverage of the same event is gathered into one headline, and the \"+25\" "
         "beside the outlet's name counts the others carrying it. Rage-bait, rumor and clickbait sink."),
-       ("How to use it", "Tap a story's wave to mark it signal or noise. On your phone, \"Add to Home Screen\" "
-        "makes Lossless an app."))
+       ("How to use it", "Tap a headline to read it at the source. Press and hold one to share it or see who else "
+        "carries it. On your phone, \"Add to Home Screen\" makes Lossless an app."))
 WHO = ("The signal, separated from the noise. Every two hours we read two hundred sources and surface the stories "
        "they agree matter, without the outrage, the clickbait or the endless scroll.")
 CSS = """
@@ -434,21 +434,13 @@ a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer
 /* Reader marks: signal stays on, noise goes grey. */
 a[data-id]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 a[data-mark="noise"]{color:var(--off)}
-/* Each story's wave: its crowd rating at rest (clean = signal, static = noise); a tap marks it. */
-section>ul>li{grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
-.wv{grid-area:1/2;align-self:start;flex:none;width:36px;height:20px;margin-top:1px;padding:0;border:0;background:none;
-color:var(--off);-webkit-backface-visibility:hidden;backface-visibility:hidden;touch-action:manipulation}
-.wv canvas{display:block;width:100%;height:100%}
-.wv[data-mark="signal"]{color:var(--ink)}
-.wv:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
-.b .wv{margin-top:6px}
 /* Long-press turns the headline over like a card; its back holds the options. */
 section>ul{perspective:1200px}
 section>ul>li{display:grid;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 section>ul>li>a,.bk{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .bk{grid-column:1/-1}
 section>ul>li.f{transform:rotateX(180deg)}
-section>ul>li.f>a,section>ul>li.f>.wv,section>ul>li:not(.f)>.bk{pointer-events:none}
+section>ul>li.f>a,section>ul>li:not(.f)>.bk{pointer-events:none}
 .bk{transform:rotateX(180deg);display:grid;gap:10px;align-content:start;padding:12px;border:1px solid var(--ink);background:var(--paper)}
 .bk p{margin:0}.bk ul{gap:6px}.bk ul a{color:var(--ink)}
 .k{display:flex;gap:6px}
@@ -460,8 +452,7 @@ button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 """
 
 
-# Tapping a story's wave marks it signal, then noise, then clears. Long-press (or right-click,
-# or "m" on a focused headline) turns the card over for the same marks plus share.
+# Long-press a headline (or right-click, or "m" when it is focused) to turn the card over: signal, noise, share.
 # Marks live in this browser and, where the page has a shared store, in one record
 # per reader there; on the real site they also go to /api/vote (worker/index.js); learn.py turns everyone's marks into each story's score.
 JS = """(()=>{
@@ -475,23 +466,7 @@ const keep=()=>{try{localStorage.setItem(K,JSON.stringify(marks))}catch(e){}};
 const save=()=>{keep();push()};
 const api=!window.claude&&location.protocol==="https:"?"/api/vote":null;
 const send=id=>{if(!api)return;const m=marks[id];fetch(api,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id,v:m?m.v:""}),keepalive:true}).catch(()=>{})};
-const W=new Map(),vis=new Set();let f=0,on=false,lt=0;
-const tgt=w=>{const m=(marks[w.a.dataset.id]||{}).v;return m==="signal"?[1,1]:m==="noise"?[0,.8]:[+w.a.parentElement.dataset.s||0,.45]};
-const draw=w=>{const{c,x}=w,cw=c.clientWidth,ch=c.clientHeight,d=devicePixelRatio||1,k=still.matches?1:.2,[tp,ta]=tgt(w),amp=ta+w.h*.3;
- if(c.width!==Math.round(cw*d)){c.width=Math.round(cw*d);c.height=Math.round(ch*d)}
- w.p+=(tp-w.p)*k;w.g+=(amp-w.g)*k;x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,cw,ch);
- x.strokeStyle=getComputedStyle(w.b).color;x.lineWidth=1.25;x.lineJoin="round";x.beginPath();
- for(let i=0;i<=cw;i+=2){const r=Math.sin(i*12.9898+f*78.233)*43758.5453,n=(r-Math.floor(r))*2-1,
-  y=ch/2+(ch/2-1.5)*w.g*(w.p*Math.sin(i/4-f*.25)+(1-w.p)*n);i?x.lineTo(i,y):x.moveTo(i,y)}
- x.stroke();return Math.abs(tp-w.p)+Math.abs(amp-w.g)>.01};
-const loop=t=>{if(!vis.size){on=false;return}if(t-lt>=50){lt=t;if(!still.matches)f++;let moving=false;
- for(const w of vis)moving=draw(w)||moving;if(still.matches&&!moving){on=false;return}}requestAnimationFrame(loop)};
-const kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
-const io=new IntersectionObserver(es=>{for(const e of es){const w=W.get(e.target.previousElementSibling);
- if(w)e.isIntersecting?vis.add(w):vis.delete(w)}kick()});
-const NEXT={signal:"noise",noise:""},SAY={signal:"Marked signal. Tap to mark noise",noise:"Marked noise. Tap to clear"};
-const paint=a=>{const m=marks[a.dataset.id],w=W.get(a);if(m)a.dataset.mark=m.v;else delete a.dataset.mark;
- if(w){if(m)w.b.dataset.mark=m.v;else delete w.b.dataset.mark;w.b.setAttribute("aria-label",m?SAY[m.v]:"Tap to mark signal");kick()}};
+const paint=a=>{const m=marks[a.dataset.id];if(m)a.dataset.mark=m.v;else delete a.dataset.mark};
 const paintAll=()=>document.querySelectorAll("a[data-id]").forEach(paint);paintAll();
 (async()=>{try{const c=window.claude;if(!c||!c.use)return;const[db,u]=await Promise.all([c.use("db"),c.use("user")]);
  if(!db||!u)return;const id=await u.id();if(!id)return;const ref=db.doc("votes/"+id),snap=await ref.get();
@@ -503,11 +478,6 @@ const sw=document.createElement("label");sw.hidden=true;sw.innerHTML='<input typ
 const tick=()=>{try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}sw.click()};
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
 const still=matchMedia("(prefers-reduced-motion: reduce)");
-document.querySelectorAll("a[data-id]").forEach(a=>{const b=el("button","wv"),c=document.createElement("canvas");b.type="button";b.append(c);
- const w={a,b,c,x:c.getContext("2d"),p:+a.parentElement.dataset.s||0,g:.45,h:0};W.set(a,w);a.after(b);io.observe(b);paint(a);
- b.addEventListener("click",e=>{e.stopPropagation();const id=a.dataset.id,v=(marks[id]||{}).v,n=v?NEXT[v]:"signal";
-  if(n)marks[id]={v:n,t:Date.now()};else delete marks[id];save();send(id);paint(a);tick()});
- b.addEventListener("pointerenter",()=>{w.h=1;kick()});b.addEventListener("pointerleave",()=>{w.h=0;kick()})});
 let cur=null,timer,fired=false,sx=0,sy=0;
 const close=()=>{if(!cur)return;const a=cur,li=a.parentElement,bk=li.querySelector(".bk");cur=null;
  li.classList.remove("f");a.focus({preventScroll:true});
@@ -609,7 +579,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
         if picked:
             rows = "".join(line(s) for s in picked[:PER_SECTION])
             body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
-    body.append(f'<footer>Updates every two hours. Tap a story’s wave to mark it signal, then noise. Long-press a headline for more. Readers’ marks set each story’s score and the cycle’s signal percent.'
+    body.append(f'<footer>Updates every two hours. Press and hold a headline for more.'
                 + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
                 + (f'<br>{support("Support Lossless Press on Ko-fi")}' if KOFI else "")
                 + f'</footer></main><script>{JS}</script>')
