@@ -440,7 +440,7 @@ a[data-mark="noise"]{color:var(--off)}  /* a story the reader marked noise goes 
 """
 
 
-# The page's one script: the waves, the next-cycle time, refresh on return, and the masthead glitch.
+# The page's one script: the waves, the live percent, the next-cycle time, refresh on return, and the masthead glitch.
 JS = """(()=>{
 const sw=document.createElement("label");sw.hidden=true;sw.innerHTML='<input type="checkbox" switch>';document.body.append(sw);
 const tick=()=>{try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}sw.click()};
@@ -451,11 +451,26 @@ const K="lp-marks",KEEP=7776e6,now=Date.now();let marks={};try{marks=JSON.parse(
 for(const k in marks){const m=marks[k];if(!m||!m.v||now-m.t>KEEP)delete marks[k]}
 const api=!window.claude&&location.protocol==="https:"?"/api/vote":null;
 const save=id=>{try{localStorage.setItem(K,JSON.stringify(marks))}catch(e){}
- if(api){const m=marks[id];fetch(api,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id,v:m?m.v:""}),keepalive:true}).catch(()=>{})}};
+ if(api){const m=marks[id];return fetch(api,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id,v:m?m.v:""}),keepalive:true}).catch(()=>{})}};
 const NEXT={"":"signal",signal:"noise",noise:""},
  SAY={"":"Mark signal","signal":"Marked signal. Tap to mark noise","noise":"Marked noise. Tap to clear"};
 const paint=w=>{const m=(marks[w.id]||{}).v||"";w.m=m;
  for(const n of[w.link,w.b])if(m)n.dataset.mark=m;else delete n.dataset.mark;w.b.setAttribute("aria-label",SAY[m])};
+// The percent under the masthead, live: everyone's marks since this page was built nudge it, at most 5 points either
+// way, until the next rebuild folds them into the real figure. A reader's own tap moves it at once.
+const dial=document.querySelector(".dial b"),dwv=document.querySelector(".dial .wave"),
+ BUILT=Date.parse(document.querySelector("main").dataset.built)||now,BASE=+dwv.dataset.p*100;
+let cnt={s:0,n:0},shown=Math.round(BASE),tt=0;
+const side=v=>v==="signal"?"s":"n";
+const show=()=>{const goal=Math.max(0,Math.min(100,Math.round(BASE+5*(cnt.s-cnt.n)/(cnt.s+cnt.n+4))));clearInterval(tt);
+ tt=setInterval(()=>{if(shown===goal)return clearInterval(tt);shown+=Math.sign(goal-shown);
+  dial.textContent=shown+"%";dwv.dataset.p=shown/100},still.matches?0:90)};
+const mine=()=>{const c={s:0,n:0};for(const k in marks)if(marks[k].t>BUILT)c[side(marks[k].v)]++;return c};
+const pull=fresh=>{if(!api){cnt=mine();return show()}
+ fetch("/api/pulse?since="+BUILT,fresh?{cache:"no-store"}:{}).then(r=>r.json())
+  .then(j=>{if(j&&typeof j.s==="number"){cnt=j;show()}}).catch(()=>{})};
+const nudge=(was,is)=>{if(was&&was.t>BUILT)cnt[side(was.v)]=Math.max(0,cnt[side(was.v)]-1);if(is)cnt[side(is.v)]++;show()};
+pull();setInterval(()=>{if(!document.hidden)pull()},3e4);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
 // The waves: Lossless's mark beside each story, gently alive. Each eases toward its target, so every change glides:
 // tuning in as it scrolls into view, brightening on hover, and the ring that runs through it when tapped.
 const W=new Map(),vis=new Set();
@@ -481,8 +496,8 @@ document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=docu
  b.type="button";b.className="wv";b.append(c);a.after(b);
  const w={id:a.dataset.id,link:a,b,c,x:c.getContext("2d"),a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
  W.set(b,w);io.observe(b);paint(w);
- b.addEventListener("click",()=>{const n=NEXT[w.m];if(n)marks[w.id]={v:n,t:Date.now()};else delete marks[w.id];
-  save(w.id);paint(w);w.u=1;tick();kick()});
+ b.addEventListener("click",()=>{const n=NEXT[w.m],was=marks[w.id];if(n)marks[w.id]={v:n,t:Date.now()};else delete marks[w.id];
+  const sent=save(w.id);paint(w);w.u=1;tick();kick();nudge(was,marks[w.id]);if(sent)sent.then(()=>pull(true))});
  b.addEventListener("pointerenter",()=>{w.hov=true;kick()});b.addEventListener("pointerleave",()=>{w.hov=false;kick()})});
 // When the next cycle should be live, in New York time: rebuilds start at :07 past each even UTC hour
 // (.github/workflows/rebuild.yml) and are published a few minutes later, so this shows :15.

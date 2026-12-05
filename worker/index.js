@@ -1,6 +1,7 @@
 // Lossless Press: serves the static page and keeps readers' signal/noise marks.
 // POST /api/vote  {id, v}   v is "signal", "noise", or "" to take a mark back
 // GET  /api/votes          Bearer EXPORT_TOKEN; returns {reader: {story: {v, t}}} for build.py
+// GET  /api/pulse?since=ms  public; {s, n}: signal and noise marks made since the page was built
 // Everything else falls through to the static files in ./site.
 const ID = /^[0-9a-f]{8}$/, CAP = 2000, KEEP = 90 * 864e5, enc = new TextEncoder();
 const json = (b, s = 200) => new Response(JSON.stringify(b), {
@@ -46,10 +47,19 @@ async function votes(req, env) {
   return json(out);
 }
 
+// The live nudge under the masthead: everyone's marks since this cycle's page was built.
+async function pulse(env, url) {
+  const since = Math.max(+url.searchParams.get("since") || 0, Date.now() - 864e5);  // a day at most
+  const r = await env.DB.prepare("SELECT SUM(v>0) AS s, SUM(v<0) AS n FROM votes WHERE t>?").bind(since).first();
+  return new Response(JSON.stringify({ s: r.s || 0, n: r.n || 0 }), {
+    headers: { "content-type": "application/json", "cache-control": "public, max-age=10" } });
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname === "/api/vote") return req.method === "POST" ? vote(req, env, url) : json({ error: "method" }, 405);
+    if (url.pathname === "/api/pulse") return req.method === "GET" ? pulse(env, url) : json({ error: "method" }, 405);
     if (url.pathname === "/api/votes") return req.method === "GET" ? votes(req, env) : json({ error: "method" }, 405);
     return env.ASSETS ? env.ASSETS.fetch(req) : new Response("Not found", { status: 404 });
   },
