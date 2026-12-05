@@ -51,7 +51,10 @@ jobs:
         run: |
           if [ -n "$CF_API_TOKEN" ]; then python tagger.py; else echo "No CF_API_TOKEN secret; skipping tags."; fi
 
-      - name: Build the page
+      - name: Build the page (with the editor's last look, review.py, when the Workers AI token is set)
+        env:
+          CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: python build.py
 
       - name: Publish to Cloudflare
@@ -70,10 +73,11 @@ jobs:
         run: |
           git config user.name "lossless-press-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          FILES="attrs.json tags.json vocab.json votes.json"
-          # Only this bot writes these four files, and each run's copy is the whole learned state, so the newest
+          FILES="attrs.json tags.json vocab.json votes.json review.json"
+          # Only this bot writes these files, and each run's copy is the whole learned state, so the newest
           # run's copy wins. Put it on top of whatever is on main now (someone may have pushed meanwhile), and
           # retry if another push lands in between.
+          touch review.json
           mkdir -p /tmp/learned && cp $FILES /tmp/learned/
           for try in 1 2 3; do
             git fetch -q origin main

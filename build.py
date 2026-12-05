@@ -661,6 +661,11 @@ def main():
     if ok:
         ranked = [s for s in ranked if s["id"] in ok]
     preview = None  # no "Preview" label: the page goes out with every story unless approvals.txt narrows it
+    # The editor's last look (review.py): fold doubled headlines together and move misfiled ones.
+    banner = next((s for s in ranked if s["id"] == banner_id), None) or \
+             max(ranked, key=lambda s: (s["s"], s["score"]), default=None)
+    import review
+    review.review(ranked, banner, list(SECTIONS), STOP, outlet)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)
