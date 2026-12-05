@@ -366,7 +366,7 @@ CUP = ('<a class="cup" href="https://ko-fi.com/{0}" rel="noreferrer" title="Supp
        '<rect x="11" y="5" width="1" height="1"/><rect x="12" y="6" width="1" height="2"/><rect x="11" y="8" width="1" height="1"/>'
        '<rect x="0" y="11" width="13" height="1"/></svg></a>')
 
-WHO = ("Every two hours we read about two hundred news outlets and gather each story under one headline. "
+WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
        "A story rises when many independent outlets carry it.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
          "Everyone’s marks nudge the order and help separate the signal from the noise.")
