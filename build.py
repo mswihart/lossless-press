@@ -665,7 +665,7 @@ def main():
     banner = next((s for s in ranked if s["id"] == banner_id), None) or \
              max(ranked, key=lambda s: (s["s"], s["score"]), default=None)
     import review
-    review.review(ranked, banner, list(SECTIONS), STOP, outlet)
+    review.review(ranked, banner, list(SECTIONS), STOP)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)

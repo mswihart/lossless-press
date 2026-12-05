@@ -1,5 +1,6 @@
-"""The editor's last look: before the page is published, a small model reads the headlines about to go out and
-says which two are the same news event and which sit in the wrong section. build.py folds each double into the
+"""The editor's last look: before the page is published, a model reads the headlines about to go out and
+answers two narrow questions: are these two headlines (found by shared names and words) the same news event,
+and which section does each headline belong in? build.py folds each double into the
 higher-ranked headline (its outlets join that headline's count) and moves misfiled ones.
 
 It can only merge or move headlines already on the page; it never writes or rewords anything. Answers that
@@ -21,78 +22,96 @@ HERE = Path(__file__).parent
 LOG = HERE / "review.json"
 LOOK = 12            # headlines per section the model sees: the ten shown plus two that step up after a merge
 MAX_CHANGES = 6      # of each kind per run; an answer with more than that has lost the thread and is set aside
-MODEL = "@cf/meta/llama-3.1-8b-instruct"
+MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"  # the 8B model and Llama 70B both judged poorly in trials
 SECTION_HELP = {
     "domestic": "U.S. News: American politics, government, courts, crime, weather, health and people in the U.S.",
     "international": "International News: other countries, wars, diplomacy, and the U.S. abroad",
     "tech": "Tech & Business: technology, science, companies, markets, jobs and the economy",
     "culture": "Arts & Culture: film, TV, music, books, art, religion, sports, food, family and ideas",
 }
-SYSTEM = ("You are the night editor of a news front page. You check the page before it is published. "
-          "Be conservative: only report what you are sure of. Answer in JSON.")
-SCHEMA = {"type": "object", "properties": {
-    "same": {"type": "array", "items": {"type": "array", "items": {"type": "integer"}}},
-    "move": {"type": "array", "items": {"type": "object", "properties": {
-        "n": {"type": "integer"}, "to": {"type": "string", "enum": list(SECTION_HELP)}}, "required": ["n", "to"]}}},
-    "required": ["same", "move"]}
+SYSTEM = "You are the night editor of a news front page, checking it before it is published. Answer in JSON."
+PAIRS = 25           # most candidate pairs asked about per run
+SAME_SCHEMA = {"type": "object", "properties": {"answers": {"type": "array", "items": {"type": "object", "properties": {
+    "pair": {"type": "integer"}, "same": {"type": "boolean"}}, "required": ["pair", "same"]}}}, "required": ["answers"]}
+FILE_SCHEMA = {"type": "object", "properties": {"sections": {"type": "array", "items": {"type": "object", "properties": {
+    "n": {"type": "integer"}, "section": {"type": "string", "enum": list(SECTION_HELP)}}, "required": ["n", "section"]}}},
+    "required": ["sections"]}
 
 
 def words(title, stop):
     return {w for w in re.findall(r"[a-z0-9]+", title.lower().replace("’", "'")) if len(w) > 3 and w not in stop}
 
 
-def prompt(shown):
+def candidates(shown, stop):
+    """Pairs worth asking about: headlines sharing a rare name or word, or two words of any kind. A name that is in
+    half the news (Trump) doesn't make a pair on its own."""
+    ws = [words(s["title"], stop) for s in shown]
+    common = {w for w in set().union(*ws) if sum(w in x for x in ws) > 4}
+    out = []
+    for i in range(len(shown)):
+        for j in range(i + 1, len(shown)):
+            both = ws[i] & ws[j]
+            if len(both) >= 2 or both - common:
+                out.append((len(both - common), len(both), i, j))
+    return [(i, j) for *_, i, j in sorted(out, reverse=True)[:PAIRS]]
+
+
+def same_prompt(shown, pairs):
+    lines = "\n".join(f"Pair {k}:\n  A: {shown[i]['title']}\n  B: {shown[j]['title']}" for k, (i, j) in enumerate(pairs, 1))
+    return ("For each pair of headlines, answer same=true only if A and B report the SAME specific news event "
+            "(the same announcement, ruling, death, speech, report or incident, told by two outlets). Sharing a person, "
+            "company or topic is not enough: two different developments in one ongoing story are same=false.\n\n" + lines)
+
+
+def file_prompt(shown):
     secs = "\n".join(f"- {k}: {v}" for k, v in SECTION_HELP.items())
-    lines = "\n".join(f"{n}. [{s['section']}] {s['title']}" for n, s in enumerate(shown, 1))
-    return (f"Sections:\n{secs}\n\nHeadlines, numbered, each with its section:\n{lines}\n\n"
-            "1. same: pairs of numbers whose headlines report the SAME specific news event (the same announcement, "
-            "verdict, death, speech or report, told by two outlets). Not merely the same person, company or topic: "
-            "two different developments in one ongoing story are NOT the same.\n"
-            "2. move: headlines plainly in the wrong section, with the section they belong in. Almost every headline "
-            "is already where it belongs; usually none or one or two are wrong. A story about the U.S. that touches "
-            "business, tech or another country can stay where it is. Only list one a reader would find out of place.\n"
-            "Return empty lists if nothing is wrong.")
+    lines = "\n".join(f"{n}. {s['title']}" for n, s in enumerate(shown, 1))
+    return (f"Put each headline in the one section a reader would look for it in.\nSections:\n{secs}\n\n"
+            f"Headlines:\n{lines}")
 
 
-def apply(ranked, shown, ans, stop, outlet):
+def merge(ranked, a, b, outlet, gone, changes):
+    keep, drop = sorted((a, b), key=lambda s: (-s["s"], -s["score"]))
+    have = {outlet(keep["credit"])} | {outlet(x["credit"]) for x in keep["also"]}
+    for x in [{"credit": drop["credit"], "link": drop["link"]}] + drop["also"]:
+        if outlet(x["credit"]) not in have:
+            have.add(outlet(x["credit"]))
+            keep["also"].append(x)
+    keep["reach"] = max(keep["reach"], drop["reach"], len(have))
+    gone.add(drop["id"])
+    changes.append({"merge": drop["title"], "into": keep["title"]})
+
+
+def apply(ranked, shown, pairs, same, filed, banner_id):
     """Fold doubles into the higher-ranked headline and move misfiled ones. Returns what changed."""
+    from build import outlet
     changes, gone = [], set()
-    for k in ("same", "move"):
-        if len(ans.get(k) or []) > MAX_CHANGES:
-            print(f"review: set aside {len(ans[k])} '{k}' answers: too many to be right")
-            ans[k] = []
-    for pair in ans.get("same") or []:
-        if not (isinstance(pair, list) and len(pair) == 2 and all(isinstance(n, int) and 1 <= n <= len(shown) for n in pair)):
-            continue
-        a, b = (shown[n - 1] for n in pair)
-        if a is b or a["id"] in gone or b["id"] in gone:
-            continue
-        if not words(a["title"], stop) & words(b["title"], stop):
-            print(f"review: refused same {pair}: no shared word")
-            continue  # no shared name or word: too likely a guess
-        keep, drop = sorted((a, b), key=lambda s: (-s["s"], -s["score"]))
-        have = {outlet(keep["credit"])} | {outlet(x["credit"]) for x in keep["also"]}
-        for x in [{"credit": drop["credit"], "link": drop["link"]}] + drop["also"]:
-            if outlet(x["credit"]) not in have:
-                have.add(outlet(x["credit"]))
-                keep["also"].append(x)
-        keep["reach"] = max(keep["reach"], drop["reach"], len(have))
-        gone.add(drop["id"])
-        changes.append({"merge": drop["title"], "into": keep["title"]})
-    for mv in ans.get("move") or []:
-        n, to = (mv.get("n"), mv.get("to")) if isinstance(mv, dict) else (None, None)
-        if not (isinstance(n, int) and 1 <= n <= len(shown) and to in SECTION_HELP):
-            continue
-        s = shown[n - 1]
-        if s["id"] in gone or s["section"] == to:
-            continue
+    yes = [pairs[a["pair"] - 1] for a in (same or {}).get("answers", [])
+           if isinstance(a, dict) and a.get("same") is True and isinstance(a.get("pair"), int) and 1 <= a["pair"] <= len(pairs)]
+    if len(yes) > MAX_CHANGES:
+        print(f"review: set aside {len(yes)} doubles: too many to be right")
+        yes = []
+    for i, j in yes:
+        if shown[i]["id"] not in gone and shown[j]["id"] not in gone:
+            merge(ranked, shown[i], shown[j], outlet, gone, changes)
+    moves = []
+    for f in (filed or {}).get("sections", []):
+        n, to = (f.get("n"), f.get("section")) if isinstance(f, dict) else (None, None)
+        if isinstance(n, int) and 1 <= n <= len(shown) and to in SECTION_HELP:
+            s = shown[n - 1]
+            if s["section"] != to and s["id"] not in gone and s["id"] != banner_id and all(m[0] is not s for m in moves):
+                moves.append((s, to))
+    if len(moves) > MAX_CHANGES:
+        print(f"review: set aside {len(moves)} moves: too many to be right")
+        moves = []
+    for s, to in moves:
         changes.append({"move": s["title"], "from": s["section"], "to": to})
         s["section"] = to
     ranked[:] = [s for s in ranked if s["id"] not in gone]
     return changes
 
 
-def review(ranked, banner, sections, stop, outlet):
+def review(ranked, banner, sections, stop):
     """Check the headlines about to be shown; change ranked in place. Quietly does nothing without a model."""
     if not (os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN")):
         return []
@@ -102,30 +121,39 @@ def review(ranked, banner, sections, stop, outlet):
         shown += sorted((s for s in ranked if s is not banner and s["section"] == key), key=lambda s: -s["s"])[:LOOK]
     cf = (os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"])
     models = [m.strip() for m in (os.environ.get("LP_REVIEW_MODEL") or MODEL).split(",") if m.strip()]
-    ask = lambda m: tagger.ask(cf, SYSTEM, prompt(shown), {"name": "review", "schema": SCHEMA}, model=m, max_tokens=1000)
+    pairs = candidates(shown, stop)
+    bid = banner["id"] if banner else None
+
+    def ask(m):
+        same = tagger.ask(cf, SYSTEM, same_prompt(shown, pairs), {"name": "same", "schema": SAME_SCHEMA},
+                          model=m, max_tokens=900) if pairs else {}
+        filed = tagger.ask(cf, SYSTEM, file_prompt(shown), {"name": "sections", "schema": FILE_SCHEMA},
+                           model=m, max_tokens=1500)
+        return same, filed
+
     if os.environ.get("LP_REVIEW_DRY", "").lower() == "true":
         print("review (dry run, page unchanged). Headlines it saw:")
         for n, s in enumerate(shown, 1):
             print(f"  {n}. [{s['section']}] {s['title']}")
+        print("review pairs asked:", [(i + 1, j + 1) for i, j in pairs])
         for m in models:  # each model on the same page; nothing changes
             before = dict(tagger.USED)
             try:
-                ans = ask(m)
+                same, filed = ask(m)
             except Exception as e:
                 print(f"== {m}: unavailable: {type(e).__name__}: {str(e)[:300]}")
                 continue
             print(f"== {m} (tokens in {tagger.USED['in'] - before['in']}, out {tagger.USED['out'] - before['out']})")
-            print("answer:", json.dumps(ans))
             r2, at = copy.deepcopy(ranked), {id(s): i for i, s in enumerate(ranked)}
-            for c in apply(r2, [r2[at[id(s)]] for s in shown], ans, stop, outlet):
+            for c in apply(r2, [r2[at[id(s)]] for s in shown], pairs, same, filed, bid):
                 print("would:", json.dumps(c, ensure_ascii=False))
         return []
     try:
-        ans = ask(models[0])
+        same, filed = ask(models[0])
     except Exception as e:  # the page goes out as built
         print(f"review unavailable: {type(e).__name__}: {str(e)[:200]}")
         return []
-    changes = apply(ranked, shown, ans, stop, outlet)
+    changes = apply(ranked, shown, pairs, same, filed, bid)
     for c in changes:
         print("review:", json.dumps(c, ensure_ascii=False))
     print(f"review: {len(changes)} changes")
