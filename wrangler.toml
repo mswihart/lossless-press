@@ -16,3 +16,9 @@ database_id = "19fed363-44ea-47bd-a11d-e08b4d5836a7"
 # Secrets (set with `npx wrangler secret put NAME`, never written here):
 #   SALT          any long random string; makes reader hashes unguessable
 #   EXPORT_TOKEN  another long random string; lets fetch.py download the votes
+#   GH_DISPATCH_TOKEN  a GitHub fine-grained token for this repository with "Actions: Read and write"
+#                      only; the timer below uses it to start the rebuild workflow
+
+# Every two hours at minute 7 (UTC): the Worker starts the GitHub rebuild (see scheduled() in worker/index.js).
+[triggers]
+crons = ["7 */2 * * *"]

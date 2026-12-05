@@ -53,4 +53,25 @@ export default {
     if (url.pathname === "/api/votes") return req.method === "GET" ? votes(req, env) : json({ error: "method" }, 405);
     return env.ASSETS ? env.ASSETS.fetch(req) : new Response("Not found", { status: 404 });
   },
+
+  // Every two hours (wrangler.toml [triggers]): start the GitHub rebuild. GitHub's own schedule skips
+  // runs on small repositories; Cloudflare's timer doesn't. Needs the GH_DISPATCH_TOKEN secret.
+  async scheduled(event, env, ctx) {
+    if (!env.GH_DISPATCH_TOKEN) return console.log("rebuild timer: no GH_DISPATCH_TOKEN secret");
+    ctx.waitUntil((async () => {
+      const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/rebuild.yml/dispatches`, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`,
+          Accept: "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+          "User-Agent": "lossless-press-timer",
+        },
+        body: JSON.stringify({ ref: "main" }),
+      });
+      console.log(`rebuild timer: GitHub answered ${r.status}${r.ok ? "" : " " + (await r.text()).slice(0, 200)}`);
+    })());
+  },
 };
+
+const REPO = "mswihart/lossless-press";
