@@ -25,8 +25,8 @@ from urllib.parse import urlsplit
 import learn
 
 HERE = Path(__file__).parent
-SECTIONS = {"culture": "Arts & Culture", "domestic": "U.S. News",
-            "international": "International News", "tech": "Tech & Business"}
+SECTIONS = {"domestic": "U.S. News", "international": "International News",  # page order: hard news first
+            "tech": "Tech & Business", "culture": "Arts & Culture"}
 PER_SECTION, MAX_AGE_H = 10, 240  # headlines shown per section, most signal first
 
 # A headline's own words can move it out of its source's usual section.
