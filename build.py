@@ -101,7 +101,8 @@ def outlet(credit):
 
 
 # Google News search also finds an outlet's tag, archive and quote pages; they aren't stories.
-NOT_A_STORY = re.compile(r"(^|\s)(Archives?|Edit)$|Stock Price, News, Quote|(Live|Box) Score|^Page \d|^Article$", re.I)
+NOT_A_STORY = re.compile(r"(^|\s)(Archives?|Edit)$|Stock Price, News, Quote|(Live|Box) Score|^Page \d|^Article$"
+                         r"|^(Tags?|Topics?|Categor(y|ies)|Authors?|Archives?)\s*:", re.I)  # site index pages, not stories
 
 
 def not_a_story(title):
