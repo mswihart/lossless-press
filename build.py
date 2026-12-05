@@ -476,7 +476,7 @@ touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .wv:hover,.wv[data-mark="signal"],.wv:focus-visible{color:var(--ink)}
 .wv:active{transform:scale(.92)}
 .wv:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
-.b .wv{width:48px;height:26px;margin-top:-4px}
+.b>ul>li{grid-template-columns:minmax(0,1fr)}  /* the main headline stands alone, no wave */
 .mt{display:flex;align-items:center;gap:12px;margin:0;color:var(--ink);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
 .mt canvas{flex:none;width:112px;height:30px}
 /* Long-press turns the headline over like a card; its back holds the options. */
@@ -547,7 +547,7 @@ kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
 // Scrolled into view, a wave tunes in from faint static to its signal, one row after another.
 const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(e.target.previousElementSibling);if(!w)continue;
  if(e.isIntersecting){vis.add(w);if(!w.on)setTimeout(()=>{w.on=true;kick()},still.matches?0:120+70*n++)}else vis.delete(w)}kick()});
-document.querySelectorAll("a[data-id]").forEach(a=>{const li=a.parentElement,b=el("button","wv"),c=document.createElement("canvas");
+document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const li=a.parentElement,b=el("button","wv"),c=document.createElement("canvas");
  b.type="button";b.append(c);b.setAttribute("aria-label",(li.dataset.l||"Signal")+". Who else carries it, share, mark");
  const w={a,b,c,x:c.getContext("2d"),A:+li.dataset.a||.4,C:+li.dataset.c||.6,V:+li.dataset.v||.3,a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
  W.set(a,w);a.after(b);io.observe(b);paint(a);
