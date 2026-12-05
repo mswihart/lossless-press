@@ -3,9 +3,9 @@
 name: Rebuild
 
 on:
-  schedule:
-    - cron: "7 */2 * * *"   # minute 7 of every second hour (UTC); GitHub may start it a few minutes late
-  workflow_dispatch:         # the "Run workflow" button, for an update right now
+  # Every two hours the Cloudflare Worker's timer starts this (wrangler.toml [triggers], worker/index.js
+  # scheduled()). GitHub's own schedule skipped most runs on this small repository, so it is not used.
+  workflow_dispatch:         # the timer, and the "Run workflow" button for an update right now
 
 concurrency:
   group: rebuild
