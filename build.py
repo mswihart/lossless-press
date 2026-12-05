@@ -649,7 +649,7 @@ def grid_png(lit, cols, rows_, cell, faint=lambda px, py: False):
         rows.append(0)
         for px in range(w):
             rows += (b"\xff\xff\xff" if (px // cell, py // cell) in lit
-                     else b"\x3a\x3a\x3a" if faint(px, py) else b"\x0a\x0a\x0a")
+                     else b"\x6e\x6e\x6e" if faint(px, py) else b"\x0a\x0a\x0a")
     chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d) & 0xffffffff)
     return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0))
             + chunk(b"IDAT", zlib.compress(bytes(rows), 9)) + chunk(b"IEND", b""))
@@ -684,7 +684,7 @@ def card_png(text="LOSSLESS PRESS", cols=120, rows=63):
         g = GLYPHS[ch]
         lit |= {(left + 6 * i + k % 5, 44 + k // 5) for k in range(35) if g[k] == "1"}
     # An oscilloscope's centre line: faint, dashed, through the middle of the wave's stroke (y = 250px).
-    axis = lambda px, py: 248 <= py < 252 and 60 <= px < 1140 and (px - 60) % 30 < 15
+    axis = lambda px, py: 248 <= py < 252 and 340 <= px < 875 and (px - 340) % 30 < 15
     return grid_png(lit, cols, rows, 10, axis)
 
 
