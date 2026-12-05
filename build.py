@@ -330,12 +330,13 @@ CUP = ('<a class="cup" href="https://ko-fi.com/{0}" rel="noreferrer" title="Supp
 
 HOW = (("How we source", "We read about two hundred outlets: newspapers, magazines, wire services, blogs and journals. "
         "Every two hours we pull each one's latest headlines."),
-       ("How we filter", "Every story has traits, like its outlet, its topic and the style of its headline. When you "
-        "mark a story, the site learns to weigh traits towards signal or noise. New stories are selected by their "
-        "traits, the site evolves over time to pick out the signal from the noise."))
-WHO = ("The signal, separated from the noise. Every two hours we read two hundred sources and pull out what actually "
-       "matters, without the outrage, the clickbait or the endless scroll. Tap a story's wave once for signal, twice "
-       "for noise. Every tap sharpens the page for everyone.")
+       ("How we filter", "A story rises when many independent outlets are covering it, when it's new, and when it's "
+        "reported calmly and factually. Coverage of the same event is gathered into one headline, and the \"+25\" "
+        "beside the outlet's name counts the others carrying it. Rage-bait, rumor and clickbait sink."),
+       ("How to use it", "Tap a story's wave to mark it signal or noise. On your phone, \"Add to Home Screen\" "
+        "makes Lossless an app."))
+WHO = ("The signal, separated from the noise. Every two hours we read two hundred sources and surface the stories "
+       "they agree matter, without the outrage, the clickbait or the endless scroll.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
 :root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;
