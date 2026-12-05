@@ -61,9 +61,15 @@ def when(s):
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
-def clean(title, source):
+def clean(title, source, via=None):
     """Plain text headline and the outlet to credit."""
     t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", title))).strip()
+    if via == "google":  # one outlet read through Google News search: "Headline - Outlet", credit the source
+        head, sep, pub = t.rpartition(" - ")
+        while sep and head.endswith(" - " + pub):  # the page's own title may carry the name too
+            head = head[:-len(" - " + pub)]
+        head = (head if sep else t).split(" | ")[0].strip().lstrip("- ")
+        return head, source
     m = re.search(r"\s\(([^()]+)\)$", t)  # Memeorandum: "Headline (Author/Outlet)"
     if m and source in ("Memeorandum", "Techmeme"):
         return t[:m.start()].strip(), m.group(1).rpartition("/")[2].strip()
@@ -94,6 +100,14 @@ def outlet(credit):
     return OUTLET_ALIASES.get(k, k)
 
 
+# Google News search also finds an outlet's tag, archive and quote pages; they aren't stories.
+NOT_A_STORY = re.compile(r"(^|\s)(Archives?|Edit)$|Stock Price, News, Quote|^Page \d|^Article$", re.I)
+
+
+def not_a_story(title):
+    return len(title.split()) < 3 or bool(NOT_A_STORY.search(title))
+
+
 def words(t):
     return {w for w in re.findall(r"[a-z0-9']+", t.lower()) if len(w) > 3 and w not in STOP}
 
@@ -120,7 +134,9 @@ def load(now):
             age = (now - date).total_seconds() / 3600 if date else MAX_AGE_H / 2
             if age > MAX_AGE_H:
                 continue
-            title, credit = clean(it["title"], src["name"])
+            title, credit = clean(it["title"], src["name"], src.get("via"))
+            if src.get("via") == "google" and not_a_story(title):
+                continue
             host = (urlsplit(link).hostname or "").removeprefix("www.")
             if credit.lower() in never or any(host == n or host.endswith("." + n) for n in never):
                 continue

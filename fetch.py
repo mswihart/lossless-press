@@ -2,13 +2,16 @@
 
 Standard library only. Run every two hours:  python3 fetch.py && python3 build.py
 """
+import gzip
 import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -21,7 +24,20 @@ PER_FEED = 15
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": AGENT})
     with urllib.request.urlopen(req, timeout=20) as r:
-        return r.read(MAX_BYTES).decode(r.headers.get_content_charset() or "utf-8", "replace")
+        body = r.read(MAX_BYTES)
+        if body[:2] == b"\x1f\x8b":  # some servers send gzip unasked (Middle East Eye)
+            body = gzip.decompress(body)[:MAX_BYTES]
+        return body.decode(r.headers.get_content_charset() or "utf-8", "replace")
+
+
+def newest_first(items):
+    """Google News search lists by relevance; keep its newest headlines, not its likeliest."""
+    def stamp(i):
+        try:
+            return parsedate_to_datetime(i["date"]).timestamp()
+        except (TypeError, ValueError):
+            return 0
+    return sorted(items, key=stamp, reverse=True)
 
 
 def local(tag):
@@ -68,9 +84,12 @@ def pull(src):
             items = parse_xml(text)
         except ElementTree.ParseError:
             items = parse_loose(text)
-        out["items"] = [i for i in items if i["title"] and i["link"]][:PER_FEED]
+        items = [i for i in items if i["title"] and i["link"]]
+        out["items"] = (newest_first(items) if src.get("via") == "google" else items)[:PER_FEED]
         out["ok"] = bool(out["items"])
         out["error"] = None if out["ok"] else "no items"
+    except urllib.error.HTTPError as e:
+        out["error"] = f"HTTP {e.code}"
     except Exception as e:  # one bad feed never stops the run
         out["error"] = type(e).__name__
     return out
@@ -99,7 +118,7 @@ def main():
         feeds = list(pool.map(pull, sources))
     data = {"fetched": datetime.now(timezone.utc).isoformat(timespec="seconds"), "feeds": feeds}
     (HERE / "items.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    bad = [f["name"] for f in feeds if not f["ok"]]
+    bad = [f"{f['name']} ({f['error']})" for f in feeds if not f["ok"]]
     print(f"{len(feeds) - len(bad)}/{len(feeds)} feeds ok", *(["failed: " + ", ".join(bad)] if bad else []), sep="\n")
 
 

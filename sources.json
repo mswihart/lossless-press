@@ -1,5 +1,5 @@
 {
- "_note": "Mirrors the Wire Desk Sources sheet. 'section' is where a source's stories land unless a headline's words place it elsewhere. 'signal' sources only help rank stories; they are not shown. X is curated by hand and has no feed. 'never' lists outlets that are never shown, by site or by name, even when another feed links to them. Entries marked untested were added Dec 3 without a live check; fetch.py reports any that fail.",
+ "_note": "Mirrors the Wire Desk Sources sheet. 'section' is where a source's stories land unless a headline's words place it elsewhere. 'signal' sources only help rank stories; they are not shown. X is curated by hand and has no feed. 'never' lists outlets that are never shown, by site or by name, even when another feed links to them. Entries marked untested were added Dec 3 without a live check; fetch.py reports any that fail. 'via': 'google' marks an outlet read through Google News search (site:...), for outlets whose own feed is gone or refuses feed readers; its headlines end in ' - Outlet', which build.py removes.",
  "never": [
   "thefp.com",
   "The Free Press",
@@ -42,12 +42,6 @@
    "section": "domestic"
   },
   {
-   "name": "Reddit",
-   "url": "https://www.reddit.com/r/popular/.rss",
-   "section": "culture",
-   "signal": true
-  },
-  {
    "name": "Polymarket",
    "url": "https://gamma-api.polymarket.com/markets",
    "section": "domestic",
@@ -68,7 +62,7 @@
   },
   {
    "name": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/search.rss?conditions%5Btype%5D%5B%5D=PRESDOCU",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Btype%5D%5B%5D=PRESDOCU",
    "section": "domestic"
   },
   {
@@ -287,9 +281,9 @@
   },
   {
    "name": "The Nation",
-   "url": "https://www.thenation.com/feed/?post_type=article",
+   "url": "https://news.google.com/rss/search?q=site:thenation.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "domestic",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Mother Jones",
@@ -395,9 +389,8 @@
   },
   {
    "name": "City Journal",
-   "url": "https://www.city-journal.org/feed",
-   "section": "domestic",
-   "untested": true
+   "url": "https://www.city-journal.org/rss.xml",
+   "section": "domestic"
   },
   {
    "name": "The Bulwark",
@@ -413,9 +406,8 @@
   },
   {
    "name": "American Prospect",
-   "url": "https://prospect.org/api/rss/all.rss",
-   "section": "domestic",
-   "untested": true
+   "url": "https://prospect.org/feed/",
+   "section": "domestic"
   },
   {
    "name": "Jacobin",
@@ -425,9 +417,9 @@
   },
   {
    "name": "Current Affairs",
-   "url": "https://www.currentaffairs.org/feed",
+   "url": "https://news.google.com/rss/search?q=site:currentaffairs.org+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "domestic",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "RedState",
@@ -449,15 +441,9 @@
   },
   {
    "name": "Newsmax",
-   "url": "https://www.newsmax.com/rss/Newsfront/16/",
+   "url": "https://news.google.com/rss/search?q=site:newsmax.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "domestic",
-   "untested": true
-  },
-  {
-   "name": "The Spectator World",
-   "url": "https://thespectator.com/feed/",
-   "section": "domestic",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Stateline",
@@ -484,10 +470,10 @@
    "untested": true
   },
   {
-   "name": "Notus",
-   "url": "https://www.notus.org/feed",
+   "name": "Washington Sun",
+   "url": "https://news.google.com/rss/search?q=site:washingtonsun.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "domestic",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Roll Call",
@@ -575,9 +561,8 @@
   },
   {
    "name": "Kyiv Independent",
-   "url": "https://kyivindependent.com/rss/",
-   "section": "international",
-   "untested": true
+   "url": "https://kyivindependent.com/news-archive/rss/",
+   "section": "international"
   },
   {
    "name": "Meduza",
@@ -647,9 +632,9 @@
   },
   {
    "name": "The Spectator",
-   "url": "https://www.spectator.co.uk/feed",
+   "url": "https://news.google.com/rss/search?q=site:spectator.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "international",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Le Monde",
@@ -725,9 +710,9 @@
   },
   {
    "name": "Arab News",
-   "url": "https://www.arabnews.com/rss.xml",
+   "url": "https://news.google.com/rss/search?q=site:arabnews.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "international",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Brussels Signal",
@@ -767,9 +752,8 @@
   },
   {
    "name": "Mail & Guardian",
-   "url": "https://mg.co.za/feed/",
-   "section": "international",
-   "untested": true
+   "url": "https://mg.co.za/rss/",
+   "section": "international"
   },
   {
    "name": "Premium Times Nigeria",
@@ -965,9 +949,9 @@
   },
   {
    "name": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/news/rssindex",
+   "url": "https://news.google.com/rss/search?q=site:finance.yahoo.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "tech",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Electrek",
@@ -1013,9 +997,8 @@
   },
   {
    "name": "Hyperallergic",
-   "url": "https://hyperallergic.com/feed/",
-   "section": "culture",
-   "untested": true
+   "url": "https://hyperallergic.com/rss/",
+   "section": "culture"
   },
   {
    "name": "ARTnews",
@@ -1055,9 +1038,9 @@
   },
   {
    "name": "The Ringer",
-   "url": "https://www.theringer.com/rss/index.xml",
+   "url": "https://news.google.com/rss/search?q=site:theringer.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "culture",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Open Culture",
@@ -1085,9 +1068,8 @@
   },
   {
    "name": "National Catholic Register",
-   "url": "https://www.ncregister.com/rss",
-   "section": "culture",
-   "untested": true
+   "url": "https://www.ncregister.com/rss.xml",
+   "section": "culture"
   },
   {
    "name": "Religion News Service",
@@ -1151,15 +1133,14 @@
   },
   {
    "name": "Tablet",
-   "url": "https://www.tabletmag.com/feed",
+   "url": "https://news.google.com/rss/search?q=site:tabletmag.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "culture",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Quillette",
-   "url": "https://quillette.com/feed/",
-   "section": "culture",
-   "untested": true
+   "url": "https://quillette.com/rss/",
+   "section": "culture"
   },
   {
    "name": "The Critic",
@@ -1205,15 +1186,13 @@
   },
   {
    "name": "America Magazine",
-   "url": "https://www.americamagazine.org/rss.xml",
-   "section": "culture",
-   "untested": true
+   "url": "https://www.americamagazine.org/feed/",
+   "section": "culture"
   },
   {
    "name": "Vulture",
-   "url": "https://www.vulture.com/rss/index.xml",
-   "section": "culture",
-   "untested": true
+   "url": "https://feeds.feedburner.com/nymag/vulture",
+   "section": "culture"
   },
   {
    "name": "Book Riot",
@@ -1229,9 +1208,9 @@
   },
   {
    "name": "Classic FM",
-   "url": "https://www.classicfm.com/rss/",
+   "url": "https://news.google.com/rss/search?q=site:classicfm.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "section": "culture",
-   "untested": true
+   "via": "google"
   },
   {
    "name": "Image Journal",
