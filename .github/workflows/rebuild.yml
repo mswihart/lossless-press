@@ -6,6 +6,11 @@ on:
   # Every two hours the Cloudflare Worker's timer starts this (wrangler.toml [triggers], worker/index.js
   # scheduled()). GitHub's own schedule skipped most runs on this small repository, so it is not used.
   workflow_dispatch:         # the timer, and the "Run workflow" button for an update right now
+    inputs:
+      dry_review:
+        description: "Editor's last look: only log what it would change"
+        type: boolean
+        default: false
 
 concurrency:
   group: rebuild
@@ -55,6 +60,7 @@ jobs:
         env:
           CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          LP_REVIEW_DRY: ${{ inputs.dry_review }}
         run: python build.py
 
       - name: Publish to Cloudflare

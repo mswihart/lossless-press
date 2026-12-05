@@ -6,8 +6,11 @@ It can only merge or move headlines already on the page; it never writes or rewo
 don't check out are ignored, and if the model is unavailable the page goes out exactly as built.
 Every change is kept in review.json (the last seven days) so its calls can be checked.
 
+LP_REVIEW_DRY=true (the Rebuild workflow's "dry_review" box) logs what it would do without changing the page.
+
 Needs CF_ACCOUNT_ID and CF_API_TOKEN (the same Workers AI token as tagger.py); without them it does nothing.
 """
+import copy
 import json
 import os
 import re
@@ -59,6 +62,7 @@ def apply(ranked, shown, ans, stop, outlet):
         if a is b or a["id"] in gone or b["id"] in gone:
             continue
         if not words(a["title"], stop) & words(b["title"], stop):
+            print(f"review: refused same {pair}: no shared word")
             continue  # no shared name or word: too likely a guess
         keep, drop = sorted((a, b), key=lambda s: (-s["s"], -s["score"]))
         have = {outlet(keep["credit"])} | {outlet(x["credit"]) for x in keep["also"]}
@@ -92,11 +96,23 @@ def review(ranked, banner, sections, stop, outlet):
         shown += sorted((s for s in ranked if s is not banner and s["section"] == key), key=lambda s: -s["s"])[:LOOK]
     try:
         ans = tagger.ask((os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]), SYSTEM, prompt(shown),
-                         {"name": "review", "schema": SCHEMA}, max_tokens=500)
+                         {"name": "review", "schema": SCHEMA}, max_tokens=1000)
     except Exception as e:  # the page goes out as built
         print(f"review unavailable: {type(e).__name__}: {str(e)[:200]}")
         return []
+    dry = os.environ.get("LP_REVIEW_DRY", "").lower() == "true"
+    if dry:
+        print("review (dry run, page unchanged). Headlines it saw:")
+        for n, s in enumerate(shown, 1):
+            print(f"  {n}. [{s['section']}] {s['title']}")
+        print("review answer:", json.dumps(ans))
+        ranked, keep = copy.deepcopy(ranked), {id(s): i for i, s in enumerate(ranked)}
+        shown = [ranked[keep[id(s)]] for s in shown]
     changes = apply(ranked, shown, ans, stop, outlet)
+    if dry:
+        for c in changes:
+            print("review would:", json.dumps(c, ensure_ascii=False))
+        return []
     for c in changes:
         print("review:", json.dumps(c, ensure_ascii=False))
     print(f"review: {len(changes)} changes")
