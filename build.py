@@ -515,7 +515,11 @@ document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=docu
 const cv=document.querySelector(".wave"),cx=cv.getContext("2d");let ph=0,last=0,seen=true;
 const wave=t=>{if(t-last<40&&t)return;last=t;const w=cv.clientWidth,h=cv.clientHeight,d=devicePixelRatio||1,p=+cv.dataset.p;
  if(cv.width!==Math.round(w*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
- cx.setTransform(d,0,0,d,0,0);cx.clearRect(0,0,w,h);cx.strokeStyle=getComputedStyle(cv).color;cx.lineWidth=1.25;cx.lineJoin="round";
+ cx.setTransform(d,0,0,d,0,0);cx.clearRect(0,0,w,h);
+ // An oscilloscope's centre line, dashed and grey, under the wave (as on the link-preview card).
+ cx.strokeStyle=getComputedStyle(cv).getPropertyValue("--off");cx.lineWidth=1;cx.setLineDash([4,4]);
+ cx.beginPath();cx.moveTo(0,Math.round(h/2)+.5);cx.lineTo(w,Math.round(h/2)+.5);cx.stroke();cx.setLineDash([]);
+ cx.strokeStyle=getComputedStyle(cv).color;cx.lineWidth=1.25;cx.lineJoin="round";
  cx.beginPath();ph+=.12;for(let x=0;x<=w;x+=2){const y=h/2+(h/2-2)*(p*.85*Math.sin(x/11-ph)+.5*(1-p)*(1-p)*(Math.random()*2-1));x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()};
 const run=t=>{if(!seen||still.matches)return;wave(t);requestAnimationFrame(run)};
 new IntersectionObserver(([e])=>{const was=seen;seen=e.isIntersecting;if(seen&&!was)requestAnimationFrame(run)}).observe(cv);
