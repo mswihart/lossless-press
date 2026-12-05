@@ -48,8 +48,9 @@ def prompt(shown):
             "1. same: pairs of numbers whose headlines report the SAME specific news event (the same announcement, "
             "verdict, death, speech or report, told by two outlets). Not merely the same person, company or topic: "
             "two different developments in one ongoing story are NOT the same.\n"
-            "2. move: headlines clearly in the wrong section, with the section they belong in. Leave any that "
-            "could fairly go either way.\n"
+            "2. move: headlines plainly in the wrong section, with the section they belong in. Almost every headline "
+            "is already where it belongs; usually none or one or two are wrong. A story about the U.S. that touches "
+            "business, tech or another country can stay where it is. Only list one a reader would find out of place.\n"
             "Return empty lists if nothing is wrong.")
 
 
