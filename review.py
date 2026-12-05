@@ -20,7 +20,8 @@ from pathlib import Path
 HERE = Path(__file__).parent
 LOG = HERE / "review.json"
 LOOK = 12            # headlines per section the model sees: the ten shown plus two that step up after a merge
-MAX_CHANGES = 8      # of each kind per run; more than that means the model has lost the thread
+MAX_CHANGES = 6      # of each kind per run; an answer with more than that has lost the thread and is set aside
+MODEL = "@cf/meta/llama-3.1-8b-instruct"
 SECTION_HELP = {
     "domestic": "U.S. News: American politics, government, courts, crime, weather, health and people in the U.S.",
     "international": "International News: other countries, wars, diplomacy, and the U.S. abroad",
@@ -55,7 +56,11 @@ def prompt(shown):
 def apply(ranked, shown, ans, stop, outlet):
     """Fold doubles into the higher-ranked headline and move misfiled ones. Returns what changed."""
     changes, gone = [], set()
-    for pair in (ans.get("same") or [])[:MAX_CHANGES]:
+    for k in ("same", "move"):
+        if len(ans.get(k) or []) > MAX_CHANGES:
+            print(f"review: set aside {len(ans[k])} '{k}' answers: too many to be right")
+            ans[k] = []
+    for pair in ans.get("same") or []:
         if not (isinstance(pair, list) and len(pair) == 2 and all(isinstance(n, int) and 1 <= n <= len(shown) for n in pair)):
             continue
         a, b = (shown[n - 1] for n in pair)
@@ -73,7 +78,7 @@ def apply(ranked, shown, ans, stop, outlet):
         keep["reach"] = max(keep["reach"], drop["reach"], len(have))
         gone.add(drop["id"])
         changes.append({"merge": drop["title"], "into": keep["title"]})
-    for mv in (ans.get("move") or [])[:MAX_CHANGES]:
+    for mv in ans.get("move") or []:
         n, to = (mv.get("n"), mv.get("to")) if isinstance(mv, dict) else (None, None)
         if not (isinstance(n, int) and 1 <= n <= len(shown) and to in SECTION_HELP):
             continue
@@ -94,25 +99,32 @@ def review(ranked, banner, sections, stop, outlet):
     shown = [banner] if banner else []
     for key in sections:
         shown += sorted((s for s in ranked if s is not banner and s["section"] == key), key=lambda s: -s["s"])[:LOOK]
-    try:
-        ans = tagger.ask((os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]), SYSTEM, prompt(shown),
-                         {"name": "review", "schema": SCHEMA}, max_tokens=1000)
-    except Exception as e:  # the page goes out as built
-        print(f"review unavailable: {type(e).__name__}: {str(e)[:200]}")
-        return []
-    dry = os.environ.get("LP_REVIEW_DRY", "").lower() == "true"
-    if dry:
+    cf = (os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"])
+    models = [m.strip() for m in (os.environ.get("LP_REVIEW_MODEL") or MODEL).split(",") if m.strip()]
+    ask = lambda m: tagger.ask(cf, SYSTEM, prompt(shown), {"name": "review", "schema": SCHEMA}, model=m, max_tokens=1000)
+    if os.environ.get("LP_REVIEW_DRY", "").lower() == "true":
         print("review (dry run, page unchanged). Headlines it saw:")
         for n, s in enumerate(shown, 1):
             print(f"  {n}. [{s['section']}] {s['title']}")
-        print("review answer:", json.dumps(ans))
-        ranked, keep = copy.deepcopy(ranked), {id(s): i for i, s in enumerate(ranked)}
-        shown = [ranked[keep[id(s)]] for s in shown]
-    changes = apply(ranked, shown, ans, stop, outlet)
-    if dry:
-        for c in changes:
-            print("review would:", json.dumps(c, ensure_ascii=False))
+        for m in models:  # each model on the same page; nothing changes
+            before = dict(tagger.USED)
+            try:
+                ans = ask(m)
+            except Exception as e:
+                print(f"== {m}: unavailable: {type(e).__name__}: {str(e)[:300]}")
+                continue
+            print(f"== {m} (tokens in {tagger.USED['in'] - before['in']}, out {tagger.USED['out'] - before['out']})")
+            print("answer:", json.dumps(ans))
+            r2, at = copy.deepcopy(ranked), {id(s): i for i, s in enumerate(ranked)}
+            for c in apply(r2, [r2[at[id(s)]] for s in shown], ans, stop, outlet):
+                print("would:", json.dumps(c, ensure_ascii=False))
         return []
+    try:
+        ans = ask(models[0])
+    except Exception as e:  # the page goes out as built
+        print(f"review unavailable: {type(e).__name__}: {str(e)[:200]}")
+        return []
+    changes = apply(ranked, shown, ans, stop, outlet)
     for c in changes:
         print("review:", json.dumps(c, ensure_ascii=False))
     print(f"review: {len(changes)} changes")

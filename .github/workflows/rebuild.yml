@@ -11,6 +11,10 @@ on:
         description: "Editor's last look: only log what it would change"
         type: boolean
         default: false
+      review_model:
+        description: "Model(s) for the reviewer, comma-separated (a dry run compares them)"
+        type: string
+        default: ""
 
 concurrency:
   group: rebuild
@@ -61,6 +65,7 @@ jobs:
           CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           LP_REVIEW_DRY: ${{ inputs.dry_review }}
+          LP_REVIEW_MODEL: ${{ inputs.review_model }}
         run: python build.py
 
       - name: Publish to Cloudflare
