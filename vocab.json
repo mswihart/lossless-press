@@ -7,18 +7,18 @@
 },
 "topic:economy": {
 "state": "active",
-"seen": 432,
-"last": 1796460208.0503585
+"seen": 433,
+"last": 1796460420.6299233
 },
 "topic:war-foreign": {
 "state": "active",
-"seen": 381,
-"last": 1796460208.0503585
+"seen": 382,
+"last": 1796460420.6299233
 },
 "topic:tech": {
 "state": "active",
-"seen": 600,
-"last": 1796460208.0503585
+"seen": 601,
+"last": 1796460420.6299233
 },
 "topic:faith": {
 "state": "active",
@@ -42,8 +42,8 @@
 },
 "topic:science": {
 "state": "active",
-"seen": 414,
-"last": 1796460208.0503585
+"seen": 416,
+"last": 1796460420.6299233
 },
 "topic:other": {
 "state": "active",
@@ -52,8 +52,8 @@
 },
 "tone:calm": {
 "state": "active",
-"seen": 3362,
-"last": 1796460208.0503585
+"seen": 3367,
+"last": 1796460420.6299233
 },
 "tone:urgent": {
 "state": "active",
@@ -72,8 +72,8 @@
 },
 "basis:fact": {
 "state": "active",
-"seen": 4037,
-"last": 1796460208.0503585
+"seen": 4042,
+"last": 1796460420.6299233
 },
 "basis:analysis": {
 "state": "active",
@@ -92,23 +92,23 @@
 },
 "stakes:local": {
 "state": "active",
-"seen": 1788,
-"last": 1796460208.0503585
+"seen": 1789,
+"last": 1796460420.6299233
 },
 "stakes:national": {
 "state": "active",
-"seen": 1475,
-"last": 1796460208.0503585
+"seen": 1477,
+"last": 1796460420.6299233
 },
 "stakes:global": {
 "state": "active",
-"seen": 1507,
-"last": 1796460208.0503585
+"seen": 1509,
+"last": 1796460420.6299233
 },
 "newness:breaking": {
 "state": "active",
-"seen": 2060,
-"last": 1796460208.0503585
+"seen": 2065,
+"last": 1796460420.6299233
 },
 "newness:developing": {
 "state": "active",
@@ -127,8 +127,8 @@
 },
 "focus:ideas": {
 "state": "active",
-"seen": 2110,
-"last": 1796460208.0503585
+"seen": 2115,
+"last": 1796460420.6299233
 },
 "focus:people": {
 "state": "active",
@@ -137,8 +137,8 @@
 },
 "style:plain": {
 "state": "active",
-"seen": 3954,
-"last": 1796460208.0503585
+"seen": 3959,
+"last": 1796460420.6299233
 },
 "style:question": {
 "state": "active",
@@ -157,8 +157,8 @@
 },
 "depth:quick": {
 "state": "active",
-"seen": 864,
-"last": 1796460208.0503585
+"seen": 869,
+"last": 1796460420.6299233
 },
 "depth:standard": {
 "state": "active",
@@ -572,8 +572,8 @@
 },
 "ai": {
 "state": "candidate",
-"seen": 287,
-"last": 1796460208.0503585
+"seen": 288,
+"last": 1796460420.6299233
 },
 "warning": {
 "state": "candidate",
@@ -832,8 +832,8 @@
 },
 "military": {
 "state": "candidate",
-"seen": 92,
-"last": 1796460208.0503585
+"seen": 93,
+"last": 1796460420.6299233
 },
 "midterms": {
 "state": "candidate",
@@ -897,8 +897,8 @@
 },
 "china": {
 "state": "candidate",
-"seen": 154,
-"last": 1796459749.401571
+"seen": 155,
+"last": 1796460420.6299233
 },
 "investment": {
 "state": "candidate",
@@ -1247,13 +1247,13 @@
 },
 "innovation": {
 "state": "candidate",
-"seen": 103,
-"last": 1796459452.6108696
+"seen": 104,
+"last": 1796460420.6299233
 },
 "business": {
 "state": "candidate",
-"seen": 220,
-"last": 1796460208.0503585
+"seen": 221,
+"last": 1796460420.6299233
 },
 "human rights": {
 "state": "candidate",
@@ -1442,8 +1442,8 @@
 },
 "climate": {
 "state": "candidate",
-"seen": 33,
-"last": 1796458293.1510227
+"seen": 34,
+"last": 1796460420.6299233
 },
 "target": {
 "state": "candidate",
@@ -2327,8 +2327,8 @@
 },
 "environment": {
 "state": "candidate",
-"seen": 47,
-"last": 1796459452.6108696
+"seen": 49,
+"last": 1796460420.6299233
 },
 "complaint": {
 "state": "candidate",
@@ -2707,8 +2707,8 @@
 },
 "europe": {
 "state": "candidate",
-"seen": 97,
-"last": 1796460208.0503585
+"seen": 98,
+"last": 1796460420.6299233
 },
 "society": {
 "state": "candidate",
@@ -8822,13 +8822,13 @@
 },
 "where:us": {
 "state": "active",
-"seen": 1359,
-"last": 1796460208.0503585
+"seen": 1362,
+"last": 1796460420.6299233
 },
 "where:abroad": {
 "state": "active",
-"seen": 608,
-"last": 1796460208.0503585
+"seen": 610,
+"last": 1796460420.6299233
 },
 "where:both": {
 "state": "active",
@@ -10469,6 +10469,11 @@
 "state": "candidate",
 "seen": 1,
 "last": 1796460208.0503585
+},
+"property": {
+"state": "candidate",
+"seen": 1,
+"last": 1796460420.6299233
 }
 },
 "families": {
