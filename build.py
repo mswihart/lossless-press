@@ -340,42 +340,12 @@ def link(href, text, extra=""):
     return f'<a href="{html.escape(href, True)}" rel="noreferrer"{extra}>{text}</a>'  # same tab: Back returns here
 
 
-# Each story's wave is its signal, measured at the source: taller the more independent outlets carry it,
-# cleaner the calmer and more factual the reporting (tagger labels and loud headline words), quicker the fresher.
-LOUD_TAGS = {"tone:outraged", "tone:mocking", "basis:rumor", "style:clickbait"}
-EDGY_TAGS = {"tone:urgent", "style:question", "topic:culture-war"}
-_TAGS = {}
-
-
-def signal_shape(s):
-    """(height 0-1, clarity 0-1, speed 0-1, label) for a story's wave."""
-    if not _TAGS:
-        _TAGS.update(learn.read(learn.TAGS, {}) or {"": []})
-    tags = set(_TAGS.get(s["id"], []))
-    n = max(s["reach"], 1)
-    # What kind of signal it is, loudest first. Clarity: how clean the wave runs.
-    if tags & LOUD_TAGS or s["words"] & learn.LOUD:
-        word, clarity = "loud", 0.2
-    elif "basis:opinion" in tags:
-        word, clarity = "opinion", 0.6
-    elif tags & {"basis:analysis", "depth:long"}:
-        word, clarity = "analysis", 0.95
-    elif n == 1:
-        word, clarity = "single source", 0.7
-    else:
-        word, clarity = "confirmed", 1.0 if tags else 0.9
-    clarity = max(0.05, clarity - 0.2 * len(tags & EDGY_TAGS))
-    height = 0.35 + 0.65 * min(1.0, math.log(n) / math.log(25))
-    speed = math.exp(-s["age"] / 12)
-    return height, clarity, speed, f"{n} outlet{'s' if n > 1 else ''} · {word}"
-
-
 def line(s):
     e = html.escape
-    height, clarity, speed, label = signal_shape(s)
+    label = f"Carried by {s['reach']} outlets" if s["reach"] > 1 else "1 outlet"
     meta = e(s["credit"]) + (f" +{s['reach'] - 1}" if s["reach"] > 1 else "") + " · " + age_label(s["age"])
     also = "".join(f"<li>{link(a['link'], e(a['credit']))}</li>" for a in s["also"])
-    return (f'<li data-a="{height:.2f}" data-c="{clarity:.2f}" data-v="{speed:.2f}" data-l="{e(label, True)}">'
+    return (f'<li data-l="{e(label, True)}">'
             f'{link(s["link"], f"{e(s["title"])} <span class=\"m\">{meta}</span>", f" data-id=\"{s["id"]}\"")}'
             + (f'<ul class="also" hidden>{also}</ul>' if also else "") + "</li>")
 
@@ -398,16 +368,8 @@ CUP = ('<a class="cup" href="https://ko-fi.com/{0}" rel="noreferrer" title="Supp
        '<rect x="11" y="5" width="1" height="1"/><rect x="12" y="6" width="1" height="2"/><rect x="11" y="8" width="1" height="1"/>'
        '<rect x="0" y="11" width="13" height="1"/></svg></a>')
 
-HOW = (("How we source", "We read about two hundred outlets: newspapers, magazines, wire services, blogs and journals. "
-        "Every two hours we pull each one's latest headlines."),
-       ("How we filter", "A story rises when many independent outlets are covering it, when it's new, and when it's "
-        "reported calmly and factually. Coverage of the same event is gathered into one headline, and the \"+25\" "
-        "beside the outlet's name counts the others carrying it. Rage-bait, rumor and clickbait sink."),
-       ("How to read it", "Each story's wave is its signal. It runs taller the more outlets carry the story, cleaner "
-        "the calmer the reporting, and quicker the fresher it is. Tap a wave to see who else carries the story, share "
-        "it, or mark it signal or noise. On your phone, \"Add to Home Screen\" makes Lossless an app."))
-WHO = ("The signal, separated from the noise. Every two hours we read two hundred sources and surface the stories "
-       "they agree matter, without the outrage, the clickbait or the endless scroll.")
+WHO = ("Every two hours we read about two hundred news outlets and gather each story under one headline. "
+       "A story rises when many independent outlets carry it, and the +12 beside an outlet counts the others.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
 :root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;
@@ -466,8 +428,8 @@ a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer
 /* Reader marks: signal stays on, noise goes grey. */
 a[data-id]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 a[data-mark="noise"]{color:var(--off)}
-/* Each story's wave is its signal: height = how widely carried, clarity = how calmly reported, motion = how fresh.
-   It tunes in as it scrolls into view; a tap rings it and turns the card over. */
+/* Each story's wave: Lossless's mark, gently alive. It tunes in as it scrolls into view; a tap rings it and
+   turns the card over (who else carries the story, share, signal, noise). */
 section>ul>li{grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
 .wv{grid-area:1/2;align-self:start;box-sizing:content-box;width:40px;height:20px;padding:12px 10px;margin:-11px -10px -12px;border:0;background:none;cursor:pointer;flex:none;
 color:var(--off);transition:color .25s,transform .12s;-webkit-backface-visibility:hidden;backface-visibility:hidden;
@@ -548,8 +510,8 @@ kick=()=>{if(!on){on=true;requestAnimationFrame(loop)}};
 const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(e.target.previousElementSibling);if(!w)continue;
  if(e.isIntersecting){vis.add(w);if(!w.on)setTimeout(()=>{w.on=true;kick()},still.matches?0:120+70*n++)}else vis.delete(w)}kick()});
 document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const li=a.parentElement,b=el("button","wv"),c=document.createElement("canvas");
- b.type="button";b.append(c);b.setAttribute("aria-label",(li.dataset.l||"Signal")+". Who else carries it, share, mark");
- const w={a,b,c,x:c.getContext("2d"),A:+li.dataset.a||.4,C:+li.dataset.c||.6,V:+li.dataset.v||.3,a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
+ b.type="button";b.append(c);b.setAttribute("aria-label","More: who else carries this story, share, mark");
+ const w={a,b,c,x:c.getContext("2d"),A:.55,C:1,V:.3,a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
  W.set(a,w);a.after(b);io.observe(b);paint(a);
  b.addEventListener("click",e=>{e.stopPropagation();w.u=1;tick();kick();setTimeout(()=>open(a),still.matches?0:170)});
  b.addEventListener("pointerenter",()=>{w.hov=true;kick()});b.addEventListener("pointerleave",()=>{w.hov=false;kick()})});
@@ -645,11 +607,10 @@ def render(ranked, preview, banner_id, now, fragment, pct):
         body.append(f'<p class="pre">{html.escape(preview)}</p>')
     body.append('<h1>Lossless Press</h1>'
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p>'
-                + "".join(f'<details class="how"><summary>{t}</summary><p>{html.escape(x)}</p></details>' for t, x in HOW)
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
                 + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
-                f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal'
-                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></p>')
+                f'<p class="dial"><canvas class="wave" data-p="0.65" aria-hidden="true"></canvas>'
+                '<span><span class="nx" hidden>Next cycle <b class="next"></b></span></span></p>')
     if banner:
         body.append(f'<section class="b"><ul>{line(banner)}</ul></section>')
     for key, name in SECTIONS.items():
@@ -657,7 +618,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
         if picked:
             rows = "".join(line(s) for s in picked[:PER_SECTION])
             body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
-    body.append(f'<footer>Updates every two hours. A story’s wave is its signal: taller when widely carried, cleaner when calmly reported. Tap one for more.'
+    body.append(f'<footer>Updates every two hours. Tap a story’s wave to see who else carries it.'
                 + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
                 + (f'<br>{support("Support Lossless Press on Ko-fi")}' if KOFI else "")
                 + f'</footer></main><script>{JS}</script>')
