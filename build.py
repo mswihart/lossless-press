@@ -369,7 +369,7 @@ CUP = ('<a class="cup" href="https://ko-fi.com/{0}" rel="noreferrer" title="Supp
 WHO = ("Every two hours we read about two hundred news outlets and gather each story under one headline. "
        "A story rises when many independent outlets carry it.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
-         "Everyone’s marks nudge the order and set the percent under the masthead: how much of this cycle looks like signal.")
+         "Everyone’s marks nudge the order and help separate the signal from the noise.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
 :root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;
