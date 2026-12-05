@@ -21,7 +21,8 @@ from pathlib import Path
 HERE = Path(__file__).parent
 LOG = HERE / "review.json"
 LOOK = 12            # headlines per section the model sees: the ten shown plus two that step up after a merge
-MAX_CHANGES = 6      # of each kind per run; an answer with more than that has lost the thread and is set aside
+MAX_CHANGES = 6      # merges per run; an answer with more than that has lost the thread and is set aside
+MAX_MOVES = 12       # moves per run, the same way (the page's own filing is rougher than its grouping)
 MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"  # the 8B model and Llama 70B both judged poorly in trials
 SECTION_HELP = {
     "domestic": "U.S. News: American politics, government, courts, crime, weather, health and people in the U.S.",
@@ -101,7 +102,7 @@ def apply(ranked, shown, pairs, same, filed, banner_id):
             s = shown[n - 1]
             if s["section"] != to and s["id"] not in gone and s["id"] != banner_id and all(m[0] is not s for m in moves):
                 moves.append((s, to))
-    if len(moves) > MAX_CHANGES:
+    if len(moves) > MAX_MOVES:
         print(f"review: set aside {len(moves)} moves: too many to be right:",
               "; ".join(f"{m[0]['title'][:60]} -> {m[1]}" for m in moves))
         moves = []
