@@ -601,13 +601,24 @@ def render(ranked, preview, banner_id, now, fragment, pct):
             '<meta name="referrer" content="no-referrer">' + head + "</head><body>" + "".join(body) + beacon + "</body></html>")
 
 
+SITE = "https://press.lossless-news.workers.dev"
+
 # Home-screen app: a manifest, icons and the tags that point to them, written next to index.html on every build.
 APP_HEAD = ('<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" href="/icon-192.png">'
             '<link rel="apple-touch-icon" href="/apple-touch-icon.png">'
             '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">'
             '<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">'
             '<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">'
-            '<meta name="apple-mobile-web-app-title" content="Lossless">')
+            '<meta name="apple-mobile-web-app-title" content="Lossless">'
+            # What a shared link shows in messages and social apps.
+            f'<meta name="description" content="{html.escape(WHO)}">'
+            '<meta property="og:type" content="website"><meta property="og:site_name" content="Lossless Press">'
+            f'<meta property="og:title" content="Lossless Press"><meta property="og:url" content="{SITE}/">'
+            f'<meta property="og:description" content="{html.escape(WHO)}">'
+            f'<meta property="og:image" content="{SITE}/card.png"><meta property="og:image:width" content="1200">'
+            '<meta property="og:image:height" content="630">'
+            '<meta property="og:image:alt" content="A white pixel wave above the words Lossless Press, on black">'
+            '<meta name="twitter:card" content="summary_large_image">')
 MANIFEST = {"name": "Lossless Press", "short_name": "Lossless", "description": WHO,
             "start_url": "/", "scope": "/", "display": "standalone",
             "background_color": "#0a0a0a", "theme_color": "#0a0a0a",
@@ -629,24 +640,55 @@ def icon_cells(n=32):
     return lit
 
 
-def icon_png(size, n=32):
-    """A size x size PNG (white wave on black), written with the standard library only."""
+def grid_png(lit, cols, rows_, cell):
+    """A PNG of a pixel grid (white lit cells on black), written with the standard library only."""
     import struct, zlib
-    lit, rows = icon_cells(n), bytearray()
-    for py in range(size):
-        cy = py * n // size
+    w, h, rows = cols * cell, rows_ * cell, bytearray()
+    for py in range(h):
         rows.append(0)
-        for px in range(size):
-            rows += b"\xff\xff\xff" if (px * n // size, cy) in lit else b"\x0a\x0a\x0a"
+        for px in range(w):
+            rows += b"\xff\xff\xff" if (px // cell, py // cell) in lit else b"\x0a\x0a\x0a"
     chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d) & 0xffffffff)
-    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", size, size, 8, 2, 0, 0, 0))
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0))
             + chunk(b"IDAT", zlib.compress(bytes(rows), 9)) + chunk(b"IEND", b""))
+
+
+def icon_png(size, n=32):
+    lit = icon_cells(n)
+    if size % n == 0:
+        return grid_png(lit, n, n, size // n)
+    # Sizes that aren't a multiple of the grid: sample each pixel's cell.
+    return grid_png({(x, y) for x in range(size) for y in range(size) if (x * n // size, y * n // size) in lit},
+                    size, size, 1)
+
+
+# Link preview (og:image): the icon's wave over the name in 5x7 pixel letters, 1200x630.
+GLYPHS = {"L": "10000" * 6 + "11111", "O": "01110" + "10001" * 5 + "01110",
+          "S": "01111" "10000" "10000" "01110" "00001" "00001" "11110",
+          "E": "11111" "10000" "10000" "11110" "10000" "10000" "11111",
+          "P": "11110" "10001" "10001" "11110" "10000" "10000" "10000",
+          "R": "11110" "10001" "10001" "11110" "10100" "10010" "10001", " ": "0" * 35}
+
+
+def card_png(text="LOSSLESS PRESS", cols=120, rows=63):
+    lit, prev = set(), None
+    for x in range(40, 81):  # one period of the wave, 41 cells wide, centred
+        y = round(24 - 10 * math.sin(2 * math.pi * (x - 40) / 40))
+        for yy in range(min(y, prev), max(y, prev) + 1) if prev is not None else [y]:
+            lit |= {(x, yy), (x, yy + 1)}
+        prev = y
+    left = (cols - (6 * len(text) - 1)) // 2
+    for i, ch in enumerate(text):
+        g = GLYPHS[ch]
+        lit |= {(left + 6 * i + k % 5, 44 + k // 5) for k in range(35) if g[k] == "1"}
+    return grid_png(lit, cols, rows, 10)
 
 
 def write_app_files(folder):
     (folder / "manifest.webmanifest").write_text(json.dumps(MANIFEST, ensure_ascii=False), encoding="utf-8")
     for name, size in (("icon-192.png", 192), ("icon-512.png", 512), ("apple-touch-icon.png", 180)):
         (folder / name).write_bytes(icon_png(size))
+    (folder / "card.png").write_bytes(card_png())
 
 
 def main():
