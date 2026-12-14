@@ -1,40 +1,5 @@
 [
  {
-  "at": "2026-12-07T20:11:19+00:00",
-  "changes": [
-   {
-    "move": "New York's Subway Violence Has Now Drawn a Formal Protest From China",
-    "from": "domestic",
-    "to": "international"
-   },
-   {
-    "move": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
-    "from": "international",
-    "to": "tech"
-   },
-   {
-    "move": "Wall Street now has 23-hour stock trading. Here's how it works.",
-    "from": "international",
-    "to": "tech"
-   },
-   {
-    "move": "Guardians pitcher Emmanuel Clase found guilty of taking bribes",
-    "from": "international",
-    "to": "culture"
-   },
-   {
-    "move": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
-    "from": "tech",
-    "to": "domestic"
-   },
-   {
-    "move": "Suno wants to redefine what counts as AI-generated music with new label",
-    "from": "tech",
-    "to": "culture"
-   }
-  ]
- },
- {
   "at": "2026-12-07T22:11:10+00:00",
   "changes": [
    {
@@ -3026,6 +2991,20 @@
     "move": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
     "from": "international",
     "to": "tech"
+   }
+  ]
+ },
+ {
+  "at": "2026-12-14T22:11:06+00:00",
+  "changes": [
+   {
+    "merge": "Trump administration settles after federal workers challenged mass layoffs",
+    "into": "Trump administration and federal worker unions reach settlement over DOGE cuts"
+   },
+   {
+    "move": "Archaeologists Kept Finding Mysterious, Doughy Blobs in the Amazon. What They Thought Was Fungus Turned Out to Be Centuries-Old Loaves of Bread",
+    "from": "tech",
+    "to": "culture"
    }
   ]
  }
