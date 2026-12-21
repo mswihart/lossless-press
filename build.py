@@ -564,9 +564,11 @@ const show=()=>{const goal=Math.max(0,Math.min(100,Math.round(BASE+5*(cnt.s-cnt.
 const why=document.getElementById("why"),db=document.querySelector("button.dial"),
  sg=v=>(v<0?"\u2212":"+")+Math.abs(v).toFixed(1);
 const readout=()=>{if(!why)return;const d=shown-Math.round(BASE),lv=why.querySelector(".lv"),top=+why.querySelector("ol").dataset.top||1;
- why.querySelector(".wp").textContent=shown+"%";why.querySelector(".eq em").textContent=sg(shown-50);
+ why.querySelector(".wp").textContent=shown+"%";
  lv.hidden=!d;if(d){const b=lv.querySelector(".wb");b.className="wb "+(d>0?"up":"dn");
   b.firstChild.style.setProperty("--v",Math.min(1,Math.abs(d)/top));lv.querySelector(".wv2").textContent=sg(d)}};
+{const t=why&&why.querySelector("time");if(t)t.textContent=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",
+ hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(t.getAttribute("datetime")))}
 if(why)db.addEventListener("click",()=>{const open=why.hidden;why.hidden=!open;db.setAttribute("aria-expanded",open);tick();
  if(open)requestAnimationFrame(()=>requestAnimationFrame(()=>why.classList.add("on")));else why.classList.remove("on")});
 const mine=()=>{const c={s:0,n:0};for(const k in marks)if(marks[k].t>BUILT)c[side(marks[k].v)]++;return c};
@@ -762,14 +764,42 @@ def num(v):
     return ("+" if v >= 0 else "\u2212") + f"{abs(v):.1f}"
 
 
-def why_panel(ranked, pct):
-    parts = learn.drivers(ranked)
-    credits = {s["credit"].lower(): s["credit"] for s in ranked}
+CYCLE = HERE / "cycle.json"  # the last cycle's percent and what moved it, so the next can show what changed
+
+
+def last_cycle():
+    try:
+        d = json.loads(CYCLE.read_text(encoding="utf-8"))
+        return d if isinstance(d.get("parts"), dict) and "pct" in d else None
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
+def save_cycle(ranked, pct, now):
+    parts = {x: round(v, 3) for x, v in learn.drivers(ranked).items() if abs(v) >= .0005}
+    names = {s["credit"].lower(): s["credit"] for s in ranked}  # outlets' own spelling, for next cycle's labels
+    CYCLE.write_text(json.dumps({"t": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "pct": pct, "parts": parts, "names": names},
+                                ensure_ascii=False, sort_keys=True), encoding="utf-8")
+
+
+def why_panel(ranked, pct, prev=None):
+    """What moved the percent since the last cycle: each category's change in points, adding up to the change
+    in the dial. With no last cycle on record, what moved it off an even 50 instead."""
+    parts, more = learn.drivers(ranked), {}
+    if prev:
+        old, now_ = prev["parts"], parts
+        parts = {x: now_.get(x, 0.0) - old.get(x, 0.0) for x in now_.keys() | old.keys()}
+        # An attribute's pull keeps its weight's sign, so a change that agrees with that sign means it got
+        # more common: "less rumor" lifted the percent, "more outraged" lowered it.
+        more = {x: (v > 0) == ((now_.get(x) or old.get(x, 0.0)) > 0) for x, v in parts.items()}
+    credits = {**((prev or {}).get("names") or {}), **{s["credit"].lower(): s["credit"] for s in ranked}}
     groups = {}
     for x, v in parts.items():
         groups.setdefault("bias" if x == "bias" else learn.group(x), []).append((x, v))
     rows = sorted(((g, sum(v for _, v in xs), xs) for g, xs in groups.items()), key=lambda r: -abs(r[1]))
-    shown, rest = rows[:WHY_ROWS], rows[WHY_ROWS:]
+    shown, rest = [r for r in rows[:WHY_ROWS] if abs(r[1]) >= .05], rows[WHY_ROWS:]  # a tenth of a point or more shows
+    if rest and abs(sum(r[1] for r in rest)) < .05:
+        rest = []
     top = max([abs(v) for _, v, _ in shown] + [0.1])
     e = html.escape
 
@@ -784,22 +814,30 @@ def why_panel(ranked, pct):
         if g == "bias":
             detail = e(GROUP_HINTS["bias"])
         else:
-            best = sorted((t for t in xs if abs(t[1]) >= .05), key=lambda t: -abs(t[1]))[:3]
-            detail = " · ".join(f"{e(attr_label(x, credits))} {num(t)}" for x, t in best)
+            best = sorted((t for t in xs if abs(t[1]) >= .05), key=lambda t: -abs(t[1]))[:2]
+            detail = " · ".join(f"{('more ' if more[x] else 'less ') if more else ''}{e(attr_label(x, credits))} {num(t)}"
+                                for x, t in best)
         items.append(row(i, GROUP_NAMES.get(g, g.split(":")[-1].title()), v, detail))
     if rest:
         v = sum(r[1] for r in rest)
         items.append(row(len(shown), "Everything else", v, e(", ".join(GROUP_NAMES.get(g, g) for g, _, _ in rest[:4])
                                                            + (" and more" if len(rest) > 4 else "")), ' class="ee"'))
+    if not items:
+        items.append('<li class="still" style="--i:0"><span class="wn">Nothing moved</span><small>'
+                     'the same mix of stories as last time, give or take a tenth of a point</small></li>')
     items.append(f'<li class="lv" style="--i:{len(items)}" hidden><span class="wn">Marks since this update</span>'
                  '<span class="wb"><i></i></span><span class="wv2"></span><small>readers tapping waves right now</small></li>')
-    return ('<div class="why" id="why" hidden><p class="wh"><span>What moved this cycle</span>'
-            f'<span class="eq">50 <em>{num(pct - 50)}</em> = <b class="wp">{pct}%</b></span></p>'
+    if prev:
+        head = (f'<span>Since <time datetime="{e(prev["t"])}">the last update</time></span>'
+                f'<span class="eq">{int(prev["pct"])}% <em>\u2192</em> <b class="wp">{pct}%</b></span>')
+    else:
+        head = f'<span>What moved this cycle</span><span class="eq">50 <em>{num(pct - 50)}</em> = <b class="wp">{pct}%</b></span>'
+    return (f'<div class="why" id="why" hidden><p class="wh">{head}</p>'
             f'<ol data-top="{top:.3f}">{"".join(items)}</ol>'
             '</div>')
 
 
-def render(ranked, preview, banner_id, now, fragment, pct):
+def render(ranked, preview, banner_id, now, fragment, pct, prev=None):
     banner = pick_banner(ranked, banner_id)
     body = [f'<main class="w" data-built="{now.strftime("%Y-%m-%dT%H:%M:%SZ")}"><header>']
     if preview:
@@ -815,7 +853,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
                 + '</header>'
                 f'<div class="scope"><button type="button" class="dial" aria-expanded="false" aria-controls="why" title="What moved this cycle">'
                 f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span>'
-                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct) + '</div>')
+                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct, prev) + '</div>')
     if banner:
         body.append(f'<section class="b"><ul>{line(shortest_version(banner))}</ul></section>')
     for key, name in SECTIONS.items():
@@ -967,7 +1005,8 @@ def main():
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)
-    out.write_text(render(ranked, preview, banner_id, now, args.fragment, pct), encoding="utf-8")
+    out.write_text(render(ranked, preview, banner_id, now, args.fragment, pct, last_cycle()), encoding="utf-8")
+    save_cycle(ranked, pct, now)
     banner = pick_banner(ranked, banner_id)
     if banner:  # in the run's log: the masthead as built, the version shown, and every outlet's version of it
         print(f"masthead: {shortest_version(banner)['title']} (built as: {banner['title']}, {banner['credit']})")
