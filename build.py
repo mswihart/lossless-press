@@ -439,13 +439,12 @@ overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 background:repeating-linear-gradient(90deg,currentColor 0 3px,transparent 3px 4px);
 transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1),width .3s;transition-delay:calc(var(--i) * 55ms + 120ms)}
 .why.on .wb i{transform:scaleX(1)}
-.wb.up i{left:calc(50% + 2px);transform-origin:left;color:var(--ink)}
-.wb.dn i{right:calc(50% + 2px);transform-origin:right;color:var(--off)}
+.wb.up i{left:calc(50% + 2px);transform-origin:left;color:var(--sig)}
+.wb.dn i{right:calc(50% + 2px);transform-origin:right;color:var(--noi)}
 .why li.lv{border-top:1px dashed var(--rule)}.why li.ee .wn{color:var(--off)}
-.wf{margin:12px 0 0;max-width:62ch;color:var(--off);font-size:10px;line-height:1.6}
-/* In the dark the bars glow a little, like a phosphor trace. */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wb.up i{filter:drop-shadow(0 0 2px currentColor)}}
-:root[data-theme="dark"] .wb.up i{filter:drop-shadow(0 0 2px currentColor)}
+/* Signal bars in mint, noise bars in watermelon, as on the story waves. In the dark they glow a little, like a phosphor trace. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wb i{filter:drop-shadow(0 0 2px currentColor)}}
+:root[data-theme="dark"] .wb i{filter:drop-shadow(0 0 2px currentColor)}
 @media (prefers-reduced-motion:reduce){.why li,.wb i{transition:none}}
 h2{font:inherit;font-size:17px;color:var(--off);margin:0 0 10px;letter-spacing:.04em}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
@@ -484,7 +483,7 @@ border:0;background:none;cursor:pointer;color:var(--off);transition:color .25s,t
 touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .wv canvas{display:block;width:100%;height:100%}
 .wv:hover{color:var(--ink)}
-/* A reader's own marks, and only those, in colour: mint for signal, watermelon for noise. */
+/* A reader's own marks in colour: mint for signal, watermelon for noise (the dial's readout uses the same two). */
 .wv[data-mark="signal"]{color:var(--sig)}.wv[data-mark="noise"]{color:var(--noi)}
 .wv:focus-visible{outline:1px solid var(--ink);outline-offset:-6px}
 a[data-mark="noise"]{color:var(--off)}  /* a story the reader marked noise goes grey */
@@ -751,9 +750,7 @@ def why_panel(ranked, pct):
     return ('<div class="why" id="why" hidden><p class="wh"><span>What moved this cycle</span>'
             f'<span class="eq">50 <em>{num(pct - 50)}</em> = <b class="wp">{pct}%</b></span></p>'
             f'<ol data-top="{top:.3f}">{"".join(items)}</ol>'
-            '<p class="wf">Every story starts at an even 50%. The page leans toward calm, factual, in-depth reporting '
-            'and away from outrage, rumor and clickbait; readers’ marks move those weights each update. Points are '
-            'the average pull across this cycle’s stories. Freshness and how widely a story is carried also set the order on the page; only these weights set this figure.</p></div>')
+            '</div>')
 
 
 def render(ranked, preview, banner_id, now, fragment, pct):
