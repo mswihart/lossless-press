@@ -9,6 +9,10 @@ on:
         description: "Run id of an earlier Lab run: use its stories instead of fetching (within 6 hours)"
         type: string
         default: ""
+      picks:
+        description: "Branch to read the front page editor's picks from"
+        type: string
+        default: "claude/front-page-editor"
 
 permissions:
   contents: read
@@ -48,6 +52,19 @@ jobs:
           else curl -fsS https://press.lossless-news.workers.dev -o live.html; fi
           python trial.py --page live.html
           cat trial/latest.md   # also in the log, for reading without downloading the artifact
+      - name: The page as the front page editor's picks would make it (in the log only; uses no AI)
+        continue-on-error: true
+        env:
+          PICKS: ${{ inputs.picks }}
+        run: |
+          git fetch -q --depth 1 origin "$PICKS"
+          git show FETCH_HEAD:trial/claude/latest.json > picks.json
+          LP_EDITOR=off python build.py --out before.html
+          python build.py --out after.html
+          for f in before after; do echo "== $f"; python -c "
+          import re, sys, html
+          for m in re.finditer(r'<h2>(.*?)</h2>|data-id=\"\w+\">(.*?)<span class=\"m\">(.*?)</span>', open(sys.argv[1]).read()):
+              print(html.unescape('# ' + m[1] if m[1] else m[2] + ' | ' + m[3]))" $f.html; done
       - uses: actions/upload-artifact@v4
         with:
           name: lab
