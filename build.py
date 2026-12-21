@@ -968,6 +968,11 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)
     out.write_text(render(ranked, preview, banner_id, now, args.fragment, pct), encoding="utf-8")
+    banner = pick_banner(ranked, banner_id)
+    if banner:  # in the run's log: the masthead as built, the version shown, and every outlet's version of it
+        print(f"masthead: {shortest_version(banner)['title']} (built as: {banner['title']}, {banner['credit']})")
+        for a in banner["also"]:
+            print(f"  also: {a.get('title', '?')} ({a['credit']}, {age_label(a.get('age', 0))})")
     if not args.fragment:
         write_app_files(out.parent)
     failed = [f["name"] for f in feeds if not f["ok"]]
