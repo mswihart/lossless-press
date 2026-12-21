@@ -10,8 +10,9 @@ It never touches the live page. The Rebuild workflow runs it after publishing, a
 stops by itself after MAX_REPORTS. Reports go in trial/: latest.md, one file per run, and one .json per run
 with every story's scores and the reason given.
 
-    python trial.py            run if one is due (needs CF_ACCOUNT_ID, CF_API_TOKEN, items.json, site/index.html)
+    python trial.py            run if one is due (needs items.json and site/index.html)
     python trial.py --force    run now
+    python trial.py --small    also have the small model judge (needs CF_ACCOUNT_ID, CF_API_TOKEN; uses the AI budget)
     python trial.py --editor trial/claude/<at>.json    report on Claude's answers
 
 Each run also saves the stories it judged in trial/input.json. A scheduled Claude task reads that, judges the same
@@ -338,23 +339,34 @@ def editor(path):
     if bad:
         raise SystemExit("Problems to fix:\n" + "\n".join(bad))
     page = arrange([s for s in by_id.values() if s["id"] not in folded], judged, lead)
-    small = data["small"]
-    new = by_id.get(small["lead"]), {k: [by_id[i] for i in v] for k, v in small["page"].items()}
+    small, picks = data.get("small"), []
+    if small:  # the small model's page, when it judged this run too
+        new = by_id.get(small["lead"]), {k: [by_id[i] for i in v] for k, v in small["page"].items()}
+        picks.append(("Small model", new, {}, small["named"], ""))
     now = datetime.strptime(data["at"], "%Y-%m-%dT%H%MZ").replace(tzinfo=timezone.utc)
     text = report(now, (data["live"]["lead"], data["live"]["page"]),
-                  [("Small model", new, {}, small["named"], ""), ("Claude", page, judged, named, a["lead_why"])], by_id)
+                  picks + [("Claude", page, judged, named, a["lead_why"])], by_id)
     (OUT / "claude").mkdir(parents=True, exist_ok=True)
     (OUT / "claude" / f"{data['at']}.md").write_text(text, encoding="utf-8")
     (OUT / "latest-claude.md").write_text(text, encoding="utf-8")
     print(f"editor: {len(judged)} stories judged, {len(folded)} folded; see trial/latest-claude.md")
 
 
+def runs():
+    """(how many runs so far, when the last one was): from trial/input.json, or the small model's reports before it kept count."""
+    past = sorted(p.stem for p in OUT.glob("20*.json"))
+    inp = OUT / "input.json"
+    data = json.loads(inp.read_text(encoding="utf-8")) if inp.exists() else {}
+    stamps = sorted(past + [data["at"]] if data.get("at") else past)
+    return data.get("n", len(past)), stamps[-1] if stamps else None
+
+
 def due(now):
-    past = sorted(OUT.glob("20*.json"))
-    if len(past) >= MAX_REPORTS:
+    n, last = runs()
+    if n >= MAX_REPORTS:
         return False, "the trial is complete"
-    if past:
-        last = datetime.strptime(past[-1].stem, "%Y-%m-%dT%H%MZ").replace(tzinfo=timezone.utc)
+    if last:
+        last = datetime.strptime(last, "%Y-%m-%dT%H%MZ").replace(tzinfo=timezone.utc)
         if (now - last).total_seconds() < EVERY_H * 3600:
             return False, "not due yet"
     return True, ""
@@ -365,6 +377,7 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--page", default=str(HERE / "site" / "index.html"), help="the live page to compare with")
     ap.add_argument("--editor", metavar="ANSWERS", help="report on Claude's answers to trial/input.json")
+    ap.add_argument("--small", action="store_true", help="also have the small model judge (uses the daily Workers AI budget)")
     args = ap.parse_args()
     if args.editor:
         return editor(args.editor)
@@ -372,7 +385,6 @@ def main():
     ok, why = due(now)
     if not (ok or args.force):
         return print("trial skipped:", why)
-    cf = tagger.account()
     lead, page = live_page(Path(args.page).read_text(encoding="utf-8"))
     _, items = build.load(now)
     ranked = build.stories(items)
@@ -385,30 +397,44 @@ def main():
     by_id, titles, texts = {s["id"]: s for s in ranked}, {i["link"]: i["title"] for i in items}, summaries()
     chosen = pool(ranked, lead, page)
     about = {s["id"]: coverage(s, titles, texts, ANGLES_CLAUDE) for s in chosen}
+    OUT.mkdir(exist_ok=True)
+    stamp, n = f"{now:%Y-%m-%dT%H%MZ}", runs()[0] + 1
+    small = None
+    if args.small:
+        try:
+            small = small_model(stamp, now, chosen, about, by_id, titles, lead, page)
+        except Exception as e:  # out of budget or unavailable: Claude still gets the stories
+            print(f"trial: small model unavailable ({type(e).__name__}: {str(e)[:120]})")
+    (OUT / "input.json").write_text(json.dumps({  # what the scheduled Claude task judges
+        "at": stamp, "n": n, "live": {"lead": lead, "page": page}, "small": small,
+        "stories": [{**{k: s[k] for k in ("id", "title", "credit", "link", "reach", "section")}, "age": round(s["age"], 1),
+                     "coverage": about[s["id"]], "headlines": [dict(zip(("title", "credit", "link"), w)) for w in wordings(s, titles)]}
+                    for s in chosen]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"trial: run {n}, {len(chosen)} stories saved for Claude to judge")
+
+
+def small_model(stamp, now, chosen, about, by_id, titles, lead, page):
+    """The small model's own judgments and report, beside the live page. Returns its page for Claude's report."""
+    cf = tagger.account()
     judged = judge(cf, chosen, about)
     if len(judged) < len(chosen) / 2:
-        raise SystemExit(f"trial: only {len(judged)} of {len(chosen)} stories judged; no report")
+        print(f"trial: only {len(judged)} of {len(chosen)} stories judged by the small model; no small-model report")
+        return None
     new = arrange(chosen, judged)
     named = clearest(cf, [s for s in [new[0]] + [s for v in new[1].values() for s in v] if s], titles)
     lead_why = judged[new[0]["id"]]["why"] if new[0] else ""
     text = report(now, (lead, page), [("Trial", new, judged, named, lead_why)], by_id)
-    OUT.mkdir(exist_ok=True)
-    stamp = f"{now:%Y-%m-%dT%H%MZ}"
     (OUT / f"{stamp}.md").write_text(text, encoding="utf-8")
     (OUT / "latest.md").write_text(text, encoding="utf-8")
     (OUT / f"{stamp}.json").write_text(json.dumps({
         "live_lead": lead, "trial_lead": new[0] and new[0]["id"],
         "stories": [{"id": i, "title": by_id[i]["title"], "clearest": (named.get(i) or [None])[0], "reach": by_id[i]["reach"],
                      "total": value(by_id[i], j), **j} for i, j in judged.items()]}, ensure_ascii=False, indent=1), encoding="utf-8")
-    (OUT / "input.json").write_text(json.dumps({  # what the scheduled Claude task judges
-        "at": stamp, "live": {"lead": lead, "page": page}, "small": {**ids(new), "named": named},
-        "stories": [{**{k: s[k] for k in ("id", "title", "credit", "link", "reach", "section")}, "age": round(s["age"], 1),
-                     "coverage": about[s["id"]], "headlines": [dict(zip(("title", "credit", "link"), w)) for w in wordings(s, titles)]}
-                    for s in chosen]}, ensure_ascii=False, indent=1), encoding="utf-8")
     gaps = [j["wobble"] for j in judged.values() if j["wobble"] is not None]
     print(f"trial: the two passes differed by {sum(gaps) / max(len(gaps), 1):.2f} points on average, most {max(gaps, default=0)}")
     print(f"trial: {len(judged)}/{len(chosen)} judged, {sum(any(v["summary"] for v in a) for a in about.values())} with summaries; "
           f"tokens in {tagger.USED['in']}, out {tagger.USED['out']}")
+    return {**ids(new), "named": named}
 
 
 if __name__ == "__main__":
