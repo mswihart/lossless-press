@@ -28,9 +28,12 @@ different outlets tell it: judge the whole event, not the narrowest angle on it.
 Include every story once. Scores are whole numbers from 0 to 3. Use the whole range: if most stories come out alike, you
 haven't judged them. A typical front page has only a few 3s.
 
-- **consequence**: does it change something real for people? 0 nothing beyond those involved (gossip, box office, sport, a
-  personal quarrel, a product), 1 a few people or only possibly, 2 many people or a real shift in policy, political power,
-  public opinion, money, safety or knowledge, whichever party or side it favors, 3 a whole country or more.
+- **consequence**: does it change, or reveal a change in, something real for people? 0 nothing beyond those involved
+  (gossip, box office, sport, a personal quarrel, a product), 1 a few people or only possibly, 2 many people or a real shift
+  in policy, political power, public opinion, money, safety or knowledge, whichever party or side it favors, 3 a whole
+  country or more. Count what a story reveals, not only what it changes today: a first of its kind, a clear warning sign,
+  or a crack in who holds power (a movement turning on its own leader, a technology doing what its makers didn't intend)
+  can be a 2 or 3 even when no one has been affected yet. Ask what a reader would regret not knowing a year from now.
 - **substance**: does it report something that happened? 0 only talk (reactions, insults, predictions, promotion), 1 mostly
   talk around a small fact, 2 a definite act, decision or event, 3 one with specifics or evidence.
 - **insight**: would a reader understand something worth knowing next year? Essays, history, books, faith, art and science

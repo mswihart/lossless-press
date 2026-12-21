@@ -47,6 +47,7 @@ jobs:
           if [ -n "$REPLAY" ]; then env -u CF_API_TOKEN python build.py --out live.html
           else curl -fsS https://press.lossless-news.workers.dev -o live.html; fi
           python trial.py --force --page live.html
+          cat trial/latest.md   # also in the log, for reading without downloading the artifact
       - uses: actions/upload-artifact@v4
         with:
           name: lab
