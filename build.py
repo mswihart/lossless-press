@@ -319,7 +319,7 @@ def stories(items, vectors=None, where=None):
         for i in direct:
             if outlet(i["credit"]) not in seen:
                 seen.add(outlet(i["credit"]))
-                also.append({"credit": i["credit"], "link": i["link"]})
+                also.append({"credit": i["credit"], "link": i["link"], "title": i["title"], "age": i["age"]})
         also.sort(key=lambda a: [i["link"] for i in shown].index(a["link"]))  # back to newest first
         reach = len({outlet(i["credit"]) for i in g})  # independent outlets, not feeds
         fresh = math.exp(-lead["age"] / 18)
@@ -696,6 +696,27 @@ document.fonts.load("84px VT323",TXT).then(()=>setTimeout(tick,1500),()=>{})}
 HARD_NEWS, BANNER_REACH = ("domestic", "international"), 10  # what may lead the page
 
 
+# The main headline shows the shortest way any outlet told the story, as long as it still tells it: a statement
+# of at least BANNER_WORDS words, about as recent as the newest version, with no leftovers like "watch" or "live".
+BANNER_WORDS, BANNER_STALE_H = 5, 6
+LEFTOVER = re.compile(r"\b(watch|video|live( updates)?|photos?|opinion|analysis|explainer)\b\W*$|^(watch|live|opinion)\b|\.\.\.$|…$",
+                      re.I)
+
+
+def shortest_version(s):
+    """The story told in its shortest usable headline: s itself, or a copy credited to the outlet that said it best."""
+    versions = [{"title": s["title"], "credit": s["credit"], "link": s["link"], "age": s["age"]}]
+    versions += [a for a in s.get("also", []) if a.get("title")]
+    ok = [v for v in versions if len(v["title"].split()) >= BANNER_WORDS and not LEFTOVER.search(v["title"])
+          and not v["title"].rstrip(" ’”'\"").endswith("?") and not v["title"].isupper()
+          and v.get("age", s["age"]) <= s["age"] + BANNER_STALE_H]
+    best = min(ok, key=lambda v: len(v["title"]), default=None)
+    if not best or best["link"] == s["link"]:
+        return s
+    also = [versions[0]] + [a for a in s["also"] if a["link"] != best["link"]]
+    return {**s, "title": best["title"], "credit": best["credit"], "link": best["link"], "also": also}
+
+
 def pick_banner(ranked, banner_id=None):
     """The main headline: a starred id in approvals.txt, or the highest-ranked story that can carry the page:
     U.S. or international news, told as a statement rather than a question, in at least BANNER_REACH outlets.
@@ -796,7 +817,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
                 f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span>'
                 '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct) + '</div>')
     if banner:
-        body.append(f'<section class="b"><ul>{line(banner)}</ul></section>')
+        body.append(f'<section class="b"><ul>{line(shortest_version(banner))}</ul></section>')
     for key, name in SECTIONS.items():
         picked = sorted((s for s in ranked if s is not banner and s["section"] == key), key=lambda s: -s["s"])
         if picked:
