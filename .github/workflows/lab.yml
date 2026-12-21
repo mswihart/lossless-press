@@ -24,10 +24,20 @@ jobs:
           CF_ACCOUNT_ID: 2cb6c25d8e01f6830f241e20aff2ca5e
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: python embed.py
+      - name: Front page trial against the live page (saved in the artifact only)
+        continue-on-error: true
+        env:
+          CF_ACCOUNT_ID: 2cb6c25d8e01f6830f241e20aff2ca5e
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          curl -fsS https://press.lossless-news.workers.dev -o live.html
+          python trial.py --force --page live.html
       - uses: actions/upload-artifact@v4
         with:
           name: lab
           path: |
             items.json
             vectors.json
+            trial/latest.md
+            trial/input.json
           retention-days: 3

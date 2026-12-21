@@ -3,6 +3,7 @@
 Standard library only. Run every two hours:  python3 fetch.py && python3 build.py
 """
 import gzip
+import html
 import json
 import os
 import re
@@ -19,6 +20,7 @@ HERE = Path(__file__).parent
 AGENT = "LosslessPress/0.1 (+feed reader)"
 MAX_BYTES = 5_000_000
 PER_FEED = 15
+MAX_SUMMARY = 500  # characters of the feed's own summary kept, for trial.py to judge a story by
 
 
 def get(url):
@@ -44,6 +46,12 @@ def local(tag):
     return tag.rsplit("}", 1)[-1]
 
 
+def plain(text):
+    """A feed's summary as plain text: no markup, one line, cut short."""
+    t = re.sub(r"<[^>]*>", " ", html.unescape(re.sub(r"^\s*<!\[CDATA\[|\]\]>\s*$", "", (text or "")[:20_000])))
+    return re.sub(r"\s+", " ", html.unescape(t)).strip()[:MAX_SUMMARY]
+
+
 def parse_xml(text):
     root = ElementTree.fromstring(text.encode())
     out = []
@@ -55,7 +63,9 @@ def parse_xml(text):
         href = (link.get("href") or link.text) if link is not None else None
         date = next((f[k].text for k in ("pubDate", "published", "updated", "date") if k in f), None)
         title = f["title"].text if "title" in f else None
-        out.append({"title": title, "link": href, "date": date})
+        about = next((t for k in ("description", "summary", "encoded", "content") if k in f
+                      and (t := plain("".join(f[k].itertext())))), "")
+        out.append({"title": title, "link": href, "date": date, "summary": about})
     return out
 
 
@@ -69,7 +79,8 @@ def parse_loose(text):
         return None
     blocks = re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", text, re.S)
     return [{"title": field(b, "title"), "link": field(b, "link"),
-             "date": field(b, "pubDate", "published", "updated", "date")} for b in blocks]
+             "date": field(b, "pubDate", "published", "updated", "date"),
+             "summary": plain(field(b, "description", "summary"))} for b in blocks]
 
 
 def pull(src):
