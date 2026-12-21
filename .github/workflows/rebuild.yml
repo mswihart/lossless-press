@@ -15,6 +15,10 @@ on:
         description: "Model(s) for the reviewer, comma-separated (a dry run compares them)"
         type: string
         default: ""
+      trial:
+        description: "Front page trial: make a report now, even if one isn't due"
+        type: boolean
+        default: false
 
 concurrency:
   group: rebuild
@@ -99,6 +103,26 @@ jobs:
             git commit -q -m "Rebuild $(date -u +%Y-%m-%dT%H:%MZ)"
             git push -q origin HEAD:main && exit 0
             echo "Push attempt $try failed; retrying."
+            sleep $((try * 10))
+          done
+          exit 1
+
+      # The live page is already published and saved by now, so nothing here can affect it.
+      - name: Front page trial (trial.py; skips itself unless a report is due)
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          TRIAL_NOW: ${{ inputs.trial }}
+        run: |
+          if [ -z "$CF_API_TOKEN" ]; then echo "No CF_API_TOKEN secret; skipping."; exit 0; fi
+          if [ "$TRIAL_NOW" = "true" ]; then python trial.py --force; else python trial.py; fi
+          if [ -z "$(git status --porcelain trial)" ]; then exit 0; fi
+          git add trial
+          git commit -q -m "Front page trial $(date -u +%Y-%m-%dT%H:%MZ)" -- trial
+          for try in 1 2 3; do
+            git fetch -q origin main && git rebase -q --autostash origin/main && git push -q origin HEAD:main && exit 0
             sleep $((try * 10))
           done
           exit 1
