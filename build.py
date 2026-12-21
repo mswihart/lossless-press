@@ -380,7 +380,7 @@ GH = ('<a class="gh" href="{0}" rel="noreferrer" title="Read the code on GitHub"
       ' 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>')
 
 WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
-       "The page leans toward calm, factual, in-depth reporting and away from outrage, rumor and clickbait; "
+       "The page leans toward substantive reporting and away from outrage, rumor and clickbait; "
        "each story is scored on tens of thousands of traits: which outlet ran it, the words in its headline, how many others carry it, and how calm, factual and deep it is. Fresh, widely reported news still comes first.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
          "Everyone’s marks retune those leanings each update, so the page learns what readers find worth their time.")
