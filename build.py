@@ -2,7 +2,8 @@
 
 Standard library only. Stories are grouped across sources, sorted into the
 four sections, scored and ranked by learn.py (readers'
-marks, no curator), then rendered as one static page with one small script.
+marks), put in order by the front page editor (picks.py) when there are recent picks,
+then rendered as one static page with one small script.
 
 While approvals.txt is missing or empty, the page is a preview with every
 story. If it lists headline ids (one per line, the banner marked with a
@@ -331,7 +332,8 @@ def stories(items, vectors=None, where=None):
         # only (a small model calls too much "us"): "abroad" moves a story out of U.S. News, never into it.
         if section == "domestic" and any(where.get(i["id"]) == "abroad" for i in g):
             section = "international"
-        out.append({**{k: x for k, x in lead.items() if k != "vec"}, "reach": reach, "score": reach + 2 * fresh,
+        out.append({**{k: x for k, x in lead.items() if k != "vec"}, "links": {i["link"] for i in g},
+                    "first": max(i["age"] for i in g), "reach": reach, "score": reach + 2 * fresh,
                     "also": also, "section": section})
     return sorted(out, key=lambda s: -s["score"])
 
@@ -855,7 +857,7 @@ def render(ranked, preview, banner_id, now, fragment, pct, prev=None):
                 f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span>'
                 '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct, prev) + '</div>')
     if banner:
-        body.append(f'<section class="b"><ul>{line(shortest_version(banner))}</ul></section>')
+        body.append(f'<section class="b"><ul>{line(banner if banner.get("edited") else shortest_version(banner))}</ul></section>')
     for key, name in SECTIONS.items():
         picked = sorted((s for s in ranked if s is not banner and s["section"] == key), key=lambda s: -s["s"])
         if picked:
@@ -1002,6 +1004,10 @@ def main():
     pinned = next((s for s in ranked if s["id"] == banner_id), None)
     import review
     review.review(ranked, pinned, list(SECTIONS), STOP)
+    # The front page editor's picks (picks.py): main story, order, sections and headlines, when there are recent ones.
+    if not ok:
+        import picks
+        banner_id = picks.apply(ranked, now)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)
@@ -1009,7 +1015,8 @@ def main():
     save_cycle(ranked, pct, now)
     banner = pick_banner(ranked, banner_id)
     if banner:  # in the run's log: the masthead as built, the version shown, and every outlet's version of it
-        print(f"masthead: {shortest_version(banner)['title']} (built as: {banner['title']}, {banner['credit']})")
+        shown = banner if banner.get("edited") else shortest_version(banner)
+        print(f"masthead: {shown['title']} (built as: {banner['title']}, {banner['credit']})")
         for a in banner["also"]:
             print(f"  also: {a.get('title', '?')} ({a['credit']}, {age_label(a.get('age', 0))})")
     if not args.fragment:
