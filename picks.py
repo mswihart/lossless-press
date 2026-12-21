@@ -21,6 +21,8 @@ MAX_AGE_H = 14       # the editor runs every twelve hours; one late run is fine,
 HEADLINE_H = 6       # an outlet's headline this much older than the story's newest one may be out of date
 NEW_SLOTS = (2, 5, 8)  # places in a section (from 0) kept for stories that broke after the editor looked
 NEW_REACH = 2        # outlets a story needs to take one of those places
+GROWN_REACH = 5      # ...or this many, for an older story the editor never saw because it was small then
+WEAK = 4.5           # a judged story worth less than this only fills space (the most is about 12.6)
 NEW_LEAD_REACH = 15  # ...and to become the main headline (it must also be more widely carried than the editor's)
 
 # What each answer (0-3) is worth, and the little that coverage and freshness add.
@@ -102,7 +104,7 @@ def apply(ranked, now):
     titled = sum(headline(by_id[sid], p["link"]) for sid, p in got.items() if sid not in doubles)
     lead = next((sid for sid, p in got.items() if p["id"] == d["lead"] and sid not in doubles), None)
 
-    fresh = [s for s in ranked if s["id"] not in got and s["first"] < age and s["reach"] >= NEW_REACH]
+    fresh = [s for s in ranked if s["id"] not in got and s["reach"] >= (NEW_REACH if s["first"] < age else GROWN_REACH)]
     big = max((s for s in fresh if s["section"] in HARD_NEWS and s["reach"] >= NEW_LEAD_REACH
                and not s["title"].rstrip(" ’”'\"").endswith("?")), key=lambda s: s["reach"], default=None)
     if big and (not lead or big["reach"] > by_id[lead]["reach"]):
@@ -112,14 +114,14 @@ def apply(ranked, now):
     for key in SECTIONS:
         here = [s for s in ranked if s["section"] == key and s["id"] != lead]
         judged = sorted((s for s in here if s["id"] in got), key=lambda s: -value(s, got[s["id"]]))
-        idle = lambda s: got[s["id"]]["consequence"] == 0 and got[s["id"]]["insight"] == 0
+        weak = lambda s: value(s, got[s["id"]]) < WEAK
         live = sorted((s for s in here if s["id"] not in got), key=lambda s: -s["s"])
         new = [s for s in live if s in fresh][:len(NEW_SLOTS)]
-        row = [s for s in judged if not idle(s)]
+        row = [s for s in judged if not weak(s)]
         for at, s in zip(NEW_SLOTS, new):
             row.insert(at, s)
-        # What's left fills the section: unjudged stories in the usual order, then those the editor found empty.
-        row += [s for s in live if s not in new] + [s for s in judged if idle(s)]
+        # What's left fills the section: unjudged stories in the usual order, then those the editor thought little of.
+        row += [s for s in live if s not in new] + [s for s in judged if weak(s)]
         order.append(row)
         print(f"editor: {key}: {sum(s['id'] in got for s in row[:PER_SECTION])} of {len(row[:PER_SECTION])} shown are its picks, "
               f"{sum(s in new for s in row[:PER_SECTION])} newer")

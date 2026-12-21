@@ -12,6 +12,7 @@ the highest-ranked widely carried hard-news story (see pick_banner), so it chang
 """
 import argparse
 import base64
+import copy
 import hashlib
 import html
 import json
@@ -1007,7 +1008,12 @@ def main():
     # The front page editor's picks (picks.py): main story, order, sections and headlines, when there are recent ones.
     if not ok:
         import picks
-        banner_id = picks.apply(ranked, now)
+        before = copy.deepcopy(ranked)
+        try:
+            banner_id = picks.apply(ranked, now)
+        except Exception as e:  # the page still goes out, ranked as it was
+            print(f"editor: not used, {type(e).__name__}: {str(e)[:200]}")
+            ranked = before
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)
