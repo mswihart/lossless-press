@@ -109,6 +109,18 @@ def not_a_story(title):
     return len(title.split()) < 3 or bool(NOT_A_STORY.search(title))
 
 
+# Outlets also put their own sales, memberships and sponsored posts in their feeds; those are ads, not stories.
+PROMO = re.compile(r"\b(VIP|promo code|coupon code|use code|sponsored|paid content|partner content|advertorial)\b"
+                   r"|\b(subscribe|join us|become a (member|subscriber|patron|supporter))\b"
+                   r"|\bour\b[^.:?!]{0,40}\b(sale|discount|membership|subscription|newsletter|merch|store)s?\b"
+                   r"|^the best\b[^:]{0,40}\bdeals\b|\bgift (of|an?) (truth|membership|subscription)\b", re.I)
+PROMO_PATH = re.compile(r"/(sponsored|partner-content|paid-post|brandvoice|promotions?|deals?)/|-staff/", re.I)
+
+
+def an_ad(title, link):
+    return bool(PROMO.search(title) or PROMO_PATH.search(urlsplit(link).path))
+
+
 def words(t):
     return {w for w in re.findall(r"[a-z0-9']+", t.lower()) if len(w) > 3 and w not in STOP}
 
@@ -137,6 +149,8 @@ def load(now):
                 continue
             title, credit = clean(it["title"], src["name"], src.get("via"))
             if src.get("via") == "google" and not_a_story(title):
+                continue
+            if an_ad(title, link):
                 continue
             host = (urlsplit(link).hostname or "").removeprefix("www.")
             if credit.lower() in never or any(host == n or host.endswith("." + n) for n in never):
