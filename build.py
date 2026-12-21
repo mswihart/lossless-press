@@ -442,7 +442,6 @@ transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1),width .3s;
 .wb.up i{left:calc(50% + 2px);transform-origin:left;color:var(--sig)}
 .wb.dn i{right:calc(50% + 2px);transform-origin:right;color:var(--noi)}
 .why li.lv{border-top:1px dashed var(--rule)}.why li.ee .wn{color:var(--off)}
-.wf{margin:12px 0 0;max-width:62ch;color:var(--off);font-size:10px;line-height:1.6}
 /* Signal bars in mint, noise bars in watermelon, as on the story waves. In the dark they glow a little, like a phosphor trace. */
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wb i{filter:drop-shadow(0 0 2px currentColor)}}
 :root[data-theme="dark"] .wb i{filter:drop-shadow(0 0 2px currentColor)}
@@ -751,9 +750,7 @@ def why_panel(ranked, pct):
     return ('<div class="why" id="why" hidden><p class="wh"><span>What moved this cycle</span>'
             f'<span class="eq">50 <em>{num(pct - 50)}</em> = <b class="wp">{pct}%</b></span></p>'
             f'<ol data-top="{top:.3f}">{"".join(items)}</ol>'
-            '<p class="wf">Every story starts at an even 50%. The page leans toward calm, factual, in-depth reporting '
-            'and away from outrage, rumor and clickbait; readers’ marks move those weights each update. Points are '
-            'the average pull across this cycle’s stories. Freshness and how widely a story is carried also set the order on the page; only these weights set this figure.</p></div>')
+            '</div>')
 
 
 def render(ranked, preview, banner_id, now, fragment, pct):
