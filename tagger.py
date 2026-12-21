@@ -38,9 +38,7 @@ from datetime import datetime, timezone
 import build
 import learn
 
-# The fp8-fast build of Llama 3.1 8B: the same model at lower precision, about a quarter of the cost per story
-# of the full one (Workers AI pricing, 2026-12), which by itself used ~90% of the free 10,000 neurons a day.
-MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8-fast"
+MODEL = "@cf/meta/llama-3.1-8b-instruct"  # fits the free daily allowance, and keeps to a JSON schema
 FAMILIES = {
     "topic": ["politics", "economy", "war-foreign", "tech", "faith", "arts", "culture-war", "crime", "science", "other"],
     "tone": ["calm", "urgent", "outraged", "mocking"],
@@ -68,8 +66,7 @@ PROMOTE_STORIES, PROMOTE_MARKS, PROMOTE_LEAN = 5, 3.0, 0.3  # recurs, has marks,
 RETIRE_MARKS, RETIRE_LEAN = 10.0, 0.1                        # plenty of marks, and they lean neither way
 # Small batches: a small model given many headlines at once starts copying one headline's labels onto the next.
 FORGET_D, MAX_TAGS, CHUNK, KNOWN = 30, 2000, 6, 60
-PER_RUN = 200  # at most this many stories labelled per run, likeliest front-page stories first: ~2 neurons
-               # a story, so even full runs stay under half the free daily allowance
+PER_RUN = 120  # at most this many stories labelled per run, likeliest front-page stories first (free allowance)
 LABELS = 2     # bump when the labelling rules change: every story is then labelled afresh
 SYSTEM = """You label news headlines. For each numbered headline, pick one value per attribute, using these meanings:
 
