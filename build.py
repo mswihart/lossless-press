@@ -398,6 +398,42 @@ h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;h
 /* Wider screens set the masthead on one line, so the wave runs on to the cycle text instead. */
 @media (min-width:600px){.dial{grid-template-columns:1fr auto;gap:20px}}
 .wave{display:block;width:100%;height:48px;min-width:0;color:var(--ink)}
+/* Tap the wave (or its percent) and the scope opens to its readout: what moved this cycle off an even 50,
+   one channel per category, each a segmented bar either side of the centre line, signal right, noise left. */
+.scope{display:grid}
+button.dial{font:inherit;font-size:10px;color:var(--off);background:none;border:0;padding:0;margin:0;width:100%;text-align:left;
+cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media (max-width:400px){button.dial{font-size:9px}}
+.dial .x::after{content:" +"}.dial[aria-expanded="true"] .x::after{content:" \\2212"}
+.dial:hover>span,.dial[aria-expanded="true"]>span{color:var(--ink)}
+.dial:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.why{margin-top:14px;padding:14px 0 2px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.wh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 6px;color:var(--off);
+font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.eq{white-space:nowrap;letter-spacing:.02em}.eq em{font-style:normal}.eq b{color:var(--ink);font-weight:400}
+.why ol{list-style:none;margin:0;padding:0;display:grid}
+.why li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 4.5ch;grid-template-rows:auto auto;column-gap:14px;
+opacity:0;transform:translateY(3px);transition:opacity .4s,transform .4s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i) * 55ms)}
+.why.on li{opacity:1;transform:none}
+.wn{grid-area:1/1;padding-top:9px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.why small{grid-area:2/1/3/2;padding-bottom:9px;font-size:10px;line-height:1.45;color:var(--off)}
+.wv2{grid-area:1/3;padding-top:9px;font-size:11px;text-align:right;color:var(--ink)}
+/* The bar's cell spans both lines of the row, so the dashed centre line runs unbroken down the readout. */
+.wb{grid-area:1/2/3/3;position:relative;min-height:28px}
+.wb::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed var(--off);opacity:.55}
+.wb i{position:absolute;top:15px;height:7px;width:calc(var(--v,0) * 50%);
+background:repeating-linear-gradient(90deg,currentColor 0 3px,transparent 3px 4px);
+transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1),width .3s;transition-delay:calc(var(--i) * 55ms + 120ms)}
+.why.on .wb i{transform:scaleX(1)}
+.wb.up i{left:calc(50% + 2px);transform-origin:left;color:var(--ink)}
+.wb.dn i{right:calc(50% + 2px);transform-origin:right;color:var(--off)}
+.why li.lv{border-top:1px dashed var(--rule)}.why li.ee .wn{color:var(--off)}
+.wf{margin:12px 0 0;max-width:62ch;color:var(--off);font-size:10px;line-height:1.6}
+/* In the dark the bars glow a little, like a phosphor trace. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wb.up i{filter:drop-shadow(0 0 2px currentColor)}}
+:root[data-theme="dark"] .wb.up i{filter:drop-shadow(0 0 2px currentColor)}
+@media (prefers-reduced-motion:reduce){.why li,.wb i{transition:none}}
 h2{font:inherit;font-size:17px;color:var(--off);margin:0 0 10px;letter-spacing:.04em}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 a{color:var(--ink);text-decoration:none;display:block;transition:transform .08s}
@@ -484,7 +520,16 @@ let cnt={s:0,n:0},shown=Math.round(BASE),tt=0;
 const side=v=>v==="signal"?"s":"n";
 const show=()=>{const goal=Math.max(0,Math.min(100,Math.round(BASE+5*(cnt.s-cnt.n)/(cnt.s+cnt.n+4))));clearInterval(tt);
  tt=setInterval(()=>{if(shown===goal)return clearInterval(tt);shown+=Math.sign(goal-shown);
-  dial.textContent=shown+"%";dwv.dataset.p=shown/100},still.matches?0:90)};
+  dial.textContent=shown+"%";dwv.dataset.p=shown/100;readout()},still.matches?0:90)};
+// The readout under the dial follows the live percent: its sum, and a row for marks since this update.
+const why=document.getElementById("why"),db=document.querySelector("button.dial"),
+ sg=v=>(v<0?"\u2212":"+")+Math.abs(v).toFixed(1);
+const readout=()=>{if(!why)return;const d=shown-Math.round(BASE),lv=why.querySelector(".lv"),top=+why.querySelector("ol").dataset.top||1;
+ why.querySelector(".wp").textContent=shown+"%";why.querySelector(".eq em").textContent=sg(shown-50);
+ lv.hidden=!d;if(d){const b=lv.querySelector(".wb");b.className="wb "+(d>0?"up":"dn");
+  b.firstChild.style.setProperty("--v",Math.min(1,Math.abs(d)/top));lv.querySelector(".wv2").textContent=sg(d)}};
+if(why)db.addEventListener("click",()=>{const open=why.hidden;why.hidden=!open;db.setAttribute("aria-expanded",open);tick();
+ if(open)requestAnimationFrame(()=>requestAnimationFrame(()=>why.classList.add("on")));else why.classList.remove("on")});
 const mine=()=>{const c={s:0,n:0};for(const k in marks)if(marks[k].t>BUILT)c[side(marks[k].v)]++;return c};
 const pull=fresh=>{if(!api){cnt=mine();return show()}
  fetch("/api/pulse?since="+BUILT,fresh?{cache:"no-store"}:{}).then(r=>r.json())
@@ -624,6 +669,78 @@ def pick_banner(ranked, banner_id=None):
     return max(wide or hard or ranked, key=lambda s: (s["s"], s["score"]), default=None)
 
 
+# The breakdown under the dial: tap the wave and it opens to what moved this cycle's percent off an even 50.
+GROUP_NAMES = {"bias": "Readers’ baseline", "outlet": "Outlets", "section": "Sections", "reach": "Reach",
+               "novel": "Newness of subject", "form": "Headline style", "w": "Headline words", "t:tone": "Tone",
+               "t:basis": "Basis", "t:depth": "Depth", "t:focus": "Focus", "t:style": "Style", "t:topic": "Topic",
+               "t:stakes": "Stakes", "t:newness": "Timeliness", "t:where": "Where", "t:free": "Subjects"}
+GROUP_HINTS = {"bias": "how readers mark stories overall"}
+FORM_NAMES = {"caps": "all caps", "question": "a question", "quote": "a quote", "number": "numbers", "loud": "loud words"}
+WHY_ROWS = 6  # categories shown one by one; the rest share one line
+
+
+def attr_label(x, credits):
+    """A reader's name for an attribute: 'outlet:reuters' -> 'Reuters', 'w:tariff' -> '“tariff”', 't:tone:calm' -> 'calm'."""
+    kind, _, rest = x.partition(":")
+    if kind == "outlet":
+        return credits.get(rest, rest)
+    if kind == "section":
+        return SECTIONS.get(rest, rest)
+    if kind == "reach":
+        return {"wide": "many outlets", "some": "two outlets", "one": "one outlet"}.get(rest, rest)
+    if kind == "novel":
+        return {"new": "new subjects", "known": "familiar subjects"}.get(rest, rest)
+    if kind == "form":
+        return FORM_NAMES.get(rest, rest)
+    if kind == "w":
+        return f"“{rest}”"
+    return x.split(":")[-1].replace("-", " ")
+
+
+def num(v):
+    """Points, signed, with a true minus: +1.8, −0.4."""
+    return ("+" if v >= 0 else "\u2212") + f"{abs(v):.1f}"
+
+
+def why_panel(ranked, pct):
+    parts = learn.drivers(ranked)
+    credits = {s["credit"].lower(): s["credit"] for s in ranked}
+    groups = {}
+    for x, v in parts.items():
+        groups.setdefault("bias" if x == "bias" else learn.group(x), []).append((x, v))
+    rows = sorted(((g, sum(v for _, v in xs), xs) for g, xs in groups.items()), key=lambda r: -abs(r[1]))
+    shown, rest = rows[:WHY_ROWS], rows[WHY_ROWS:]
+    top = max([abs(v) for _, v, _ in shown] + [0.1])
+    e = html.escape
+
+    def row(i, name, v, detail="", cls=""):
+        side = "up" if v >= 0 else "dn"
+        return (f'<li{cls} style="--i:{i}"><span class="wn">{e(name)}</span>'
+                f'<span class="wb {side}"><i style="--v:{abs(v) / top:.3f}"></i></span>'
+                f'<span class="wv2">{num(v)}</span>' + (f'<small>{detail}</small>' if detail else "") + "</li>")
+
+    items = []
+    for i, (g, v, xs) in enumerate(shown):
+        if g == "bias":
+            detail = e(GROUP_HINTS["bias"])
+        else:
+            best = sorted((t for t in xs if abs(t[1]) >= .05), key=lambda t: -abs(t[1]))[:3]
+            detail = " · ".join(f"{e(attr_label(x, credits))} {num(t)}" for x, t in best)
+        items.append(row(i, GROUP_NAMES.get(g, g.split(":")[-1].title()), v, detail))
+    if rest:
+        v = sum(r[1] for r in rest)
+        items.append(row(len(shown), "Everything else", v, e(", ".join(GROUP_NAMES.get(g, g) for g, _, _ in rest[:4])
+                                                           + (" and more" if len(rest) > 4 else "")), ' class="ee"'))
+    items.append(f'<li class="lv" style="--i:{len(items)}" hidden><span class="wn">Marks since this update</span>'
+                 '<span class="wb"><i></i></span><span class="wv2"></span><small>readers tapping waves right now</small></li>')
+    return ('<div class="why" id="why" hidden><p class="wh"><span>What moved this cycle</span>'
+            f'<span class="eq">50 <em>{num(pct - 50)}</em> = <b class="wp">{pct}%</b></span></p>'
+            f'<ol data-top="{top:.3f}">{"".join(items)}</ol>'
+            '<p class="wf">Every story starts at an even 50%. The page leans toward calm, factual, in-depth reporting '
+            'and away from outrage, rumor and clickbait; readers’ marks move those weights each update. Points are '
+            'the average pull across this cycle’s stories. Freshness and how widely a story is carried also set the order on the page; only these weights set this figure.</p></div>')
+
+
 def render(ranked, preview, banner_id, now, fragment, pct):
     banner = pick_banner(ranked, banner_id)
     body = [f'<main class="w" data-built="{now.strftime("%Y-%m-%dT%H:%M:%SZ")}"><header>']
@@ -633,8 +750,9 @@ def render(ranked, preview, banner_id, now, fragment, pct):
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p><p>{html.escape(MARKS)}</p>'
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
                 + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
-                f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal'
-                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></p>')
+                f'<div class="scope"><button type="button" class="dial" aria-expanded="false" aria-controls="why" title="What moved this cycle">'
+                f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span>'
+                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct) + '</div>')
     if banner:
         body.append(f'<section class="b"><ul>{line(banner)}</ul></section>')
     for key, name in SECTIONS.items():
