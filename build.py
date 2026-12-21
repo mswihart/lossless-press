@@ -381,7 +381,7 @@ GH = ('<a class="gh" href="{0}" rel="noreferrer" title="Read the code on GitHub"
 
 WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
        "The page leans toward calm, factual, in-depth reporting and away from outrage, rumor and clickbait; "
-       "each story is weighed against tens of thousands of signals, from its outlet and wording to an AI’s read of its tone and depth. Fresh, widely reported news still comes first.")
+       "each story is weighed against tens of thousands of signals, from its outlet and wording to its tone and depth. Fresh, widely reported news still comes first.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
          "Everyone’s marks retune those leanings each update, so the page learns what readers find worth their time.")
 CSS = """
