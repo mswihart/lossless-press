@@ -169,6 +169,14 @@ def logit(a, w, bias):
     return bias + sum(sum(v) / len(v) for v in groups.values())
 
 
+def shares(a, w):
+    """Each attribute's part of a story's log-odds: its weight over the number of attributes in its group."""
+    groups = {}
+    for x in a:
+        groups.setdefault(group(x), []).append(x)
+    return {x: w.get(x, STARTING.get(x, 0.0)) / len(v) for v in groups.values() for x in v}
+
+
 def fit(data, steps=400, rate=0.05):
     """Weights that best explain the marks while staying near their starting points (Adam on the penalized loss)."""
     w = dict(STARTING)
@@ -225,6 +233,7 @@ def place(stories):
     for s in stories:
         z[s["id"]] = logit(ledger[s["id"]]["a"], w, bias)
         s["p"] = round(1 / (1 + math.exp(-z[s["id"]])), 4)
+        s["why"] = {"bias": bias, **shares(ledger[s["id"]]["a"], w)}  # for drivers(): what moved this story's chance
     ordered = sorted(stories, key=lambda s: rank_key(s, z[s["id"]]))
     n = max(len(ordered) - 1, 1)
     for i, s in enumerate(ordered):
@@ -236,3 +245,21 @@ def place(stories):
 def cycle(stories):
     """The cycle's signal percent: the average of its stories' chances of being signal."""
     return round(100 * sum(s["p"] for s in stories) / len(stories)) if stories else 50
+
+
+def drivers(stories):
+    """What moved the cycle's signal percent away from an even 50, by attribute and by group, in percentage points.
+
+    Each story's distance from 50% (p - 0.5) is shared among its attributes in proportion to their part of its
+    log-odds (the exact split along the straight path from neutral, since p - .5 = z * (p - .5) / z). Averaged over
+    the cycle's stories, the parts add up to the percent minus 50, so the breakdown always sums to the dial.
+    Returns {"bias": points, attribute: points, ...}.
+    """
+    out, n = {}, len(stories)
+    for s in stories:
+        why = s.get("why") or {}
+        z = sum(why.values())
+        k = (s["p"] - .5) / z if abs(z) > 1e-6 else .25  # σ'(0) = 1/4
+        for x, c in why.items():
+            out[x] = out.get(x, 0.0) + 100 * k * c / n
+    return out
