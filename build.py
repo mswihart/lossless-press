@@ -379,7 +379,7 @@ GH = ('<a class="gh" href="{0}" rel="noreferrer" title="Read the code on GitHub"
       '-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49'
       ' 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>')
 
-WHO = ("Every two hours we read about 200 news outlets and gather each story under one headline. "
+WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
        "The page leans toward calm, factual, in-depth reporting and away from outrage, rumor and clickbait; "
        "a small AI model labels each story’s tone and depth. Fresh, widely reported news still comes first.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
