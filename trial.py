@@ -108,12 +108,17 @@ def summaries():
 
 def coverage(s, titles, texts, most):
     """How up to `most` outlets tell a story: [{outlet, headline, summary}]. The shown headline comes first, then
-    whichever outlet adds the most words not seen yet, so one narrow angle can't stand for the whole event."""
+    the most representative one, then whichever outlet adds the most words not seen yet, so one narrow angle can't stand for the whole event."""
     rest = [{"outlet": a["credit"], "headline": titles[a["link"]], "summary": texts.get(a["link"], "")[:300]}
             for a in s["also"] if a["link"] in titles]
     out = [{"outlet": s["credit"], "headline": s["title"], "summary": texts.get(s["link"], "")[:300]}]
+    usual = [w[2] for w in wordings(s, titles)[1:2]]
+    for a, v in zip([a for a in s["also"] if a["link"] in titles], list(rest)):
+        if a["link"] in usual and most > 1:
+            rest.remove(v)
+            out.append(v)
     said = lambda v: build.words(v["headline"] + " " + v["summary"][:SUMMARY])
-    seen = said(out[0])
+    seen = set().union(*map(said, out))
     while rest and len(out) < most:
         best = max(rest, key=lambda v: len(said(v) - seen))
         rest.remove(best)
