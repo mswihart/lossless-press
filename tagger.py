@@ -157,6 +157,11 @@ def ask_lines(cf, system, prompt, model=None, max_tokens=600):
 FAILED = (urllib.error.URLError, RuntimeError, ValueError, KeyError, TypeError, TimeoutError)
 
 
+def used_up(e):
+    """True when Workers AI refused because the free daily allowance is used up (it resets at 00:00 UTC)."""
+    return "4006" in str(e) or "daily free allocation" in str(e)
+
+
 def load_vocab():
     v = learn.read(learn.VOCAB, {})
     v.setdefault("tags", {})
@@ -200,6 +205,10 @@ def tag_new(cf, stories, vocab, now, model=None):
             if getattr(e, "code", 0) in (401, 403):  # a bad token won't fix itself mid-run
                 raise
             NOTES.append(f"{type(e).__name__}: {str(e)[:300]}")
+            if used_up(e):  # every later call would fail the same way until midnight UTC
+                NOTES.append("daily allowance used up")
+                missed += len(stories) - i
+                break
             missed += len(part)
             continue
         for line in lines:
@@ -315,6 +324,15 @@ def sample(cf, current, n, models):
                   f'{[x for x in got.get(s["id"], []) if ":" not in x]}')
 
 
+def allowance(vocab, now):
+    """How many stories this run may label. The site rebuilds every two hours; each of those slots since midnight UTC,
+    when the free AI allowance resets, is worth PER_RUN. Extra rebuilds share them, so they can't use up the day."""
+    slots = int(now % DAY // 7200) + 1
+    day = vocab.get("day") or {}
+    spent = day.get("labelled", 0) if day.get("n") == int(now // DAY) else 0
+    return max(min(PER_RUN, slots * PER_RUN - spent), 0), spent
+
+
 def main():
     now = time.time()
     _, items = build.load(datetime.now(timezone.utc))
@@ -330,13 +348,17 @@ def main():
         tags = {}
         vocab["labels"] = LABELS
     new = [s for s in current if s["id"] not in tags]
+    room, spent = allowance(vocab, now)
     try:
-        done, missed = tag_new(cf, new[:PER_RUN], vocab, now) if new else ({}, 0)
+        done, missed = tag_new(cf, new[:room], vocab, now) if new[:room] else ({}, 0)
     except FAILED as e:  # only a refused token gets here; the page still builds from what it has
         sys.exit(f"tagger unavailable: {type(e).__name__}")
     tags |= done
-    missed += max(len(new) - PER_RUN, 0)
+    vocab["day"] = {"n": int(now // DAY), "labelled": spent + (len(new[:room]) if done else 0)}
+    missed += max(len(new) - room, 0)
     note = f"; {missed} left for next run" if missed else ""
+    if "daily allowance used up" in NOTES:
+        note += " (Workers AI free allowance used up for today; it resets at 00:00 UTC)"
     note += f"; tokens in {USED['in']}, out {USED['out']}"
     if now - vocab.get("evolved", 0) > DAY or "--evolve" in sys.argv:
         try:
