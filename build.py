@@ -7,7 +7,7 @@ marks, no curator), then rendered as one static page with one small script.
 While approvals.txt is missing or empty, the page is a preview with every
 story. If it lists headline ids (one per line, the banner marked with a
 leading * to pin it), only those headlines are published. Otherwise the banner is
-the story with the highest signal rating, so it changes as readers mark stories.
+the highest-ranked widely carried hard-news story (see pick_banner), so it changes as the news does.
 """
 import argparse
 import base64
@@ -609,10 +609,23 @@ document.fonts.load("84px VT323",TXT).then(()=>setTimeout(tick,1500),()=>{})}
 })();"""
 
 
+HARD_NEWS, BANNER_REACH = ("domestic", "international"), 10  # what may lead the page
+
+
+def pick_banner(ranked, banner_id=None):
+    """The main headline: a starred id in approvals.txt, or the highest-ranked story that can carry the page:
+    U.S. or international news, told as a statement rather than a question, in at least BANNER_REACH outlets.
+    On a slow cycle the outlet count is let go first, then the rest, so there is always a lead."""
+    pinned = next((s for s in ranked if s["id"] == banner_id), None)
+    if pinned:
+        return pinned
+    hard = [s for s in ranked if s["section"] in HARD_NEWS and not s["title"].rstrip(" ’”'\"").endswith("?")]
+    wide = [s for s in hard if s["reach"] >= BANNER_REACH]
+    return max(wide or hard or ranked, key=lambda s: (s["s"], s["score"]), default=None)
+
+
 def render(ranked, preview, banner_id, now, fragment, pct):
-    # The banner is the story readers' marks rate highest; a starred id in approvals.txt pins one instead.
-    banner = next((s for s in ranked if s["id"] == banner_id), None) or \
-             max(ranked, key=lambda s: (s["s"], s["score"]), default=None)
+    banner = pick_banner(ranked, banner_id)
     body = [f'<main class="w" data-built="{now.strftime("%Y-%m-%dT%H:%M:%SZ")}"><header>']
     if preview:
         body.append(f'<p class="pre">{html.escape(preview)}</p>')
@@ -766,10 +779,10 @@ def main():
         ranked = [s for s in ranked if s["id"] in ok]
     preview = None  # no "Preview" label: the page goes out with every story unless approvals.txt narrows it
     # The editor's last look (review.py): fold doubled headlines together and move misfiled ones.
-    banner = next((s for s in ranked if s["id"] == banner_id), None) or \
-             max(ranked, key=lambda s: (s["s"], s["score"]), default=None)
+    # Only a pinned banner is protected from it; otherwise the banner is picked afterwards, from the corrected sections.
+    pinned = next((s for s in ranked if s["id"] == banner_id), None)
     import review
-    review.review(ranked, banner, list(SECTIONS), STOP)
+    review.review(ranked, pinned, list(SECTIONS), STOP)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)
