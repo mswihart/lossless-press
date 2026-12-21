@@ -353,6 +353,8 @@ def line(s):
 FONT = "https://fonts.googleapis.com/css2?family=VT323&amp;text=Lossless%20Press&amp;display=swap"
 # Cloudflare Web Analytics: cookie-free visit counts. The token is public (it is in the page); empty turns it off.
 BEACON = "e863079132244538a471b2ffb0852d1b"
+# The public code, linked under "What is this?" so anyone can check how the page is ranked; empty hides the link.
+SOURCE = "https://github.com/mswihart/lossless-press"
 # Ko-fi page name (the part after ko-fi.com/); empty hides the support links.
 KOFI = "losslesspress"
 # The Ko-fi link at the right of the "What is this?" row: a pixel cup in the masthead's terminal style,
@@ -460,7 +462,7 @@ color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .cup svg{display:block;width:13px;height:12px}.cup span{opacity:0;transition:opacity .15s}.cup:hover span,.cup:focus-visible span{opacity:1}
 .cup .st{animation:steam 1.6s steps(1) infinite}.cup .s2{animation-delay:.8s}@keyframes steam{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.cup .st{animation:none}}
-a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer a.kofi{color:var(--off)}footer a.kofi:hover{color:var(--ink)}
+a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer a.kofi{color:var(--off)}footer a.kofi:hover{color:var(--ink)}a.src{display:inline;text-decoration:underline;text-underline-offset:3px}
 .how p{margin:6px 0 0;font-size:11px;line-height:1.6;letter-spacing:0;text-transform:none}
 /* Each story's wave: Lossless's mark, gently alive. It tunes in as it scrolls into view and rings when tapped. */
 section>ul>li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
@@ -748,6 +750,7 @@ def render(ranked, preview, banner_id, now, fragment, pct):
         body.append(f'<p class="pre">{html.escape(preview)}</p>')
     body.append('<h1>Lossless Press</h1>'
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p><p>{html.escape(MARKS)}</p>'
+                + (f'<p>The code is public: <a class="src" href="{html.escape(SOURCE, True)}" rel="noreferrer">read exactly how stories are ranked</a>.</p>' if SOURCE else "")
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
                 + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
                 f'<div class="scope"><button type="button" class="dial" aria-expanded="false" aria-controls="why" title="What moved this cycle">'
