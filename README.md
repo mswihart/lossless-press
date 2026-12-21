@@ -1,6 +1,6 @@
 # Lossless Press
 
-A calm news front page: four sections of ten headlines, each linking out to the outlet that wrote it, rebuilt every two hours from hundreds of RSS feeds. There's no curator. Readers tap the small wave beside a headline to mark it signal or noise, and everyone's marks teach the page what to put on top.
+A calm news front page: four sections of ten headlines, each linking out to the outlet that wrote it, rebuilt every two hours from hundreds of RSS feeds. Claude, following the public brief in [editor.md](editor.md), picks the main story, the order and the clearest of the outlets' own headlines. Readers tap the small wave beside a headline to mark it signal or noise, and those marks help decide which stories are considered.
 
 **Live site:** https://press.lossless-news.workers.dev
 
@@ -28,7 +28,8 @@ It then commits what the site learned (attrs.json, tags.json, vocab.json, votes.
 | `learn.py` | Turns readers' marks into weights on story attributes and gives each story a chance of being signal. |
 | `review.py` | The editor's last look: a model can merge two headlines about the same event or move one to the right section. It never rewrites anything. Changes are logged in `review.json`. |
 | `build.py` | Groups articles into stories, ranks them and writes the page. |
-| `trial.py`, `editor.md`, `trial/` | An experiment ranking the same stories a second way, by consequence, substance and insight. Reports land in `trial/`; it never touches the live page. |
+| `trial.py`, `editor.md`, `trial/` | The front page editor's desk: after each rebuild `trial.py` saves the likeliest stories, a scheduled Claude task judges them by the brief in `editor.md`, and the checked answers go to the branch `claude/front-page-editor`. |
+| `picks.py` | Applies those answers to the live page: main story, order, sections and headlines. |
 | `worker/` | The Cloudflare Worker: serves the page and stores marks in a D1 database (`schema.sql`). |
 | `sources.json` | The source list and each source's home section. Signal sources only help rank; `never` lists outlets that are never shown. |
 | `attrs.json`, `tags.json`, `vocab.json`, `votes.json`, `review.json` | State the rebuild saves between runs. |
@@ -38,6 +39,7 @@ Workflows in `.github/workflows/`: **Rebuild** (the live site), **Lab** (fetch t
 
 ## How ranking works
 
+- When the editor's picks are under 14 hours old, they set the main story, the order in each section and which outlet's headline is shown. Stories that broke since get a few places, and a very widely carried one can take the main spot. Setting the repository variable `LP_EDITOR` to `off`, or a missed editor run, brings back the ranking below.
 - Each section shows its ten stories with the highest chance of being signal. The banner is the top story overall; before anyone marks anything, that is the most widely carried recent story.
 - `learn.py` fits weights on each story's attributes (outlet, section, reach, headline shape, words, tagger labels) to readers' marks. It starts from a stated lean toward calm, factual, in-depth reporting, and readers' marks pull it away from that the more they agree.
 - The line under the masthead shows the cycle's signal percent. Tapping it opens a breakdown of what moved it since the last update, by category (the last cycle's figures are kept in cycle.json).

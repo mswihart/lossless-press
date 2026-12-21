@@ -78,6 +78,8 @@ def merge(ranked, a, b, outlet, gone, changes):
         if outlet(x["credit"]) not in have:
             have.add(outlet(x["credit"]))
             keep["also"].append(x)
+    keep["links"] |= drop["links"]
+    keep["first"] = max(keep["first"], drop["first"])
     keep["reach"] = max(keep["reach"], drop["reach"], len(have))
     gone.add(drop["id"])
     changes.append({"merge": drop["title"], "into": keep["title"]})

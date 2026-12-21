@@ -15,10 +15,6 @@ on:
         description: "Model(s) for the reviewer, comma-separated (a dry run compares them)"
         type: string
         default: ""
-      trial:
-        description: "Front page trial: make a report now, even if one isn't due"
-        type: boolean
-        default: false
 
 concurrency:
   group: rebuild
@@ -64,12 +60,21 @@ jobs:
         run: |
           if [ -n "$CF_API_TOKEN" ]; then python tagger.py; else echo "No CF_API_TOKEN secret; skipping tags."; fi
 
+      # The scheduled Claude editor leaves its picks on its own branch (editor.md, picks.py). None there, or old ones:
+      # the page is ranked as it was before. To switch the editor off, set the repository variable LP_EDITOR to "off".
+      - name: Collect the front page editor's picks
+        continue-on-error: true
+        run: |
+          git fetch -q --depth 1 origin claude/front-page-editor
+          git show FETCH_HEAD:trial/claude/latest.json > picks.json || { rm -f picks.json; echo "No picks yet."; }
+
       - name: Build the page (with the editor's last look, review.py, when the Workers AI token is set)
         env:
           CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           LP_REVIEW_DRY: ${{ inputs.dry_review }}
           LP_REVIEW_MODEL: ${{ inputs.review_model }}
+          LP_EDITOR: ${{ vars.LP_EDITOR || 'on' }}
         run: python build.py
 
       - name: Publish to Cloudflare
@@ -108,19 +113,14 @@ jobs:
           exit 1
 
       # The live page is already published and saved by now, so nothing here can affect it.
-      - name: Front page trial (trial.py; skips itself unless a report is due)
+      - name: Save the stories for the front page editor to judge (trial.py; uses no AI)
         continue-on-error: true
         timeout-minutes: 8
-        env:
-          CF_ACCOUNT_ID: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          TRIAL_NOW: ${{ inputs.trial }}
         run: |
-          if [ -z "$CF_API_TOKEN" ]; then echo "No CF_API_TOKEN secret; skipping."; exit 0; fi
-          if [ "$TRIAL_NOW" = "true" ]; then python trial.py --force; else python trial.py; fi
+          python trial.py
           if [ -z "$(git status --porcelain trial)" ]; then exit 0; fi
           git add trial
-          git commit -q -m "Front page trial $(date -u +%Y-%m-%dT%H:%MZ)" -- trial
+          git commit -q -m "Stories for the editor $(date -u +%Y-%m-%dT%H:%MZ)" -- trial
           for try in 1 2 3; do
             git fetch -q origin main && git rebase -q --autostash origin/main && git push -q origin HEAD:main && exit 0
             sleep $((try * 10))
