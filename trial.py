@@ -12,6 +12,10 @@ with every story's scores and the reason given.
 
     python trial.py            run if one is due (needs CF_ACCOUNT_ID, CF_API_TOKEN, items.json, site/index.html)
     python trial.py --force    run now
+    python trial.py --editor trial/claude/<at>.json    report on Claude's answers
+
+Each run also saves the stories it judged in trial/input.json. A scheduled Claude task reads that, judges the same
+stories (editor.md is its brief), and --editor puts its page beside the live one and the small model's.
 """
 import argparse
 import html
@@ -170,18 +174,20 @@ def judge(cf, stories, about):
     return out
 
 
+def wordings(s, titles):
+    """The outlets' own headlines for a story, the current one first: [(title, credit, link)], at most six."""
+    c, seen = [(s["title"], s["credit"], s["link"])], {s["title"].lower()}
+    for a in s["also"]:
+        t = titles.get(a["link"])
+        if t and t.lower() not in seen and len(c) < 6:
+            seen.add(t.lower())
+            c.append((t, a["credit"], a["link"]))
+    return c
+
+
 def clearest(cf, stories, titles):
     """{id: (title, credit, link)}: the clearest of the outlets' own headlines. Never writes one."""
-    choices = {}
-    for s in stories:
-        c, seen = [(s["title"], s["credit"], s["link"])], {s["title"].lower()}
-        for a in s["also"]:
-            t = titles.get(a["link"])
-            if t and t.lower() not in seen and len(c) < 6:
-                seen.add(t.lower())
-                c.append((t, a["credit"], a["link"]))
-        if len(c) > 1:
-            choices[s["id"]] = c
+    choices = {s["id"]: c for s in stories if len(c := wordings(s, titles)) > 1}
     keys, out = list(choices), {}
     for i in range(0, len(keys), 10):
         part = keys[i:i + 10]
@@ -206,12 +212,12 @@ def value(s, j):
                  + FRESH * math.exp(-s["age"] / learn.FRESH_H), 2)
 
 
-def arrange(stories, judged):
-    """The trial's page: (lead, {section: [stories]}), best first."""
+def arrange(stories, judged, lead=None):
+    """The trial's page: (lead, {section: [stories]}), best first. An editor may name the lead."""
     order = sorted((s for s in stories if s["id"] in judged), key=lambda s: -value(s, judged[s["id"]]))
     can_lead = [s for s in order if judged[s["id"]]["section"] in build.HARD_NEWS and s["reach"] >= 2
                 and not s["title"].rstrip(" ’”'\"").endswith("?")]
-    lead = (can_lead or order or [None])[0]
+    lead = lead or (can_lead or order or [None])[0]
     page = {k: [s for s in order if s is not lead and judged[s["id"]]["section"] == k][:SHOWN] for k in build.SECTIONS}
     return lead, page
 
@@ -231,33 +237,89 @@ def cell(s, named=None):
     return f"[{md(title)}](<{re.sub(r'[<>|\s]', '', link)}>) · {md(credit)}, {n} outlet{'s' * (n != 1)}"
 
 
-def report(now, live, new, judged, named, by_id):
-    (old_lead, old_page), (lead, page) = live, new
-    pick = lambda i: by_id.get(i)
+def report(now, live, picks, by_id):
+    """picks: [(name, (lead, page), judged, named, why the lead)]. The last one is compared with the live page."""
+    old_lead, old_page = live
+    get = by_id.get
+    head = ["| Live | " + " | ".join(p[0] for p in picks) + " |", "|---" * (len(picks) + 1) + "|"]
     out = [f"# Front page trial, {now:%B} {now.day}, {now:%H:%M} UTC", "",
-           "**Live** is the site as published. **Trial** ranks by what each story tells you, not by how many outlets carry it.",
-           "", "## Main headline", "", "| Live | Trial |", "|---|---|", f"| {cell(pick(old_lead))} | {cell(lead, named)} |", ""]
-    if lead:
-        out += [f"Why the trial chose it: {md(judged[lead['id']]['why'])}", ""]
+           "**Live** is the site as published. The trial ranks by what each story tells you, not by how many outlets carry it.",
+           "", "## Main headline", "", *head,
+           f"| {cell(get(old_lead))} | " + " | ".join(cell(p[1][0], p[3]) for p in picks) + " |", ""]
+    out += [f"{name}'s reason: {md(why)}\n" for name, _, _, _, why in picks if why]
     for key, name in build.SECTIONS.items():
-        a, b = [pick(i) for i in old_page.get(key, [])[:SHOWN]], page[key]
-        rows = [f"| {cell(x)} | {cell(y, named)} |" for x, y in
-                zip(a + [None] * (SHOWN - len(a)), b + [None] * (SHOWN - len(b))) if x or y]
-        out += [f"## {name}", "", "| Live | Trial |", "|---|---|", *rows, ""]
-    live_top = [pick(i) for i in [old_lead] + [i for k in build.SECTIONS for i in old_page.get(k, [])[:SHOWN]]]
-    trial_ids = {s["id"] for s in [lead] + [s for v in page.values() for s in v] if s}
-    live_ids = {s["id"] for s in live_top if s}
-    why = lambda s: f"- {md((named.get(s['id']) or [s['title']])[0])}: {md(judged[s['id']]['why'])}"
-    up = [s for s in [lead] + [s for v in page.values() for s in v] if s and s["id"] not in live_ids]
-    down = [s for s in live_top if s and s["id"] in judged and s["id"] not in trial_ids]
-    out += ["## Brought in by the trial", "", *(map(why, up) if up else ["- Nothing"]), "",
-            "## Dropped by the trial", "", *(map(why, down) if down else ["- Nothing"]), "",
-            "<details><summary>All scores</summary>", "",
+        cols = [[cell(get(i)) for i in old_page.get(key, []) if get(i)][:SHOWN]] + [[cell(s, p[3]) for s in p[1][1][key]] for p in picks]
+        rows = ["| " + " | ".join(c[n] if n < len(c) else "" for c in cols) + " |" for n in range(max(map(len, cols)))]
+        out += [f"## {name}", "", *head, *rows, ""]
+    who, (lead, page), judged, named, _ = picks[-1]
+    live_top = [get(i) for i in [old_lead] + [i for k in build.SECTIONS for i in old_page.get(k, [])[:SHOWN]]]
+    top = [s for s in [lead] + [s for v in page.values() for s in v] if s]
+    live_ids, top_ids = {s["id"] for s in live_top if s}, {s["id"] for s in top}
+    line = lambda s: f"- {md((named.get(s['id']) or [s['title']])[0])}: {md(judged[s['id']]['why'])}"
+    up = [s for s in top if s["id"] not in live_ids]
+    down = [s for s in live_top if s and s["id"] in judged and s["id"] not in top_ids]
+    out += [f"## Brought in by {who}", "", *(map(line, up) if up else ["- Nothing"]), "",
+            f"## Dropped by {who}", "", *(map(line, down) if down else ["- Nothing"]), "",
+            f"<details><summary>All of {who}'s scores</summary>", "",
             "| Story | Consequence | Substance | Insight | New | Clarity | Outlets | Total |", "|---|---|---|---|---|---|---|---|"]
     for i in sorted(judged, key=lambda i: -value(by_id[i], judged[i])):
         j, s = judged[i], by_id[i]
-        out.append(f"| {md(s['title'])} | {' | '.join(f'{j[q]:g}' for q in ('consequence', 'substance', 'insight', 'new', 'clarity'))} | {s['reach']} | {value(s, j)} |")
+        out.append(f"| {md(s['title'])} | {' | '.join(f'{j[q]:g}' for q in ('consequence', 'substance', 'insight', 'new', 'clarity'))}"
+                   f" | {s['reach']} | {value(s, j)} |")
     return "\n".join(out + ["", "</details>", ""])
+
+
+def ids(new):
+    return {"lead": new[0] and new[0]["id"], "page": {k: [s["id"] for s in v] for k, v in new[1].items()}}
+
+
+def editor(path):
+    """Check Claude's answers to trial/input.json and report on them, beside the live page and the small model's."""
+    data = json.loads((OUT / "input.json").read_text(encoding="utf-8"))
+    by_id = {s["id"]: s for s in data["stories"]}
+    a = json.loads(Path(path).read_text(encoding="utf-8"))
+    judged, named, folded, bad = {}, {}, {}, []
+    for x in a.get("stories") or []:
+        s = by_id.get(x.get("id"))
+        if not s or s["id"] in judged:
+            bad.append(f"{x.get('id')}: not on the list, or answered twice")
+            continue
+        wrong = [q for q in WORTH if type(x.get(q)) is not int or not 0 <= x[q] <= 3]
+        if x.get("section") not in SECTION_HELP:
+            wrong.append("section")
+        if type(x.get("headline")) is not int or not 1 <= x["headline"] <= len(s["headlines"]):
+            wrong.append("headline")
+        if not isinstance(x.get("why"), str) or not x["why"].strip():
+            wrong.append("why")
+        if x.get("same_as") is not None and (x["same_as"] not in by_id or x["same_as"] == s["id"]):
+            wrong.append("same_as")
+        if wrong:
+            bad.append(f"{s['id']}: check {', '.join(wrong)}")
+            continue
+        judged[s["id"]] = {**{q: x[q] for q in WORTH}, "section": x["section"], "why": one_line(x["why"])[:200]}
+        h = s["headlines"][x["headline"] - 1]
+        named[s["id"]] = (h["title"], h["credit"], h["link"])
+        if x.get("same_as"):
+            folded[s["id"]] = x["same_as"]
+    bad += [f"{i}: no answer" for i in by_id if i not in judged and not any(b.startswith(i) for b in bad)]
+    bad += [f"{i}: same_as points to a story that is itself a duplicate" for i, to in folded.items() if to in folded]
+    lead = by_id.get(a.get("lead"))
+    if not lead or lead["id"] in folded or lead["reach"] < 2 or judged.get(lead["id"], {}).get("section") not in build.HARD_NEWS:
+        bad.append("lead: must be on the list, U.S. or international, in two or more outlets, and not a duplicate")
+    if not isinstance(a.get("lead_why"), str):
+        bad.append("lead_why: missing")
+    if bad:
+        raise SystemExit("Problems to fix:\n" + "\n".join(bad))
+    page = arrange([s for s in by_id.values() if s["id"] not in folded], judged, lead)
+    small = data["small"]
+    new = by_id.get(small["lead"]), {k: [by_id[i] for i in v] for k, v in small["page"].items()}
+    now = datetime.strptime(data["at"], "%Y-%m-%dT%H%MZ").replace(tzinfo=timezone.utc)
+    text = report(now, (data["live"]["lead"], data["live"]["page"]),
+                  [("Small model", new, {}, small["named"], ""), ("Claude", page, judged, named, a["lead_why"])], by_id)
+    (OUT / "claude").mkdir(parents=True, exist_ok=True)
+    (OUT / "claude" / f"{data['at']}.md").write_text(text, encoding="utf-8")
+    (OUT / "latest-claude.md").write_text(text, encoding="utf-8")
+    print(f"editor: {len(judged)} stories judged, {len(folded)} folded; see trial/latest-claude.md")
 
 
 def due(now):
@@ -275,7 +337,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--page", default=str(HERE / "site" / "index.html"), help="the live page to compare with")
+    ap.add_argument("--editor", metavar="ANSWERS", help="report on Claude's answers to trial/input.json")
     args = ap.parse_args()
+    if args.editor:
+        return editor(args.editor)
     now = datetime.now(timezone.utc)
     ok, why = due(now)
     if not (ok or args.force):
@@ -299,7 +364,8 @@ def main():
         raise SystemExit(f"trial: only {len(judged)} of {len(chosen)} stories judged; no report")
     new = arrange(chosen, judged)
     named = clearest(cf, [s for s in [new[0]] + [s for v in new[1].values() for s in v] if s], titles)
-    text = report(now, (lead, page), new, judged, named, by_id)
+    lead_why = judged[new[0]["id"]]["why"] if new[0] else ""
+    text = report(now, (lead, page), [("Trial", new, judged, named, lead_why)], by_id)
     OUT.mkdir(exist_ok=True)
     stamp = f"{now:%Y-%m-%dT%H%MZ}"
     (OUT / f"{stamp}.md").write_text(text, encoding="utf-8")
@@ -308,6 +374,11 @@ def main():
         "live_lead": lead, "trial_lead": new[0] and new[0]["id"],
         "stories": [{"id": i, "title": by_id[i]["title"], "clearest": (named.get(i) or [None])[0], "reach": by_id[i]["reach"],
                      "total": value(by_id[i], j), **j} for i, j in judged.items()]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "input.json").write_text(json.dumps({  # what the scheduled Claude task judges
+        "at": stamp, "live": {"lead": lead, "page": page}, "small": {**ids(new), "named": named},
+        "stories": [{**{k: s[k] for k in ("id", "title", "credit", "link", "reach", "section")}, "age": round(s["age"], 1),
+                     "summary": about[s["id"]], "headlines": [dict(zip(("title", "credit", "link"), w)) for w in wordings(s, titles)]}
+                    for s in chosen]}, ensure_ascii=False, indent=1), encoding="utf-8")
     gaps = [j["wobble"] for j in judged.values() if j["wobble"] is not None]
     print(f"trial: the two passes differed by {sum(gaps) / max(len(gaps), 1):.2f} points on average, most {max(gaps, default=0)}")
     print(f"trial: {len(judged)}/{len(chosen)} judged, {sum(map(bool, about.values()))} with summaries; "
