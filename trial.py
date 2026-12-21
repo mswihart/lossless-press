@@ -53,7 +53,7 @@ SYSTEM = ("You judge news stories for a front page whose purpose is to help read
 QUESTIONS = """Score each story 0 to 3 on five questions, judging only from the coverage given.
 Each story lists how different outlets tell it: judge the whole event, not the narrowest angle on it.
 
-consequence - does it change something real for people?
+consequence - does it change, or reveal a change in, something real for people? Count what it reveals, not only what it changes today: a first of its kind, a clear warning sign, or a crack in who holds power (a movement turning on its own leader, a technology doing what its makers didn't intend) can score 2 or 3 even before anyone is affected.
  0 nothing beyond those involved (gossip, box office, sport, a personal quarrel, a product or a discount)  1 a few people, or only possibly  2 many people, or a real shift in policy, political power, public opinion, money, safety or knowledge, whichever party or side it favors  3 a whole country or more: law, war, health, rights, livelihoods
 substance - does it report something that happened?
  0 only talk: reactions, insults, predictions, speculation, promotion  1 mostly talk around a small fact  2 a definite act, decision or event  3 a definite act, decision or finding, with specifics or evidence
