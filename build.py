@@ -379,6 +379,15 @@ GH = ('<a class="gh" href="{0}" rel="noreferrer" title="Read the code on GitHub"
       '-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49'
       ' 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>')
 
+# A Santa hat on the masthead's P through December, drawn on VT323's own grid: each bar is one font pixel row
+# (.08em) high in half-pixel columns (.04em), pill-ended like the letters. Red body, ink brim and pom-pom.
+FUR = ' class="f"'
+HAT = ('<svg class="cap" viewBox="0 0 19 16" aria-hidden="true">'
+       + "".join(f'<rect x="{x}" y="{y * 2}" width="{w}" height="2" rx=".5" ry="1"{FUR if f else ""}/>'
+                 for x, y, w, f in ((7, 0, 6, 0), (5, 1, 10, 0), (4, 2, 12, 0), (4, 3, 8, 0), (14, 3, 3, 0), (3, 4, 8, 0),
+                                    (15, 4, 3, 1), (3, 5, 9, 0), (14, 5, 5, 1), (2, 6, 10, 0), (15, 6, 3, 1), (1, 7, 12, 1)))
+       + '</svg>')
+
 WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
        "The page leans toward substantive reporting and away from outrage, rumor and clickbait; "
        "each story is scored on tens of thousands of traits: which outlet ran it, the words in its headline, how many others carry it, and how calm, factual and deep it is. Fresh, widely reported news still comes first.")
@@ -401,6 +410,8 @@ header{display:grid;gap:6px}
 h1{font:400 var(--mast)/.85 var(--term);margin:0;letter-spacing:-.01em;position:relative}
 /* Now and then the masthead glitches: a canvas copy takes its place for about a second. */
 h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;height:calc(100% + .4em);pointer-events:none}
+/* The December hat sits on the P, its brim on the letter's top row and its pom-pom over the r. */
+.hat{position:relative;display:inline-block}.cap{position:absolute;left:-.0825em;top:-.32em;width:.76em;height:.64em;fill:var(--noi);overflow:visible}.cap .f{fill:var(--ink)}
 .pre{grid-area:1/1;color:var(--off);font-size:11px;margin:0}
 [hidden]{display:none!important}
 /* The cycle's signal percent, with its waveform: static when the cycle is noisy, a clean wave when it is signal. */
@@ -758,7 +769,8 @@ def render(ranked, preview, banner_id, now, fragment, pct):
     body = [f'<main class="w" data-built="{now.strftime("%Y-%m-%dT%H:%M:%SZ")}"><header>']
     if preview:
         body.append(f'<p class="pre">{html.escape(preview)}</p>')
-    body.append('<h1>Lossless Press</h1>'
+    mast = f'Lossless <span class="hat">P{HAT}</span>ress' if now.month == 12 else "Lossless Press"
+    body.append(f'<h1>{mast}</h1>'
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p><p>{html.escape(MARKS)}</p>'
                 + (f'<p>The code is public: <a class="src" href="{html.escape(SOURCE, True)}" rel="noreferrer">read exactly how stories are ranked</a>.</p>' if SOURCE else "")
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
