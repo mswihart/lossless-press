@@ -369,10 +369,21 @@ CUP = ('<a class="cup" href="https://ko-fi.com/{0}" rel="noreferrer" title="Supp
        '<rect x="11" y="5" width="1" height="1"/><rect x="12" y="6" width="1" height="2"/><rect x="11" y="8" width="1" height="1"/>'
        '<rect x="0" y="11" width="13" height="1"/></svg></a>')
 
+# The GitHub mark (GitHub's own Octicon, in the page's grey) at the far right of the "What is this?" row,
+# beside the Ko-fi cup: the usual place a site points to its code.
+GH = ('<a class="gh" href="{0}" rel="noreferrer" title="Read the code on GitHub" aria-label="Read the code on GitHub">'
+      '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59'
+      'c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15'
+      '.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82'
+      '-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66'
+      '-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49'
+      ' 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>')
+
 WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
-       "A story rises when many independent outlets carry it.")
+       "The page leans toward substantive reporting and away from outrage, rumor and clickbait; "
+       "each story is scored on tens of thousands of traits: which outlet ran it, the words in its headline, how many others carry it, and how calm, factual and deep it is. Fresh, widely reported news still comes first.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
-         "Everyone’s marks nudge the order and help separate the signal from the noise.")
+         "Everyone’s marks retune those leanings each update, so the page learns what readers find worth their time.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
 :root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;--sig:#0fa47a;--noi:#e8435a;
@@ -456,7 +467,9 @@ footer{color:var(--off);font-size:10px}
 .intro>div{display:grid;gap:8px;margin-top:10px;max-width:60ch;text-transform:none;letter-spacing:0}
 .intro>div>p{margin:0 0 2px;color:var(--ink);font-size:12px;line-height:1.6}
 .intro{grid-row:2;grid-column:1}
-.cup{grid-row:2;grid-column:1;justify-self:end;align-self:start;display:flex;align-items:center;gap:6px;margin-top:0;
+.ends{grid-row:2;grid-column:1;justify-self:end;align-self:start;display:flex;align-items:center;gap:12px}
+.gh{display:block;color:var(--off);opacity:.75}.gh:hover,.gh:focus-visible{opacity:1}.gh:hover,.gh:focus-visible{color:var(--ink)}.gh svg{display:block;width:13px;height:13px}
+.cup{display:flex;align-items:center;gap:6px;margin-top:0;
 color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .cup:hover,.cup:focus-visible{color:var(--ink);text-decoration:none}
 .cup svg{display:block;width:13px;height:12px}.cup span{opacity:0;transition:opacity .15s}.cup:hover span,.cup:focus-visible span{opacity:1}
@@ -752,7 +765,10 @@ def render(ranked, preview, banner_id, now, fragment, pct):
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p><p>{html.escape(MARKS)}</p>'
                 + (f'<p>The code is public: <a class="src" href="{html.escape(SOURCE, True)}" rel="noreferrer">read exactly how stories are ranked</a>.</p>' if SOURCE else "")
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
-                + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
+                + '</div></details>'
+                + ('<span class="ends">' + (CUP.format(html.escape(KOFI, True)) if KOFI else "")
+                   + (GH.format(html.escape(SOURCE, True)) if SOURCE else "") + '</span>' if KOFI or SOURCE else "")
+                + '</header>'
                 f'<div class="scope"><button type="button" class="dial" aria-expanded="false" aria-controls="why" title="What moved this cycle">'
                 f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span>'
                 '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct) + '</div>')
