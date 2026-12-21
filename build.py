@@ -109,6 +109,18 @@ def not_a_story(title):
     return len(title.split()) < 3 or bool(NOT_A_STORY.search(title))
 
 
+# Outlets also put their own sales, memberships and sponsored posts in their feeds; those are ads, not stories.
+PROMO = re.compile(r"\b(VIP|promo code|coupon code|use code|sponsored|paid content|partner content|advertorial)\b"
+                   r"|\b(subscribe|join us|become a (member|subscriber|patron|supporter))\b"
+                   r"|\bour\b[^.:?!]{0,40}\b(sale|discount|membership|subscription|newsletter|merch|store)s?\b"
+                   r"|^the best\b[^:]{0,40}\bdeals\b|\bgift (of|an?) (truth|membership|subscription)\b", re.I)
+PROMO_PATH = re.compile(r"/(sponsored|partner-content|paid-post|brandvoice|promotions?|deals?)/|-staff/", re.I)
+
+
+def an_ad(title, link):
+    return bool(PROMO.search(title) or PROMO_PATH.search(urlsplit(link).path))
+
+
 def words(t):
     return {w for w in re.findall(r"[a-z0-9']+", t.lower()) if len(w) > 3 and w not in STOP}
 
@@ -137,6 +149,8 @@ def load(now):
                 continue
             title, credit = clean(it["title"], src["name"], src.get("via"))
             if src.get("via") == "google" and not_a_story(title):
+                continue
+            if an_ad(title, link):
                 continue
             host = (urlsplit(link).hostname or "").removeprefix("www.")
             if credit.lower() in never or any(host == n or host.endswith("." + n) for n in never):
@@ -305,7 +319,7 @@ def stories(items, vectors=None, where=None):
         for i in direct:
             if outlet(i["credit"]) not in seen:
                 seen.add(outlet(i["credit"]))
-                also.append({"credit": i["credit"], "link": i["link"]})
+                also.append({"credit": i["credit"], "link": i["link"], "title": i["title"], "age": i["age"]})
         also.sort(key=lambda a: [i["link"] for i in shown].index(a["link"]))  # back to newest first
         reach = len({outlet(i["credit"]) for i in g})  # independent outlets, not feeds
         fresh = math.exp(-lead["age"] / 18)
@@ -353,6 +367,8 @@ def line(s):
 FONT = "https://fonts.googleapis.com/css2?family=VT323&amp;text=Lossless%20Press&amp;display=swap"
 # Cloudflare Web Analytics: cookie-free visit counts. The token is public (it is in the page); empty turns it off.
 BEACON = "e863079132244538a471b2ffb0852d1b"
+# The public code, linked under "What is this?" so anyone can check how the page is ranked; empty hides the link.
+SOURCE = "https://github.com/mswihart/lossless-press"
 # Ko-fi page name (the part after ko-fi.com/); empty hides the support links.
 KOFI = "losslesspress"
 # The Ko-fi link at the right of the "What is this?" row: a pixel cup in the masthead's terminal style,
@@ -367,10 +383,30 @@ CUP = ('<a class="cup" href="https://ko-fi.com/{0}" rel="noreferrer" title="Supp
        '<rect x="11" y="5" width="1" height="1"/><rect x="12" y="6" width="1" height="2"/><rect x="11" y="8" width="1" height="1"/>'
        '<rect x="0" y="11" width="13" height="1"/></svg></a>')
 
+# The GitHub mark (GitHub's own Octicon, in the page's grey) at the far right of the "What is this?" row,
+# beside the Ko-fi cup: the usual place a site points to its code.
+GH = ('<a class="gh" href="{0}" rel="noreferrer" title="Read the code on GitHub" aria-label="Read the code on GitHub">'
+      '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59'
+      'c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15'
+      '.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82'
+      '-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66'
+      '-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49'
+      ' 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>')
+
+# A Santa hat on the masthead's P through December, drawn on VT323's own grid: each bar is one font pixel row
+# (.08em) high in half-pixel columns (.04em), pill-ended like the letters. Red body, ink brim and pom-pom.
+FUR = ' class="f"'
+HAT = ('<svg class="cap" viewBox="0 0 19 16" aria-hidden="true">'
+       + "".join(f'<rect x="{x}" y="{y * 2}" width="{w}" height="2" rx=".5" ry="1"{FUR if f else ""}/>'
+                 for x, y, w, f in ((7, 0, 6, 0), (5, 1, 10, 0), (4, 2, 12, 0), (4, 3, 8, 0), (14, 3, 3, 0), (3, 4, 8, 0),
+                                    (15, 4, 3, 1), (3, 5, 9, 0), (14, 5, 5, 1), (2, 6, 10, 0), (15, 6, 3, 1), (1, 7, 12, 1)))
+       + '</svg>')
+
 WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
-       "A story rises when many independent outlets carry it.")
+       "The page leans toward substantive reporting and away from outrage, rumor and clickbait; "
+       "each story is weighed by tens of thousands of traits.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
-         "Everyone’s marks nudge the order and help separate the signal from the noise.")
+         "Everyone’s marks retune those leanings each update, so the page learns what readers find worth their time.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
 :root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;--sig:#0fa47a;--noi:#e8435a;
@@ -388,6 +424,8 @@ header{display:grid;gap:6px}
 h1{font:400 var(--mast)/.85 var(--term);margin:0;letter-spacing:-.01em;position:relative}
 /* Now and then the masthead glitches: a canvas copy takes its place for about a second. */
 h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;height:calc(100% + .4em);pointer-events:none}
+/* The December hat sits on the P, its brim on the letter's top row and its pom-pom over the r. */
+.hat{position:relative;display:inline-block}.cap{position:absolute;left:-.0825em;top:-.32em;width:.76em;height:.64em;fill:var(--noi);overflow:visible}.cap .f{fill:var(--ink)}
 .pre{grid-area:1/1;color:var(--off);font-size:11px;margin:0}
 [hidden]{display:none!important}
 /* The cycle's signal percent, with its waveform: static when the cycle is noisy, a clean wave when it is signal. */
@@ -398,6 +436,41 @@ h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;h
 /* Wider screens set the masthead on one line, so the wave runs on to the cycle text instead. */
 @media (min-width:600px){.dial{grid-template-columns:1fr auto;gap:20px}}
 .wave{display:block;width:100%;height:48px;min-width:0;color:var(--ink)}
+/* Tap the wave (or its percent) and the scope opens to its readout: what moved this cycle off an even 50,
+   one channel per category, each a segmented bar either side of the centre line, signal right, noise left. */
+.scope{display:grid}
+button.dial{font:inherit;font-size:10px;color:var(--off);background:none;border:0;padding:0;margin:0;width:100%;text-align:left;
+cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media (max-width:400px){button.dial{font-size:9px}}
+.dial .x::after{content:" +"}.dial[aria-expanded="true"] .x::after{content:" \\2212"}
+.dial:hover>span,.dial[aria-expanded="true"]>span{color:var(--ink)}
+.dial:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.why{margin-top:14px;padding:14px 0 2px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.wh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 6px;color:var(--off);
+font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.eq{white-space:nowrap;letter-spacing:.02em}.eq em{font-style:normal}.eq b{color:var(--ink);font-weight:400}
+.why ol{list-style:none;margin:0;padding:0;display:grid}
+.why li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 4.5ch;grid-template-rows:auto auto;column-gap:14px;
+opacity:0;transform:translateY(3px);transition:opacity .4s,transform .4s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i) * 55ms)}
+.why.on li{opacity:1;transform:none}
+.wn{grid-area:1/1;padding-top:9px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.why small{grid-area:2/1/3/2;padding-bottom:9px;font-size:10px;line-height:1.45;color:var(--off)}
+.wv2{grid-area:1/3;padding-top:9px;font-size:11px;text-align:right;color:var(--ink)}
+/* The bar's cell spans both lines of the row, so the dashed centre line runs unbroken down the readout. */
+.wb{grid-area:1/2/3/3;position:relative;min-height:28px}
+.wb::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed var(--off);opacity:.55}
+.wb i{position:absolute;top:15px;height:7px;width:calc(var(--v,0) * 50%);
+background:repeating-linear-gradient(90deg,currentColor 0 3px,transparent 3px 4px);
+transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1),width .3s;transition-delay:calc(var(--i) * 55ms + 120ms)}
+.why.on .wb i{transform:scaleX(1)}
+.wb.up i{left:calc(50% + 2px);transform-origin:left;color:var(--sig)}
+.wb.dn i{right:calc(50% + 2px);transform-origin:right;color:var(--noi)}
+.why li.lv{border-top:1px dashed var(--rule)}.why li.ee .wn{color:var(--off)}
+/* Signal bars in mint, noise bars in watermelon, as on the story waves. In the dark they glow a little, like a phosphor trace. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wb i{filter:drop-shadow(0 0 2px currentColor)}}
+:root[data-theme="dark"] .wb i{filter:drop-shadow(0 0 2px currentColor)}
+@media (prefers-reduced-motion:reduce){.why li,.wb i{transition:none}}
 h2{font:inherit;font-size:17px;color:var(--off);margin:0 0 10px;letter-spacing:.04em}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 a{color:var(--ink);text-decoration:none;display:block;transition:transform .08s}
@@ -418,13 +491,15 @@ footer{color:var(--off);font-size:10px}
 .intro>div{display:grid;gap:8px;margin-top:10px;max-width:60ch;text-transform:none;letter-spacing:0}
 .intro>div>p{margin:0 0 2px;color:var(--ink);font-size:12px;line-height:1.6}
 .intro{grid-row:2;grid-column:1}
-.cup{grid-row:2;grid-column:1;justify-self:end;align-self:start;display:flex;align-items:center;gap:6px;margin-top:0;
+.ends{grid-row:2;grid-column:1;justify-self:end;align-self:start;display:flex;align-items:center;gap:12px}
+.gh{display:block;color:var(--off);opacity:.75}.gh:hover,.gh:focus-visible{opacity:1}.gh:hover,.gh:focus-visible{color:var(--ink)}.gh svg{display:block;width:13px;height:13px}
+.cup{display:flex;align-items:center;gap:6px;margin-top:0;
 color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .cup:hover,.cup:focus-visible{color:var(--ink);text-decoration:none}
 .cup svg{display:block;width:13px;height:12px}.cup span{opacity:0;transition:opacity .15s}.cup:hover span,.cup:focus-visible span{opacity:1}
 .cup .st{animation:steam 1.6s steps(1) infinite}.cup .s2{animation-delay:.8s}@keyframes steam{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.cup .st{animation:none}}
-a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer a.kofi{color:var(--off)}footer a.kofi:hover{color:var(--ink)}
+a.kofi{display:inline;text-decoration:underline;text-underline-offset:3px}footer a.kofi{color:var(--off)}footer a.kofi:hover{color:var(--ink)}a.src{display:inline;text-decoration:underline;text-underline-offset:3px}
 .how p{margin:6px 0 0;font-size:11px;line-height:1.6;letter-spacing:0;text-transform:none}
 /* Each story's wave: Lossless's mark, gently alive. It tunes in as it scrolls into view and rings when tapped. */
 section>ul>li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
@@ -433,7 +508,7 @@ border:0;background:none;cursor:pointer;color:var(--off);transition:color .25s,t
 touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .wv canvas{display:block;width:100%;height:100%}
 .wv:hover{color:var(--ink)}
-/* A reader's own marks, and only those, in colour: mint for signal, watermelon for noise. */
+/* A reader's own marks in colour: mint for signal, watermelon for noise (the dial's readout uses the same two). */
 .wv[data-mark="signal"]{color:var(--sig)}.wv[data-mark="noise"]{color:var(--noi)}
 .wv:focus-visible{outline:1px solid var(--ink);outline-offset:-6px}
 a[data-mark="noise"]{color:var(--off)}  /* a story the reader marked noise goes grey */
@@ -484,7 +559,18 @@ let cnt={s:0,n:0},shown=Math.round(BASE),tt=0;
 const side=v=>v==="signal"?"s":"n";
 const show=()=>{const goal=Math.max(0,Math.min(100,Math.round(BASE+5*(cnt.s-cnt.n)/(cnt.s+cnt.n+4))));clearInterval(tt);
  tt=setInterval(()=>{if(shown===goal)return clearInterval(tt);shown+=Math.sign(goal-shown);
-  dial.textContent=shown+"%";dwv.dataset.p=shown/100},still.matches?0:90)};
+  dial.textContent=shown+"%";dwv.dataset.p=shown/100;readout()},still.matches?0:90)};
+// The readout under the dial follows the live percent: its sum, and a row for marks since this update.
+const why=document.getElementById("why"),db=document.querySelector("button.dial"),
+ sg=v=>(v<0?"\u2212":"+")+Math.abs(v).toFixed(1);
+const readout=()=>{if(!why)return;const d=shown-Math.round(BASE),lv=why.querySelector(".lv"),top=+why.querySelector("ol").dataset.top||1;
+ why.querySelector(".wp").textContent=shown+"%";
+ lv.hidden=!d;if(d){const b=lv.querySelector(".wb");b.className="wb "+(d>0?"up":"dn");
+  b.firstChild.style.setProperty("--v",Math.min(1,Math.abs(d)/top));lv.querySelector(".wv2").textContent=sg(d)}};
+{const t=why&&why.querySelector("time");if(t)t.textContent=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",
+ hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(t.getAttribute("datetime")))}
+if(why)db.addEventListener("click",()=>{const open=why.hidden;why.hidden=!open;db.setAttribute("aria-expanded",open);tick();
+ if(open)requestAnimationFrame(()=>requestAnimationFrame(()=>why.classList.add("on")));else why.classList.remove("on")});
 const mine=()=>{const c={s:0,n:0};for(const k in marks)if(marks[k].t>BUILT)c[side(marks[k].v)]++;return c};
 const pull=fresh=>{if(!api){cnt=mine();return show()}
  fetch("/api/pulse?since="+BUILT,fresh?{cache:"no-store"}:{}).then(r=>r.json())
@@ -612,6 +698,27 @@ document.fonts.load("84px VT323",TXT).then(()=>setTimeout(tick,1500),()=>{})}
 HARD_NEWS, BANNER_REACH = ("domestic", "international"), 10  # what may lead the page
 
 
+# The main headline shows the shortest way any outlet told the story, as long as it still tells it: a statement
+# of at least BANNER_WORDS words, about as recent as the newest version, with no leftovers like "watch" or "live".
+BANNER_WORDS, BANNER_STALE_H = 5, 6
+LEFTOVER = re.compile(r"\b(watch|video|live( updates)?|photos?|opinion|analysis|explainer)\b\W*$|^(watch|live|opinion)\b|\.\.\.$|…$",
+                      re.I)
+
+
+def shortest_version(s):
+    """The story told in its shortest usable headline: s itself, or a copy credited to the outlet that said it best."""
+    versions = [{"title": s["title"], "credit": s["credit"], "link": s["link"], "age": s["age"]}]
+    versions += [a for a in s.get("also", []) if a.get("title")]
+    ok = [v for v in versions if len(v["title"].split()) >= BANNER_WORDS and not LEFTOVER.search(v["title"])
+          and not v["title"].rstrip(" ’”'\"").endswith("?") and not v["title"].isupper()
+          and v.get("age", s["age"]) <= s["age"] + BANNER_STALE_H]
+    best = min(ok, key=lambda v: len(v["title"]), default=None)
+    if not best or best["link"] == s["link"]:
+        return s
+    also = [versions[0]] + [a for a in s["also"] if a["link"] != best["link"]]
+    return {**s, "title": best["title"], "credit": best["credit"], "link": best["link"], "also": also}
+
+
 def pick_banner(ranked, banner_id=None):
     """The main headline: a starred id in approvals.txt, or the highest-ranked story that can carry the page:
     U.S. or international news, told as a statement rather than a question, in at least BANNER_REACH outlets.
@@ -624,19 +731,131 @@ def pick_banner(ranked, banner_id=None):
     return max(wide or hard or ranked, key=lambda s: (s["s"], s["score"]), default=None)
 
 
-def render(ranked, preview, banner_id, now, fragment, pct):
+# The breakdown under the dial: tap the wave and it opens to what moved this cycle's percent off an even 50.
+GROUP_NAMES = {"bias": "Readers’ baseline", "outlet": "Outlets", "section": "Sections", "reach": "Reach",
+               "novel": "Newness of subject", "form": "Headline style", "w": "Headline words", "t:tone": "Tone",
+               "t:basis": "Basis", "t:depth": "Depth", "t:focus": "Focus", "t:style": "Style", "t:topic": "Topic",
+               "t:stakes": "Stakes", "t:newness": "Timeliness", "t:where": "Where", "t:free": "Subjects"}
+GROUP_HINTS = {"bias": "how readers mark stories overall"}
+FORM_NAMES = {"caps": "all caps", "question": "a question", "quote": "a quote", "number": "numbers", "loud": "loud words"}
+WHY_ROWS = 6  # categories shown one by one; the rest share one line
+
+
+def attr_label(x, credits):
+    """A reader's name for an attribute: 'outlet:reuters' -> 'Reuters', 'w:tariff' -> '“tariff”', 't:tone:calm' -> 'calm'."""
+    kind, _, rest = x.partition(":")
+    if kind == "outlet":
+        return credits.get(rest, rest)
+    if kind == "section":
+        return SECTIONS.get(rest, rest)
+    if kind == "reach":
+        return {"wide": "many outlets", "some": "two outlets", "one": "one outlet"}.get(rest, rest)
+    if kind == "novel":
+        return {"new": "new subjects", "known": "familiar subjects"}.get(rest, rest)
+    if kind == "form":
+        return FORM_NAMES.get(rest, rest)
+    if kind == "w":
+        return f"“{rest}”"
+    return x.split(":")[-1].replace("-", " ")
+
+
+def num(v):
+    """Points, signed, with a true minus: +1.8, −0.4."""
+    return ("+" if v >= 0 else "\u2212") + f"{abs(v):.1f}"
+
+
+CYCLE = HERE / "cycle.json"  # the last cycle's percent and what moved it, so the next can show what changed
+
+
+def last_cycle():
+    try:
+        d = json.loads(CYCLE.read_text(encoding="utf-8"))
+        return d if isinstance(d.get("parts"), dict) and "pct" in d else None
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
+def save_cycle(ranked, pct, now):
+    parts = {x: round(v, 3) for x, v in learn.drivers(ranked).items() if abs(v) >= .0005}
+    names = {s["credit"].lower(): s["credit"] for s in ranked}  # outlets' own spelling, for next cycle's labels
+    CYCLE.write_text(json.dumps({"t": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "pct": pct, "parts": parts, "names": names},
+                                ensure_ascii=False, sort_keys=True), encoding="utf-8")
+
+
+def why_panel(ranked, pct, prev=None):
+    """What moved the percent since the last cycle: each category's change in points, adding up to the change
+    in the dial. With no last cycle on record, what moved it off an even 50 instead."""
+    parts, more = learn.drivers(ranked), {}
+    if prev:
+        old, now_ = prev["parts"], parts
+        parts = {x: now_.get(x, 0.0) - old.get(x, 0.0) for x in now_.keys() | old.keys()}
+        # An attribute's pull keeps its weight's sign, so a change that agrees with that sign means it got
+        # more common: "less rumor" lifted the percent, "more outraged" lowered it.
+        more = {x: (v > 0) == ((now_.get(x) or old.get(x, 0.0)) > 0) for x, v in parts.items()}
+    credits = {**((prev or {}).get("names") or {}), **{s["credit"].lower(): s["credit"] for s in ranked}}
+    groups = {}
+    for x, v in parts.items():
+        groups.setdefault("bias" if x == "bias" else learn.group(x), []).append((x, v))
+    rows = sorted(((g, sum(v for _, v in xs), xs) for g, xs in groups.items()), key=lambda r: -abs(r[1]))
+    shown, rest = [r for r in rows[:WHY_ROWS] if abs(r[1]) >= .05], rows[WHY_ROWS:]  # a tenth of a point or more shows
+    if rest and abs(sum(r[1] for r in rest)) < .05:
+        rest = []
+    top = max([abs(v) for _, v, _ in shown] + [0.1])
+    e = html.escape
+
+    def row(i, name, v, detail="", cls=""):
+        side = "up" if v >= 0 else "dn"
+        return (f'<li{cls} style="--i:{i}"><span class="wn">{e(name)}</span>'
+                f'<span class="wb {side}"><i style="--v:{abs(v) / top:.3f}"></i></span>'
+                f'<span class="wv2">{num(v)}</span>' + (f'<small>{detail}</small>' if detail else "") + "</li>")
+
+    items = []
+    for i, (g, v, xs) in enumerate(shown):
+        if g == "bias":
+            detail = e(GROUP_HINTS["bias"])
+        else:
+            best = sorted((t for t in xs if abs(t[1]) >= .05), key=lambda t: -abs(t[1]))[:2]
+            detail = " · ".join(f"{('more ' if more[x] else 'less ') if more else ''}{e(attr_label(x, credits))} {num(t)}"
+                                for x, t in best)
+        items.append(row(i, GROUP_NAMES.get(g, g.split(":")[-1].title()), v, detail))
+    if rest:
+        v = sum(r[1] for r in rest)
+        items.append(row(len(shown), "Everything else", v, e(", ".join(GROUP_NAMES.get(g, g) for g, _, _ in rest[:4])
+                                                           + (" and more" if len(rest) > 4 else "")), ' class="ee"'))
+    if not items:
+        items.append('<li class="still" style="--i:0"><span class="wn">Nothing moved</span><small>'
+                     'the same mix of stories as last time, give or take a tenth of a point</small></li>')
+    items.append(f'<li class="lv" style="--i:{len(items)}" hidden><span class="wn">Marks since this update</span>'
+                 '<span class="wb"><i></i></span><span class="wv2"></span><small>readers tapping waves right now</small></li>')
+    if prev:
+        head = (f'<span>Since <time datetime="{e(prev["t"])}">the last update</time></span>'
+                f'<span class="eq">{int(prev["pct"])}% <em>\u2192</em> <b class="wp">{pct}%</b></span>')
+    else:
+        head = f'<span>What moved this cycle</span><span class="eq">50 <em>{num(pct - 50)}</em> = <b class="wp">{pct}%</b></span>'
+    return (f'<div class="why" id="why" hidden><p class="wh">{head}</p>'
+            f'<ol data-top="{top:.3f}">{"".join(items)}</ol>'
+            '</div>')
+
+
+def render(ranked, preview, banner_id, now, fragment, pct, prev=None):
     banner = pick_banner(ranked, banner_id)
     body = [f'<main class="w" data-built="{now.strftime("%Y-%m-%dT%H:%M:%SZ")}"><header>']
     if preview:
         body.append(f'<p class="pre">{html.escape(preview)}</p>')
-    body.append('<h1>Lossless Press</h1>'
+    mast = f'Lossless <span class="hat">P{HAT}</span>ress' if now.month == 12 else "Lossless Press"
+    body.append(f'<h1>{mast}</h1>'
                 f'<details class="intro"><summary>What is this?</summary><div><p>{html.escape(WHO)}</p><p>{html.escape(MARKS)}</p>'
+                + (f'<p>The code is public: <a class="src" href="{html.escape(SOURCE, True)}" rel="noreferrer">read exactly how stories are ranked</a>.</p>' if SOURCE else "")
                 + (f'<p class="kofi">{support("Support Lossless Press on Ko-fi")}</p>' if KOFI else "")
-                + '</div></details>' + (CUP.format(html.escape(KOFI, True)) if KOFI else "") + '</header>'
-                f'<p class="dial"><canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal'
-                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></p>')
+                + '</div></details>'
+                + ('<span class="ends">' + (CUP.format(html.escape(KOFI, True)) if KOFI else "")
+                   + (GH.format(html.escape(SOURCE, True)) if SOURCE else "") + '</span>' if KOFI or SOURCE else "")
+                + '</header>'
+                f'<div class="scope"><button type="button" class="dial" aria-expanded="false" aria-controls="why" title="What moved this cycle">'
+                f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span>'
+                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct, prev) + '</div>')
     if banner:
-        body.append(f'<section class="b"><ul>{line(banner)}</ul></section>')
+        body.append(f'<section class="b"><ul>{line(shortest_version(banner))}</ul></section>')
     for key, name in SECTIONS.items():
         picked = sorted((s for s in ranked if s is not banner and s["section"] == key), key=lambda s: -s["s"])
         if picked:
@@ -786,7 +1005,13 @@ def main():
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     pct = learn.cycle(ranked)
-    out.write_text(render(ranked, preview, banner_id, now, args.fragment, pct), encoding="utf-8")
+    out.write_text(render(ranked, preview, banner_id, now, args.fragment, pct, last_cycle()), encoding="utf-8")
+    save_cycle(ranked, pct, now)
+    banner = pick_banner(ranked, banner_id)
+    if banner:  # in the run's log: the masthead as built, the version shown, and every outlet's version of it
+        print(f"masthead: {shortest_version(banner)['title']} (built as: {banner['title']}, {banner['credit']})")
+        for a in banner["also"]:
+            print(f"  also: {a.get('title', '?')} ({a['credit']}, {age_label(a.get('age', 0))})")
     if not args.fragment:
         write_app_files(out.parent)
     failed = [f["name"] for f in feeds if not f["ok"]]
