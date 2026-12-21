@@ -88,11 +88,11 @@ jobs:
         run: |
           git config user.name "lossless-press-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          FILES="attrs.json tags.json vocab.json votes.json review.json"
+          FILES="attrs.json tags.json vocab.json votes.json review.json cycle.json"
           # Only this bot writes these files, and each run's copy is the whole learned state, so the newest
           # run's copy wins. Put it on top of whatever is on main now (someone may have pushed meanwhile), and
           # retry if another push lands in between.
-          touch review.json
+          touch review.json cycle.json
           mkdir -p /tmp/learned && cp $FILES /tmp/learned/
           for try in 1 2 3; do
             git fetch -q origin main
