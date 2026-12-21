@@ -379,10 +379,11 @@ GH = ('<a class="gh" href="{0}" rel="noreferrer" title="Read the code on GitHub"
       '-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49'
       ' 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>')
 
-WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
-       "A story rises when many independent outlets carry it.")
+WHO = ("Every two hours we read about 200 news outlets and gather each story under one headline. "
+       "The page leans toward calm, factual, in-depth reporting and away from outrage, rumor and clickbait; "
+       "a small AI model labels each story’s tone and depth. Fresh, widely reported news still comes first.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
-         "Everyone’s marks nudge the order and help separate the signal from the noise.")
+         "Everyone’s marks retune those leanings each update, so the page learns what readers find worth their time.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
 :root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;--sig:#0fa47a;--noi:#e8435a;
@@ -467,7 +468,7 @@ footer{color:var(--off);font-size:10px}
 .intro>div>p{margin:0 0 2px;color:var(--ink);font-size:12px;line-height:1.6}
 .intro{grid-row:2;grid-column:1}
 .ends{grid-row:2;grid-column:1;justify-self:end;align-self:start;display:flex;align-items:center;gap:12px}
-.gh{display:block;color:var(--off)}.gh:hover,.gh:focus-visible{color:var(--ink)}.gh svg{display:block;width:13px;height:13px}
+.gh{display:block;color:var(--off);opacity:.75}.gh:hover,.gh:focus-visible{opacity:1}.gh:hover,.gh:focus-visible{color:var(--ink)}.gh svg{display:block;width:13px;height:13px}
 .cup{display:flex;align-items:center;gap:6px;margin-top:0;
 color:var(--off);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .cup:hover,.cup:focus-visible{color:var(--ink);text-decoration:none}
