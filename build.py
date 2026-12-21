@@ -352,7 +352,7 @@ def line(s):
 # The masthead's 80s terminal face (DEC VT320), fetched only for the letters it uses.
 FONT = "https://fonts.googleapis.com/css2?family=VT323&amp;text=Lossless%20Press&amp;display=swap"
 # Cloudflare Web Analytics: cookie-free visit counts. The token is public (it is in the page); empty turns it off.
-BEACON = ""
+BEACON = "e863079132244538a471b2ffb0852d1b"
 # Ko-fi page name (the part after ko-fi.com/); empty hides the support links.
 KOFI = "losslesspress"
 # The Ko-fi link at the right of the "What is this?" row: a pixel cup in the masthead's terminal style,
