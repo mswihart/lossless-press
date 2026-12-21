@@ -9,10 +9,6 @@ on:
         description: "Run id of an earlier Lab run: use its stories instead of fetching (within 6 hours)"
         type: string
         default: ""
-      force:
-        description: "Run the trial even if today's Lab runs have used their share of the free AI budget"
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -41,25 +37,7 @@ jobs:
           CF_ACCOUNT_ID: 2cb6c25d8e01f6830f241e20aff2ca5e
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: python embed.py
-      # Each trial costs ~1,000 of Workers AI's 10,000 free neurons a day (reset 00:00 UTC), and the live site's
-      # tagger, grouping and editor's last look need the rest. On 2026-12-21 six Lab trials used it all up by
-      # 02:30 UTC, and the site ran without them for the rest of the day. So: two Lab trials a UTC day.
-      - name: Daily budget check
-        id: budget
-        env:
-          GH_TOKEN: ${{ github.token }}
-          FORCE: ${{ inputs.force }}
-        run: |
-          today=$(date -u +%Y-%m-%d)
-          n=$(gh api "repos/${{ github.repository }}/actions/workflows/lab.yml/runs?created=>=${today}T00:00:00Z&per_page=100" \
-                --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }} and .conclusion != \"cancelled\" and .conclusion != \"skipped\")] | length")
-          echo "Lab runs so far today (UTC): $n"
-          if [ "$n" -ge 2 ] && [ "$FORCE" != "true" ]; then
-            echo "::notice::Trial skipped: two Lab trials already ran today, and the live site needs the rest of the free AI budget. Run with force to override."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          fi
       - name: Front page trial against the live page (saved in the artifact only)
-        if: ${{ steps.budget.outputs.skip != 'true' }}
         continue-on-error: true
         env:
           CF_ACCOUNT_ID: 2cb6c25d8e01f6830f241e20aff2ca5e
