@@ -6,7 +6,7 @@ does it change something real, does it report something that happened, does it l
 something, does the headline make it clear, and is there a new fact in it? Outlet count is only a credibility check: it stops counting at three outlets. For the
 stories that come out on top it also picks the clearest headline among the outlets that carry them.
 
-It never touches the live page. The Rebuild workflow runs it after publishing, about every eight hours, and it
+It never touches the live page. The Rebuild workflow runs it after publishing, about every twelve hours, and it
 stops by itself after MAX_REPORTS. Reports go in trial/: latest.md, one file per run, and one .json per run
 with every story's scores and the reason given.
 
@@ -17,6 +17,7 @@ import argparse
 import html
 import json
 import math
+import random
 import re
 import shutil
 import tempfile
@@ -31,9 +32,9 @@ from review import MODEL, SECTION_HELP
 
 HERE = Path(__file__).parent
 OUT = HERE / "trial"
-EVERY_H, MAX_REPORTS = 7.5, 21   # three a day for a week
+EVERY_H, MAX_REPORTS = 11.5, 14  # two a day for a week
 SHOWN = 6                        # headlines per section in the report
-FROM_LIVE, FROM_REST = 8, 5      # stories judged per section: the live page's, and promising ones it left out
+FROM_LIVE, FROM_REST = 6, 5      # stories judged per section: the live page's, and promising ones it left out
 BATCH, SUMMARY = 9, 350          # stories per question to the model; characters of summary it sees
 
 # What each answer (0-3) is worth, and the little that coverage and freshness add.
@@ -58,7 +59,8 @@ clarity - would a reader know what happened from the headline alone?
  0 withheld, teasing or a question  1 vague or loaded  2 mostly clear  3 plain: who did what
 
 Also give "why": what actually happened and why it matters or doesn't, in at most 15 plain words.
-Keep claims as claims: if one side accuses, alleges or says something, write that they say so, not that it is true. And
+Keep claims as claims: if one side accuses, alleges or says something, write that they say so, not that it is true.
+That is about wording only: a serious accusation or official finding is itself an event, so do not lower its scores. And
 "section": the one section a reader would look for it in:
 """
 SCORE = {"type": "integer", "minimum": 0, "maximum": 3}
@@ -131,7 +133,7 @@ def one_line(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
-def judge(cf, stories, about):
+def judge_once(cf, stories, about):
     """{id: {scores, why, section}} for every story the model answered properly."""
     help_ = "\n".join(f"- {k}: {v}" for k, v in SECTION_HELP.items())
 
@@ -150,6 +152,22 @@ def judge(cf, stories, about):
         for r in ex.map(batch, [stories[i:i + BATCH] for i in range(0, len(stories), BATCH)]):
             judged.update(r)
     return judged
+
+
+def judge(cf, stories, about):
+    """Judge every story twice, in different company, and average: a small model's scores shift with what else is
+    in the batch. "wobble" is how far the two totals were apart, so the reports show how steady the scores are."""
+    again = random.Random(7).sample(stories, len(stories))
+    one, two = judge_once(cf, stories, about), judge_once(cf, again, about)
+    out = {}
+    for s in stories:
+        a, b = one.get(s["id"]), two.get(s["id"])
+        if a and b:
+            out[s["id"]] = {**a, **{q: (a[q] + b[q]) / 2 for q in WORTH},
+                            "wobble": round(abs(sum(w * (a[q] - b[q]) for q, w in WORTH.items())), 2)}
+        elif a or b:
+            out[s["id"]] = {**(a or b), "wobble": None}
+    return out
 
 
 def clearest(cf, stories, titles):
@@ -238,7 +256,7 @@ def report(now, live, new, judged, named, by_id):
             "| Story | Consequence | Substance | Insight | New | Clarity | Outlets | Total |", "|---|---|---|---|---|---|---|---|"]
     for i in sorted(judged, key=lambda i: -value(by_id[i], judged[i])):
         j, s = judged[i], by_id[i]
-        out.append(f"| {md(s['title'])} | {j['consequence']} | {j['substance']} | {j['insight']} | {j['new']} | {j['clarity']} | {s['reach']} | {value(s, j)} |")
+        out.append(f"| {md(s['title'])} | {' | '.join(f'{j[q]:g}' for q in ('consequence', 'substance', 'insight', 'new', 'clarity'))} | {s['reach']} | {value(s, j)} |")
     return "\n".join(out + ["", "</details>", ""])
 
 
@@ -290,6 +308,8 @@ def main():
         "live_lead": lead, "trial_lead": new[0] and new[0]["id"],
         "stories": [{"id": i, "title": by_id[i]["title"], "clearest": (named.get(i) or [None])[0], "reach": by_id[i]["reach"],
                      "total": value(by_id[i], j), **j} for i, j in judged.items()]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    gaps = [j["wobble"] for j in judged.values() if j["wobble"] is not None]
+    print(f"trial: the two passes differed by {sum(gaps) / max(len(gaps), 1):.2f} points on average, most {max(gaps, default=0)}")
     print(f"trial: {len(judged)}/{len(chosen)} judged, {sum(map(bool, about.values()))} with summaries; "
           f"tokens in {tagger.USED['in']}, out {tagger.USED['out']}")
 
