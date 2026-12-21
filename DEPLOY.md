@@ -43,7 +43,16 @@ The tagger runs on Cloudflare's free AI allowance. In the dashboard, under AI > 
 Without these the tagger skips itself and the page builds as before.
     python3 fetch.py && python3 tagger.py && python3 build.py && npx wrangler deploy
 
-Running this every two hours needs a scheduler (for example a GitHub Actions workflow); that is the next step.
+## Every two hours, automatically
+
+The Rebuild workflow (.github/workflows/rebuild.yml) runs these steps on GitHub Actions and commits what the site learned back to the repository. The Worker starts it: wrangler.toml's `[triggers]` cron calls `scheduled()` in worker/index.js, which asks GitHub to run the workflow. For that:
+
+1. Make a GitHub fine-grained token for your copy of the repository with only "Actions: Read and write", and save it on the Worker:
+
+       npx wrangler secret put GH_DISPATCH_TOKEN
+
+2. In the repository's Settings > Secrets and variables > Actions, add `CLOUDFLARE_API_TOKEN` (for `wrangler deploy`), `LP_EXPORT_TOKEN` and `CF_API_TOKEN`.
+3. Change the account ID, site address and repository name in rebuild.yml and worker/index.js to yours.
 
 ## What the endpoint guards
 
@@ -56,7 +65,7 @@ Running this every two hours needs a scheduler (for example a GitHub Actions wor
 
 1. Install Python 3 from python.org. On the installer's first screen, tick "Add python.exe to PATH".
 2. Install Node.js (the LTS version) from nodejs.org.
-3. Unzip lossless-press.zip, open the lossless-press folder, right-click an empty spot and choose "Open in Terminal".
+3. Download this repository (the green Code button, then Download ZIP) and unzip it, open the lossless-press folder, right-click an empty spot and choose "Open in Terminal".
 4. Run the steps above with two changes:
    - Type `python` where the steps say `python3`.
    - Run each command on its own line instead of joining them with `&&`.
