@@ -36,7 +36,7 @@ from review import MODEL, SECTION_HELP
 
 HERE = Path(__file__).parent
 OUT = HERE / "trial"
-EVERY_H, MAX_REPORTS = 11.5, 14  # two a day for a week
+EVERY_H, MAX_REPORTS = 11, 14    # two a day for a week (rebuilds run every two hours)
 SHOWN = 6                        # headlines per section in the report
 FROM_LIVE, FROM_REST = 6, 5      # stories judged per section: the live page's, and promising ones it left out
 BATCH, SUMMARY = 8, 150          # stories per question to the model; characters of each summary it sees
