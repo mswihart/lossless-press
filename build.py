@@ -404,7 +404,7 @@ HAT = ('<svg class="cap" viewBox="0 0 19 16" aria-hidden="true">'
 
 WHO = ("Every two hours we read hundreds of news outlets and gather each story under one headline. "
        "The page leans toward substantive reporting and away from outrage, rumor and clickbait; "
-       "each story is scored on tens of thousands of traits: which outlet ran it, the words in its headline, how many others carry it, and how calm, factual and deep it is. Fresh, widely reported news still comes first.")
+       "each story is weighed on tens of thousands of traits.")
 MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
          "Everyone’s marks retune those leanings each update, so the page learns what readers find worth their time.")
 CSS = """
