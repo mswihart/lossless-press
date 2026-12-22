@@ -66,6 +66,7 @@ def when(s):
 def clean(title, source, via=None):
     """Plain text headline and the outlet to credit."""
     t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", title))).strip()
+    t = re.sub(r"^exclusive\s*[-:–—]\s*(?=\S+ \S)", "", t, flags=re.I)
     if via == "google":  # one outlet read through Google News search: "Headline - Outlet", credit the source
         head, sep, pub = t.rpartition(" - ")
         while sep and head.endswith(" - " + pub):  # the page's own title may carry the name too
@@ -157,7 +158,7 @@ def load(now):
             host = (urlsplit(link).hostname or "").removeprefix("www.")
             if credit.lower() in never or any(host == n or host.endswith("." + n) for n in never):
                 continue
-            items.append({"id": hashlib.sha1(link.encode()).hexdigest()[:8], "title": title, "credit": credit,
+            items.append({"via": it.get("via"), "id": hashlib.sha1(link.encode()).hexdigest()[:8], "title": title, "credit": credit,
                           "source": src["name"], "link": link, "age": max(age, 0), "words": words(title),
                           "signal": src.get("signal", False) or title.endswith("..."),  # cut-off titles only rank
                           "home": src["section"]})
@@ -333,7 +334,7 @@ def stories(items, vectors=None, where=None):
         # only (a small model calls too much "us"): "abroad" moves a story out of U.S. News, never into it.
         if section == "domestic" and any(where.get(i["id"]) == "abroad" for i in g):
             section = "international"
-        out.append({**{k: x for k, x in lead.items() if k != "vec"}, "links": {i["link"] for i in g},
+        out.append({**{k: x for k, x in lead.items() if k != "vec"}, "links": {l for i in g for l in (i["link"], i["via"]) if l},
                     "first": max(i["age"] for i in g), "reach": reach, "score": reach + 2 * fresh,
                     "also": also, "section": section})
     return sorted(out, key=lambda s: -s["score"])
@@ -724,6 +725,49 @@ def shortest_version(s):
     return {**s, "title": best["title"], "credit": best["credit"], "link": best["link"], "also": also}
 
 
+# Which version of a story to link to: one a reader can open, straight from the outlet, if it tells the story as well.
+PAYWALL = json.loads((HERE / "sources.json").read_text(encoding="utf-8")).get("paywall", {})
+WALLS = {outlet(n): cost for kind, cost in (("closed", 3), ("limited", 2)) for n in PAYWALL.get(kind, [])}
+MIDDLEMEN = ("news.google.com", "memeorandum.com", "techmeme.com")  # pages about a story, not the story
+ALIKE = 0.5  # how much two headlines must overlap (0 to 1) to say about the same; below this, a swap changes the story told
+
+
+def trouble(v):
+    """How hard a version is to reach: 0 is free and direct."""
+    at = urlsplit(v["link"])
+    host = (at.hostname or "").removeprefix("www.")
+    gift = re.search(r"(^|&)(unlocked_article_code|gift|giftCopy|accessToken|reflink)=", at.query)  # opened by the outlet itself
+    return (0 if gift else WALLS.get(outlet(v["credit"]), 0)) + (host in MIDDLEMEN)
+
+
+def open_version(s):
+    """s, or a copy with the easiest version to open among outlets whose headline says about the same."""
+    if not trouble(s):
+        return s
+    stem = lambda t: {w[:5] for w in words(t)}
+    mine = stem(s["title"])
+    newest = min([s["age"]] + [a["age"] for a in s.get("also", []) if "age" in a])
+    found = []
+    for a in s.get("also", []):
+        t = a.get("title") or ""
+        theirs = stem(t)
+        alike = 2 * len(mine & theirs) / ((len(mine) + len(theirs)) or 1)
+        if (trouble(a) < trouble(s) and alike >= ALIKE and len(t.split()) >= BANNER_WORDS
+                and not LEFTOVER.search(t) and not t.rstrip(" ’”'\"").endswith("?") and not t.isupper()
+                and a.get("age", newest) <= newest + BANNER_STALE_H):
+            found.append((trouble(a), -alike, len(t), a["link"], a))
+    if not found:
+        return s
+    best = min(found)[-1]
+    also = [{k: s[k] for k in ("title", "credit", "link", "age")}] + [a for a in s["also"] if a is not best]
+    return {**s, "title": best["title"], "credit": best["credit"], "link": best["link"], "also": also}
+
+
+def shown(s, lead=False):
+    """The story as the page tells it."""
+    return open_version(shortest_version(s) if lead and not s.get("edited") else s)
+
+
 def pick_banner(ranked, banner_id=None):
     """The main headline: a starred id in approvals.txt, or the highest-ranked story that can carry the page:
     U.S. or international news, told as a statement rather than a question, in at least BANNER_REACH outlets.
@@ -860,11 +904,11 @@ def render(ranked, preview, banner_id, now, fragment, pct, prev=None):
                 f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span>'
                 '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct, prev) + '</div>')
     if banner:
-        body.append(f'<section class="b"><ul>{line(banner if banner.get("edited") else shortest_version(banner))}</ul></section>')
+        body.append(f'<section class="b"><ul>{line(shown(banner, lead=True))}</ul></section>')
     for key, name in SECTIONS.items():
         picked = sorted((s for s in ranked if s is not banner and s["section"] == key), key=lambda s: -s["s"])
         if picked:
-            rows = "".join(line(s) for s in picked[:PER_SECTION])
+            rows = "".join(line(shown(s)) for s in picked[:PER_SECTION])
             body.append(f'<section><h2>{html.escape(name)}</h2><ul>{rows}</ul></section>')
     body.append(f'<footer>Updates every two hours. Tap a story’s wave to mark it signal, again for noise. Hold a headline to share it.'
                 + f'<br>© {now.year} Lossless Press. Headlines belong to their publishers; every story links to the original.'
@@ -1023,8 +1067,7 @@ def main():
     save_cycle(ranked, pct, now)
     banner = pick_banner(ranked, banner_id)
     if banner:  # in the run's log: the masthead as built, the version shown, and every outlet's version of it
-        shown = banner if banner.get("edited") else shortest_version(banner)
-        print(f"masthead: {shown['title']} (built as: {banner['title']}, {banner['credit']})")
+        print(f"masthead: {shown(banner, lead=True)['title']} (built as: {banner['title']}, {banner['credit']})")
         for a in banner["also"]:
             print(f"  also: {a.get('title', '?')} ({a['credit']}, {age_label(a.get('age', 0))})")
     if not args.fragment:

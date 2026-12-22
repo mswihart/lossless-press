@@ -443,7 +443,8 @@ def main():
     (OUT / "input.json").write_text(json.dumps({  # what the scheduled Claude task judges
         "at": stamp, "live": {"lead": lead, "page": page}, "small": small,
         "stories": [{**facts(s), "coverage": about[s["id"]],
-                     "headlines": [{k: h[k] for k in ("title", "credit")} for h in says[s["id"]]]} for s in chosen],
+                     "headlines": [{**{k: h[k] for k in ("title", "credit")}, **({"hard_to_open": True} if build.trouble(h) else {})}
+                                   for h in says[s["id"]]]} for s in chosen],
         "more": [facts(s) for s in extra]}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"trial: {len(chosen)} stories saved for Claude to judge, and {len(extra)} further headlines")
 

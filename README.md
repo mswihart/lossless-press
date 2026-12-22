@@ -44,6 +44,7 @@ Workflows in `.github/workflows/`: **Rebuild** (the live site), **Lab** (fetch t
 - Each section shows its ten stories with the highest chance of being signal. The banner is the top story overall; before anyone marks anything, that is the most widely carried recent story.
 - `learn.py` fits weights on each story's attributes (outlet, section, reach, headline shape, words, tagger labels) to readers' marks. It starts from a stated lean toward calm, factual, in-depth reporting, and readers' marks pull it away from that the more they agree.
 - The line under the masthead shows the cycle's signal percent. Tapping it opens a breakdown of what moved it since the last update, by category (the last cycle's figures are kept in cycle.json).
+- A story links to a version readers can open: straight from the outlet and not paywalled (the `paywall` list in `sources.json`), when that outlet's headline says about the same.
 - A headline's own words can move it to another section (`KEYWORDS` in `build.py`).
 
 **Guards against brigading:** one mark per reader per story; each reader counts once per attribute; marks fade with a 30-day half-life; and weights start from an even prior, so several readers must agree before anything moves.
