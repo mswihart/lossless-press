@@ -1,18 +1,24 @@
 """Story pairs for Max to judge: which of two matters more? The answers teach the front page editor, and measure it.
 
     python3 pairs.py          make this round's pairs from the editor's latest judgments (site/desk.html, site/pairs.json)
-    python3 pairs.py --pull   download the answers into trial/choices.json, for the editor's brief (memory.py)
+    python3 pairs.py --pull   download the answers into trial/choices.enc, for the editor's brief (memory.py)
+
+The answers are private and this repository is not, so they are kept here locked: anyone can lock with desk.pem, but only
+the editor's scheduled task has the key that opens them (LP_DESK_KEY).
 
 Every answer first tests the editor, which scored both stories before Max saw them, and then teaches it. One in HOLD is
 kept back: it counts in the score, but never appears in this repository, where the editor could read it. Those stay in
 the site's database as an exam for comparing models or instructions. No AI here.
 """
 import argparse
+import base64
 import hashlib
 import hmac
 import json
 import os
 import random
+import subprocess
+import tempfile
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -22,7 +28,8 @@ from picks import WORTH, value
 
 HERE = Path(__file__).parent
 JUDGED = HERE / "judged.json"          # the list the editor judged (from its branch), and picks.json, what it made of it
-CHOICES = HERE / "trial" / "choices.json"
+CHOICES = HERE / "trial" / "choices.enc"
+LOCK = HERE / "desk.pem"
 KINDS = (("lead", 1), ("contested", 4), ("close", 6), ("any", 4))  # pairs per round; the mix stays fixed so rounds compare
 HOLD = 5
 CLOSE = 1.5                            # points apart, of about 12.6, that count as a close call
@@ -115,6 +122,24 @@ def taught(answers, secret):
     return out
 
 
+def lock(data):
+    return subprocess.run(["openssl", "cms", "-encrypt", "-binary", "-aes256", "-outform", "PEM", str(LOCK)],
+                          input=json.dumps(data, ensure_ascii=False).encode(), capture_output=True, check=True).stdout
+
+
+def unlock(locked, key):
+    """The answers, opened with the short form of the private key: its 32 bytes, in URL-safe base64."""
+    raw = base64.urlsafe_b64decode(key + "=" * (-len(key) % 4))
+    der = bytes.fromhex("30310201010420") + raw + bytes.fromhex("a00a06082a8648ce3d030107")  # as OpenSSL reads a P-256 key
+    pem = "-----BEGIN EC PRIVATE KEY-----\n" + base64.encodebytes(der).decode() + "-----END EC PRIVATE KEY-----\n"
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "key").touch(0o600)
+        (Path(d) / "key").write_text(pem)
+        done = subprocess.run(["openssl", "cms", "-decrypt", "-binary", "-inform", "PEM", "-inkey", f"{d}/key", "-recip", str(LOCK)],
+                              input=locked, capture_output=True, check=True)
+    return json.loads(done.stdout)
+
+
 def pull():
     url, secret = os.environ.get("LP_VOTES_URL"), os.environ.get("LP_EXPORT_TOKEN")
     if not (url and secret):
@@ -124,7 +149,7 @@ def pull():
     with urllib.request.urlopen(req, timeout=30) as r:
         answers = json.loads(r.read(50_000_000))
     CHOICES.parent.mkdir(exist_ok=True)
-    CHOICES.write_text(json.dumps({"score": score(answers), "choices": taught(answers, secret)}, ensure_ascii=False, indent=1), encoding="utf-8")
+    CHOICES.write_bytes(lock({"score": score(answers), "choices": taught(answers, secret)}))
     print(f"pairs: {len(answers)} answers so far")
 
 

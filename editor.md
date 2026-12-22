@@ -14,9 +14,11 @@ different outlets tell it: judge the whole event, not the narrowest angle on it.
 1. `git fetch origin`. If `origin/claude/front-page-editor` exists, check that branch out and merge `origin/main` into
    it (for conflicts in `trial/`, take main's copy). Otherwise create `claude/front-page-editor` from `origin/main`.
 2. Read `trial/input.json`. If it doesn't exist, or `trial/claude/<its "at">.json` already exists, stop: nothing to do.
-3. Run `python3 trial.py --brief` and read all of it: the publisher's rulings, the publisher's choices between pairs of stories,
+3. Run `python3 trial.py --brief` (here and in step 5 with `LP_DESK_KEY` set, if your task gives you that key; never write the key
+   to a file or a commit) and read all of it: the publisher's rulings, the publisher's choices between pairs of stories,
    your lessons, and how your earlier calls look now. The rulings outrank everything else here, then the choices; the lessons
-   are your own and can be wrong.
+   are your own and can be wrong. The choices are private, and whatever you write is published: never quote, describe or hint at
+   one, or at Max's reason for it, in your answers, a commit or your last message.
 4. Read every story, then judge them yourself, comparing them with each other. Don't write a script to score them.
    Save your answers as `trial/claude/<at>.json` in the form below.
 5. Run `python3 trial.py --editor trial/claude/<at>.json`. If it lists problems, fix your answers and run it again.
@@ -86,7 +88,8 @@ Add both of these to your answers, beside `lead`:
   chamber isn't law yet: weigh the final one higher"), never a fact about the news, and never a reason to favor or punish a
   person, party, country or outlet. It is about what matters, not about what other outlets cover most.
 - **for**, **against**: lessons that today's evidence bears out or contradicts. Name the story on today's list, or
-  the publisher's choice (`"story": "C1a2b3c"`), that shows it, and how, in `because`. A choice counts once for each lesson. Leave a lesson
+  the publisher's choice (`"story": "C1a2b3c"`), that shows it, and how, in `because`. A choice counts once for each lesson, and its `because` is just
+  `"private"`. A new lesson drawn from choices states the general rule, and its `because` says only "the publisher's choices". Leave a lesson
   out when today says nothing about it. Agreeing with a lesson isn't evidence for it.
 
 A lesson is on trial until two later days bear it out, and is dropped if it is contradicted more often than confirmed or never
