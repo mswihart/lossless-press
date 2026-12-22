@@ -11,6 +11,7 @@ list is never more than two hours old when the editor reads it. The answers reac
 
     python trial.py            save the stories to judge (needs items.json and site/index.html)
     python trial.py --small    also have the small model judge (needs CF_ACCOUNT_ID, CF_API_TOKEN; uses the AI budget)
+    python trial.py --brief    print what the editor should remember before it judges (memory.py)
     python trial.py --editor trial/claude/<at>.json    report on Claude's answers
 
 Each run also saves the stories it judged in trial/input.json. A scheduled Claude task reads that, judges the same
@@ -31,6 +32,7 @@ from pathlib import Path
 
 import build
 import learn
+import memory
 import tagger
 from picks import WORTH, value
 from review import MODEL, SECTION_HELP
@@ -42,6 +44,8 @@ FROM_TOP, FROM_REST = 7, 5       # stories judged per section: the most widely c
 BATCH, SUMMARY = 8, 150          # stories per question to the model; characters of each summary it sees
 ANGLES, ANGLES_CLAUDE = 3, 8      # outlets' versions of a story shown to the small model, and to Claude
 HEADLINES = 14                   # outlets' headlines Claude may choose from
+MORE, MORE_H, PER_OUTLET = 38, 36, 4  # further headlines per section it may pull from: how many, how old, and from one outlet
+PULLED = 12                      # the most it may pull
 
 SYSTEM = ("You judge news stories for a front page whose purpose is to help readers understand what is actually "
           "happening. Be strict and use the whole scale. Popularity, fame and controversy count for nothing. The "
@@ -142,6 +146,26 @@ def pool(ranked, lead):
         rest = [s for s in ranked if s["section"] == key and s["reach"] >= 2 and s["id"] not in have]
         out += sorted(rest, key=promise, reverse=True)[:FROM_REST]
     return out
+
+
+def further(ranked, chosen):
+    """Headlines the shortlist left out, so a story only one good outlet has can still be found by the editor."""
+    have, out = {s["id"] for s in chosen}, []
+    for key in build.SECTIONS:
+        n, used = 0, {}
+        for s in sorted((s for s in ranked if s["section"] == key and s["id"] not in have and s["age"] <= MORE_H), key=promise, reverse=True):
+            o = build.outlet(s["credit"])
+            if n < MORE and used.get(o, 0) < PER_OUTLET:
+                used[o], n = used.get(o, 0) + 1, n + 1
+                out.append(s)
+    return out
+
+
+def marks(s, votes):
+    """Readers' marks on any version of a story: {"signal": n, "noise": n}, or None."""
+    mine = [next((v["v"] for i, v in r.items() if i in s), None) for r in votes.values()]
+    n = {k: mine.count(k) for k in ("signal", "noise")}
+    return n if any(n.values()) else None
 
 
 # --- asking the model -------------------------------------------------------------------------------------------
@@ -294,12 +318,33 @@ def ids(new):
     return {"lead": new[0] and new[0]["id"], "page": {k: [s["id"] for s in v] for k, v in new[1].items()}}
 
 
-def editor(path):
-    """Check Claude's answers to trial/input.json and report on them, beside the live page and the small model's."""
+def desk():
+    """trial/input.json, with each story's links put back from trial/links.json (kept apart: the editor needn't read them)."""
     data = json.loads((OUT / "input.json").read_text(encoding="utf-8"))
+    try:
+        kept = json.loads((OUT / "links.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        kept = {}
+    if kept.get("at") == data["at"]:
+        for s in data["stories"] + data.get("more", []):
+            s.update(kept["stories"].get(s["id"], {}))
+    for s in data["stories"] + data.get("more", []):
+        s.setdefault("links", sorted({s["link"], *(h["link"] for h in s["headlines"])}))
+    return data
+
+
+def editor(path):
+    """Check Claude's answers to trial/input.json, save them for the live page, and record what it called and learned."""
+    data = desk()
     by_id = {s["id"]: s for s in data["stories"]}
+    more = {s["id"]: s for s in data.get("more", [])}
     a = json.loads(Path(path).read_text(encoding="utf-8"))
+    pulled = [x["id"] for x in a.get("stories") or [] if isinstance(x, dict) and x.get("id") in more]
+    by_id.update({i: more[i] for i in pulled})  # a story it pulled from the further headlines is judged like the rest
+    data["stories"] += [more[i] for i in dict.fromkeys(pulled)]
     judged, named, folded, bad = {}, {}, {}, []
+    if len(pulled) > PULLED:
+        bad.append(f"more: {len(pulled)} pulled, at most {PULLED}")
     for x in a.get("stories") or []:
         s = by_id.get(x.get("id"))
         if not s or s["id"] in judged:
@@ -314,6 +359,8 @@ def editor(path):
             wrong.append("why")
         if x.get("same_as") is not None and (x["same_as"] not in by_id or x["same_as"] == s["id"]):
             wrong.append("same_as")
+        if x.get("lasts") not in ("day", "week", "longer"):
+            wrong.append("lasts")
         if wrong:
             bad.append(f"{s['id']}: check {', '.join(wrong)}")
             continue
@@ -329,6 +376,7 @@ def editor(path):
         bad.append("lead: must be on the list, U.S. or international, in two or more outlets, and not a duplicate")
     if not isinstance(a.get("lead_why"), str):
         bad.append("lead_why: missing")
+    bad += memory.check(a, data["at"], {s["id"] for s in data["stories"] + data.get("more", [])})
     if bad:
         raise SystemExit("Problems to fix:\n" + "\n".join(bad))
     page = arrange([s for s in by_id.values() if s["id"] not in folded], judged, lead)
@@ -342,21 +390,25 @@ def editor(path):
     (OUT / "claude").mkdir(parents=True, exist_ok=True)
     (OUT / "claude" / f"{data['at']}.md").write_text(text, encoding="utf-8")
     (OUT / "latest-claude.md").write_text(text, encoding="utf-8")
+    memory.record(data, judged, named, lead["id"], a, value)
     # For the live page (picks.py): every pick carries its story's links, because ids change as outlets update.
     (OUT / "claude" / "latest.json").write_text(json.dumps({
         "at": data["at"], "lead": lead["id"], "lead_why": one_line(a["lead_why"])[:300],
-        "stories": [{"id": i, "links": by_id[i].get("links") or sorted({by_id[i]["link"], *(h["link"] for h in by_id[i]["headlines"])}),
+        "stories": [{"id": i, "links": by_id[i]["links"],
                      "title": named[i][0], "link": named[i][2], "same_as": folded.get(i), **j} for i, j in judged.items()]},
         ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"editor: {len(judged)} stories judged, {len(folded)} folded; see trial/latest-claude.md")
+    print(f"editor: {len(judged)} stories judged, {len(pulled)} of them pulled in, {len(folded)} folded; see trial/latest-claude.md")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--page", default=str(HERE / "site" / "index.html"), help="the live page to compare with")
     ap.add_argument("--editor", metavar="ANSWERS", help="report on Claude's answers to trial/input.json")
+    ap.add_argument("--brief", action="store_true", help="print what the editor should remember before it judges")
     ap.add_argument("--small", action="store_true", help="also have the small model judge (uses the daily Workers AI budget)")
     args = ap.parse_args()
+    if args.brief:
+        return print(memory.brief(desk()))
     if args.editor:
         return editor(args.editor)
     now = datetime.now(timezone.utc)
@@ -380,13 +432,20 @@ def main():
             small = small_model(stamp, now, chosen, about, by_id, titles, lead, page)
         except Exception as e:  # out of budget or unavailable: Claude still gets the stories
             print(f"trial: small model unavailable ({type(e).__name__}: {str(e)[:120]})")
+    extra, votes = further(ranked, chosen), learn.read(learn.VOTES, {})
+    says = {s["id"]: [dict(zip(("title", "credit", "link"), w)) for w in wordings(s, titles, HEADLINES if s in chosen else 1)]
+            for s in chosen + extra}
+    facts = lambda s: {**{k: s[k] for k in ("id", "title", "credit", "reach", "section")}, "age": round(s["age"], 1),
+                       **({"marks": m} if (m := marks({memory.key(l) for l in s["links"]}, votes)) else {})}
+    (OUT / "links.json").write_text(json.dumps({"at": stamp, "stories": {  # for the script, not the editor: see desk()
+        s["id"]: {"link": s["link"], "links": sorted(s["links"]), "headlines": says[s["id"]]} for s in chosen + extra}},
+        ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "input.json").write_text(json.dumps({  # what the scheduled Claude task judges
         "at": stamp, "live": {"lead": lead, "page": page}, "small": small,
-        "stories": [{**{k: s[k] for k in ("id", "title", "credit", "link", "reach", "section")}, "age": round(s["age"], 1),
-                     "coverage": about[s["id"]], "links": sorted(s["links"]),
-                     "headlines": [dict(zip(("title", "credit", "link"), w)) for w in wordings(s, titles, HEADLINES)]}
-                    for s in chosen]}, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"trial: {len(chosen)} stories saved for Claude to judge")
+        "stories": [{**facts(s), "coverage": about[s["id"]],
+                     "headlines": [{k: h[k] for k in ("title", "credit")} for h in says[s["id"]]]} for s in chosen],
+        "more": [facts(s) for s in extra]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"trial: {len(chosen)} stories saved for Claude to judge, and {len(extra)} further headlines")
 
 
 def small_model(stamp, now, chosen, about, by_id, titles, lead, page):

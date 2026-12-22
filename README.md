@@ -29,6 +29,7 @@ It then commits what the site learned (attrs.json, tags.json, vocab.json, votes.
 | `review.py` | The editor's last look: a model can merge two headlines about the same event or move one to the right section. It never rewrites anything. Changes are logged in `review.json`. |
 | `build.py` | Groups articles into stories, ranks them and writes the page. |
 | `trial.py`, `editor.md`, `trial/` | The front page editor's desk: after each rebuild `trial.py` saves the likeliest stories, a scheduled Claude task judges them by the brief in `editor.md`, and the checked answers go to the branch `claude/front-page-editor`. |
+| `memory.py`, `taste.md` | What the editor remembers and learns: the publisher's rulings (`taste.md`), its calls of the last two weeks, and a short list of lessons that stay only if later days bear them out. |
 | `picks.py` | Applies those answers to the live page: main story, order, sections and headlines. |
 | `worker/` | The Cloudflare Worker: serves the page and stores marks in a D1 database (`schema.sql`). |
 | `sources.json` | The source list and each source's home section. Signal sources only help rank; `never` lists outlets that are never shown. |
