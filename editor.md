@@ -51,7 +51,8 @@ Scores are whole numbers from 0 to 3. Use the whole range: if most stories come 
 - **headline**: the number of the plainest accurate headline in the story's `headlines` list (1 is the first). Prefer who did
   what, with no teasing, loaded words or leftovers like "watch". It must report the main event, not a side detail, and the
   part of it that matters: for a poll barely won after a forty-point drop, the drop, not the win. Never pick one that holds
-  back a name or fact ("another name surges"). For the lead, take the shortest headline that still says all this.
+  back a name or fact ("another name surges"). When two say it about equally well, prefer one without
+  `hard_to_open` (a paywall or a detour). For the lead, take the shortest headline that still says all this.
 - **same_as**: the id of another story on the list that reports the same event, if there is one and it is the better entry;
   otherwise null.
 - **lasts**: how long this will matter: "day" (gone tomorrow), "week", or "longer". It doesn't change the ranking; it is a

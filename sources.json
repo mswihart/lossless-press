@@ -1,5 +1,10 @@
 {
  "_note": "Mirrors the Wire Desk Sources sheet. 'section' is where a source's stories land unless a headline's words place it elsewhere. 'signal' sources only help rank stories; they are not shown. X is curated by hand and has no feed. 'never' lists outlets that are never shown, by site or by name, even when another feed links to them. Entries marked untested were added Dec 3 without a live check; fetch.py reports any that fail. 'via': 'google' marks an outlet read through Google News search (site:...), for outlets whose own feed is gone or refuses feed readers; its headlines end in ' - Outlet', which build.py removes.",
+ "_paywall": "Outlets whose stories many readers can't open. 'closed': most need a subscription. 'limited': a few free stories or a sign-up. Sorted from general knowledge on 2026-12-21, not tested; correct as needed. When several outlets tell a story about as well, the page links to one that isn't listed here.",
+ "paywall": {
+  "closed": ["New York Times", "Wall Street Journal", "Washington Post", "Financial Times", "Bloomberg", "The Atlantic", "The Economist", "The New Yorker", "Wired", "Business Insider", "The Information", "Barron's", "The Telegraph", "The Spectator", "New Scientist", "STAT", "Foreign Affairs", "Foreign Policy", "Haaretz", "Nikkei Asia", "Boston Globe", "Los Angeles Times", "The Athletic", "New York Magazine", "Vulture", "Harper's", "MIT Technology Review", "First Things"],
+  "limited": ["Reuters", "MarketWatch", "Fortune", "Irish Times", "South China Morning Post", "National Review", "Rolling Stone", "USA Today", "The New Republic", "The Hindu", "Le Monde", "Moscow Times", "Forbes", "Japan Times"]
+ },
  "never": [
   "thefp.com",
   "The Free Press",
