@@ -1,55 +1,5 @@
 [
  {
-  "at": "2026-12-15T02:10:11+00:00",
-  "changes": [
-   {
-    "move": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
-    "from": "domestic",
-    "to": "international"
-   },
-   {
-    "move": "Fact Sheet: President Donald J. Trump Bolsters United States' Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers",
-    "from": "domestic",
-    "to": "international"
-   },
-   {
-    "move": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
-    "from": "domestic",
-    "to": "culture"
-   },
-   {
-    "move": "G20 Miami: Multiple leaders urge regulation of AI's rapid growth",
-    "from": "international",
-    "to": "tech"
-   },
-   {
-    "move": "More than 80 government agencies targeted by hackers exploiting Microsoft flaw: Report",
-    "from": "international",
-    "to": "tech"
-   },
-   {
-    "move": "Australia’s central bank sells nearly half its gold reserves in first sale since 1997",
-    "from": "international",
-    "to": "tech"
-   },
-   {
-    "move": "Archaeologists Kept Finding Mysterious, Doughy Blobs in the Amazon. What They Thought Was Fungus Turned Out to Be Centuries-Old Loaves of Bread",
-    "from": "tech",
-    "to": "culture"
-   },
-   {
-    "move": "Sweater science: Teaching an old fiber new tricks",
-    "from": "tech",
-    "to": "culture"
-   },
-   {
-    "move": "Haiku Activity & Contract Report, November 2026",
-    "from": "culture",
-    "to": "tech"
-   }
-  ]
- },
- {
   "at": "2026-12-15T04:10:33+00:00",
   "changes": [
    {
@@ -2703,6 +2653,15 @@
     "move": "Holy Land’s top Catholic leader visits flooded camp in Gaza",
     "from": "culture",
     "to": "international"
+   }
+  ]
+ },
+ {
+  "at": "2026-12-22T02:11:42+00:00",
+  "changes": [
+   {
+    "merge": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "into": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model"
    }
   ]
  }
