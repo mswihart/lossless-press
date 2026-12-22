@@ -86,6 +86,14 @@ function pick(v) {
 }
 const move = n => { show(n); scrollTo(0, 0); $("h").focus({ preventScroll: true }) };
 
+// What put the editor's choice ahead: the qualities it scored higher, the weightiest difference first.
+const QUALITY = { consequence: ["how much it changes", 1], insight: ["lasting insight", .9], substance: ["solid facts", .8], new: ["what is new", .5], clarity: ["a clear headline", .4] };
+function tipped(its, mine) {
+  const by = Object.keys(QUALITY).map(q => [q, (its.scores[q] - mine.scores[q]) * QUALITY[q][1]]).filter(x => x[1] > 0).sort((x, y) => y[1] - x[1]).slice(0, 2);
+  return by.length ? "Scored higher for " + by.map(([q]) => `${QUALITY[q][0]} (${its.scores[q]} to ${mine.scores[q]} out of 3)`).join(" and ") + "."
+    : "Scored no higher on any quality. Wider coverage or newer reports put it ahead.";
+}
+
 function finish() {
   $("pair").hidden = true; $("end").hidden = $("note").hidden = false; $("n").textContent = "";
   const done = pairs.filter(p => answers[p.id]), left = pairs.length - done.length;
@@ -98,7 +106,7 @@ function finish() {
     const mine = answers[p.id].pick, its = mine === "a" ? "b" : "a", li = document.createElement("li");
     const line = (t, c) => { const e = document.createElement("p"); e.textContent = t; if (c) e.className = c; return e };
     const b = document.createElement("button"); b.type = "button"; b.textContent = answers[p.id].why ? "Change" : "Say why"; b.onclick = () => { move(pairs.indexOf(p)); $("why").focus() };
-    li.append(line("You: " + p[mine].title), line("Editor: " + p[its].title), line("Its reason: " + p[its].why, "q"), b); return li;
+    li.append(line("You: " + p[mine].title), line("Editor: " + p[its].title), line(tipped(p[its], p[mine]), "q"), line("Its reason: " + p[its].why, "q"), b); return li;
   }));
   $("more").replaceChildren();
   if (left) { const b = document.createElement("button"); b.type = "button"; b.textContent = `Go to the ${left} you skipped`; b.onclick = () => move(pairs.findIndex(p => !answers[p.id])); $("more").append(b) }

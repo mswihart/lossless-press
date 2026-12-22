@@ -58,7 +58,11 @@ Scores are whole numbers from 0 to 3. Use the whole range: if most stories come 
   otherwise null.
 - **lasts**: how long this will matter: "day" (gone tomorrow), "week", or "longer". It doesn't change the ranking; it is a
   prediction your later runs will check.
-- **why**: what happened and why it matters or doesn't, in at most 20 plain words. Keep claims as claims: say who says so.
+- **why**: your reason for these scores, in at most 25 plain words: what the event changes or reveals, and for whom, or why it
+  matters little. The reader has already seen the headline, so never retell the story; the checker rejects a reason made mostly of the
+  headline's own words. Not "A judge blocked Trump's effort to limit funding" but "Limits how far a president can use money to
+  steer hospitals, though an appeal is likely." Not "Frankie Valli died at 92" but "A loss to pop music, but it changes
+  nothing for most readers." Use only what the coverage supports, and keep claims as claims: say who says so.
 
 **lead** is the one story a reader most needs to understand today. It can be U.S., international, or technology and business
 news (a turning point, not a product launch), not a question,
