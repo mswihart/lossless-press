@@ -418,8 +418,8 @@ CSS = """
 --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
 --term:"VT323",var(--mono);color-scheme:light}
 /* Dark mode is the same page inverted. */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;--halo:5;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;--halo:5;color-scheme:dark}
 body{background:var(--paper);color:var(--ink);font:13px/1.5 var(--mono);-webkit-text-size-adjust:100%}
 .w{max-width:34rem;margin:0 auto;padding-block:28px 48px;
 padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
@@ -615,15 +615,16 @@ const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(
  if(e.isIntersecting){vis.add(w);if(!w.on)setTimeout(()=>{w.on=true;kick()},still.matches?0:120+70*n++)}else vis.delete(w)}kick()});
 // Set a story's mark ("" clears it), from its wave or its card: save, send, repaint, nudge the live percent.
 const L=new Map();
-// The wave answers with its word for a moment, and the ring runs on through the masthead's wave, whose percent it moves.
-let ring=0;
+// The wave answers with its word for a moment, and the ring runs on through the masthead's wave, whose percent it moves:
+// mint for a signal mark, watermelon for noise, plain when a mark is cleared.
+let ring=0,hue="";
 const say=(w,t)=>{clearTimeout(w.st);w.b.querySelector("i")?.remove();const i=document.createElement("i");i.textContent=t;i.setAttribute("aria-hidden","true");
  w.b.append(i);w.st=setTimeout(()=>i.remove(),2600)};
 // The question under the story just read, if one is showing; hush() takes it away.
 let q=null;
 const hush=()=>{if(!q)return;q.row.remove();const w=L.get(q.a);if(w)w.ask=false;q=null;try{sessionStorage.removeItem("lp-read")}catch(e){}};
 const mark=(a,v)=>{const id=a.dataset.id,was=marks[id];if(v)marks[id]={v,t:Date.now()};else delete marks[id];
- const sent=save(id),w=L.get(a);if(q&&q.a===a)hush();if(!still.matches)ring=1;if(w){paint(w);w.u=1;say(w,v||"clear");kick()}else if(v)a.dataset.mark=v;else delete a.dataset.mark;
+ const sent=save(id),w=L.get(a);if(q&&q.a===a)hush();if(!still.matches){ring=1;hue=v==="signal"?"--sig":v==="noise"?"--noi":""}if(w){paint(w);w.u=1;say(w,v||"clear");kick()}else if(v)a.dataset.mark=v;else delete a.dataset.mark;
  tick();nudge(was,marks[id]);if(sent)sent.then(()=>pull(true))};
 document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=document.createElement("button"),c=document.createElement("canvas");
  b.type="button";b.className="wv";b.append(c);a.after(b);
@@ -689,9 +690,14 @@ const wave=t=>{if(t-last<40&&t)return;last=t;const w=cv.clientWidth,h=cv.clientH
  // An oscilloscope's centre line, dashed and grey, under the wave (as on the link-preview card).
  cx.strokeStyle=getComputedStyle(cv).getPropertyValue("--off");cx.lineWidth=1;cx.setLineDash([4,4]);
  cx.beginPath();cx.moveTo(0,Math.round(h/2)+.5);cx.lineTo(w,Math.round(h/2)+.5);cx.stroke();cx.setLineDash([]);
- cx.strokeStyle=getComputedStyle(cv).color;cx.lineWidth=1.25;cx.lineJoin="round";
- cx.beginPath();ph+=.12;ring=Math.max(0,ring-.03);for(let x=0;x<=w;x+=2){const g=x/w-ring,k=ring?.6*Math.exp(-g*g/.008)*Math.sin(x/2.4):0,
-  y=h/2+(h/2-2)*Math.max(-1,Math.min(1,p*.85*Math.sin(x/11-ph)+.5*(1-p)*(1-p)*(Math.random()*2-1)+k));x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()};
+ // In the dark the trace has a faint green glow behind it, like an old scope's phosphor; on white it would only look smudged.
+ const css=getComputedStyle(cv);cx.shadowBlur=d*(+css.getPropertyValue("--halo")||0);cx.shadowColor=css.getPropertyValue("--sig");
+ cx.strokeStyle=css.color;cx.lineWidth=1.25;cx.lineJoin="round";
+ const near=[];cx.beginPath();ph+=.12;ring=Math.max(0,ring-.03);for(let x=0;x<=w;x+=2){const g=x/w-ring,k=ring?.6*Math.exp(-g*g/.008)*Math.sin(x/2.4):0,
+  y=h/2+(h/2-2)*Math.max(-1,Math.min(1,p*.85*Math.sin(x/11-ph)+.5*(1-p)*(1-p)*(Math.random()*2-1)+k));if(k&&Math.abs(g)<.17)near.push([x,y]);x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke();
+ if(hue&&near.length){cx.strokeStyle=cx.shadowColor=css.getPropertyValue(hue);cx.lineWidth=1.6;cx.beginPath();
+  near.forEach((q,i)=>i?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]));cx.stroke()}
+ cx.shadowBlur=0};
 const run=t=>{if(!seen||still.matches)return;wave(t);requestAnimationFrame(run)};
 new IntersectionObserver(([e])=>{const was=seen;seen=e.isIntersecting;if(seen&&!was)requestAnimationFrame(run)}).observe(cv);
 wave(0);requestAnimationFrame(run);
