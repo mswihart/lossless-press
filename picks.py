@@ -19,7 +19,7 @@ import learn
 PICKS = Path(__file__).parent / "picks.json"
 JUDGED = PICKS.with_name("judged.json")  # the list the editor judged
 MAX_AGE_H = 14       # the editor runs every twelve hours; one late run is fine, a missed one is not
-HEADLINE_H = 6       # an outlet's headline this much older than the story's newest one may be out of date
+HEADLINE_H = 6       # a headline chosen this long before the story's newest one may be out of date
 NEW_SLOTS = (2, 5, 8)  # places in a section (from 0) kept for stories that broke after the editor looked
 NEW_REACH = 3        # outlets a story needs to take one of those places
 GROWN_REACH = 5      # ...or this many, for an older story the editor never saw because it was small then
@@ -80,7 +80,8 @@ def match(ranked, picks):
 
 
 def headline(s, p, seen):
-    """Show the outlet's headline the editor chose (p), seen hours ago, unless it is out of date. An article that has only
+    """Show the outlet's headline the editor chose (p), seen hours ago, unless it is out of date: the story has news well
+    after the editor looked. However old the article, the editor chose it knowing what was out by then. One that has only
     left its outlet's feed is still there to read. Failing that, take the remaining headline that says about the same:
     otherwise the newest outlet's wording, however loaded, would take over."""
     from build import ALIKE, alike
@@ -95,7 +96,7 @@ def headline(s, p, seen):
         v = max(near, key=lambda a: alike(title, a["title"]), default=None)
         if not v or alike(title, v["title"]) < ALIKE:
             return False
-    if v["age"] > newest + HEADLINE_H:
+    if min(v["age"], seen) > newest + HEADLINE_H:
         return False
     if v is not old:
         s["also"] = [old] + [a for a in s["also"] if a is not v]

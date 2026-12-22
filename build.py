@@ -715,7 +715,7 @@ def shortest_version(s):
     """The story told in its shortest usable headline: s itself, or a copy credited to the outlet that said it best."""
     versions = [{"title": s["title"], "credit": s["credit"], "link": s["link"], "age": s["age"]}]
     versions += [a for a in s.get("also", []) if a.get("title")]
-    ok = [v for v in versions if len(v["title"].split()) >= BANNER_WORDS and not LEFTOVER.search(v["title"])
+    ok = [v for v in versions if trouble(v) <= trouble(s) and len(v["title"].split()) >= BANNER_WORDS and not LEFTOVER.search(v["title"])
           and not v["title"].rstrip(" ’”'\"").endswith("?") and not v["title"].isupper()
           and v.get("age", s["age"]) <= s["age"] + BANNER_STALE_H]
     best = min(ok, key=lambda v: len(v["title"]), default=None)
