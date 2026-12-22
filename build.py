@@ -334,6 +334,8 @@ def stories(items, vectors=None, where=None):
         # only (a small model calls too much "us"): "abroad" moves a story out of U.S. News, never into it.
         if section == "domestic" and any(where.get(i["id"]) == "abroad" for i in g):
             section = "international"
+        if reach > 1:  # TEMP: dump for tuning, removed before merging
+            print("DUMP", json.dumps([lead["title"], section, [[i["credit"], round(i["age"], 2), i["title"]] for i in g]], ensure_ascii=False))
         out.append({**{k: x for k, x in lead.items() if k != "vec"}, "links": {l for i in g for l in (i["link"], i["via"]) if l},
                     "first": max(i["age"] for i in g), "reach": reach, "score": reach + 2 * fresh,
                     "also": also, "section": section})
