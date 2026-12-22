@@ -43,7 +43,7 @@ li{margin:0 0 18px}ol{padding-left:0;list-style:none}li p{margin:2px 0}li button
  <textarea id="why" rows="3" maxlength="900"></textarea><button type="button" class="go" id="next">Next</button></div>
 </div>
 <div id="end" hidden><p id="sum"></p><ol id="diff"></ol><p id="more" class="row"></p></div>
-<p class="q" id="note" hidden>Answers you give here, and your reasons, are saved in the site's public code, where the editor reads them.</p>
+<p class="q" id="note" hidden>Your answers and reasons are private. Only the editor reads them. The general lessons it draws from them are public.</p>
 </main><script>
 (() => {
 const $ = i => document.getElementById(i), store = { get() { try { return localStorage.desk } catch {} }, set(v) { try { localStorage.desk = v } catch {} } };

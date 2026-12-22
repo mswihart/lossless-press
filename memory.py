@@ -3,7 +3,7 @@
 Each editor run starts from nothing, so everything it should carry from one day to the next is kept here, in four layers:
 
 - taste.md (on main): the publisher's own rulings. The editor reads them and can never change them.
-- trial/choices.json (on main): which of two stories the publisher said matters more, and why (pairs.py). The one check
+- trial/choices.enc (on main, locked; see pairs.py): which of two stories the publisher said matters more, and why. The one check
   on the editor's judgment that comes from outside it.
 - trial/claude/lessons.json: rules of judgment the editor worked out from its own past calls. A new one is on trial
   until later days bear it out; one that is contradicted, or that nothing ever confirms, is dropped.
@@ -15,6 +15,8 @@ calls and applies what the run learned, by the rules below. No AI here: this is 
 """
 import hashlib
 import json
+import os
+import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -23,7 +25,7 @@ from picks import value
 
 HERE = Path(__file__).parent
 TASTE = HERE / "taste.md"
-CHOICES = HERE / "trial" / "choices.json"
+CHOICES = HERE / "trial" / "choices.enc"
 JOURNAL = HERE / "trial" / "claude" / "journal.json"
 LESSONS = HERE / "trial" / "claude" / "lessons.json"
 KEEP_D = 14            # days of calls remembered
@@ -113,14 +115,31 @@ def lessons(at):
 
 
 def choices():
-    return read(CHOICES, {"score": {}, "choices": []})
+    """The publisher's choices, if there are any and LP_DESK_KEY opens them. They are private: nothing about one may be written down."""
+    from pairs import unlock
+    none, key = {"score": {}, "choices": []}, os.environ.get("LP_DESK_KEY", "").strip()
+    if not CHOICES.exists():
+        return none
+    if not key:
+        return {**none, "locked": "LP_DESK_KEY is not set"}
+    try:
+        return unlock(CHOICES.read_bytes(), key)
+    except (OSError, ValueError, subprocess.CalledProcessError) as e:
+        return {**none, "locked": f"LP_DESK_KEY did not open them ({type(e).__name__})"}
+
+
+def told(a):
+    """Problems with answers that give away a private choice. The answers are published with the code."""
+    said = " ".join(json.dumps(a, ensure_ascii=False).lower().split())
+    return [f"{c['id']}: Max's reason is private; don't repeat it anywhere in your answers" for c in choices()["choices"]
+            if len(c["why"].split()) >= 4 and json.dumps(c["why"], ensure_ascii=False)[1:-1].lower() in said]
 
 
 def check(a, at, today):
     """Problems with the learning part of the editor's answers. today: the ids on this run's list. A model agreeing with
     itself is not evidence, so every point for or against a lesson must name what shows it: a story in today's news, or a
     choice of the publisher's, which can count only once for each lesson."""
-    bad, standing = [], {x["id"]: x for x in lessons(at)["lessons"]}
+    bad, standing = told(a), {x["id"]: x for x in lessons(at)["lessons"]}
     known, chosen = set(standing), {c["id"] for c in choices()["choices"]}
     spent = {(i, e.get("choice")) for i, x in standing.items() for k in ("for", "against") for e in x[k]}
     if not isinstance(a.get("look_back"), str) or not a["look_back"].strip():
@@ -140,8 +159,9 @@ def check(a, at, today):
         for x in got.get(k) or []:
             if not (isinstance(x, dict) and x.get("id") in known
                     and (x.get("story") in today or x.get("story") in chosen and (x["id"], x["story"]) not in spent)
-                    and isinstance(x.get("because"), str) and x["because"].strip()):
-                bad.append(f"lessons.{k}: each needs the id of a lesson in the brief, the story on today's list or the choice of the publisher's that shows it (a choice counts once for each lesson), and because")
+                    and isinstance(x.get("because"), str) and x["because"].strip()
+                    and (x["story"] not in chosen or x["because"] == "private")):
+                bad.append(f"lessons.{k}: each needs the id of a lesson in the brief, the story on today's list or the choice of the publisher's that shows it (a choice counts once for each lesson), and because (for a choice, only \"private\")")
                 break
     return bad
 
@@ -161,7 +181,7 @@ def record(data, judged, named, lead, a, total):
                             "lessons": [x["id"] for x in lessons(at)["lessons"]], "model": line(str(a.get("model") or "?"))[:40],
                             "stories": calls}])
     titles = {s["id"]: s["title"] for s in data["stories"] + data.get("more", [])}
-    picked = {c["id"]: f"{c['chose']['title']} over {c['over']['title']}" for c in choices()["choices"]}
+    picked = {c["id"]: "a private choice of the publisher's" for c in choices()["choices"]}
     d = lessons(at)
     if d.get("at") == at:
         return
@@ -181,6 +201,8 @@ def record(data, judged, named, lead, a, total):
 
 def chosen(d):
     """The publisher's choices between two stories, for the brief: the ones that went against the editor first."""
+    if d.get("locked"):
+        return ["## The publisher's choices between two stories", "", f"Locked: {d['locked']}. Judge without them, and say so in your last message.", ""]
     if not d["choices"]:
         return []
     def tell(c):
@@ -197,6 +219,8 @@ def chosen(d):
     return ["## The publisher's choices between two stories", "",
             "Max saw both stories without your scores and said which matters more. Look for the reasoning several of them share; "
             "don't favor their topics, people or sides.", "",
+            "These are private, and everything you write is public: never quote, describe or hint at a choice or its reason in any file, "
+            "commit or message.", "",
             f"Your scores agreed with Max on {n[0]} of {n[1]}" + (f", and on {last[1][0]} of {last[1][1]} in the latest set." if last else "."), "",
             "Against your scores:", "", *([tell(c) for c in differed] or ["None."]), "",
             "With your scores:", "", *([tell(c) for c in agreed] or ["None."]), ""]
