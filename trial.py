@@ -148,9 +148,12 @@ def pool(ranked, lead):
     return out
 
 
-def further(ranked, chosen):
-    """Headlines the shortlist left out, so a story only one good outlet has can still be found by the editor."""
-    have, out = {s["id"] for s in chosen}, []
+def further(ranked, chosen, page):
+    """Headlines the shortlist left out, so a story only one good outlet has can still be found by the editor. Whatever
+    the page shows now comes first: the editor can't keep a story it isn't offered."""
+    have, on = {s["id"] for s in chosen}, {i for ids in page.values() for i in ids}
+    out = [s for s in ranked if s["id"] in on - have]
+    have |= on
     for key in build.SECTIONS:
         n, used = 0, {}
         for s in sorted((s for s in ranked if s["section"] == key and s["id"] not in have and s["age"] <= MORE_H), key=promise, reverse=True):
@@ -432,7 +435,7 @@ def main():
             small = small_model(stamp, now, chosen, about, by_id, titles, lead, page)
         except Exception as e:  # out of budget or unavailable: Claude still gets the stories
             print(f"trial: small model unavailable ({type(e).__name__}: {str(e)[:120]})")
-    extra, votes = further(ranked, chosen), learn.read(learn.VOTES, {})
+    extra, votes = further(ranked, chosen, page), learn.read(learn.VOTES, {})
     says = {s["id"]: [dict(zip(("title", "credit", "link"), w)) for w in wordings(s, titles, HEADLINES if s in chosen else 1)]
             for s in chosen + extra}
     facts = lambda s: {**{k: s[k] for k in ("id", "title", "credit", "reach", "section")}, "age": round(s["age"], 1),
