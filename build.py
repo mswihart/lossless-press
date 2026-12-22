@@ -25,6 +25,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import learn
+from rising import rising
 
 HERE = Path(__file__).parent
 SECTIONS = {"domestic": "U.S. News", "international": "International News",  # page order: hard news first
@@ -334,10 +335,8 @@ def stories(items, vectors=None, where=None):
         # only (a small model calls too much "us"): "abroad" moves a story out of U.S. News, never into it.
         if section == "domestic" and any(where.get(i["id"]) == "abroad" for i in g):
             section = "international"
-        if reach > 1:  # TEMP: dump for tuning, removed before merging
-            print("DUMP", json.dumps([lead["title"], section, [[i["credit"], round(i["age"], 2), i["title"]] for i in g]], ensure_ascii=False))
         out.append({**{k: x for k, x in lead.items() if k != "vec"}, "links": {l for i in g for l in (i["link"], i["via"]) if l},
-                    "first": max(i["age"] for i in g), "reach": reach, "score": reach + 2 * fresh,
+                    "first": max(i["age"] for i in g), "reach": reach, "rising": rising(g), "score": reach + 2 * fresh,
                     "also": also, "section": section})
     return sorted(out, key=lambda s: -s["score"])
 
@@ -364,6 +363,8 @@ def link(href, text, extra=""):
 def line(s):
     e = html.escape
     meta = e(s["credit"]) + (f" +{s['reach'] - 1}" if s["reach"] > 1 else "") + " · " + age_label(s["age"])
+    if s.get("rising"):
+        meta += ' · <b class="up" title="Several outlets picked this up in the last few hours">rising</b>'
     return ('<li>'
             f'{link(s["link"], f"{e(s["title"])} <span class=\"m\">{meta}</span>", f" data-id=\"{s["id"]}\"")}'
             + "</li>")
@@ -484,7 +485,7 @@ a{color:var(--ink);text-decoration:none;display:block;transition:transform .08s}
 a:hover{text-decoration:underline;text-underline-offset:3px}
 a:active{transform:translateY(1px) scale(.995)}
 a:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
-.m{color:var(--off);font-size:11px;white-space:nowrap}
+.m{color:var(--off);font-size:11px;white-space:nowrap}.up{color:var(--ink);font-weight:400}
 .b a{font-size:clamp(23px,6.6vw,30px);line-height:1.2;font-weight:700;text-transform:uppercase;text-wrap:balance}
 .b .m{display:block;margin-top:6px;text-transform:none;font-weight:400}
 section+section{border-top:1px solid var(--rule);padding-top:24px}
