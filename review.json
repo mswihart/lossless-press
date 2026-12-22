@@ -1,35 +1,5 @@
 [
  {
-  "at": "2026-12-15T04:10:33+00:00",
-  "changes": [
-   {
-    "move": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
-    "from": "domestic",
-    "to": "international"
-   },
-   {
-    "move": "U.S. Inks Trade Deal With Vietnam After It Fast-Tracked a Trump Tower in Hanoi",
-    "from": "domestic",
-    "to": "international"
-   },
-   {
-    "move": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
-    "from": "domestic",
-    "to": "tech"
-   },
-   {
-    "move": "Archaeologists Kept Finding Mysterious, Doughy Blobs in the Amazon. What They Thought Was Fungus Turned Out to Be Centuries-Old Loaves of Bread",
-    "from": "tech",
-    "to": "culture"
-   },
-   {
-    "move": "Go Contributions in the LLM Era",
-    "from": "tech",
-    "to": "culture"
-   }
-  ]
- },
- {
   "at": "2026-12-15T06:10:11+00:00",
   "changes": [
    {
@@ -2749,6 +2719,40 @@
     "move": "Vance’s quest to emerge from Trump’s shadow meets skepticism on the young right",
     "from": "international",
     "to": "tech"
+   }
+  ]
+ },
+ {
+  "at": "2026-12-22T04:12:05+00:00",
+  "changes": [
+   {
+    "merge": "The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk",
+    "into": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations"
+   },
+   {
+    "move": "US House approves broad chips export-control legislation, sends bill to Trump",
+    "from": "international",
+    "to": "domestic"
+   },
+   {
+    "move": "SpaceX donates shares to millions of Trump Accounts",
+    "from": "international",
+    "to": "tech"
+   },
+   {
+    "move": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "from": "international",
+    "to": "tech"
+   },
+   {
+    "move": "'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026",
+    "from": "tech",
+    "to": "culture"
+   },
+   {
+    "move": "Britain should return to the gold standard",
+    "from": "culture",
+    "to": "domestic"
    }
   ]
  }
