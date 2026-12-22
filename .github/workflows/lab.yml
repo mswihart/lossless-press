@@ -35,6 +35,17 @@ jobs:
           if [ -z "$REPLAY" ]; then python fetch.py; exit 0; fi
           gh run download "$REPLAY" -n lab -D replayed
           cp replayed/items.json replayed/vectors.json .
+      - name: Aggregators' links to the original stories (in the log only)
+        continue-on-error: true
+        run: |
+          python - <<'EOF'
+          import json, fetch
+          for s in json.load(open("sources.json"))["sources"]:
+              if s["name"] in ("Memeorandum", "Techmeme"):
+                  got = fetch.pull(s)["items"]
+                  print("LINKS", s["name"], sum("via" in i for i in got), "of", len(got))
+                  for i in got: print("LINKS  ", i["link"][:90], "|", i["title"][:70])
+          EOF
       - name: Embed headlines
         if: ${{ !inputs.replay }}
         env:

@@ -71,12 +71,19 @@ def match(ranked, picks):
     return out
 
 
-def headline(s, link):
-    """Show the outlet's headline the editor chose, if that outlet still carries it and it isn't out of date."""
+def headline(s, link, title=""):
+    """Show the outlet's headline the editor chose if it isn't out of date, or, once that outlet's feed has moved on,
+    the remaining one that says about the same. Otherwise the newest outlet's wording, however loaded, would take over."""
+    from build import ALIKE, alike
     old = {k: s[k] for k in ("title", "credit", "link", "age")}
     newest = min([s["age"]] + [a["age"] for a in s["also"] if "age" in a])
     v = next((a for a in [old] + s["also"] if a["link"] == link and a.get("title")), None)
-    if not v or v["age"] > newest + HEADLINE_H:
+    if not v:
+        near = [a for a in [old] + s["also"] if a.get("title") and a.get("age", newest) <= newest + HEADLINE_H]
+        v = max(near, key=lambda a: alike(title, a["title"]), default=None)
+        if not v or alike(title, v["title"]) < ALIKE:
+            return False
+    if v["age"] > newest + HEADLINE_H:
         return False
     if v is not old:
         s["also"] = [old] + [a for a in s["also"] if a is not v]
@@ -101,7 +108,7 @@ def apply(ranked, now):
         by_id[sid]["section"] = p["section"]
     doubles = {sid for sid, p in got.items() if p.get("same_as") and any(q["id"] == p["same_as"] for q in got.values())}
     ranked[:] = [s for s in ranked if s["id"] not in doubles]
-    titled = sum(headline(by_id[sid], p["link"]) for sid, p in got.items() if sid not in doubles)
+    titled = sum(headline(by_id[sid], p["link"], p.get("title", "")) for sid, p in got.items() if sid not in doubles)
     lead = next((sid for sid, p in got.items() if p["id"] == d["lead"] and sid not in doubles), None)
 
     fresh = [s for s in ranked if s["id"] not in got and s["reach"] >= (NEW_REACH if s["first"] < age else GROWN_REACH)]

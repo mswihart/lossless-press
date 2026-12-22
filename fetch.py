@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
 HERE = Path(__file__).parent
@@ -52,6 +53,26 @@ def plain(text):
     return re.sub(r"\s+", " ", html.unescape(t)).strip()[:MAX_SUMMARY]
 
 
+# Aggregators whose feeds link to their own page about a story; the original's address is in the item's text.
+AGGREGATORS = ("memeorandum.com", "techmeme.com")
+
+
+def original(text, title):
+    """The story's own address in an aggregator's item: the link whose text is the headline, or None."""
+    key = lambda t: re.sub(r"[^a-z0-9]+", "", re.sub(r"\s\([^()]*\)$", "", plain(t)).lower())
+    want = key(title or "")
+    if len(want) < 12:
+        return None
+    text = html.unescape(re.sub(r"^\s*<!\[CDATA\[|\]\]>\s*$", "", (text or "")[:40_000]))
+    for href, said in re.findall(r"<a\b[^>]*?\bhref=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>", text, re.I | re.S):
+        host = (urlsplit(href).hostname or "").removeprefix("www.")
+        said = key(said)
+        if href.startswith(("https://", "http://")) and host not in AGGREGATORS and len(said) >= 12 \
+                and (want.startswith(said[:60]) or said.startswith(want[:60])):
+            return html.unescape(href)
+    return None
+
+
 def parse_xml(text):
     root = ElementTree.fromstring(text.encode())
     out = []
@@ -66,6 +87,10 @@ def parse_xml(text):
         about = next((t for k in ("description", "summary", "encoded", "content") if k in f
                       and (t := plain("".join(f[k].itertext())))), "")
         out.append({"title": title, "link": href, "date": date, "summary": about})
+        if (urlsplit(href or "").hostname or "").removeprefix("www.") in AGGREGATORS:
+            own = next((u for k in ("description", "encoded") if k in f and (u := original("".join(f[k].itertext()), title))), None)
+            if own:  # the aggregator's page stays on as "via", so a story keeps its identity across the change
+                out[-1].update(link=own, via=href)
     return out
 
 
