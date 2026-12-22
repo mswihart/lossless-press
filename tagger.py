@@ -38,7 +38,9 @@ from datetime import datetime, timezone
 import build
 import learn
 
-MODEL = "@cf/meta/llama-3.1-8b-instruct"  # fits the free daily allowance, and keeps to a JSON schema
+# The fp8-fast build of Llama 3.1 8B: the same model at lower precision, about a quarter of the cost per story at
+# list price. On the same 30 headlines (2026-12-22) it gave the same label as the full build 255 times out of 270.
+MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8-fast"
 FAMILIES = {
     "topic": ["politics", "economy", "war-foreign", "tech", "faith", "arts", "culture-war", "crime", "science", "other"],
     "tone": ["calm", "urgent", "outraged", "mocking"],
@@ -66,7 +68,9 @@ PROMOTE_STORIES, PROMOTE_MARKS, PROMOTE_LEAN = 5, 3.0, 0.3  # recurs, has marks,
 RETIRE_MARKS, RETIRE_LEAN = 10.0, 0.1                        # plenty of marks, and they lean neither way
 # Small batches: a small model given many headlines at once starts copying one headline's labels onto the next.
 FORGET_D, MAX_TAGS, CHUNK, KNOWN = 30, 2000, 6, 60
-PER_RUN = 120  # at most this many stories labelled per run, likeliest front-page stories first (free allowance)
+# At most this many stories labelled per run, likeliest front-page stories first. At about 1.7 neurons a story,
+# a full day (12 runs) takes about 4,000 of Workers AI's 10,000 free neurons.
+PER_RUN = 200
 LABELS = 2     # bump when the labelling rules change: every story is then labelled afresh
 SYSTEM = """You label news headlines. For each numbered headline, pick one value per attribute, using these meanings:
 
