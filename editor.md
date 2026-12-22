@@ -58,7 +58,8 @@ Scores are whole numbers from 0 to 3. Use the whole range: if most stories come 
   prediction your later runs will check.
 - **why**: what happened and why it matters or doesn't, in at most 20 plain words. Keep claims as claims: say who says so.
 
-**lead** is the one story a reader most needs to understand today. It must be U.S. or international news, not a question,
+**lead** is the one story a reader most needs to understand today. It can be U.S., international, or technology and business
+news (a turning point, not a product launch), not a question,
 carried by at least two outlets, and not a duplicate. Judge both parties, and all sides of a conflict, by the same standard.
 
 ## Learning

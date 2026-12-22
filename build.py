@@ -699,7 +699,8 @@ document.fonts.load("84px VT323",TXT).then(()=>setTimeout(tick,1500),()=>{})}
 })();"""
 
 
-HARD_NEWS, BANNER_REACH = ("domestic", "international"), 10  # what may lead the page
+HARD_NEWS, BANNER_REACH = ("domestic", "international"), 10  # what may lead the page by the ranking alone
+EDITOR_LEADS = HARD_NEWS + ("tech",)  # ...and by the editor's choice, which can tell a turning point from a product launch
 
 
 # The main headline shows the shortest way any outlet told the story, as long as it still tells it: a statement

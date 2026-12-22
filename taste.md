@@ -7,3 +7,4 @@ Max, the publisher, decides what good judgment is here. Only Max's own calls go 
   something the makers didn't intend, even though nobody was hurt.
 - Outlets' own promotions, sales and memberships never belong on the page.
 - The main headline should be short, as long as it still says what matters.
+- Technology stories can be the main story, on the same standard as any other (December 2026).
