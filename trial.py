@@ -372,8 +372,8 @@ def editor(path):
     bad += [f"{i}: no answer" for i in by_id if i not in judged and not any(b.startswith(i) for b in bad)]
     bad += [f"{i}: same_as points to a story that is itself a duplicate" for i, to in folded.items() if to in folded]
     lead = by_id.get(a.get("lead"))
-    if not lead or lead["id"] in folded or lead["reach"] < 2 or judged.get(lead["id"], {}).get("section") not in build.HARD_NEWS:
-        bad.append("lead: must be on the list, U.S. or international, in two or more outlets, and not a duplicate")
+    if not lead or lead["id"] in folded or lead["reach"] < 2 or judged.get(lead["id"], {}).get("section") not in build.EDITOR_LEADS:
+        bad.append("lead: must be on the list, not culture, in two or more outlets, and not a duplicate")
     if not isinstance(a.get("lead_why"), str):
         bad.append("lead_why: missing")
     bad += memory.check(a, data["at"], {s["id"] for s in data["stories"] + data.get("more", [])})
