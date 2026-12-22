@@ -734,8 +734,10 @@ ALIKE = 0.5  # how much two headlines must overlap (0 to 1) to say about the sam
 
 def trouble(v):
     """How hard a version is to reach: 0 is free and direct."""
-    host = (urlsplit(v["link"]).hostname or "").removeprefix("www.")
-    return WALLS.get(outlet(v["credit"]), 0) + (host in MIDDLEMEN)
+    at = urlsplit(v["link"])
+    host = (at.hostname or "").removeprefix("www.")
+    gift = re.search(r"(^|&)(unlocked_article_code|gift|giftCopy|accessToken|reflink)=", at.query)  # opened by the outlet itself
+    return (0 if gift else WALLS.get(outlet(v["credit"]), 0)) + (host in MIDDLEMEN)
 
 
 def open_version(s):
