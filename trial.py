@@ -359,6 +359,8 @@ def editor(path):
             wrong.append("why")
         if x.get("same_as") is not None and (x["same_as"] not in by_id or x["same_as"] == s["id"]):
             wrong.append("same_as")
+        if x.get("lasts") not in ("day", "week", "longer"):
+            wrong.append("lasts")
         if wrong:
             bad.append(f"{s['id']}: check {', '.join(wrong)}")
             continue
@@ -374,7 +376,7 @@ def editor(path):
         bad.append("lead: must be on the list, U.S. or international, in two or more outlets, and not a duplicate")
     if not isinstance(a.get("lead_why"), str):
         bad.append("lead_why: missing")
-    bad += memory.check(a, data["at"])
+    bad += memory.check(a, data["at"], {s["id"] for s in data["stories"] + data.get("more", [])})
     if bad:
         raise SystemExit("Problems to fix:\n" + "\n".join(bad))
     page = arrange([s for s in by_id.values() if s["id"] not in folded], judged, lead)

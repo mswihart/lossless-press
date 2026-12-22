@@ -108,8 +108,9 @@ def lessons(at):
     return d
 
 
-def check(a, at):
-    """Problems with the learning part of the editor's answers."""
+def check(a, at, today):
+    """Problems with the learning part of the editor's answers. today: the ids on this run's list. A model agreeing with
+    itself is not evidence, so every point for or against a lesson must name a story in today's news that shows it."""
     bad, known = [], {x["id"] for x in lessons(at)["lessons"]}
     if not isinstance(a.get("look_back"), str) or not a["look_back"].strip():
         bad.append("look_back: missing (one or two plain sentences)")
@@ -126,8 +127,9 @@ def check(a, at):
         bad.append("lessons.new: keep the rule under 220 characters")
     for k in ("for", "against"):
         for x in got.get(k) or []:
-            if not (isinstance(x, dict) and x.get("id") in known and isinstance(x.get("because"), str) and x["because"].strip()):
-                bad.append(f"lessons.{k}: each needs the id of a lesson in the brief, and because")
+            if not (isinstance(x, dict) and x.get("id") in known and x.get("story") in today
+                    and isinstance(x.get("because"), str) and x["because"].strip()):
+                bad.append(f"lessons.{k}: each needs the id of a lesson in the brief, the story on today's list that shows it, and because")
                 break
     return bad
 
@@ -135,16 +137,23 @@ def check(a, at):
 def record(data, judged, named, lead, a, total):
     """Save this run's calls and apply what it learned. Running it twice for the same list changes nothing more."""
     at, line = data["at"], lambda t: " ".join(t.split())
+    a_lasts = {x["id"]: x.get("lasts") for x in a["stories"]}
     calls = [{"id": s["id"], "title": named[s["id"]][0], "section": judged[s["id"]]["section"], "total": total(s, judged[s["id"]]),
-              "why": judged[s["id"]]["why"], "reach": s["reach"], "keys": sorted(map(key, s["links"]))}
+              "why": judged[s["id"]]["why"], "lasts": a_lasts.get(s["id"]), "reach": s["reach"], "keys": sorted(map(key, s["links"]))}
              for s in data["stories"] if s["id"] in judged]
     runs = journal(at)
     write(JOURNAL, runs + [{"at": at, "lead": lead, "lead_why": line(a["lead_why"])[:300],
-                            "look_back": line(a["look_back"])[:500], "stories": calls}])
+                            "look_back": line(a["look_back"])[:500],
+                            # what this run was working from, so a change in its judgment can be traced to its cause
+                            "brief": hashlib.sha1((HERE / "editor.md").read_bytes() + (TASTE.read_bytes() if TASTE.exists() else b"")).hexdigest()[:8],
+                            "lessons": [x["id"] for x in lessons(at)["lessons"]], "model": line(str(a.get("model") or "?"))[:40],
+                            "stories": calls}])
+    titles = {s["id"]: s["title"] for s in data["stories"] + data.get("more", [])}
+    named_title = titles.get
     d = lessons(at)
     if d.get("at") == at:
         return
-    got, note = a.get("lessons") or {}, lambda x: {"at": at, "because": line(x["because"])[:240]}
+    got, note = a.get("lessons") or {}, lambda x: {"at": at, "story": named_title(x["story"]), "because": line(x["because"])[:240]}
     for x in d["lessons"]:
         for k in ("for", "against"):
             x[k] += [note(e) for e in got.get(k) or [] if e["id"] == x["id"]][:1]
@@ -172,7 +181,8 @@ def brief(data):
         out += ["", "Dropped, don't propose again without new evidence: " + "; ".join(f"{x['rule']} ({x['why']})" for x in d["dropped"][-8:])]
     seen = threads(runs, today)
     now_of = {(c["at"], c["id"]): s for c, s, _, _ in seen}
-    out += ["", "## Your last main stories", ""]
+    out += ["", "## Your last main stories", "",
+            "These are your own calls, not proven right. Don't repeat one because you made it before.", ""]
     for r in runs[-SHOW_LEADS:]:
         c = next((c for c in r["stories"] if c["id"] == r["lead"]), None)
         if not c:
@@ -188,7 +198,7 @@ def brief(data):
     out += [f"- {s['id']}: you gave \"{c['title']}\" {c['total']} on {c['at'][:10]} (\"{c['why']}\"), {c['reach']} outlets then, {s['reach']} now: {s['title']}"
             for c, s, _, _ in grew] or ["None."]
     out += ["", "## Still running", "", "A story you have pushed before earns its place again only with something new.", ""]
-    out += [f"- {s['id']}: judged {n} time{'s' * (n != 1)} since {first[:10]}, last {c['total']}{', as the main story' if c['lead'] else ''}: {c['title']}"
+    out += [f"- {s['id']}: judged {n} time{'s' * (n != 1)} since {first[:10]}, last {c['total']}{', as the main story' if c['lead'] else ''}{', and you said it would last: ' + c['lasts'] if c.get('lasts') else ''}: {c['title']}"
             for c, s, first, n in sorted(seen, key=lambda x: -x[0]["total"]) if c["total"] >= HIGH] or ["None."]
     if runs and runs[-1].get("look_back"):
         out += ["", "## Your note to yourself last time", "", runs[-1]["look_back"]]

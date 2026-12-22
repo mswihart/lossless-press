@@ -26,7 +26,7 @@ different outlets tell it: judge the whole event, not the narrowest angle on it.
 
     {"lead": "<story id>", "lead_why": "<one plain sentence>",
      "stories": [{"id": "...", "consequence": 0, "substance": 0, "insight": 0, "new": 0, "clarity": 0,
-                  "section": "domestic|international|tech|culture", "headline": 1, "same_as": null, "why": "..."}]}
+                  "section": "domestic|international|tech|culture", "headline": 1, "same_as": null, "lasts": "day|week|longer", "why": "..."}]}
 
 Include every story in `stories` once. `more` holds further headlines the shortlist left out, often with a single outlet
 behind them. Look through it for what the shortlist missed, and pull in at most 12 that truly belong on a front page by adding
@@ -54,6 +54,8 @@ Scores are whole numbers from 0 to 3. Use the whole range: if most stories come 
   back a name or fact ("another name surges"). For the lead, take the shortest headline that still says all this.
 - **same_as**: the id of another story on the list that reports the same event, if there is one and it is the better entry;
   otherwise null.
+- **lasts**: how long this will matter: "day" (gone tomorrow), "week", or "longer". It doesn't change the ranking; it is a
+  prediction your later runs will check.
 - **why**: what happened and why it matters or doesn't, in at most 20 plain words. Keep claims as claims: say who says so.
 
 **lead** is the one story a reader most needs to understand today. It must be U.S. or international news, not a question,
@@ -66,7 +68,9 @@ Add both of these to your answers, beside `lead`:
 
     "look_back": "<one or two plain sentences>",
     "lessons": {"new": [{"rule": "...", "because": "..."}],
-                "for": [{"id": "L3", "because": "..."}], "against": [{"id": "L5", "because": "..."}]}
+                "for": [{"id": "L3", "story": "<id>", "because": "..."}],
+                "against": [{"id": "L5", "story": "<id>", "because": "..."}]},
+    "model": "<the model you are>"
 
 - **look_back**: judge your earlier calls by what has happened since. Which held up, which didn't, and what to watch next.
   It is shown to you next time. On a first run, say what to watch.
@@ -74,7 +78,8 @@ Add both of these to your answers, beside `lead`:
   add none. A lesson is a rule of judgment that would have changed a call and will apply to other stories ("a vote in one
   chamber isn't law yet: weigh the final one higher"), never a fact about the news, and never a reason to favor or punish a
   person, party, country or outlet. It is about what matters, not about what other outlets cover most.
-- **for**, **against**: lessons that today's evidence bears out or contradicts. Name the evidence in `because`. Leave a lesson
+- **for**, **against**: lessons that today's evidence bears out or contradicts. Name the story on today's list that
+  shows it, and how, in `because`. Leave a lesson
   out when today says nothing about it. Agreeing with a lesson isn't evidence for it.
 
 A lesson is on trial until two later days bear it out, and is dropped if it is contradicted more often than confirmed or never
