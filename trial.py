@@ -1,21 +1,21 @@
-"""The edify trial: rank the same stories a second way, and save both front pages side by side.
+"""The front page editor's desk: hand Claude the day's likely stories, and check what comes back.
 
-The live page ranks largely by how many outlets carry a story, and only ever reads headlines. This trial asks
-a model five narrow questions about each likely story, using the feed's own summary as well as the headline:
+Readers' marks and outlet counts rank largely by how many outlets carry a story, from headlines alone. The editor
+answers five narrow questions about each likely story, using the feed's own summary as well as the headline:
 does it change something real, does it report something that happened, does it leave the reader understanding
-something, does the headline make it clear, and is there a new fact in it? Outlet count is only a credibility check: it stops counting at three outlets. For the
-stories that come out on top it also picks the clearest headline among the outlets that carry them.
+something, does the headline make it clear, and is there a new fact in it? Outlet count is only a credibility
+check: it stops counting at three outlets. The editor also picks the clearest headline among the outlets that carry them.
 
-It never touches the live page. The Rebuild workflow runs it after publishing, about every twelve hours, and it
-stops by itself after MAX_REPORTS. Reports go in trial/: latest.md, one file per run, and one .json per run
-with every story's scores and the reason given.
+It started as a trial beside the live page, hence the names. The Rebuild workflow runs it after publishing, so the
+list is never more than two hours old when the editor reads it. The answers reach the live page through picks.py.
 
-    python trial.py            run if one is due (needs CF_ACCOUNT_ID, CF_API_TOKEN, items.json, site/index.html)
-    python trial.py --force    run now
+    python trial.py            save the stories to judge (needs items.json and site/index.html)
+    python trial.py --small    also have the small model judge (needs CF_ACCOUNT_ID, CF_API_TOKEN; uses the AI budget)
     python trial.py --editor trial/claude/<at>.json    report on Claude's answers
 
 Each run also saves the stories it judged in trial/input.json. A scheduled Claude task reads that, judges the same
-stories (editor.md is its brief), and --editor puts its page beside the live one and the small model's.
+stories (editor.md is its brief), and --editor checks its answers, saves them for the live page in
+trial/claude/latest.json, and puts its page beside the live one in a report.
 """
 import argparse
 import html
@@ -32,20 +32,16 @@ from pathlib import Path
 import build
 import learn
 import tagger
+from picks import WORTH, value
 from review import MODEL, SECTION_HELP
 
 HERE = Path(__file__).parent
 OUT = HERE / "trial"
-EVERY_H, MAX_REPORTS = 11, 14    # two a day for a week (rebuilds run every two hours)
 SHOWN = 6                        # headlines per section in the report
-FROM_LIVE, FROM_REST = 6, 5      # stories judged per section: the live page's, and promising ones it left out
+FROM_TOP, FROM_REST = 7, 5       # stories judged per section: the most widely carried, and promising ones besides
 BATCH, SUMMARY = 8, 150          # stories per question to the model; characters of each summary it sees
 ANGLES, ANGLES_CLAUDE = 3, 8      # outlets' versions of a story shown to the small model, and to Claude
-
-# What each answer (0-3) is worth, and the little that coverage and freshness add.
-WORTH = {"consequence": 1.0, "substance": 0.8, "insight": 0.9, "new": 0.5, "clarity": 0.4}
-CREDIBLE = {1: 0.0, 2: 0.5}      # outlets carrying it; three or more all count the same
-CREDIBLE_MAX, FRESH = 0.8, 1.0
+HEADLINES = 14                   # outlets' headlines Claude may choose from
 
 SYSTEM = ("You judge news stories for a front page whose purpose is to help readers understand what is actually "
           "happening. Be strict and use the whole scale. Popularity, fame and controversy count for nothing. The "
@@ -53,7 +49,7 @@ SYSTEM = ("You judge news stories for a front page whose purpose is to help read
 QUESTIONS = """Score each story 0 to 3 on five questions, judging only from the coverage given.
 Each story lists how different outlets tell it: judge the whole event, not the narrowest angle on it.
 
-consequence - does it change something real for people?
+consequence - does it change, or reveal a change in, something real for people? Count what it reveals, not only what it changes today: a first of its kind, a clear warning sign, or a crack in who holds power (a movement turning on its own leader, a technology doing what its makers didn't intend) can score 2 or 3 even before anyone is affected.
  0 nothing beyond those involved (gossip, box office, sport, a personal quarrel, a product or a discount)  1 a few people, or only possibly  2 many people, or a real shift in policy, political power, public opinion, money, safety or knowledge, whichever party or side it favors  3 a whole country or more: law, war, health, rights, livelihoods
 substance - does it report something that happened?
  0 only talk: reactions, insults, predictions, speculation, promotion  1 mostly talk around a small fact  2 a definite act, decision or event  3 a definite act, decision or finding, with specifics or evidence
@@ -134,9 +130,12 @@ def promise(s):
             + learn.NOVELTY_LIFT * s.get("novelty", 0.5))
 
 
-def pool(ranked, lead, page):
+def pool(ranked, lead):
+    """The stories to judge. The top ones come from the ranking without the editor (outlets, readers' marks), not from
+    the live page: that one is already in the editor's order, and a big story it hasn't seen yet could be missed."""
     by_id = {s["id"]: s for s in ranked}
-    ids = [lead] + [i for sec in page.values() for i in sec[:FROM_LIVE]]
+    top = lambda k: sorted((s for s in ranked if s["section"] == k), key=lambda s: -s["s"])[:FROM_TOP]
+    ids = [lead] + [s["id"] for k in build.SECTIONS for s in top(k)]
     out = [by_id[i] for i in dict.fromkeys(ids) if i in by_id]
     have = {s["id"] for s in out}
     for key in build.SECTIONS:
@@ -233,11 +232,6 @@ def clearest(cf, stories, titles):
 
 
 # --- ranking ----------------------------------------------------------------------------------------------------
-
-def value(s, j):
-    return round(sum(w * j[q] for q, w in WORTH.items()) + CREDIBLE.get(s["reach"], CREDIBLE_MAX)
-                 + FRESH * math.exp(-s["age"] / learn.FRESH_H), 2)
-
 
 def arrange(stories, judged, lead=None):
     """The trial's page: (lead, {section: [stories]}), best first. An editor may name the lead."""
@@ -338,41 +332,34 @@ def editor(path):
     if bad:
         raise SystemExit("Problems to fix:\n" + "\n".join(bad))
     page = arrange([s for s in by_id.values() if s["id"] not in folded], judged, lead)
-    small = data["small"]
-    new = by_id.get(small["lead"]), {k: [by_id[i] for i in v] for k, v in small["page"].items()}
+    small, picks = data.get("small"), []
+    if small:  # the small model's page, when it judged this run too
+        new = by_id.get(small["lead"]), {k: [by_id[i] for i in v] for k, v in small["page"].items()}
+        picks.append(("Small model", new, {}, small["named"], ""))
     now = datetime.strptime(data["at"], "%Y-%m-%dT%H%MZ").replace(tzinfo=timezone.utc)
     text = report(now, (data["live"]["lead"], data["live"]["page"]),
-                  [("Small model", new, {}, small["named"], ""), ("Claude", page, judged, named, a["lead_why"])], by_id)
+                  picks + [("Claude", page, judged, named, a["lead_why"])], by_id)
     (OUT / "claude").mkdir(parents=True, exist_ok=True)
     (OUT / "claude" / f"{data['at']}.md").write_text(text, encoding="utf-8")
     (OUT / "latest-claude.md").write_text(text, encoding="utf-8")
+    # For the live page (picks.py): every pick carries its story's links, because ids change as outlets update.
+    (OUT / "claude" / "latest.json").write_text(json.dumps({
+        "at": data["at"], "lead": lead["id"], "lead_why": one_line(a["lead_why"])[:300],
+        "stories": [{"id": i, "links": by_id[i].get("links") or sorted({by_id[i]["link"], *(h["link"] for h in by_id[i]["headlines"])}),
+                     "title": named[i][0], "link": named[i][2], "same_as": folded.get(i), **j} for i, j in judged.items()]},
+        ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"editor: {len(judged)} stories judged, {len(folded)} folded; see trial/latest-claude.md")
-
-
-def due(now):
-    past = sorted(OUT.glob("20*.json"))
-    if len(past) >= MAX_REPORTS:
-        return False, "the trial is complete"
-    if past:
-        last = datetime.strptime(past[-1].stem, "%Y-%m-%dT%H%MZ").replace(tzinfo=timezone.utc)
-        if (now - last).total_seconds() < EVERY_H * 3600:
-            return False, "not due yet"
-    return True, ""
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--force", action="store_true")
     ap.add_argument("--page", default=str(HERE / "site" / "index.html"), help="the live page to compare with")
     ap.add_argument("--editor", metavar="ANSWERS", help="report on Claude's answers to trial/input.json")
+    ap.add_argument("--small", action="store_true", help="also have the small model judge (uses the daily Workers AI budget)")
     args = ap.parse_args()
     if args.editor:
         return editor(args.editor)
     now = datetime.now(timezone.utc)
-    ok, why = due(now)
-    if not (ok or args.force):
-        return print("trial skipped:", why)
-    cf = tagger.account()
     lead, page = live_page(Path(args.page).read_text(encoding="utf-8"))
     _, items = build.load(now)
     ranked = build.stories(items)
@@ -383,32 +370,47 @@ def main():
         learn.place(ranked)
         learn.LEDGER = real
     by_id, titles, texts = {s["id"]: s for s in ranked}, {i["link"]: i["title"] for i in items}, summaries()
-    chosen = pool(ranked, lead, page)
+    chosen = pool(ranked, lead)
     about = {s["id"]: coverage(s, titles, texts, ANGLES_CLAUDE) for s in chosen}
+    OUT.mkdir(exist_ok=True)
+    stamp = f"{now:%Y-%m-%dT%H%MZ}"
+    small = None
+    if args.small:
+        try:
+            small = small_model(stamp, now, chosen, about, by_id, titles, lead, page)
+        except Exception as e:  # out of budget or unavailable: Claude still gets the stories
+            print(f"trial: small model unavailable ({type(e).__name__}: {str(e)[:120]})")
+    (OUT / "input.json").write_text(json.dumps({  # what the scheduled Claude task judges
+        "at": stamp, "live": {"lead": lead, "page": page}, "small": small,
+        "stories": [{**{k: s[k] for k in ("id", "title", "credit", "link", "reach", "section")}, "age": round(s["age"], 1),
+                     "coverage": about[s["id"]], "links": sorted(s["links"]),
+                     "headlines": [dict(zip(("title", "credit", "link"), w)) for w in wordings(s, titles, HEADLINES)]}
+                    for s in chosen]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"trial: {len(chosen)} stories saved for Claude to judge")
+
+
+def small_model(stamp, now, chosen, about, by_id, titles, lead, page):
+    """The small model's own judgments and report, beside the live page. Returns its page for Claude's report."""
+    cf = tagger.account()
     judged = judge(cf, chosen, about)
     if len(judged) < len(chosen) / 2:
-        raise SystemExit(f"trial: only {len(judged)} of {len(chosen)} stories judged; no report")
+        print(f"trial: only {len(judged)} of {len(chosen)} stories judged by the small model; no small-model report")
+        return None
     new = arrange(chosen, judged)
     named = clearest(cf, [s for s in [new[0]] + [s for v in new[1].values() for s in v] if s], titles)
     lead_why = judged[new[0]["id"]]["why"] if new[0] else ""
     text = report(now, (lead, page), [("Trial", new, judged, named, lead_why)], by_id)
-    OUT.mkdir(exist_ok=True)
-    stamp = f"{now:%Y-%m-%dT%H%MZ}"
     (OUT / f"{stamp}.md").write_text(text, encoding="utf-8")
     (OUT / "latest.md").write_text(text, encoding="utf-8")
     (OUT / f"{stamp}.json").write_text(json.dumps({
         "live_lead": lead, "trial_lead": new[0] and new[0]["id"],
         "stories": [{"id": i, "title": by_id[i]["title"], "clearest": (named.get(i) or [None])[0], "reach": by_id[i]["reach"],
                      "total": value(by_id[i], j), **j} for i, j in judged.items()]}, ensure_ascii=False, indent=1), encoding="utf-8")
-    (OUT / "input.json").write_text(json.dumps({  # what the scheduled Claude task judges
-        "at": stamp, "live": {"lead": lead, "page": page}, "small": {**ids(new), "named": named},
-        "stories": [{**{k: s[k] for k in ("id", "title", "credit", "link", "reach", "section")}, "age": round(s["age"], 1),
-                     "coverage": about[s["id"]], "headlines": [dict(zip(("title", "credit", "link"), w)) for w in wordings(s, titles)]}
-                    for s in chosen]}, ensure_ascii=False, indent=1), encoding="utf-8")
     gaps = [j["wobble"] for j in judged.values() if j["wobble"] is not None]
     print(f"trial: the two passes differed by {sum(gaps) / max(len(gaps), 1):.2f} points on average, most {max(gaps, default=0)}")
     print(f"trial: {len(judged)}/{len(chosen)} judged, {sum(any(v["summary"] for v in a) for a in about.values())} with summaries; "
           f"tokens in {tagger.USED['in']}, out {tagger.USED['out']}")
+    return {**ids(new), "named": named}
 
 
 if __name__ == "__main__":

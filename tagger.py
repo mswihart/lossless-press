@@ -38,7 +38,9 @@ from datetime import datetime, timezone
 import build
 import learn
 
-MODEL = "@cf/meta/llama-3.1-8b-instruct"  # fits the free daily allowance, and keeps to a JSON schema
+# The fp8-fast build of Llama 3.1 8B: the same model at lower precision, about a quarter of the cost per story at
+# list price. On the same 30 headlines (2026-12-22) it gave the same label as the full build 255 times out of 270.
+MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8-fast"
 FAMILIES = {
     "topic": ["politics", "economy", "war-foreign", "tech", "faith", "arts", "culture-war", "crime", "science", "other"],
     "tone": ["calm", "urgent", "outraged", "mocking"],
@@ -66,7 +68,9 @@ PROMOTE_STORIES, PROMOTE_MARKS, PROMOTE_LEAN = 5, 3.0, 0.3  # recurs, has marks,
 RETIRE_MARKS, RETIRE_LEAN = 10.0, 0.1                        # plenty of marks, and they lean neither way
 # Small batches: a small model given many headlines at once starts copying one headline's labels onto the next.
 FORGET_D, MAX_TAGS, CHUNK, KNOWN = 30, 2000, 6, 60
-PER_RUN = 120  # at most this many stories labelled per run, likeliest front-page stories first (free allowance)
+# At most this many stories labelled per run, likeliest front-page stories first. At about 1.7 neurons a story,
+# a full day (12 runs) takes about 4,000 of Workers AI's 10,000 free neurons.
+PER_RUN = 200
 LABELS = 2     # bump when the labelling rules change: every story is then labelled afresh
 SYSTEM = """You label news headlines. For each numbered headline, pick one value per attribute, using these meanings:
 
@@ -157,6 +161,11 @@ def ask_lines(cf, system, prompt, model=None, max_tokens=600):
 FAILED = (urllib.error.URLError, RuntimeError, ValueError, KeyError, TypeError, TimeoutError)
 
 
+def used_up(e):
+    """True when Workers AI refused because the free daily allowance is used up (it resets at 00:00 UTC)."""
+    return "4006" in str(e) or "daily free allocation" in str(e)
+
+
 def load_vocab():
     v = learn.read(learn.VOCAB, {})
     v.setdefault("tags", {})
@@ -200,6 +209,10 @@ def tag_new(cf, stories, vocab, now, model=None):
             if getattr(e, "code", 0) in (401, 403):  # a bad token won't fix itself mid-run
                 raise
             NOTES.append(f"{type(e).__name__}: {str(e)[:300]}")
+            if used_up(e):  # every later call would fail the same way until midnight UTC
+                NOTES.append("daily allowance used up")
+                missed += len(stories) - i
+                break
             missed += len(part)
             continue
         for line in lines:
@@ -315,6 +328,15 @@ def sample(cf, current, n, models):
                   f'{[x for x in got.get(s["id"], []) if ":" not in x]}')
 
 
+def allowance(vocab, now):
+    """How many stories this run may label. The site rebuilds every two hours; each of those slots since midnight UTC,
+    when the free AI allowance resets, is worth PER_RUN. Extra rebuilds share them, so they can't use up the day."""
+    slots = int(now % DAY // 7200) + 1
+    day = vocab.get("day") or {}
+    spent = day.get("labelled", 0) if day.get("n") == int(now // DAY) else 0
+    return max(min(PER_RUN, slots * PER_RUN - spent), 0), spent
+
+
 def main():
     now = time.time()
     _, items = build.load(datetime.now(timezone.utc))
@@ -330,13 +352,17 @@ def main():
         tags = {}
         vocab["labels"] = LABELS
     new = [s for s in current if s["id"] not in tags]
+    room, spent = allowance(vocab, now)
     try:
-        done, missed = tag_new(cf, new[:PER_RUN], vocab, now) if new else ({}, 0)
+        done, missed = tag_new(cf, new[:room], vocab, now) if new[:room] else ({}, 0)
     except FAILED as e:  # only a refused token gets here; the page still builds from what it has
         sys.exit(f"tagger unavailable: {type(e).__name__}")
     tags |= done
-    missed += max(len(new) - PER_RUN, 0)
+    vocab["day"] = {"n": int(now // DAY), "labelled": spent + (len(new[:room]) if done else 0)}
+    missed += max(len(new) - room, 0)
     note = f"; {missed} left for next run" if missed else ""
+    if "daily allowance used up" in NOTES:
+        note += " (Workers AI free allowance used up for today; it resets at 00:00 UTC)"
     note += f"; tokens in {USED['in']}, out {USED['out']}"
     if now - vocab.get("evolved", 0) > DAY or "--evolve" in sys.argv:
         try:
