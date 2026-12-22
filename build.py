@@ -811,6 +811,51 @@ def attr_label(x, credits):
     return x.split(":")[-1].replace("-", " ")
 
 
+# What a change in an attribute means, as a plural noun for "more ..." / "fewer ...": readers see
+# "fewer stories from a single outlet", not "less one outlet".
+NOUNS = {
+    "reach:one": "stories from a single outlet", "reach:some": "stories carried by two outlets",
+    "reach:wide": "widely carried stories", "novel:new": "stories on new subjects",
+    "novel:known": "stories on familiar subjects", "form:number": "headlines with numbers",
+    "form:caps": "all-caps headlines", "form:question": "headlines posed as questions",
+    "form:quote": "headlines quoting someone", "form:loud": "headlines with loud words",
+    "t:basis:fact": "fact-based reports", "t:basis:analysis": "analysis pieces", "t:basis:opinion": "opinion pieces",
+    "t:basis:rumor": "rumor-based stories", "t:depth:long": "long reads", "t:depth:standard": "standard-length stories",
+    "t:depth:quick": "quick hits", "t:focus:ideas": "stories about ideas", "t:focus:people": "stories about people",
+    "t:style:plain": "plainly worded headlines", "t:style:clickbait": "clickbait headlines",
+    "t:style:question": "question headlines", "t:style:quote": "quote headlines",
+    "t:newness:developing": "developing stories", "t:newness:evergreen": "evergreen stories",
+    "t:newness:followup": "follow-ups", "t:newness:breaking": "breaking stories",
+    "t:stakes:local": "stories with local stakes", "t:stakes:national": "stories with national stakes",
+    "t:stakes:global": "stories with global stakes", "t:where:us": "U.S. stories",
+    "t:where:abroad": "stories from abroad", "t:where:both": "stories spanning the U.S. and abroad",
+    "t:topic:culture-war": "culture-war stories", "t:topic:war-foreign": "war and foreign-affairs stories",
+    "t:topic:other": "stories on other topics", "t:topic:economy": "economy stories",
+}
+
+
+def change_label(x, credits, more):
+    """'more' or 'fewer', then what there is more or fewer of, in plain words."""
+    kind, _, rest = x.partition(":")
+    if x in NOUNS:
+        noun = NOUNS[x]
+    elif kind == "outlet":
+        noun = f"stories from {credits.get(rest, rest)}"
+    elif kind == "section":
+        noun = f"{SECTIONS.get(rest, rest)} stories"
+    elif kind == "w":
+        noun = f"headlines with “{rest}”"
+    elif x.startswith("t:tone:"):
+        noun = f"{rest.split(':')[-1]} headlines"
+    elif x.startswith("t:topic:"):
+        noun = f"{rest.split(':')[-1]} stories"
+    elif kind == "t" and ":" not in rest:
+        noun = f"stories about {rest}"
+    else:
+        noun = f"{x.split(':')[-1].replace('-', ' ')} stories"
+    return ("more " if more else "fewer ") + noun
+
+
 def num(v):
     """Points, signed, with a true minus: +1.8, −0.4."""
     return ("+" if v >= 0 else "\u2212") + f"{abs(v):.1f}"
@@ -867,7 +912,7 @@ def why_panel(ranked, pct, prev=None):
             detail = e(GROUP_HINTS["bias"])
         else:
             best = sorted((t for t in xs if abs(t[1]) >= .05), key=lambda t: -abs(t[1]))[:2]
-            detail = " · ".join(f"{('more ' if more[x] else 'less ') if more else ''}{e(attr_label(x, credits))} {num(t)}"
+            detail = " · ".join(f"{e(change_label(x, credits, more[x]) if more else attr_label(x, credits))} {num(t)}"
                                 for x, t in best)
         items.append(row(i, GROUP_NAMES.get(g, g.split(":")[-1].title()), v, detail))
     if rest:
