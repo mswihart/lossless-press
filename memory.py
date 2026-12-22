@@ -1,8 +1,10 @@
 """What the front page editor remembers and what it has learned.
 
-Each editor run starts from nothing, so everything it should carry from one day to the next is kept here, in three layers:
+Each editor run starts from nothing, so everything it should carry from one day to the next is kept here, in four layers:
 
 - taste.md (on main): the publisher's own rulings. The editor reads them and can never change them.
+- trial/choices.enc (on main, locked; see pairs.py): which of two stories the publisher said matters more, and why. The one check
+  on the editor's judgment that comes from outside it.
 - trial/claude/lessons.json: rules of judgment the editor worked out from its own past calls. A new one is on trial
   until later days bear it out; one that is contradicted, or that nothing ever confirms, is dropped.
 - trial/claude/journal.json: every call of the last KEEP_D days, with the reason given, so a run can see how
@@ -13,6 +15,8 @@ calls and applies what the run learned, by the rules below. No AI here: this is 
 """
 import hashlib
 import json
+import os
+import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -21,12 +25,14 @@ from picks import value
 
 HERE = Path(__file__).parent
 TASTE = HERE / "taste.md"
+CHOICES = HERE / "trial" / "choices.enc"
 JOURNAL = HERE / "trial" / "claude" / "journal.json"
 LESSONS = HERE / "trial" / "claude" / "lessons.json"
 KEEP_D = 14            # days of calls remembered
 SHOW_LEADS = 8         # past main stories shown in the brief
 GREW_BY, GREW_TO = 4, 6  # a story passed over that gained this many outlets, to at least this many, is worth a second look
 LOW, HIGH = 6.5, 9.0   # what counts as passed over, and as pushed (picks.value: the most is about 12.6)
+DIFFERED, AGREED = 30, 8  # the publisher's latest choices shown in the brief: against the editor's scores, and with them
 MOST, MOST_NEW = 20, 1  # lessons kept at once, and new ones a run may propose
 PROVEN = 2             # later days that must bear a lesson out before it counts as proven
 TRIAL_D, IDLE_D = 10, 45  # a lesson on trial, or a proven one, is dropped after this many days without support
@@ -108,10 +114,34 @@ def lessons(at):
     return d
 
 
+def choices():
+    """The publisher's choices, if there are any and LP_DESK_KEY opens them. They are private: nothing about one may be written down."""
+    from pairs import unlock
+    none, key = {"score": {}, "choices": []}, os.environ.get("LP_DESK_KEY", "").strip()
+    if not CHOICES.exists():
+        return none
+    if not key:
+        return {**none, "locked": "LP_DESK_KEY is not set"}
+    try:
+        return unlock(CHOICES.read_bytes(), key)
+    except (OSError, ValueError, subprocess.CalledProcessError) as e:
+        return {**none, "locked": f"LP_DESK_KEY did not open them ({type(e).__name__})"}
+
+
+def told(a):
+    """Problems with answers that give away a private choice. The answers are published with the code."""
+    said = " ".join(json.dumps(a, ensure_ascii=False).lower().split())
+    return [f"{c['id']}: Max's reason is private; don't repeat it anywhere in your answers" for c in choices()["choices"]
+            if len(c["why"].split()) >= 4 and json.dumps(c["why"], ensure_ascii=False)[1:-1].lower() in said]
+
+
 def check(a, at, today):
     """Problems with the learning part of the editor's answers. today: the ids on this run's list. A model agreeing with
-    itself is not evidence, so every point for or against a lesson must name a story in today's news that shows it."""
-    bad, known = [], {x["id"] for x in lessons(at)["lessons"]}
+    itself is not evidence, so every point for or against a lesson must name what shows it: a story in today's news, or a
+    choice of the publisher's, which can count only once for each lesson."""
+    bad, standing = told(a), {x["id"]: x for x in lessons(at)["lessons"]}
+    known, chosen = set(standing), {c["id"] for c in choices()["choices"]}
+    spent = {(i, e.get("choice")) for i, x in standing.items() for k in ("for", "against") for e in x[k]}
     if not isinstance(a.get("look_back"), str) or not a["look_back"].strip():
         bad.append("look_back: missing (one or two plain sentences)")
     got = a.get("lessons") or {}
@@ -127,9 +157,11 @@ def check(a, at, today):
         bad.append("lessons.new: keep the rule under 220 characters")
     for k in ("for", "against"):
         for x in got.get(k) or []:
-            if not (isinstance(x, dict) and x.get("id") in known and x.get("story") in today
-                    and isinstance(x.get("because"), str) and x["because"].strip()):
-                bad.append(f"lessons.{k}: each needs the id of a lesson in the brief, the story on today's list that shows it, and because")
+            if not (isinstance(x, dict) and x.get("id") in known
+                    and (x.get("story") in today or x.get("story") in chosen and (x["id"], x["story"]) not in spent)
+                    and isinstance(x.get("because"), str) and x["because"].strip()
+                    and (x["story"] not in chosen or x["because"] == "private")):
+                bad.append(f"lessons.{k}: each needs the id of a lesson in the brief, the story on today's list or the choice of the publisher's that shows it (a choice counts once for each lesson), and because (for a choice, only \"private\")")
                 break
     return bad
 
@@ -149,11 +181,13 @@ def record(data, judged, named, lead, a, total):
                             "lessons": [x["id"] for x in lessons(at)["lessons"]], "model": line(str(a.get("model") or "?"))[:40],
                             "stories": calls}])
     titles = {s["id"]: s["title"] for s in data["stories"] + data.get("more", [])}
-    named_title = titles.get
+    picked = {c["id"]: "a private choice of the publisher's" for c in choices()["choices"]}
     d = lessons(at)
     if d.get("at") == at:
         return
-    got, note = a.get("lessons") or {}, lambda x: {"at": at, "story": named_title(x["story"]), "because": line(x["because"])[:240]}
+    got, note = a.get("lessons") or {}, lambda x: {
+        "at": at, "story": titles.get(x["story"]) or picked.get(x["story"]), "because": line(x["because"])[:240],
+        **({"choice": x["story"]} if x["story"] in picked else {})}
     for x in d["lessons"]:
         for k in ("for", "against"):
             x[k] += [note(e) for e in got.get(k) or [] if e["id"] == x["id"]][:1]
@@ -165,13 +199,40 @@ def record(data, judged, named, lead, a, total):
     write(LESSONS, d)
 
 
+def chosen(d):
+    """The publisher's choices between two stories, for the brief: the ones that went against the editor first."""
+    if d.get("locked"):
+        return ["## The publisher's choices between two stories", "", f"Locked: {d['locked']}. Judge without them, and say so in your last message.", ""]
+    if not d["choices"]:
+        return []
+    def tell(c):
+        a, b = c["chose"], c["over"]
+        why = f" Max's reason: {c['why']}" if c["why"] else ""
+        if c["equal"]:
+            return f"- {c['id']}: \"{a['title']}\" (you gave {a['total']}) and \"{b['title']}\" ({b['total']}) matter about equally.{why}"
+        return (f"- {c['id']}: \"{a['title']}\" (you gave {a['total']}: {a['why']}) matters more than \"{b['title']}\" ({b['total']}: {b['why']}).{why}")
+    differed = [c for c in d["choices"] if c["agreed"] is False or c["equal"] and c["why"]][:DIFFERED]
+    # Agreement teaches less, unless it comes with a reason.
+    agreed = sorted((c for c in d["choices"] if c["agreed"]), key=lambda c: not c["why"])[:AGREED]
+    n = [sum(x) for x in zip(*d["score"].values())] or [0, 0]
+    last = list(d["score"].items())[-1] if d["score"] else None
+    return ["## The publisher's choices between two stories", "",
+            "Max saw both stories without your scores and said which matters more. Look for the reasoning several of them share; "
+            "don't favor their topics, people or sides.", "",
+            "These are private, and everything you write is public: never quote, describe or hint at a choice or its reason in any file, "
+            "commit or message.", "",
+            f"Your scores agreed with Max on {n[0]} of {n[1]}" + (f", and on {last[1][0]} of {last[1][1]} in the latest set." if last else "."), "",
+            "Against your scores:", "", *([tell(c) for c in differed] or ["None."]), "",
+            "With your scores:", "", *([tell(c) for c in agreed] or ["None."]), ""]
+
+
 def brief(data):
     """Everything the editor should know before judging today's list, as plain text."""
     at, runs, d = data["at"], journal(data["at"]), lessons(data["at"])
     today = [{**s, "keys": set(map(key, s["links"])), "words": build.words(s["title"])} for s in data["stories"] + data.get("more", [])]
     out = ["# Before you judge", "", "## The publisher's rulings (these come first, always)", "",
            TASTE.read_text(encoding="utf-8").strip() if TASTE.exists() else "None yet.", "",
-           "## Lessons from your own past calls", ""]
+           *chosen(choices()), "## Lessons from your own past calls", ""]
     for x in d["lessons"]:
         out.append(f"- {x['id']} ({'proven' if x['proven'] else 'on trial'}, {len(x['for'])} for, {len(x['against'])} against): {x['rule']}"
                    f" First seen: {x['because']}")

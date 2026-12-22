@@ -414,12 +414,12 @@ MARKS = ("Tap the wave beside a story to mark it signal, tap again for noise. "
          "Everyone’s marks retune those leanings each update, so the page learns what readers find worth their time.")
 CSS = """
 /* One column, one monospace face. Black is on, grey is off. */
-:root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;--sig:#0fa47a;--noi:#e8435a;
+:root{--paper:#fff;--ink:#0a0a0a;--off:#8a8a8a;--rule:#e6e6e6;--sig:#0fa47a;--noi:#e8435a;--sigt:#0b7d5d;--noit:#cf2c45;
 --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
 --term:"VT323",var(--mono);color-scheme:light}
 /* Dark mode is the same page inverted. */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;--halo:5;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;--halo:5;color-scheme:dark}
 body{background:var(--paper);color:var(--ink);font:13px/1.5 var(--mono);-webkit-text-size-adjust:100%}
 .w{max-width:34rem;margin:0 auto;padding-block:28px 48px;
 padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
@@ -512,12 +512,22 @@ section>ul>li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1
 border:0;background:none;cursor:pointer;color:var(--off);transition:color .25s,transform .12s;
 touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .wv canvas{display:block;width:100%;height:100%}
-.wv:hover{color:var(--ink)}
+.wv:hover,.wv.ask{color:var(--ink)}
 /* A reader's own marks in colour: mint for signal, watermelon for noise (the dial's readout uses the same two). */
 .wv[data-mark="signal"]{color:var(--sig)}.wv[data-mark="noise"]{color:var(--noi)}
 .wv:focus-visible{outline:1px solid var(--ink);outline-offset:-6px}
 a[data-mark="noise"]{color:var(--off)}  /* a story the reader marked noise goes grey */
 .wv:active{transform:scale(.92)}
+/* A tapped wave answers: the word it now means sits under it for a moment (--sigt and --noit are its colours, dark enough to read). */
+.wv{position:relative}.wv i{position:absolute;left:0;right:0;top:32px;font:11px/16px var(--mono);text-align:center;
+white-space:nowrap;color:var(--off);pointer-events:none;animation:say .3s}
+.wv[data-mark="signal"] i{color:var(--sigt)}.wv[data-mark="noise"] i{color:var(--noit)}@keyframes say{from{opacity:0;transform:translateY(-3px)}}
+/* Back from a story, the page asks about it once, right under its headline. */
+.q{grid-column:1/-1;display:flex;gap:8px;align-items:center;min-height:44px;margin-top:8px;-webkit-backface-visibility:hidden;backface-visibility:hidden;animation:say .3s}
+.q button{flex:1;max-width:110px;min-height:44px;font:inherit;font-size:12px;background:none;border:1px solid;cursor:pointer;touch-action:manipulation;
+-webkit-tap-highlight-color:transparent}.q [data-v="signal"]{color:var(--sigt)}.q [data-v="noise"]{color:var(--noit)}
+.q button:hover{background:var(--rule)}.q button:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.wv i,.q{animation:none}}
 .b>ul>li{grid-template-columns:minmax(0,1fr)}  /* the main headline stands alone, no wave */
 /* Long-press a headline and it turns over like a card; its back holds signal, noise, share and back. */
 a[data-id]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
@@ -585,12 +595,12 @@ pull();setInterval(()=>{if(!document.hidden)pull()},3e4);document.addEventListen
 // The waves: Lossless's mark beside each story, gently alive. Each eases toward its target, so every change glides:
 // tuning in as it scrolls into view, brightening on hover, and the ring that runs through it when tapped.
 const W=new Map(),vis=new Set();
-const goal=w=>{if(!w.on)return[.12,0];const h=w.hov?.15:0;return w.m==="signal"?[.75+h,1]:w.m==="noise"?[.22+h,0]:[.55+h,1]};
+const goal=w=>{if(!w.on)return[.12,0];const h=w.hov?.15:0;if(w.ask&&!w.m)return[.95,1];return w.m==="signal"?[.75+h,1]:w.m==="noise"?[.22+h,0]:[.55+h,1]};
 const draw=w=>{const c=w.c,cw=c.clientWidth,ch=c.clientHeight;if(!cw)return false;const d=devicePixelRatio||1,x=w.x,calm=still.matches;
  if(c.width!==Math.round(cw*d)){c.width=Math.round(cw*d);c.height=Math.round(ch*d)}
  const[tA,tC]=goal(w),k=calm?1:.13;w.a+=(tA-w.a)*k;w.cl+=(tC-w.cl)*k;w.u=Math.max(0,w.u-(calm?1:.045));
  if(!calm)w.ph+=.1;
- const col=getComputedStyle(w.b).color,mid=ch/2,room=mid-2.5,cyc=cw/(Math.PI*3.5),fl=Math.floor(w.ph*5);
+ w.b.classList.toggle("ask",w.ask&&!w.m);const col=getComputedStyle(w.b).color,mid=ch/2,room=mid-2.5,cyc=cw/(Math.PI*3.5),fl=Math.floor(w.ph*5);
  x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,cw,ch);x.strokeStyle=col;x.lineJoin=x.lineCap="round";
  x.lineWidth=w.m==="signal"?1.6:1.3;x.shadowColor=col;x.shadowBlur=w.hov||w.m==="signal"||w.u>0?2+7*w.u:0;x.beginPath();
  for(let i=0;i<=cw;i+=1.5){const r=Math.sin(i*12.9898+fl*78.233)*43758.5453,n=(r-Math.floor(r))*2-1,sn=Math.sin(i/cyc-w.ph),
@@ -605,13 +615,21 @@ const io=new IntersectionObserver(es=>{let n=0;for(const e of es){const w=W.get(
  if(e.isIntersecting){vis.add(w);if(!w.on)setTimeout(()=>{w.on=true;kick()},still.matches?0:120+70*n++)}else vis.delete(w)}kick()});
 // Set a story's mark ("" clears it), from its wave or its card: save, send, repaint, nudge the live percent.
 const L=new Map();
+// The wave answers with its word for a moment, and the ring runs on through the masthead's wave, whose percent it moves:
+// mint for a signal mark, watermelon for noise, plain when a mark is cleared.
+let ring=0,hue="";
+const say=(w,t)=>{clearTimeout(w.st);w.b.querySelector("i")?.remove();const i=document.createElement("i");i.textContent=t;i.setAttribute("aria-hidden","true");
+ w.b.append(i);w.st=setTimeout(()=>i.remove(),2600)};
+// The question under the story just read, if one is showing; hush() takes it away.
+let q=null;
+const hush=()=>{if(!q)return;q.row.remove();const w=L.get(q.a);if(w)w.ask=false;q=null;try{sessionStorage.removeItem("lp-read")}catch(e){}};
 const mark=(a,v)=>{const id=a.dataset.id,was=marks[id];if(v)marks[id]={v,t:Date.now()};else delete marks[id];
- const sent=save(id),w=L.get(a);if(w){paint(w);w.u=1;kick()}else if(v)a.dataset.mark=v;else delete a.dataset.mark;
+ const sent=save(id),w=L.get(a);if(q&&q.a===a)hush();if(!still.matches){ring=1;hue=v==="signal"?"--sig":v==="noise"?"--noi":""}if(w){paint(w);w.u=1;say(w,v||"clear");kick()}else if(v)a.dataset.mark=v;else delete a.dataset.mark;
  tick();nudge(was,marks[id]);if(sent)sent.then(()=>pull(true))};
 document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=document.createElement("button"),c=document.createElement("canvas");
  b.type="button";b.className="wv";b.append(c);a.after(b);
  const w={id:a.dataset.id,link:a,b,c,x:c.getContext("2d"),a:.12,cl:0,ph:Math.random()*9,u:0,hov:false,on:false,m:""};
- W.set(b,w);L.set(a,w);io.observe(b);paint(w);
+ w.ask=false;W.set(b,w);L.set(a,w);io.observe(b);paint(w);
  b.addEventListener("click",()=>mark(a,NEXT[w.m]));
  b.addEventListener("pointerenter",()=>{w.hov=true;kick()});b.addEventListener("pointerleave",()=>{w.hov=false;kick()})});
 {const a=document.querySelector(".b a[data-id]"),m=a&&marks[a.dataset.id];if(m)a.dataset.mark=m.v}
@@ -639,6 +657,20 @@ document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=docu
  document.addEventListener("click",e=>{if(cur&&!e.target.closest(".bk"))close()});
  document.addEventListener("contextmenu",e=>{const a=e.target.closest("a[data-id]");if(a){e.preventDefault();stop();open(a)}});
  document.addEventListener("keydown",e=>{const a=document.activeElement;if(e.key==="Escape")close();else if(e.key==="m"&&a&&a.matches("a[data-id]"))open(a)})}
+// Back from a story is when a reader has a view of it, so the page asks then: signal or noise, under that headline. It asks
+// once per story read, only after a few seconds away, and never about a story already marked. The story read is kept for this tab
+// alone, so the question survives the page being loaded again on the way back.
+{const R="lp-read",get=()=>{try{return JSON.parse(sessionStorage.getItem(R))}catch(e){return null}},
+  put=r=>{try{sessionStorage.setItem(R,JSON.stringify(r))}catch(e){}};
+ document.addEventListener("click",e=>{const a=e.target.closest("a[data-id]");if(!a||e.defaultPrevented)return;
+  hush();put({id:a.dataset.id,t:Date.now()})});
+ const ask=()=>{const r=get(),t=Date.now();if(document.hidden||q||!r||t-r.t<3e3||t-r.t>72e5||(r.a&&t-r.a>3e4)||marks[r.id])return;
+  const a=[...document.querySelectorAll("a[data-id]")].find(n=>n.dataset.id===r.id);if(!a)return;
+  const row=document.createElement("div");row.className="q";row.setAttribute("role","group");row.setAttribute("aria-label","Was this story signal or noise?");
+  for(const v of["signal","noise"]){const b=document.createElement("button");b.type="button";b.dataset.v=v;b.textContent=v;
+   b.addEventListener("click",()=>{const w=L.get(a);mark(a,v);(w?w.b:a).focus({preventScroll:true})});row.append(b)}
+  a.parentElement.append(row);q={a,row};put({...r,a:r.a||t});const w=L.get(a);if(w){w.ask=true;kick()}};
+ addEventListener("pageshow",ask);addEventListener("focus",ask);document.addEventListener("visibilitychange",ask)}
 // When the next cycle should be live, in New York time: rebuilds start at :07 past each even UTC hour
 // (.github/workflows/rebuild.yml) and are published a few minutes later, so this shows :15.
 {const nx=document.querySelector(".nx"),nb=document.querySelector(".next");if(nx&&nb){const P=72e5,OFF=9e5;
@@ -658,8 +690,14 @@ const wave=t=>{if(t-last<40&&t)return;last=t;const w=cv.clientWidth,h=cv.clientH
  // An oscilloscope's centre line, dashed and grey, under the wave (as on the link-preview card).
  cx.strokeStyle=getComputedStyle(cv).getPropertyValue("--off");cx.lineWidth=1;cx.setLineDash([4,4]);
  cx.beginPath();cx.moveTo(0,Math.round(h/2)+.5);cx.lineTo(w,Math.round(h/2)+.5);cx.stroke();cx.setLineDash([]);
- cx.strokeStyle=getComputedStyle(cv).color;cx.lineWidth=1.25;cx.lineJoin="round";
- cx.beginPath();ph+=.12;for(let x=0;x<=w;x+=2){const y=h/2+(h/2-2)*(p*.85*Math.sin(x/11-ph)+.5*(1-p)*(1-p)*(Math.random()*2-1));x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()};
+ // In the dark the trace has a faint green glow behind it, like an old scope's phosphor; on white it would only look smudged.
+ const css=getComputedStyle(cv);cx.shadowBlur=d*(+css.getPropertyValue("--halo")||0);cx.shadowColor=css.getPropertyValue("--sig");
+ cx.strokeStyle=css.color;cx.lineWidth=1.25;cx.lineJoin="round";
+ const near=[];cx.beginPath();ph+=.12;ring=Math.max(0,ring-.03);for(let x=0;x<=w;x+=2){const g=x/w-ring,k=ring?.6*Math.exp(-g*g/.008)*Math.sin(x/2.4):0,
+  y=h/2+(h/2-2)*Math.max(-1,Math.min(1,p*.85*Math.sin(x/11-ph)+.5*(1-p)*(1-p)*(Math.random()*2-1)+k));if(k&&Math.abs(g)<.17)near.push([x,y]);x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke();
+ if(hue&&near.length){cx.strokeStyle=cx.shadowColor=css.getPropertyValue(hue);cx.lineWidth=1.6;cx.beginPath();
+  near.forEach((q,i)=>i?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]));cx.stroke()}
+ cx.shadowBlur=0};
 const run=t=>{if(!seen||still.matches)return;wave(t);requestAnimationFrame(run)};
 new IntersectionObserver(([e])=>{const was=seen;seen=e.isIntersecting;if(seen&&!was)requestAnimationFrame(run)}).observe(cv);
 wave(0);requestAnimationFrame(run);
@@ -715,7 +753,7 @@ def shortest_version(s):
     """The story told in its shortest usable headline: s itself, or a copy credited to the outlet that said it best."""
     versions = [{"title": s["title"], "credit": s["credit"], "link": s["link"], "age": s["age"]}]
     versions += [a for a in s.get("also", []) if a.get("title")]
-    ok = [v for v in versions if len(v["title"].split()) >= BANNER_WORDS and not LEFTOVER.search(v["title"])
+    ok = [v for v in versions if trouble(v) <= trouble(s) and len(v["title"].split()) >= BANNER_WORDS and not LEFTOVER.search(v["title"])
           and not v["title"].rstrip(" ’”'\"").endswith("?") and not v["title"].isupper()
           and v.get("age", s["age"]) <= s["age"] + BANNER_STALE_H]
     best = min(ok, key=lambda v: len(v["title"]), default=None)
@@ -811,6 +849,51 @@ def attr_label(x, credits):
     return x.split(":")[-1].replace("-", " ")
 
 
+# What a change in an attribute means, as a plural noun for "more ..." / "fewer ...": readers see
+# "fewer stories from a single outlet", not "less one outlet".
+NOUNS = {
+    "reach:one": "stories from a single outlet", "reach:some": "stories carried by two outlets",
+    "reach:wide": "widely carried stories", "novel:new": "stories on new subjects",
+    "novel:known": "stories on familiar subjects", "form:number": "headlines with numbers",
+    "form:caps": "all-caps headlines", "form:question": "headlines posed as questions",
+    "form:quote": "headlines quoting someone", "form:loud": "headlines with loud words",
+    "t:basis:fact": "fact-based reports", "t:basis:analysis": "analysis pieces", "t:basis:opinion": "opinion pieces",
+    "t:basis:rumor": "rumor-based stories", "t:depth:long": "long reads", "t:depth:standard": "standard-length stories",
+    "t:depth:quick": "quick hits", "t:focus:ideas": "stories about ideas", "t:focus:people": "stories about people",
+    "t:style:plain": "plainly worded headlines", "t:style:clickbait": "clickbait headlines",
+    "t:style:question": "question headlines", "t:style:quote": "quote headlines",
+    "t:newness:developing": "developing stories", "t:newness:evergreen": "evergreen stories",
+    "t:newness:followup": "follow-ups", "t:newness:breaking": "breaking stories",
+    "t:stakes:local": "stories with local stakes", "t:stakes:national": "stories with national stakes",
+    "t:stakes:global": "stories with global stakes", "t:where:us": "U.S. stories",
+    "t:where:abroad": "stories from abroad", "t:where:both": "stories spanning the U.S. and abroad",
+    "t:topic:culture-war": "culture-war stories", "t:topic:war-foreign": "war and foreign-affairs stories",
+    "t:topic:other": "stories on other topics", "t:topic:economy": "economy stories",
+}
+
+
+def change_label(x, credits, more):
+    """'more' or 'fewer', then what there is more or fewer of, in plain words."""
+    kind, _, rest = x.partition(":")
+    if x in NOUNS:
+        noun = NOUNS[x]
+    elif kind == "outlet":
+        noun = f"stories from {credits.get(rest, rest)}"
+    elif kind == "section":
+        noun = f"{SECTIONS.get(rest, rest)} stories"
+    elif kind == "w":
+        noun = f"headlines with “{rest}”"
+    elif x.startswith("t:tone:"):
+        noun = f"{rest.split(':')[-1]} headlines"
+    elif x.startswith("t:topic:"):
+        noun = f"{rest.split(':')[-1]} stories"
+    elif kind == "t" and ":" not in rest:
+        noun = f"stories about {rest}"
+    else:
+        noun = f"{x.split(':')[-1].replace('-', ' ')} stories"
+    return ("more " if more else "fewer ") + noun
+
+
 def num(v):
     """Points, signed, with a true minus: +1.8, −0.4."""
     return ("+" if v >= 0 else "\u2212") + f"{abs(v):.1f}"
@@ -867,7 +950,7 @@ def why_panel(ranked, pct, prev=None):
             detail = e(GROUP_HINTS["bias"])
         else:
             best = sorted((t for t in xs if abs(t[1]) >= .05), key=lambda t: -abs(t[1]))[:2]
-            detail = " · ".join(f"{('more ' if more[x] else 'less ') if more else ''}{e(attr_label(x, credits))} {num(t)}"
+            detail = " · ".join(f"{e(change_label(x, credits, more[x]) if more else attr_label(x, credits))} {num(t)}"
                                 for x, t in best)
         items.append(row(i, GROUP_NAMES.get(g, g.split(":")[-1].title()), v, detail))
     if rest:

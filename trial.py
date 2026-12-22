@@ -46,6 +46,7 @@ ANGLES, ANGLES_CLAUDE = 3, 8      # outlets' versions of a story shown to the sm
 HEADLINES = 14                   # outlets' headlines Claude may choose from
 MORE, MORE_H, PER_OUTLET = 38, 36, 4  # further headlines per section it may pull from: how many, how old, and from one outlet
 PULLED = 12                      # the most it may pull
+RETOLD = 0.6          # a reason with this share of its words from the headlines only retells the story
 
 SYSTEM = ("You judge news stories for a front page whose purpose is to help readers understand what is actually "
           "happening. Be strict and use the whole scale. Popularity, fame and controversy count for nothing. The "
@@ -180,6 +181,13 @@ def ask(cf, prompt, name, schema, max_tokens):
         except tagger.FAILED as e:
             print(f"trial: {name} attempt {attempt}: {type(e).__name__}: {str(e)[:200]}")
     return {}
+
+
+def retells(why, titles):
+    """Is a reason only the story told again? True when most of its words are already in the story's headlines."""
+    stems = lambda t: {w[:5] for w in build.words(t)}
+    said = stems(why)
+    return len(said & set().union(*map(stems, titles))) >= RETOLD * max(len(said), 1)
 
 
 def one_line(t):
@@ -360,6 +368,8 @@ def editor(path):
             wrong.append("headline")
         if not isinstance(x.get("why"), str) or not x["why"].strip():
             wrong.append("why")
+        elif retells(x["why"], [h["title"] for h in s["headlines"]]):
+            wrong.append("why (it retells the story: say what the event changes or reveals, or why it matters little)")
         if x.get("same_as") is not None and (x["same_as"] not in by_id or x["same_as"] == s["id"]):
             wrong.append("same_as")
         if x.get("lasts") not in ("day", "week", "longer"):

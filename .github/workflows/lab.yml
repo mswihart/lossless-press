@@ -70,6 +70,7 @@ jobs:
         run: |
           git fetch -q --depth 1 origin "$PICKS"
           git show FETCH_HEAD:trial/claude/latest.json > picks.json
+          git show FETCH_HEAD:trial/input.json > judged.json
           LP_EDITOR=off python build.py --out before.html
           python build.py --out after.html
           for f in before after; do echo "== $f"; python -c "

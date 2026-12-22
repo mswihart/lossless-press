@@ -17,10 +17,11 @@ from pathlib import Path
 import learn
 
 PICKS = Path(__file__).parent / "picks.json"
+JUDGED = PICKS.with_name("judged.json")  # the list the editor judged
 MAX_AGE_H = 14       # the editor runs every twelve hours; one late run is fine, a missed one is not
-HEADLINE_H = 6       # an outlet's headline this much older than the story's newest one may be out of date
+HEADLINE_H = 6       # a headline chosen this long before the story's newest one may be out of date
 NEW_SLOTS = (2, 5, 8)  # places in a section (from 0) kept for stories that broke after the editor looked
-NEW_REACH = 2        # outlets a story needs to take one of those places
+NEW_REACH = 3        # outlets a story needs to take one of those places
 GROWN_REACH = 5      # ...or this many, for an older story the editor never saw because it was small then
 WEAK = 4.5           # a judged story worth less than this only fills space (the most is about 12.6)
 NEW_LEAD_REACH = 15  # ...and to become the main headline (it must also be more widely carried than the editor's)
@@ -51,6 +52,13 @@ def load(now):
         return None, "no picks"
     except (ValueError, KeyError, TypeError) as e:
         return None, f"unreadable picks ({type(e).__name__}: {e})"
+    try:  # which outlet wrote each headline it chose
+        listed = json.loads(JUDGED.read_text(encoding="utf-8"))
+        wrote = {h["title"]: h["credit"] for s in listed["stories"] + listed.get("more", []) for h in s.get("headlines") or [s]}
+    except (OSError, ValueError, KeyError, TypeError):
+        wrote = {}
+    for p in d["stories"]:
+        p["credit"] = wrote.get(p.get("title"))
     age = (now - at).total_seconds() / 3600
     if not -0.5 <= age <= MAX_AGE_H:
         return None, f"picks are {age:.0f}h old"
@@ -71,19 +79,24 @@ def match(ranked, picks):
     return out
 
 
-def headline(s, link, title=""):
-    """Show the outlet's headline the editor chose if it isn't out of date, or, once that outlet's feed has moved on,
-    the remaining one that says about the same. Otherwise the newest outlet's wording, however loaded, would take over."""
+def headline(s, p, seen):
+    """Show the outlet's headline the editor chose (p), seen hours ago, unless it is out of date: the story has news well
+    after the editor looked. However old the article, the editor chose it knowing what was out by then. One that has only
+    left its outlet's feed is still there to read. Failing that, take the remaining headline that says about the same:
+    otherwise the newest outlet's wording, however loaded, would take over."""
     from build import ALIKE, alike
     old = {k: s[k] for k in ("title", "credit", "link", "age")}
     newest = min([s["age"]] + [a["age"] for a in s["also"] if "age" in a])
-    v = next((a for a in [old] + s["also"] if a["link"] == link and a.get("title")), None)
+    v = next((a for a in [old] + s["also"] if a["link"] == p["link"] and a.get("title")), None)
+    title = p.get("title", "")
+    if not v and title and p.get("credit") and seen <= newest + HEADLINE_H:
+        v = {"title": title, "credit": p["credit"], "link": p["link"], "age": seen}
     if not v:
         near = [a for a in [old] + s["also"] if a.get("title") and a.get("age", newest) <= newest + HEADLINE_H]
         v = max(near, key=lambda a: alike(title, a["title"]), default=None)
         if not v or alike(title, v["title"]) < ALIKE:
             return False
-    if v["age"] > newest + HEADLINE_H:
+    if min(v["age"], seen) > newest + HEADLINE_H:
         return False
     if v is not old:
         s["also"] = [old] + [a for a in s["also"] if a is not v]
@@ -108,7 +121,7 @@ def apply(ranked, now):
         by_id[sid]["section"] = p["section"]
     doubles = {sid for sid, p in got.items() if p.get("same_as") and any(q["id"] == p["same_as"] for q in got.values())}
     ranked[:] = [s for s in ranked if s["id"] not in doubles]
-    titled = sum(headline(by_id[sid], p["link"], p.get("title", "")) for sid, p in got.items() if sid not in doubles)
+    titled = sum(headline(by_id[sid], p, age) for sid, p in got.items() if sid not in doubles)
     lead = next((sid for sid, p in got.items() if p["id"] == d["lead"] and sid not in doubles), None)
 
     fresh = [s for s in ranked if s["id"] not in got and s["reach"] >= (NEW_REACH if s["first"] < age else GROWN_REACH)]

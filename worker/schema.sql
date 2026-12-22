@@ -7,3 +7,11 @@ CREATE TABLE IF NOT EXISTS votes (
   PRIMARY KEY (reader, story)
 );
 CREATE INDEX IF NOT EXISTS votes_t ON votes(t);
+-- The publisher's answers to story pairs (pairs.py). The Worker creates this one itself.
+CREATE TABLE IF NOT EXISTS choices (
+  id   TEXT PRIMARY KEY,   -- the pair
+  pick TEXT NOT NULL,      -- a, b or same
+  why  TEXT NOT NULL,
+  pair TEXT NOT NULL,      -- both stories as they were shown, with the editor's scores, as JSON
+  t    INTEGER NOT NULL
+);

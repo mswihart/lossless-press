@@ -67,6 +67,7 @@ jobs:
         run: |
           git fetch -q --depth 1 origin claude/front-page-editor
           git show FETCH_HEAD:trial/claude/latest.json > picks.json || { rm -f picks.json; echo "No picks yet."; }
+          git show FETCH_HEAD:trial/input.json > judged.json || rm -f judged.json
 
       - name: Build the page (with the editor's last look, review.py, when the Workers AI token is set)
         env:
@@ -76,6 +77,11 @@ jobs:
           LP_REVIEW_MODEL: ${{ inputs.review_model }}
           LP_EDITOR: ${{ vars.LP_EDITOR || 'on' }}
         run: python build.py
+
+      # Private to the publisher (desk.html). Without new pairs the page only says there are none.
+      - name: Make the publisher's story pairs (pairs.py; uses no AI)
+        continue-on-error: true
+        run: python pairs.py
 
       - name: Publish to Cloudflare
         env:
@@ -113,10 +119,13 @@ jobs:
           exit 1
 
       # The live page is already published and saved by now, so nothing here can affect it.
-      - name: Save the stories for the front page editor to judge (trial.py; uses no AI)
+      - name: Save the stories for the front page editor to judge, and the publisher's answers (trial.py, pairs.py; uses no AI)
         continue-on-error: true
         timeout-minutes: 8
+        env:
+          LP_EXPORT_TOKEN: ${{ secrets.LP_EXPORT_TOKEN }}
         run: |
+          python pairs.py --pull || echo "The publisher's answers are unavailable this time."
           python trial.py
           if [ -z "$(git status --porcelain trial)" ]; then exit 0; fi
           git add trial
