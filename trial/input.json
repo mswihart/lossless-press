@@ -1,19 +1,19 @@
 {
- "at": "2026-12-22T0306Z",
+ "at": "2026-12-22T0313Z",
  "live": {
   "lead": "1d5a3701",
   "page": {
    "domestic": [
     "1ee2b4c9",
     "a0a60adf",
+    "a77421d3",
     "9badbe99",
     "81e10775",
     "fd3d0f38",
     "986cb96f",
     "ba53b320",
     "3a13ab44",
-    "4dbffcdc",
-    "358ba2c7"
+    "4dbffcdc"
    ],
    "international": [
     "7bb3bc2c",
@@ -61,7 +61,7 @@
    "credit": "BBC World",
    "reach": 7,
    "section": "international",
-   "age": 4.3,
+   "age": 4.4,
    "coverage": [
     {
      "outlet": "BBC World",
@@ -138,7 +138,7 @@
    "credit": "CBS News",
    "reach": 6,
    "section": "domestic",
-   "age": 2.5,
+   "age": 0.1,
    "marks": {
     "signal": 1,
     "noise": 0
@@ -207,9 +207,9 @@
    "id": "fd3d0f38",
    "title": "Trump administration proposes childcare subsidy for stay-at-home parents",
    "credit": "Catholic News Agency",
-   "reach": 6,
+   "reach": 5,
    "section": "domestic",
-   "age": 4.2,
+   "age": 4.3,
    "coverage": [
     {
      "outlet": "Catholic News Agency",
@@ -220,11 +220,6 @@
      "outlet": "NewsNation",
      "headline": "Trump admin proposes childcare subsidies for stay-at-home parents",
      "summary": "Under the proposed rule from the Department of Health and Human Services, states would be able to recognize \"parent-based child care.\""
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-     "summary": "The proposed changes are part of a slew of recent efforts by the Trump administration to reshape American child care."
     },
     {
      "outlet": "The Hindu",
@@ -239,7 +234,7 @@
     {
      "outlet": "AP News",
      "headline": "Trump administration wants to pay some parents to stay at home with their children",
-     "summary": ""
+     "summary": "Trump administration wants to pay some parents to stay at home with their children AP News Trump Administration Proposes Paying Married Stay-at-Home Parents The New York Times Trump admin proposes paying some married parents to stay home The Hill Trump administration would give childcare subsidies t"
     }
    ],
    "headlines": [
@@ -250,11 +245,6 @@
     {
      "title": "Trump admin proposes childcare subsidies for stay-at-home parents",
      "credit": "NewsNation"
-    },
-    {
-     "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-     "credit": "New York Times",
-     "hard_to_open": true
     },
     {
      "title": "Trump admin proposes childcare subsidies for married stay-at-home parents",
@@ -273,7 +263,7 @@
    "credit": "CNBC",
    "reach": 4,
    "section": "domestic",
-   "age": 0.2,
+   "age": 0.3,
    "marks": {
     "signal": 1,
     "noise": 0
@@ -328,7 +318,7 @@
    "credit": "New York Post",
    "reach": 5,
    "section": "domestic",
-   "age": 0.2,
+   "age": 0.3,
    "coverage": [
     {
      "outlet": "New York Post",
@@ -383,9 +373,9 @@
    "id": "c0cc5ebe",
    "title": "Boebert Resigns Less Than Two Weeks Before She Was Due To Leave Office, Launches Cameo Account",
    "credit": "Daily Caller",
-   "reach": 10,
+   "reach": 11,
    "section": "domestic",
-   "age": 1.0,
+   "age": 1.1,
    "coverage": [
     {
      "outlet": "Daily Caller",
@@ -400,7 +390,7 @@
     {
      "outlet": "RedState",
      "headline": "You Won’t Have Lauren Boebert to Kick Around Anymore As She Takes an Early Exit From Congress",
-     "summary": "In one of the more eye-opening results of the 2026 midterm election, Colorado Republican firebrand Rep. Lauren Boebert (CO-04) lost her reelection bid to Democrat Eileen Laubache. Colorado's 4th Congressional District is pretty red territory, which includes the towns of Loveland, Highlands Ranch, Ca"
+     "summary": "In one of the more eye-opening results of the 2026 midterm election, Colorado Republican firebrand Rep. Lauren Boebert (CO-04) lost her reelection bid to Democrat Eileen Laubacher. Colorado's 4th Congressional District is pretty red territory, which includes the towns of Loveland, Highlands Ranch, C"
     },
     {
      "outlet": "Roll Call",
@@ -438,6 +428,10 @@
      "credit": "The Hill"
     },
     {
+     "title": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
+     "credit": "NBC News"
+    },
+    {
      "title": "Lauren Boebert Launches $138 Cameo Shortly After Resigning From Congress",
      "credit": "Mediaite"
     },
@@ -451,16 +445,17 @@
      "hard_to_open": true
     },
     {
-     "title": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
-     "credit": "NBC News"
-    },
-    {
      "title": "US Rep. Lauren Boebert resigns for head start on private sector",
      "credit": "KUSA-TV"
     },
     {
      "title": "You Won’t Have Lauren Boebert to Kick Around Anymore As She Takes an Early Exit From Congress",
      "credit": "RedState"
+    },
+    {
+     "title": "Boebert Resigns Roughly Two Weeks Before Term Ends",
+     "credit": "Washington Sun",
+     "hard_to_open": true
     },
     {
      "title": "U.S. Rep. Lauren Boebert announces resignation on House floor in Washington, D.C.",
@@ -473,12 +468,72 @@
    ]
   },
   {
+   "id": "a77421d3",
+   "title": "Trump administration moves to sell Red Cross headquarters to president’s library foundation: Report",
+   "credit": "The Hill",
+   "reach": 5,
+   "section": "domestic",
+   "age": 0.4,
+   "coverage": [
+    {
+     "outlet": "The Hill",
+     "headline": "Trump administration moves to sell Red Cross headquarters to president’s library foundation: Report",
+     "summary": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block — that includes the American Red Cross headquarters — by President Trump’s library foundation, according to a new report. The Washington Post reported on Monday that the purchase agreement follows behind-t"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Admin to Sell Red Cross HQ to Trump Library Foundation",
+     "summary": ""
+    },
+    {
+     "outlet": "Washington Post",
+     "headline": "Trump administration signs deal to sell Red Cross headquarters to president’s library foundation",
+     "summary": "The foundation signed a contract to buy the property, a full city block near the White House, for $25 million."
+    },
+    {
+     "outlet": "Mediaite",
+     "headline": "Trump Administration Sells Red Cross Headquarters To Trump’s Library Foundation",
+     "summary": "The Trump administration signed a deal to sell the national headquarters of the American Red Cross to President Donald Trump's presidential library foundation. The post Trump Administration Sells Red Cross Headquarters To Trump’s Library Foundation first appeared on Mediaite ."
+    },
+    {
+     "outlet": "Washington Sun",
+     "headline": "Trump Administration Agrees to Sell Red Cross Headquarters to Trump’s Library: Report",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Trump administration moves to sell Red Cross headquarters to president’s library foundation: Report",
+     "credit": "The Hill"
+    },
+    {
+     "title": "Admin to Sell Red Cross HQ to Trump Library Foundation",
+     "credit": "Newsmax",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump Administration Sells Red Cross Headquarters To Trump’s Library Foundation",
+     "credit": "Mediaite"
+    },
+    {
+     "title": "Trump Administration Agrees to Sell Red Cross Headquarters to Trump’s Library: Report",
+     "credit": "Washington Sun",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump administration signs deal to sell Red Cross headquarters to president’s library foundation",
+     "credit": "Washington Post",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
    "id": "81e10775",
    "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
    "credit": "CBS News",
    "reach": 5,
    "section": "domestic",
-   "age": 1.8,
+   "age": 1.9,
    "marks": {
     "signal": 0,
     "noise": 1
@@ -537,38 +592,12 @@
    ]
   },
   {
-   "id": "fbc9ee30",
-   "title": "Republican Populism After Trump",
-   "credit": "RealClearPolitics",
-   "reach": 2,
-   "section": "domestic",
-   "age": 8.0,
-   "coverage": [
-    {
-     "outlet": "RealClearPolitics",
-     "headline": "Republican Populism After Trump",
-     "summary": "Robert Kuttner, American Prospect Sen. Josh Hawley and Vice President JD Vance are competing to define and seize an economic-populist lane. Their problem is that Democrats do it better."
-    },
-    {
-     "outlet": "American Prospect",
-     "headline": "Republican Populism After Trump",
-     "summary": "Sen. Josh Hawley (R-MO) speaks during a congressinal hearing on rogue artificial intelligence, September 30, 2026, on Capitol Hill in Washington. \" data-large-file=\"https://i0.wp.com/prospect.org/wp-content/uploads/2026/12/Kuttner-on-Tap-121826.jpg?fit=780%2C519&ssl=1\" /> Sen. Josh Hawley and Vice P"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Republican Populism After Trump",
-     "credit": "RealClearPolitics"
-    }
-   ]
-  },
-  {
    "id": "1ee2b4c9",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "credit": "BBC World",
    "reach": 29,
    "section": "international",
-   "age": 1.5,
+   "age": 1.6,
    "marks": {
     "signal": 1,
     "noise": 0
@@ -685,7 +714,7 @@
    "credit": "Washington Examiner",
    "reach": 12,
    "section": "international",
-   "age": 1.8,
+   "age": 1.9,
    "marks": {
     "signal": 2,
     "noise": 0
@@ -794,7 +823,7 @@
    "credit": "MercoPress",
    "reach": 10,
    "section": "international",
-   "age": 0.7,
+   "age": 0.8,
    "coverage": [
     {
      "outlet": "MercoPress",
@@ -802,24 +831,24 @@
      "summary": "The UN Security Council proposed Guyana's Catherine Pollard as interim secretary-general for January and February, ten days before António Guterres's term ends."
     },
     {
-     "outlet": "Euronews",
-     "headline": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-     "summary": "The resolution said Pollard would not be considered for appointment as the next permanent secretary-general."
-    },
-    {
-     "outlet": "Financial Times",
-     "headline": "UN to appoint its first interim leader in more than 60 years",
-     "summary": "Veteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role"
+     "outlet": "UN News",
+     "headline": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+     "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues."
     },
     {
      "outlet": "The Hindu",
-     "headline": "Security Council picks top official Catherine Pollard as interim UN chief",
-     "summary": "On Saturday, the UNSC recommended senior UN official Catherine Pollard as interim-SG for two months afterafter another inconclusive meeting on the issue taken up by UNSC members on the sidelines of G-20"
+     "headline": "A divided Security Council leaves the UN turning to an interim leader",
+     "summary": "New Delhi, which is running for an elected, non-permanent two-year term in June 2027, is watching the developments closely, officials said, but the Ministry of External Affairs has made no comment"
     },
     {
      "outlet": "France 24",
      "headline": "Security Council picks top official Pollard as interim UN chief",
      "summary": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief."
+    },
+    {
+     "outlet": "Financial Times",
+     "headline": "UN to appoint its first interim leader in more than 60 years",
+     "summary": "Veteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role"
     },
     {
      "outlet": "Irish Times",
@@ -843,21 +872,16 @@
      "credit": "MercoPress"
     },
     {
+     "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+     "credit": "UN News"
+    },
+    {
      "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
      "credit": "Euronews"
     },
     {
      "title": "Security Council picks top official Pollard as interim UN chief",
      "credit": "France 24"
-    },
-    {
-     "title": "Security Council picks top official Catherine Pollard as interim UN chief",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-     "credit": "UN News"
     },
     {
      "title": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
@@ -870,18 +894,23 @@
      "hard_to_open": true
     },
     {
+     "title": "A divided Security Council leaves the UN turning to an interim leader",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
      "title": "U.N. to appoint interim chief as battle for next secretary-general remains deadlocked",
      "credit": "Washington Times",
      "hard_to_open": true
     },
     {
-     "title": "UN deadlock forces appointment of caretaker secretary general",
-     "credit": "Irish Times",
+     "title": "UN to appoint its first interim leader in more than 60 years",
+     "credit": "Financial Times",
      "hard_to_open": true
     },
     {
-     "title": "UN to appoint its first interim leader in more than 60 years",
-     "credit": "Financial Times",
+     "title": "UN deadlock forces appointment of caretaker secretary general",
+     "credit": "Irish Times",
      "hard_to_open": true
     }
    ]
@@ -892,7 +921,7 @@
    "credit": "Japan Times",
    "reach": 9,
    "section": "international",
-   "age": 2.2,
+   "age": 2.3,
    "marks": {
     "signal": 2,
     "noise": 0
@@ -986,7 +1015,7 @@
    "credit": "CBC World",
    "reach": 7,
    "section": "international",
-   "age": 3.8,
+   "age": 3.9,
    "coverage": [
     {
      "outlet": "CBC World",
@@ -1064,7 +1093,7 @@
    "credit": "NBC News",
    "reach": 9,
    "section": "international",
-   "age": 2.7,
+   "age": 2.8,
    "coverage": [
     {
      "outlet": "NBC News",
@@ -1149,7 +1178,7 @@
    "id": "0662925f",
    "title": "SpaceX donates shares to millions of Trump Accounts",
    "credit": "Korea Herald",
-   "reach": 12,
+   "reach": 11,
    "section": "tech",
    "age": 0,
    "coverage": [
@@ -1174,6 +1203,11 @@
      "summary": "President Trump’s Trump Accounts have had $13 billion deposited in them since July, the administration said Monday. The total reached that level after shares of Elon Musk’s SpaceX hit the accounts. “More than 9 million of these Trump Accounts have already been claimed, and to date, deposits from gen"
     },
     {
+     "outlet": "New York Times",
+     "headline": "Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each",
+     "summary": "Theodore Schleifer / New York Times : Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each — Elon Musk, the world's richest man, is making his largest charitable donation by contributing share"
+    },
+    {
      "outlet": "CBS News",
      "headline": "SpaceX shares donated by company, Musk land in Trump Accounts",
      "summary": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced."
@@ -1187,11 +1221,6 @@
      "outlet": "MarketWatch",
      "headline": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
      "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed"
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-     "summary": "Elon Musk speaking via video when SpaceX went public in June. The company’s shares were trading at over $150 on Monday."
     }
    ],
    "headlines": [
@@ -1202,16 +1231,6 @@
     {
      "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
      "credit": "Financial Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "SpaceX Shares Flow Into Children's Trump Accounts",
-     "credit": "Newsmax",
-     "hard_to_open": true
-    },
-    {
-     "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-     "credit": "New York Times",
      "hard_to_open": true
     },
     {
@@ -1237,6 +1256,10 @@
      "credit": "The Hill"
     },
     {
+     "title": "Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each",
+     "credit": "New York Times"
+    },
+    {
      "title": "Musk, SpaceX begin distributing shares to millions of children in US",
      "credit": "Reuters",
      "hard_to_open": true
@@ -1254,7 +1277,7 @@
    "credit": "Al Jazeera",
    "reach": 9,
    "section": "tech",
-   "age": 0.6,
+   "age": 0.7,
    "coverage": [
     {
      "outlet": "Al Jazeera",
@@ -1345,7 +1368,7 @@
    "credit": "Yahoo Finance",
    "reach": 7,
    "section": "tech",
-   "age": 5.3,
+   "age": 5.4,
    "marks": {
     "signal": 1,
     "noise": 0
@@ -1426,7 +1449,7 @@
    "credit": "TechCrunch",
    "reach": 8,
    "section": "tech",
-   "age": 5.5,
+   "age": 5.6,
    "marks": {
     "signal": 2,
     "noise": 0
@@ -1515,7 +1538,7 @@
    "credit": "Fortune",
    "reach": 4,
    "section": "tech",
-   "age": 4.4,
+   "age": 4.6,
    "coverage": [
     {
      "outlet": "Fortune",
@@ -1565,7 +1588,7 @@
    "credit": "Semafor",
    "reach": 2,
    "section": "tech",
-   "age": 4.6,
+   "age": 4.7,
    "coverage": [
     {
      "outlet": "Semafor",
@@ -1596,7 +1619,7 @@
    "credit": "Engadget",
    "reach": 3,
    "section": "tech",
-   "age": 3.3,
+   "age": 3.4,
    "coverage": [
     {
      "outlet": "Engadget",
@@ -1635,7 +1658,7 @@
    "credit": "CBS News",
    "reach": 11,
    "section": "culture",
-   "age": 2.3,
+   "age": 2.4,
    "coverage": [
     {
      "outlet": "CBS News",
@@ -1736,7 +1759,7 @@
    "credit": "America Magazine",
    "reach": 2,
    "section": "culture",
-   "age": 5.6,
+   "age": 5.7,
    "coverage": [
     {
      "outlet": "America Magazine",
@@ -1766,7 +1789,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 10.4,
+   "age": 10.6,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1792,7 +1815,7 @@
    "credit": "Rolling Stone",
    "reach": 4,
    "section": "culture",
-   "age": 0.2,
+   "age": 0.3,
    "coverage": [
     {
      "outlet": "Rolling Stone",
@@ -1805,9 +1828,9 @@
      "summary": "Spears took to Instagram to defend Timberlake, whom she famously dated from 1999 to 2002, as his docuseries revisiting their relationship, among other things, is rolling out on Apple."
     },
     {
-     "outlet": "New York Post",
-     "headline": "Britney Spears makes surprising confession on writing tell-all memoir during ‘extremely vulnerable’ time",
-     "summary": "The \"Toxic\" singer now says she wrote her memoir \"for business purposes.\""
+     "outlet": "Pitchfork",
+     "headline": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
+     "summary": "“It took me a long time to sort of come to terms with what it actually was because you‘re a kid,” the singer shared in a new episode of his Apple TV docuseries Timberlake"
     },
     {
      "outlet": "Variety",
@@ -1830,8 +1853,8 @@
      "credit": "Variety"
     },
     {
-     "title": "Britney Spears makes surprising confession on writing tell-all memoir during ‘extremely vulnerable’ time",
-     "credit": "New York Post"
+     "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
+     "credit": "Pitchfork"
     }
    ]
   },
@@ -1841,7 +1864,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 15.2,
+   "age": 15.3,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1871,7 +1894,7 @@
    "credit": "Le Monde",
    "reach": 1,
    "section": "culture",
-   "age": 1.4,
+   "age": 1.5,
    "coverage": [
     {
      "outlet": "Le Monde",
@@ -1893,7 +1916,7 @@
    "credit": "The Ringer",
    "reach": 5,
    "section": "culture",
-   "age": 0.8,
+   "age": 0.9,
    "coverage": [
     {
      "outlet": "The Ringer",
@@ -1937,12 +1960,38 @@
    ]
   },
   {
+   "id": "fbc9ee30",
+   "title": "Republican Populism After Trump",
+   "credit": "RealClearPolitics",
+   "reach": 2,
+   "section": "domestic",
+   "age": 8.1,
+   "coverage": [
+    {
+     "outlet": "RealClearPolitics",
+     "headline": "Republican Populism After Trump",
+     "summary": "Robert Kuttner, American Prospect Sen. Josh Hawley and Vice President JD Vance are competing to define and seize an economic-populist lane. Their problem is that Democrats do it better."
+    },
+    {
+     "outlet": "American Prospect",
+     "headline": "Republican Populism After Trump",
+     "summary": "Sen. Josh Hawley (R-MO) speaks during a congressinal hearing on rogue artificial intelligence, September 30, 2026, on Capitol Hill in Washington. \" data-large-file=\"https://i0.wp.com/prospect.org/wp-content/uploads/2026/12/Kuttner-on-Tap-121826.jpg?fit=780%2C519&ssl=1\" /> Sen. Josh Hawley and Vice P"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Republican Populism After Trump",
+     "credit": "RealClearPolitics"
+    }
+   ]
+  },
+  {
    "id": "358ba2c7",
    "title": "White House says proposed health insurance rule could cut small-business premiums by 16 percent",
    "credit": "The Hill",
    "reach": 2,
    "section": "domestic",
-   "age": 5.9,
+   "age": 6.0,
    "coverage": [
     {
      "outlet": "The Hill",
@@ -1973,7 +2022,7 @@
    "credit": "Christianity Today",
    "reach": 2,
    "section": "domestic",
-   "age": 8.0,
+   "age": 8.1,
    "coverage": [
     {
      "outlet": "Christianity Today",
@@ -1998,12 +2047,43 @@
    ]
   },
   {
+   "id": "e27f33a6",
+   "title": "Congress Passes ‘Death Bets’ Bill Prohibiting Wagers on War and Terrorism",
+   "credit": "Washington Sun",
+   "reach": 2,
+   "section": "domestic",
+   "age": 3.8,
+   "coverage": [
+    {
+     "outlet": "Washington Sun",
+     "headline": "Congress Passes ‘Death Bets’ Bill Prohibiting Wagers on War and Terrorism",
+     "summary": ""
+    },
+    {
+     "outlet": "Daily Caller",
+     "headline": "House Passes Bill To Prevent Betting On Death, War, Terrorism",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Congress Passes ‘Death Bets’ Bill Prohibiting Wagers on War and Terrorism",
+     "credit": "Washington Sun",
+     "hard_to_open": true
+    },
+    {
+     "title": "House Passes Bill To Prevent Betting On Death, War, Terrorism",
+     "credit": "Daily Caller"
+    }
+   ]
+  },
+  {
    "id": "ccf9eceb",
    "title": "Rubio favors economic pressure on Cuba",
    "credit": "Semafor",
    "reach": 3,
    "section": "domestic",
-   "age": 6.0,
+   "age": 6.1,
    "coverage": [
     {
      "outlet": "Semafor",
@@ -2037,73 +2117,12 @@
    ]
   },
   {
-   "id": "537cfb2a",
-   "title": "Centrist House Democrats lay out their 2027 wish list",
-   "credit": "Semafor",
-   "reach": 2,
-   "section": "domestic",
-   "age": 6.0,
-   "coverage": [
-    {
-     "outlet": "Semafor",
-     "headline": "Centrist House Democrats lay out their 2027 wish list",
-     "summary": ""
-    },
-    {
-     "outlet": "Stateline",
-     "headline": "Democrats’ 2027 democracy agenda in Congress heads for collision with resistant GOP",
-     "summary": "As Democratic Sen. Chuck Schumer laid out his plans to strengthen American democracy and other priorities for the new Congress during a floor speech in early December, the incoming Senate majority leader offered the public a “stern warning.” “I’m not here to overpromise,” the New York senator said. "
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Centrist House Democrats lay out their 2027 wish list",
-     "credit": "Semafor"
-    },
-    {
-     "title": "Democrats’ 2027 democracy agenda in Congress heads for collision with resistant GOP",
-     "credit": "Stateline"
-    }
-   ]
-  },
-  {
-   "id": "a77604f5",
-   "title": "University of Southern California found liable in scandal, ordered to pay around $25M",
-   "credit": "ABC News",
-   "reach": 2,
-   "section": "domestic",
-   "age": 3.4,
-   "coverage": [
-    {
-     "outlet": "ABC News",
-     "headline": "University of Southern California found liable in scandal, ordered to pay around $25M",
-     "summary": "The University of Southern California has been ordered to pay around $25 million in damages for using misleading U.S. News & World Report rankings to entice education students to enroll"
-    },
-    {
-     "outlet": "Washington Times",
-     "headline": "University of Southern California found liable in rankings scandal and ordered to pay around $25M",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "University of Southern California found liable in scandal, ordered to pay around $25M",
-     "credit": "ABC News"
-    },
-    {
-     "title": "University of Southern California found liable in rankings scandal and ordered to pay around $25M",
-     "credit": "Washington Times",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
    "id": "51d29548",
    "title": "France's foreign minister makes a brief but symbolic visit to the Gaza Strip",
    "credit": "Le Monde",
-   "reach": 4,
+   "reach": 3,
    "section": "international",
-   "age": 0.6,
+   "age": 0.7,
    "coverage": [
     {
      "outlet": "Le Monde",
@@ -2119,11 +2138,6 @@
      "outlet": "Irish Times",
      "headline": "France’s top diplomat becomes first foreign minister to enter Gaza since war began",
      "summary": "Child among three killed after Israeli shells hit United Nations aid centre sheltering displaced people"
-    },
-    {
-     "outlet": "Times of India",
-     "headline": "French minister enters Gaza, exposes aid crisis as infant dies of cold",
-     "summary": ""
     }
    ],
    "headlines": [
@@ -2135,10 +2149,6 @@
     {
      "title": "French foreign minister briefly enters Gaza to help deliver aid",
      "credit": "Euronews"
-    },
-    {
-     "title": "French minister enters Gaza, exposes aid crisis as infant dies of cold",
-     "credit": "Times of India"
     },
     {
      "title": "France’s top diplomat becomes first foreign minister to enter Gaza since war began",
@@ -2153,7 +2163,7 @@
    "credit": "Japan Times",
    "reach": 2,
    "section": "international",
-   "age": 0.4,
+   "age": 0.5,
    "coverage": [
     {
      "outlet": "Japan Times",
@@ -2180,7 +2190,7 @@
    "credit": "Times of India",
    "reach": 3,
    "section": "international",
-   "age": 1.4,
+   "age": 1.5,
    "coverage": [
     {
      "outlet": "Times of India",
@@ -2220,7 +2230,7 @@
    "credit": "ESPN",
    "reach": 2,
    "section": "international",
-   "age": 3.3,
+   "age": 3.4,
    "coverage": [
     {
      "outlet": "ESPN",
@@ -2252,7 +2262,7 @@
    "credit": "Japan Times",
    "reach": 2,
    "section": "international",
-   "age": 0.4,
+   "age": 0.5,
    "coverage": [
     {
      "outlet": "Japan Times",
@@ -2284,7 +2294,7 @@
    "credit": "Phys.org",
    "reach": 2,
    "section": "tech",
-   "age": 3.8,
+   "age": 3.9,
    "coverage": [
     {
      "outlet": "Phys.org",
@@ -2314,7 +2324,7 @@
    "credit": "The Register",
    "reach": 2,
    "section": "tech",
-   "age": 3.1,
+   "age": 3.2,
    "coverage": [
     {
      "outlet": "The Register",
@@ -2340,43 +2350,12 @@
    ]
   },
   {
-   "id": "d7551f5a",
-   "title": "Capital One to Buy Financing Company Cars.com",
-   "credit": "Newsmax",
-   "reach": 2,
-   "section": "tech",
-   "age": 7.6,
-   "coverage": [
-    {
-     "outlet": "Newsmax",
-     "headline": "Capital One to Buy Financing Company Cars.com",
-     "summary": ""
-    },
-    {
-     "outlet": "Slashdot",
-     "headline": "Capital One to Buy Online Seller Cars.com for $993 Million",
-     "summary": "Capital One has agreed to acquire Cars.com for approximately $993 million in cash, reports Bloomberg. The deal, expected to close in the first quarter of 2027, would expand Capital One's auto-lending business by giving it access to more than 24 million monthly Cars.com users. From the report: Cars.c"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Capital One to Buy Financing Company Cars.com",
-     "credit": "Newsmax",
-     "hard_to_open": true
-    },
-    {
-     "title": "Capital One to Buy Online Seller Cars.com for $993 Million",
-     "credit": "Slashdot"
-    }
-   ]
-  },
-  {
    "id": "2f234f5e",
    "title": "AT&T will pay out millions of dollars following two massive data breaches",
    "credit": "Engadget",
    "reach": 2,
    "section": "tech",
-   "age": 7.7,
+   "age": 7.9,
    "coverage": [
     {
      "outlet": "Engadget",
@@ -2406,7 +2385,7 @@
    "credit": "Fortune",
    "reach": 2,
    "section": "tech",
-   "age": 6.3,
+   "age": 6.4,
    "coverage": [
     {
      "outlet": "Fortune",
@@ -2432,12 +2411,42 @@
    ]
   },
   {
+   "id": "c199083c",
+   "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
+   "credit": "Electrek",
+   "reach": 2,
+   "section": "tech",
+   "age": 5.3,
+   "coverage": [
+    {
+     "outlet": "Electrek",
+     "headline": "Kia takes its electric hatch to the dark side with the new Black Edition",
+     "summary": "Kia is taking its electric hatch to the dark side with two new blacked-out EV4 variants that turn up the attitude. more…"
+    },
+    {
+     "outlet": "Slashdot",
+     "headline": "BYD Denza Z Crushes Porsche's Nurburgring EV Record",
+     "summary": "\"BYD's Denza Z Racing has taken the Nürburgring production-EV lap record away from Porsche,\" reports Motor1: The Nürburgring confirmed on Thursday that the car ran the Nordschleife in 6:50.964 on September 23, 2026. BYD had been sitting on that time for almost three months before going public... Its"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
+     "credit": "Electrek"
+    },
+    {
+     "title": "BYD Denza Z Crushes Porsche's Nurburgring EV Record",
+     "credit": "Slashdot"
+    }
+   ]
+  },
+  {
    "id": "bbf9ce4f",
    "title": "Belgian Authorities Seize Thousands of Counterfeit Works, Including Picasso Ceramics",
    "credit": "Hyperallergic",
    "reach": 2,
    "section": "culture",
-   "age": 6.2,
+   "age": 6.3,
    "coverage": [
     {
      "outlet": "Hyperallergic",
@@ -2467,7 +2476,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 15.5,
+   "age": 15.6,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -2492,12 +2501,42 @@
    ]
   },
   {
+   "id": "d4374d6c",
+   "title": "Pop Star Olivia Rodrigo Tells '60 Minutes' Her Mother 'Had More Rights' than She Does Today in America",
+   "credit": "Breitbart",
+   "reach": 2,
+   "section": "culture",
+   "age": 2.9,
+   "coverage": [
+    {
+     "outlet": "Breitbart",
+     "headline": "Pop Star Olivia Rodrigo Tells '60 Minutes' Her Mother 'Had More Rights' than She Does Today in America",
+     "summary": "Grammy-winning, pro-abortion pop star Olivia Rodrigo -- who has an estimated net worth of $45 million -- claims her mother \"had more rights\" than she does today in the United States. The post Pop Star Olivia Rodrigo Tells ’60 Minutes’ Her Mother ‘Had More Rights’ than She Does Today in America appea"
+    },
+    {
+     "outlet": "The Federalist",
+     "headline": "CBS Praises Olivia Rodrigo For Spreading Lies About Women’s ‘Right’ To ‘Enjoy’ Abortions",
+     "summary": "Contrary to both Rodrigo and Wertheim’s claims abortions are more readily available and prolific now than they were during Roe v. Wade."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Pop Star Olivia Rodrigo Tells '60 Minutes' Her Mother 'Had More Rights' than She Does Today in America",
+     "credit": "Breitbart"
+    },
+    {
+     "title": "CBS Praises Olivia Rodrigo For Spreading Lies About Women’s ‘Right’ To ‘Enjoy’ Abortions",
+     "credit": "The Federalist"
+    }
+   ]
+  },
+  {
    "id": "56a37b4e",
    "title": "Holy Land’s top Catholic leader visits flooded camp in Gaza",
    "credit": "Religion News Service",
    "reach": 2,
    "section": "culture",
-   "age": 9.3,
+   "age": 9.4,
    "coverage": [
     {
      "outlet": "Religion News Service",
@@ -2523,15 +2562,15 @@
   },
   {
    "id": "cb0e22ce",
-   "title": "Knicks burned by Cavs deluge of 3s in tough loss without Jalen Brunson",
+   "title": "Knicks burned by Cavs’ deluge of 3s in tough loss without Jalen Brunson",
    "credit": "New York Post",
    "reach": 2,
    "section": "culture",
-   "age": 0.3,
+   "age": 0.4,
    "coverage": [
     {
      "outlet": "New York Post",
-     "headline": "Knicks burned by Cavs deluge of 3s in tough loss without Jalen Brunson",
+     "headline": "Knicks burned by Cavs’ deluge of 3s in tough loss without Jalen Brunson",
      "summary": "Without Jalen Brunson, the offense crumbled. And without a plan to stop 3-pointers, the Knicks defense was bombed from deep."
     },
     {
@@ -2542,43 +2581,13 @@
    ],
    "headlines": [
     {
-     "title": "Knicks burned by Cavs deluge of 3s in tough loss without Jalen Brunson",
+     "title": "Knicks burned by Cavs’ deluge of 3s in tough loss without Jalen Brunson",
      "credit": "New York Post"
     },
     {
      "title": "Knicks' Jalen Brunson misses first game of season with left wrist soreness",
      "credit": "ESPN",
      "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "7a9936cc",
-   "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
-   "credit": "Variety",
-   "reach": 2,
-   "section": "culture",
-   "age": 1.6,
-   "coverage": [
-    {
-     "outlet": "Variety",
-     "headline": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
-     "summary": "The post-credit scene for “Avengers: Doomsday” has been added to all screenings of the Marvel epic after previously being exclusive to Disney’s PLF format, Infinity Vision. The move comes after some Marvel fans expressed outrage online that they were unable to check out the post-credit scene because"
-    },
-    {
-     "outlet": "The Hollywood Reporter",
-     "headline": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
-     "summary": "The record-breaking film's final moment was only included for Infinity Vision ticket buyers over the weekend, but Disney has changed its plan: \"We've heard the fans.\""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
-     "credit": "Variety"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
-     "credit": "The Hollywood Reporter"
     }
    ]
   }
@@ -2588,9 +2597,9 @@
    "id": "9e4cec21",
    "title": "Greenland had prepared for US to seize prime minister like Maduro",
    "credit": "South China Morning Post",
-   "reach": 6,
+   "reach": 5,
    "section": "international",
-   "age": 0.2
+   "age": 0.3
   },
   {
    "id": "4b22e57b",
@@ -2598,7 +2607,7 @@
    "credit": "France 24",
    "reach": 5,
    "section": "international",
-   "age": 1.0
+   "age": 1.1
   },
   {
    "id": "151599fb",
@@ -2606,7 +2615,7 @@
    "credit": "Slashdot",
    "reach": 5,
    "section": "culture",
-   "age": 4.1
+   "age": 4.2
   },
   {
    "id": "8cdb9ad1",
@@ -2614,7 +2623,7 @@
    "credit": "AP News",
    "reach": 5,
    "section": "international",
-   "age": 7.8,
+   "age": 8.0,
    "marks": {
     "signal": 1,
     "noise": 0
@@ -2626,7 +2635,7 @@
    "credit": "South China Morning Post",
    "reach": 3,
    "section": "international",
-   "age": 2.3
+   "age": 2.4
   },
   {
    "id": "986cb96f",
@@ -2634,7 +2643,7 @@
    "credit": "Washington Examiner",
    "reach": 3,
    "section": "domestic",
-   "age": 3.9
+   "age": 4.0
   },
   {
    "id": "cc9fdfbb",
@@ -2642,7 +2651,7 @@
    "credit": "Religion News Service",
    "reach": 3,
    "section": "culture",
-   "age": 7.9,
+   "age": 8.0,
    "marks": {
     "signal": 1,
     "noise": 0
@@ -2654,15 +2663,7 @@
    "credit": "Reuters",
    "reach": 2,
    "section": "international",
-   "age": 2.9
-  },
-  {
-   "id": "4dbffcdc",
-   "title": "How Congress killed a bipartisan bill to stop the online proliferation of child sex abuse material",
-   "credit": "Washington Times",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.7
+   "age": 3.0
   },
   {
    "id": "ba53b320",
@@ -2670,7 +2671,7 @@
    "credit": "Democracy Docket",
    "reach": 1,
    "section": "domestic",
-   "age": 1.5
+   "age": 1.6
   },
   {
    "id": "08b41fd4",
@@ -2678,7 +2679,7 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 1.8
+   "age": 1.9
   },
   {
    "id": "09fc39a4",
@@ -2686,7 +2687,7 @@
    "credit": "Asia Times",
    "reach": 1,
    "section": "international",
-   "age": 2.4
+   "age": 2.5
   },
   {
    "id": "c1e7cbf4",
@@ -2694,7 +2695,15 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 3.0
+   "age": 3.1
+  },
+  {
+   "id": "4dbffcdc",
+   "title": "How Congress killed a bipartisan bill to stop the online proliferation of child sex abuse material",
+   "credit": "Washington Times",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.7
   },
   {
    "id": "b3b3f449",
@@ -2702,7 +2711,7 @@
    "credit": "National Review",
    "reach": 1,
    "section": "domestic",
-   "age": 3.4
+   "age": 3.5
   },
   {
    "id": "4aa32e93",
@@ -2710,7 +2719,7 @@
    "credit": "Washington Times",
    "reach": 1,
    "section": "domestic",
-   "age": 2.3
+   "age": 2.4
   },
   {
    "id": "50f9fc57",
@@ -2718,7 +2727,7 @@
    "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 2.6
+   "age": 2.7
   },
   {
    "id": "f0ef3289",
@@ -2726,7 +2735,7 @@
    "credit": "New York Post",
    "reach": 1,
    "section": "domestic",
-   "age": 0.4
+   "age": 0.5
   },
   {
    "id": "b2de594b",
@@ -2734,7 +2743,7 @@
    "credit": "Washington Times",
    "reach": 1,
    "section": "domestic",
-   "age": 3.8
+   "age": 3.9
   },
   {
    "id": "caa9188b",
@@ -2742,7 +2751,15 @@
    "credit": "The Hill",
    "reach": 1,
    "section": "domestic",
-   "age": 2.8
+   "age": 3.0
+  },
+  {
+   "id": "dc0713ed",
+   "title": "Culture & Politics",
+   "credit": "Current Affairs",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.6
   },
   {
    "id": "6587ee23",
@@ -2750,7 +2767,7 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 3.9
+   "age": 4.0
   },
   {
    "id": "f235f1d3",
@@ -2758,7 +2775,7 @@
    "credit": "The Hill",
    "reach": 1,
    "section": "domestic",
-   "age": 0.2
+   "age": 0.3
   },
   {
    "id": "89755501",
@@ -2766,7 +2783,7 @@
    "credit": "Daily Signal",
    "reach": 1,
    "section": "domestic",
-   "age": 5.1
+   "age": 5.2
   },
   {
    "id": "73978e3a",
@@ -2774,7 +2791,15 @@
    "credit": "Breitbart",
    "reach": 1,
    "section": "domestic",
-   "age": 3.0
+   "age": 3.1
+  },
+  {
+   "id": "74287d7b",
+   "title": "Asking the Questions Congress Doesn’t Want to Answer",
+   "credit": "Current Affairs",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.6
   },
   {
    "id": "b515428b",
@@ -2782,7 +2807,7 @@
    "credit": "The Bulwark",
    "reach": 1,
    "section": "domestic",
-   "age": 2.3
+   "age": 2.5
   },
   {
    "id": "7c20b705",
@@ -2790,7 +2815,7 @@
    "credit": "PBS NewsHour",
    "reach": 1,
    "section": "domestic",
-   "age": 2.7
+   "age": 2.8
   },
   {
    "id": "c156fd25",
@@ -2798,7 +2823,7 @@
    "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 1.4
+   "age": 1.5
   },
   {
    "id": "a8af79f1",
@@ -2806,15 +2831,7 @@
    "credit": "Washington Examiner",
    "reach": 1,
    "section": "domestic",
-   "age": 0.4
-  },
-  {
-   "id": "80d7324f",
-   "title": "Californians remain trapped in false hope of new minimum wage raise — the reality is bad for your wallet",
-   "credit": "New York Post",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.7
+   "age": 0.5
   },
   {
    "id": "1dc6937e",
@@ -2822,7 +2839,7 @@
    "credit": "Washington Examiner",
    "reach": 1,
    "section": "domestic",
-   "age": 2.1
+   "age": 2.2
   },
   {
    "id": "c154948f",
@@ -2830,7 +2847,7 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 3.4
+   "age": 3.5
   },
   {
    "id": "9b0c8d91",
@@ -2838,7 +2855,7 @@
    "credit": "RedState",
    "reach": 1,
    "section": "domestic",
-   "age": 1.3
+   "age": 1.5
   },
   {
    "id": "57ab6a28",
@@ -2846,7 +2863,7 @@
    "credit": "Reason",
    "reach": 1,
    "section": "domestic",
-   "age": 2.1
+   "age": 2.2
   },
   {
    "id": "9a307a76",
@@ -2854,7 +2871,23 @@
    "credit": "Washington Examiner",
    "reach": 1,
    "section": "domestic",
-   "age": 2.4
+   "age": 2.5
+  },
+  {
+   "id": "537cfb2a",
+   "title": "Centrist House Democrats lay out their 2027 wish list",
+   "credit": "Semafor",
+   "reach": 2,
+   "section": "domestic",
+   "age": 6.1
+  },
+  {
+   "id": "fbb7db92",
+   "title": "House Republicans’ Mostly Dysfunctional Majority Ends on Brand",
+   "credit": "Washington Sun",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.1
   },
   {
    "id": "0a4e41c6",
@@ -2862,7 +2895,7 @@
    "credit": "Vox",
    "reach": 1,
    "section": "domestic",
-   "age": 4.0
+   "age": 4.2
   },
   {
    "id": "67089727",
@@ -2870,7 +2903,15 @@
    "credit": "CBS News",
    "reach": 1,
    "section": "domestic",
-   "age": 2.3
+   "age": 2.4
+  },
+  {
+   "id": "a77604f5",
+   "title": "University of Southern California found liable in scandal, ordered to pay around $25M",
+   "credit": "ABC News",
+   "reach": 2,
+   "section": "domestic",
+   "age": 3.6
   },
   {
    "id": "9d4fa563",
@@ -2878,7 +2919,7 @@
    "credit": "Washington Examiner",
    "reach": 1,
    "section": "domestic",
-   "age": 2.3
+   "age": 2.4
   },
   {
    "id": "77ca1350",
@@ -2886,7 +2927,7 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 3.1
+   "age": 3.2
   },
   {
    "id": "43dca5c2",
@@ -2894,7 +2935,7 @@
    "credit": "NewsNation",
    "reach": 1,
    "section": "domestic",
-   "age": 0.4
+   "age": 0.5
   },
   {
    "id": "9dc49672",
@@ -2902,7 +2943,7 @@
    "credit": "The Hill",
    "reach": 1,
    "section": "domestic",
-   "age": 3.8
+   "age": 3.9
   },
   {
    "id": "c77f1909",
@@ -2910,7 +2951,15 @@
    "credit": "NBC News",
    "reach": 1,
    "section": "domestic",
-   "age": 3.0
+   "age": 3.1
+  },
+  {
+   "id": "e1a8859a",
+   "title": "U.S. May Send More Military Personnel to Guantánamo as Questions Swirl About Cuba",
+   "credit": "Washington Sun",
+   "reach": 1,
+   "section": "domestic",
+   "age": 5.4
   },
   {
    "id": "088d87d9",
@@ -2918,7 +2967,7 @@
    "credit": "Breitbart",
    "reach": 2,
    "section": "domestic",
-   "age": 2.5
+   "age": 2.6
   },
   {
    "id": "4570dc15",
@@ -2926,7 +2975,7 @@
    "credit": "USA Today",
    "reach": 1,
    "section": "domestic",
-   "age": 1.9
+   "age": 2.1
   },
   {
    "id": "78ac00a3",
@@ -2934,7 +2983,15 @@
    "credit": "Zero Hedge",
    "reach": 2,
    "section": "domestic",
-   "age": 1.2
+   "age": 1.3
+  },
+  {
+   "id": "ccd4c971",
+   "title": "US court orders release of woman detained by ICE in chaotic Seattle airport arrest",
+   "credit": "Times of India",
+   "reach": 2,
+   "section": "domestic",
+   "age": 0.8
   },
   {
    "id": "06299997",
@@ -2942,7 +2999,7 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 3.8
+   "age": 3.9
   },
   {
    "id": "a06e9cd2",
@@ -2950,55 +3007,7 @@
    "credit": "Mother Jones",
    "reach": 1,
    "section": "domestic",
-   "age": 7.3
-  },
-  {
-   "id": "11436233",
-   "title": "Nearly Everything Trump Touched This Year Failed",
-   "credit": "RealClearPolitics",
-   "reach": 2,
-   "section": "domestic",
-   "age": 7.6
-  },
-  {
-   "id": "1d4c0c04",
-   "title": "RFK Jr. Pushes to Redirect Childcare Funds to “Traditional” Families",
-   "credit": "Mother Jones",
-   "reach": 1,
-   "section": "domestic",
-   "age": 3.3
-  },
-  {
-   "id": "368ebe91",
-   "title": "I tried to figure out why soy milk is so expensive. It nearly broke me.",
-   "credit": "Vox",
-   "reach": 1,
-   "section": "domestic",
-   "age": 15.6
-  },
-  {
-   "id": "466c91f9",
-   "title": "What to know about Saver's Match, a new federal retirement benefit coming in 2027",
-   "credit": "PBS NewsHour",
-   "reach": 1,
-   "section": "domestic",
-   "age": 5.3
-  },
-  {
-   "id": "a80e223a",
-   "title": "12 Tren de Aragua Members Charged with Racketeering, Sex Trafficking, and Committing Over 25 Robberies Across the United States Following Homeland Security Task Force Investigation",
-   "credit": "US Department ...",
-   "reach": 3,
-   "section": "domestic",
-   "age": 2.4
-  },
-  {
-   "id": "a77421d3",
-   "title": "Trump administration moves to sell Red Cross headquarters to president’s library foundation: Report",
-   "credit": "The Hill",
-   "reach": 4,
-   "section": "domestic",
-   "age": 0.3
+   "age": 7.4
   },
   {
    "id": "a0273ff9",
@@ -3006,7 +3015,7 @@
    "credit": "Bloomberg Politics",
    "reach": 1,
    "section": "international",
-   "age": 2.1
+   "age": 2.2
   },
   {
    "id": "5db94ca8",
@@ -3014,7 +3023,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 1.1
+   "age": 1.2
   },
   {
    "id": "9f530ee7",
@@ -3022,7 +3031,7 @@
    "credit": "Le Monde",
    "reach": 1,
    "section": "international",
-   "age": 2.1
+   "age": 2.2
   },
   {
    "id": "cc6e1f72",
@@ -3030,7 +3039,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 0.8
   },
   {
    "id": "3b2568fe",
@@ -3038,7 +3047,7 @@
    "credit": "Middle East Eye",
    "reach": 1,
    "section": "international",
-   "age": 5.2
+   "age": 5.3
   },
   {
    "id": "0ea68a22",
@@ -3046,7 +3055,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 0.8
   },
   {
    "id": "6bb10426",
@@ -3054,7 +3063,7 @@
    "credit": "Middle East Eye",
    "reach": 2,
    "section": "international",
-   "age": 4.7
+   "age": 4.8
   },
   {
    "id": "03e2e4ab",
@@ -3062,7 +3071,7 @@
    "credit": "Dawn",
    "reach": 1,
    "section": "international",
-   "age": 0.3
+   "age": 0.4
   },
   {
    "id": "72db2bf8",
@@ -3070,7 +3079,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 1.5
+   "age": 1.6
   },
   {
    "id": "97a27397",
@@ -3078,7 +3087,7 @@
    "credit": "CBS News",
    "reach": 4,
    "section": "international",
-   "age": 2.4
+   "age": 2.5
   },
   {
    "id": "cff29f92",
@@ -3086,7 +3095,7 @@
    "credit": "MercoPress",
    "reach": 1,
    "section": "international",
-   "age": 0.9
+   "age": 1.0
   },
   {
    "id": "2f125cd4",
@@ -3102,7 +3111,7 @@
    "credit": "Arab News",
    "reach": 2,
    "section": "international",
-   "age": 2.7
+   "age": 2.8
   },
   {
    "id": "42e086f8",
@@ -3110,7 +3119,7 @@
    "credit": "Le Monde",
    "reach": 1,
    "section": "international",
-   "age": 15.4
+   "age": 15.5
   },
   {
    "id": "81a8f7fd",
@@ -3118,7 +3127,7 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "international",
-   "age": 1.8
+   "age": 1.9
   },
   {
    "id": "199a225e",
@@ -3126,7 +3135,7 @@
    "credit": "Le Monde",
    "reach": 3,
    "section": "international",
-   "age": 5.6
+   "age": 5.7
   },
   {
    "id": "50fbc366",
@@ -3134,7 +3143,7 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "international",
-   "age": 0.4
+   "age": 0.5
   },
   {
    "id": "37f206b4",
@@ -3142,7 +3151,7 @@
    "credit": "Bloomberg Politics",
    "reach": 1,
    "section": "international",
-   "age": 0.4
+   "age": 0.6
   },
   {
    "id": "f048db82",
@@ -3150,7 +3159,7 @@
    "credit": "Dawn",
    "reach": 1,
    "section": "international",
-   "age": 0.3
+   "age": 0.4
   },
   {
    "id": "2aec3a34",
@@ -3158,7 +3167,7 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 1.1
+   "age": 1.2
   },
   {
    "id": "ff04aa3c",
@@ -3166,7 +3175,7 @@
    "credit": "Premium Times Nigeria",
    "reach": 1,
    "section": "international",
-   "age": 5.4
+   "age": 5.5
   },
   {
    "id": "d36934e7",
@@ -3174,7 +3183,7 @@
    "credit": "Hewa",
    "reach": 1,
    "section": "international",
-   "age": 1.5
+   "age": 1.6
   },
   {
    "id": "2e7564b9",
@@ -3182,7 +3191,7 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 2.6
+   "age": 2.7
   },
   {
    "id": "9d65f3cb",
@@ -3190,7 +3199,7 @@
    "credit": "The Hindu",
    "reach": 3,
    "section": "international",
-   "age": 1.2
+   "age": 1.3
   },
   {
    "id": "022774db",
@@ -3198,7 +3207,7 @@
    "credit": "Dawn",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 0.8
   },
   {
    "id": "ac4a81b1",
@@ -3206,7 +3215,7 @@
    "credit": "CNBC",
    "reach": 4,
    "section": "international",
-   "age": 0.2
+   "age": 0.3
   },
   {
    "id": "294ff00d",
@@ -3214,7 +3223,7 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 1.1
+   "age": 1.2
   },
   {
    "id": "c76cd96c",
@@ -3222,7 +3231,7 @@
    "credit": "Vox",
    "reach": 1,
    "section": "international",
-   "age": 5.4
+   "age": 5.5
   },
   {
    "id": "bc725c79",
@@ -3230,7 +3239,7 @@
    "credit": "Le Monde",
    "reach": 1,
    "section": "international",
-   "age": 0.5
+   "age": 0.6
   },
   {
    "id": "b88055ac",
@@ -3238,15 +3247,7 @@
    "credit": "Reuters",
    "reach": 1,
    "section": "international",
-   "age": 2.4
-  },
-  {
-   "id": "887745c7",
-   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "international",
-   "age": 2.4
+   "age": 2.5
   },
   {
    "id": "5252c12b",
@@ -3254,7 +3255,15 @@
    "credit": "Times of Israel",
    "reach": 2,
    "section": "international",
-   "age": 6.4
+   "age": 6.5
+  },
+  {
+   "id": "887745c7",
+   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "international",
+   "age": 2.5
   },
   {
    "id": "c294bf10",
@@ -3262,7 +3271,7 @@
    "credit": "Al Jazeera",
    "reach": 1,
    "section": "international",
-   "age": 1.6
+   "age": 1.7
   },
   {
    "id": "8652bf92",
@@ -3270,7 +3279,7 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 2.1
+   "age": 2.2
   },
   {
    "id": "1e4d9e95",
@@ -3278,7 +3287,7 @@
    "credit": "Premium Times Nigeria",
    "reach": 1,
    "section": "international",
-   "age": 7.1
+   "age": 7.2
   },
   {
    "id": "00d9e9e6",
@@ -3286,7 +3295,7 @@
    "credit": "The Hindu",
    "reach": 1,
    "section": "international",
-   "age": 1.9
+   "age": 2.1
   },
   {
    "id": "30915c3b",
@@ -3294,7 +3303,7 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "international",
-   "age": 1.6
+   "age": 1.7
   },
   {
    "id": "67cc4ed4",
@@ -3302,7 +3311,7 @@
    "credit": "Kyiv Independent",
    "reach": 1,
    "section": "international",
-   "age": 5.5
+   "age": 5.7
   },
   {
    "id": "ac0bcbe5",
@@ -3310,7 +3319,7 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 3.1
+   "age": 3.2
   },
   {
    "id": "c6cecb20",
@@ -3318,7 +3327,7 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "tech",
-   "age": 3.3
+   "age": 3.4
   },
   {
    "id": "64960752",
@@ -3326,7 +3335,7 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 0.3
+   "age": 0.4
   },
   {
    "id": "4a3d3747",
@@ -3334,7 +3343,7 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 3.4
+   "age": 3.6
   },
   {
    "id": "1b0e17e6",
@@ -3342,7 +3351,7 @@
    "credit": "Wall Street Journal",
    "reach": 1,
    "section": "tech",
-   "age": 1.3
+   "age": 1.4
   },
   {
    "id": "6975b2f7",
@@ -3350,7 +3359,7 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 3.8
+   "age": 3.9
   },
   {
    "id": "28eeadd2",
@@ -3358,7 +3367,7 @@
    "credit": "TechCrunch",
    "reach": 1,
    "section": "tech",
-   "age": 5.4
+   "age": 5.5
   },
   {
    "id": "84dd1cbf",
@@ -3366,7 +3375,7 @@
    "credit": "Times of India",
    "reach": 1,
    "section": "tech",
-   "age": 0.7
+   "age": 0.8
   },
   {
    "id": "b3215b67",
@@ -3374,7 +3383,7 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 2.8
+   "age": 2.9
   },
   {
    "id": "5c243426",
@@ -3382,7 +3391,7 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 3.7
+   "age": 3.8
   },
   {
    "id": "93fd8edc",
@@ -3390,7 +3399,7 @@
    "credit": "Zero Hedge",
    "reach": 1,
    "section": "tech",
-   "age": 0.8
+   "age": 0.9
   },
   {
    "id": "804bc01b",
@@ -3398,7 +3407,7 @@
    "credit": "Engadget",
    "reach": 1,
    "section": "tech",
-   "age": 3.6
+   "age": 3.7
   },
   {
    "id": "6faff7b8",
@@ -3406,7 +3415,7 @@
    "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 1.5
+   "age": 1.6
   },
   {
    "id": "c051e192",
@@ -3414,7 +3423,7 @@
    "credit": "Simon Willison",
    "reach": 1,
    "section": "tech",
-   "age": 3.1
+   "age": 3.2
   },
   {
    "id": "fed24944",
@@ -3422,7 +3431,7 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 3.7
+   "age": 3.8
   },
   {
    "id": "dfbd1341",
@@ -3430,7 +3439,7 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 1.9
+   "age": 2.0
   },
   {
    "id": "7ed05446",
@@ -3438,7 +3447,7 @@
    "credit": "Dawn",
    "reach": 1,
    "section": "tech",
-   "age": 2.4
+   "age": 2.5
   },
   {
    "id": "3dad2e06",
@@ -3446,7 +3455,7 @@
    "credit": "Space.com",
    "reach": 1,
    "section": "tech",
-   "age": 0.3
+   "age": 0.4
   },
   {
    "id": "55f5a5f9",
@@ -3454,7 +3463,7 @@
    "credit": "Fortune",
    "reach": 1,
    "section": "tech",
-   "age": 3.7
+   "age": 3.8
   },
   {
    "id": "7ef8c573",
@@ -3462,15 +3471,7 @@
    "credit": "The Next Web",
    "reach": 1,
    "section": "tech",
-   "age": 3.2
-  },
-  {
-   "id": "22933870",
-   "title": "Made in America: Toyota’s $100 million electric forklift factory",
-   "credit": "Electrek",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.1
+   "age": 3.3
   },
   {
    "id": "146c98eb",
@@ -3478,7 +3479,15 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 7.0
+   "age": 7.1
+  },
+  {
+   "id": "22933870",
+   "title": "Made in America: Toyota’s $100 million electric forklift factory",
+   "credit": "Electrek",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
   },
   {
    "id": "8527b2db",
@@ -3486,7 +3495,7 @@
    "credit": "Electrek",
    "reach": 1,
    "section": "tech",
-   "age": 3.9
+   "age": 4.0
   },
   {
    "id": "6ffc8092",
@@ -3494,7 +3503,7 @@
    "credit": "TechCrunch",
    "reach": 1,
    "section": "tech",
-   "age": 5.3
+   "age": 5.5
   },
   {
    "id": "4629a596",
@@ -3502,7 +3511,7 @@
    "credit": "The Next Web",
    "reach": 1,
    "section": "tech",
-   "age": 3.6
+   "age": 3.7
   },
   {
    "id": "6d7af7ff",
@@ -3510,7 +3519,7 @@
    "credit": "The Register",
    "reach": 1,
    "section": "tech",
-   "age": 5.0
+   "age": 5.1
   },
   {
    "id": "0981e3c6",
@@ -3518,7 +3527,7 @@
    "credit": "Breitbart",
    "reach": 1,
    "section": "tech",
-   "age": 3.6
+   "age": 3.7
   },
   {
    "id": "050256b2",
@@ -3526,7 +3535,7 @@
    "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 5.6
+   "age": 5.7
   },
   {
    "id": "15c463d1",
@@ -3534,7 +3543,7 @@
    "credit": "Wired",
    "reach": 1,
    "section": "tech",
-   "age": 5.2
+   "age": 5.3
   },
   {
    "id": "123134c0",
@@ -3542,7 +3551,7 @@
    "credit": "Electrek",
    "reach": 1,
    "section": "tech",
-   "age": 4.1
+   "age": 4.2
   },
   {
    "id": "e1ed401d",
@@ -3550,7 +3559,7 @@
    "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 5.6,
+   "age": 5.7,
    "marks": {
     "signal": 1,
     "noise": 1
@@ -3562,7 +3571,7 @@
    "credit": "Electrek",
    "reach": 1,
    "section": "tech",
-   "age": 2.1
+   "age": 2.2
   },
   {
    "id": "89e4e47c",
@@ -3570,7 +3579,7 @@
    "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 3.1
+   "age": 3.2
   },
   {
    "id": "cadb2731",
@@ -3578,7 +3587,7 @@
    "credit": "Marginal Revolution",
    "reach": 1,
    "section": "tech",
-   "age": 7.3
+   "age": 7.4
   },
   {
    "id": "8afd9508",
@@ -3586,15 +3595,7 @@
    "credit": "Simon Willison",
    "reach": 3,
    "section": "tech",
-   "age": 3.3
-  },
-  {
-   "id": "83996f98",
-   "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
-   "credit": "Financial Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.4
+   "age": 3.4
   },
   {
    "id": "c27a6d23",
@@ -3602,7 +3603,7 @@
    "credit": "Mother Jones",
    "reach": 3,
    "section": "tech",
-   "age": 7.0
+   "age": 7.1
   },
   {
    "id": "80eb76f0",
@@ -3610,7 +3611,15 @@
    "credit": "Engadget",
    "reach": 1,
    "section": "tech",
-   "age": 3.9
+   "age": 4.0
+  },
+  {
+   "id": "90a6750c",
+   "title": "California Democrats' Proposed $2,000 Rent Checks Come With One Shocking Eligibility Rule",
+   "credit": "Zero Hedge",
+   "reach": 1,
+   "section": "tech",
+   "age": 3.2
   },
   {
    "id": "178e681e",
@@ -3618,7 +3627,7 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 1.1
+   "age": 1.2
   },
   {
    "id": "388c8109",
@@ -3626,7 +3635,7 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 1.1
+   "age": 1.2
   },
   {
    "id": "c1f4304c",
@@ -3634,7 +3643,7 @@
    "credit": "Quillette",
    "reach": 1,
    "section": "culture",
-   "age": 3.7
+   "age": 3.8
   },
   {
    "id": "650ba1a2",
@@ -3642,7 +3651,7 @@
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 3.1
+   "age": 3.2
   },
   {
    "id": "0e2c2bb7",
@@ -3650,7 +3659,7 @@
    "credit": "New York Post",
    "reach": 1,
    "section": "culture",
-   "age": 0.4
+   "age": 0.5
   },
   {
    "id": "fa8d85cd",
@@ -3658,7 +3667,7 @@
    "credit": "Le Monde",
    "reach": 1,
    "section": "culture",
-   "age": 3.5
+   "age": 3.6
   },
   {
    "id": "036529fc",
@@ -3666,7 +3675,7 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 3.5
+   "age": 3.6
   },
   {
    "id": "83a91a1b",
@@ -3674,7 +3683,7 @@
    "credit": "Public Discourse",
    "reach": 1,
    "section": "culture",
-   "age": 2.1
+   "age": 2.2
   },
   {
    "id": "cd3fd310",
@@ -3682,7 +3691,7 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 3.3
+   "age": 3.4
   },
   {
    "id": "b2b10bc7",
@@ -3690,7 +3699,7 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 25.1
+   "age": 25.2
   },
   {
    "id": "e453b920",
@@ -3698,7 +3707,7 @@
    "credit": "ESPN",
    "reach": 1,
    "section": "culture",
-   "age": 3.7
+   "age": 3.9
   },
   {
    "id": "43880151",
@@ -3706,7 +3715,7 @@
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 3.1
+   "age": 3.2
   },
   {
    "id": "ba97bad2",
@@ -3714,7 +3723,7 @@
    "credit": "Spiked",
    "reach": 1,
    "section": "culture",
-   "age": 9.3
+   "age": 9.5
   },
   {
    "id": "fbed0241",
@@ -3722,7 +3731,7 @@
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 3.1
+   "age": 3.2
   },
   {
    "id": "e7d69acd",
@@ -3730,7 +3739,7 @@
    "credit": "The Art Newspaper",
    "reach": 1,
    "section": "culture",
-   "age": 2.7
+   "age": 2.8
   },
   {
    "id": "d3dc14ba",
@@ -3738,7 +3747,7 @@
    "credit": "Tablet",
    "reach": 1,
    "section": "culture",
-   "age": 3.9
+   "age": 4.0
   },
   {
    "id": "e5126a8b",
@@ -3746,7 +3755,7 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "culture",
-   "age": 4.0
+   "age": 4.1
   },
   {
    "id": "ebecee69",
@@ -3754,7 +3763,7 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 9.2
+   "age": 9.3
   },
   {
    "id": "529867a0",
@@ -3762,7 +3771,7 @@
    "credit": "First Things",
    "reach": 1,
    "section": "culture",
-   "age": 21.1
+   "age": 21.2
   },
   {
    "id": "738c2c7f",
@@ -3770,7 +3779,7 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 1.1
+   "age": 1.2
   },
   {
    "id": "00271112",
@@ -3778,7 +3787,7 @@
    "credit": "Mere Orthodoxy",
    "reach": 1,
    "section": "culture",
-   "age": 17.1
+   "age": 17.2
   },
   {
    "id": "a909f22a",
@@ -3786,7 +3795,7 @@
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 3.1
+   "age": 3.2
   },
   {
    "id": "4feb2fd9",
@@ -3794,11 +3803,27 @@
    "credit": "Public Discourse",
    "reach": 1,
    "section": "culture",
-   "age": 26.1,
+   "age": 26.2,
    "marks": {
     "signal": 1,
     "noise": 0
    }
+  },
+  {
+   "id": "7a9936cc",
+   "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+   "credit": "Variety",
+   "reach": 2,
+   "section": "culture",
+   "age": 1.7
+  },
+  {
+   "id": "3da162ab",
+   "title": "Victims accuse French appointee cardinal of mishandling sex abuse case",
+   "credit": "Le Monde",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.2
   },
   {
    "id": "b05f0738",
@@ -3806,7 +3831,7 @@
    "credit": "Rolling Stone",
    "reach": 2,
    "section": "culture",
-   "age": 4.5
+   "age": 4.6
   },
   {
    "id": "68e7295c",
@@ -3814,7 +3839,7 @@
    "credit": "Smithsonian",
    "reach": 1,
    "section": "culture",
-   "age": 5.5
+   "age": 5.6
   },
   {
    "id": "e23cd7d0",
@@ -3822,7 +3847,7 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 9.1
+   "age": 9.2
   },
   {
    "id": "4e7465b7",
@@ -3830,7 +3855,7 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 9.3
+   "age": 9.4
   },
   {
    "id": "add0130a",
@@ -3838,7 +3863,7 @@
    "credit": "First Things",
    "reach": 1,
    "section": "culture",
-   "age": 17.1
+   "age": 17.2
   },
   {
    "id": "30c713bf",
@@ -3846,7 +3871,7 @@
    "credit": "The Hollywood Reporter",
    "reach": 1,
    "section": "culture",
-   "age": 0.4
+   "age": 0.5
   },
   {
    "id": "24630685",
@@ -3854,7 +3879,7 @@
    "credit": "Variety",
    "reach": 1,
    "section": "culture",
-   "age": 1.1
+   "age": 1.2
   },
   {
    "id": "4517f162",
@@ -3862,7 +3887,7 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 4.8
+   "age": 5.0
   },
   {
    "id": "e3f23e42",
@@ -3870,7 +3895,7 @@
    "credit": "Rolling Stone",
    "reach": 1,
    "section": "culture",
-   "age": 3.3
+   "age": 3.4
   },
   {
    "id": "72405945",
@@ -3878,7 +3903,15 @@
    "credit": "Colossal",
    "reach": 1,
    "section": "culture",
-   "age": 7.1
+   "age": 7.2
+  },
+  {
+   "id": "9656a64c",
+   "title": "Israel’s System Failure",
+   "credit": "Tablet",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.1
   },
   {
    "id": "dc765428",
@@ -3886,7 +3919,7 @@
    "credit": "The Register",
    "reach": 1,
    "section": "culture",
-   "age": 15.6
+   "age": 15.7
   },
   {
    "id": "db3d354c",
@@ -3894,31 +3927,7 @@
    "credit": "Rolling Stone",
    "reach": 1,
    "section": "culture",
-   "age": 5.5
-  },
-  {
-   "id": "479f74de",
-   "title": "‘Avengers’ Breaks Records But Raises Questions. Plus, the 2026 Exec Survey.",
-   "credit": "The Ringer",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.5
-  },
-  {
-   "id": "026d2c1f",
-   "title": "How ‘Clarissa’ Adapted Virginia Woolf’s ‘Mrs. Dalloway’ for a Sublime Closing One-Take Sequence",
-   "credit": "IndieWire",
-   "reach": 1,
-   "section": "culture",
-   "age": 11.2
-  },
-  {
-   "id": "2789d318",
-   "title": "St. Louis Art Museum Closes Impressionism Show After Bird Enters Galleries",
-   "credit": "Hyperallergic",
-   "reach": 2,
-   "section": "culture",
-   "age": 9.8
+   "age": 5.6
   }
  ]
 }
