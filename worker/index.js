@@ -2,6 +2,9 @@
 // POST /api/vote  {id, v}   v is "signal", "noise", or "" to take a mark back
 // GET  /api/votes          Bearer EXPORT_TOKEN; returns {reader: {story: {v, t}}} for build.py
 // GET  /api/pulse?since=ms  public; {s, n}: signal and noise marks made since the page was built
+// GET  /api/pairs          Bearer desk key; this round's story pairs (pairs.py) and the publisher's answers to them
+// POST /api/pairs {id, pick, why}  Bearer desk key; pick is "a", "b", "same", or "" to take an answer back
+// GET  /api/choices        Bearer EXPORT_TOKEN; every answer, for pairs.py
 // Everything else falls through to the static files in ./site.
 const ID = /^[0-9a-f]{8}$/, CAP = 2000, KEEP = 90 * 864e5, enc = new TextEncoder();
 const json = (b, s = 200) => new Response(JSON.stringify(b), {
@@ -55,12 +58,58 @@ async function pulse(env, url) {
     headers: { "content-type": "application/json", "cache-control": "public, max-age=10" } });
 }
 
+// The publisher's desk (desk.html): which of two stories matters more? Only the key's hash is kept here.
+const DESK = "3d404158311d2dcf2e29be940faf17caed10b4cdc0abe0d4a28ef449b4489093";
+
+async function desk(req, env, url) {
+  const key = (req.headers.get("authorization") || "").replace(/^Bearer /, "");
+  const hash = [...new Uint8Array(await crypto.subtle.digest("SHA-256", enc.encode(key)))].map(b => b.toString(16).padStart(2, "0")).join("");
+  if (!(await same(hash, DESK))) return json({ error: "auth" }, 401);
+  const file = await env.ASSETS.fetch(new Request(url.origin + "/pairs.json"));
+  if (!file.ok) return json({ pairs: [], answers: {} });
+  const round = await file.json();
+  await env.DB.prepare(CHOICES).run();
+  if (req.method === "GET") {
+    const { results } = await env.DB.prepare("SELECT id, pick, why FROM choices WHERE t>?").bind(Date.now() - 7 * 864e5).all();
+    return json({ ...round, answers: Object.fromEntries(results.map(r => [r.id, { pick: r.pick, why: r.why }])) });
+  }
+  if (req.headers.get("origin") !== url.origin) return json({ error: "origin" }, 403);
+  const text = await req.text();
+  if (text.length > 3000) return json({ error: "size" }, 413);
+  let b; try { b = JSON.parse(text) } catch { return json({ error: "json" }, 400) }
+  if (!b || !["a", "b", "same", ""].includes(b.pick)) return json({ error: "invalid" }, 400);
+  // The pair is kept with the answer, because the next round replaces pairs.json. A page left open may answer an
+  // older round: that can only change an answer already given.
+  const pair = round.pairs.find(p => p.id === b.id);
+  if (b.pick === "") await env.DB.prepare("DELETE FROM choices WHERE id=?").bind(String(b.id)).run();
+  else if (pair) await env.DB.prepare("INSERT INTO choices (id,pick,why,pair,t) VALUES (?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET pick=excluded.pick, why=excluded.why, t=excluded.t")
+    .bind(pair.id, b.pick, String(b.why || "").slice(0, 1000), JSON.stringify(pair), Date.now()).run();
+  else {
+    const { meta } = await env.DB.prepare("UPDATE choices SET pick=?, why=?, t=? WHERE id=?")
+      .bind(b.pick, String(b.why || "").slice(0, 1000), Date.now(), String(b.id)).run();
+    if (!meta.changes) return json({ error: "over" }, 410);
+  }
+  return json({ ok: true });
+}
+
+const CHOICES = "CREATE TABLE IF NOT EXISTS choices (id TEXT PRIMARY KEY, pick TEXT NOT NULL, why TEXT NOT NULL, pair TEXT NOT NULL, t INTEGER NOT NULL)";
+
+async function choices(req, env) {
+  if (!env.EXPORT_TOKEN || !(await same(req.headers.get("authorization") || "", "Bearer " + env.EXPORT_TOKEN))) return json({ error: "auth" }, 401);
+  await env.DB.prepare(CHOICES).run();
+  const { results } = await env.DB.prepare("SELECT id, pick, why, pair, t FROM choices").all();
+  return json(results.map(r => ({ ...r, pair: JSON.parse(r.pair) })));
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname === "/api/vote") return req.method === "POST" ? vote(req, env, url) : json({ error: "method" }, 405);
     if (url.pathname === "/api/pulse") return req.method === "GET" ? pulse(env, url) : json({ error: "method" }, 405);
     if (url.pathname === "/api/votes") return req.method === "GET" ? votes(req, env) : json({ error: "method" }, 405);
+    if (url.pathname === "/api/pairs") return ["GET", "POST"].includes(req.method) ? desk(req, env, url) : json({ error: "method" }, 405);
+    if (url.pathname === "/api/choices") return req.method === "GET" ? choices(req, env) : json({ error: "method" }, 405);
+    if (url.pathname === "/pairs.json") return new Response("Not found", { status: 404 });  // only through /api/pairs
     return env.ASSETS ? env.ASSETS.fetch(req) : new Response("Not found", { status: 404 });
   },
 

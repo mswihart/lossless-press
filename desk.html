@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline' https://fonts.googleapis.com;font-src https://fonts.gstatic.com;script-src 'unsafe-inline';connect-src 'self';base-uri 'none';form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>Desk | Lossless Press</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+<style>
+:root{--paper:#fff;--ink:#0a0a0a;--off:#737373;--rule:#e0e0e0;--noi:#c92a42;--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#0a0a0a;--ink:#fff;--off:#8c8c8c;--rule:#2a2a2a;--noi:#ff5c74;color-scheme:dark}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 var(--mono);-webkit-text-size-adjust:100%}
+main{max-width:36rem;margin:0 auto;padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.top{display:flex;justify-content:space-between;color:var(--off);font-size:12px}
+h1{font:400 40px/1 "VT323",var(--mono);margin:18px 0 16px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.card{border:1px solid var(--rule);margin-bottom:12px}
+.card button{display:block;width:100%;text-align:left;padding:16px 16px 10px}
+.card b{display:block;font-size:17px;line-height:1.35}
+.card span{display:block;margin-top:8px;color:var(--off);font-size:13px}
+.card a{display:inline-block;margin:0 0 6px;padding:8px 16px;color:var(--off);font-size:12px;text-underline-offset:3px}
+.card.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.picked .card:not(.on){opacity:.5}
+@media (hover:hover){.card:hover{border-color:var(--ink)}}
+.row{display:flex;gap:20px;flex-wrap:wrap;margin-top:4px}
+.row button{padding:10px 0;color:var(--off);text-decoration:underline;text-underline-offset:3px}
+.row button.on{color:var(--ink)}
+label{display:block;margin-top:14px}
+textarea{display:block;width:100%;margin-top:6px;padding:10px;font:16px/1.4 var(--mono);color:var(--ink);background:var(--paper);border:1px solid var(--off);border-radius:0;resize:vertical}
+.go{margin-top:12px;padding:12px 20px;background:var(--ink);color:var(--paper)}
+.err{color:var(--noi)}
+li{margin:0 0 18px}ol{padding-left:0;list-style:none}li p{margin:2px 0}li button{color:var(--off);text-decoration:underline;padding:8px 0}
+.q{color:var(--off)}
+</style></head><body><main>
+<div class="top"><span>Lossless Press desk</span><span id="n"></span></div>
+<h1 id="h" tabindex="-1">One moment</h1>
+<p class="err" id="err" role="alert" hidden></p>
+<div id="pair" hidden>
+ <div class="card" id="a"><button type="button"><b></b><span></span></button><a target="_blank" rel="noopener noreferrer">Read it</a></div>
+ <div class="card" id="b"><button type="button"><b></b><span></span></button><a target="_blank" rel="noopener noreferrer">Read it</a></div>
+ <div class="row"><button type="button" id="same">Too close to call</button><button type="button" id="skip">Skip</button><button type="button" id="back">Back</button></div>
+ <div id="after" hidden><label for="why">Why? A few words teach the most, but you can leave it empty.</label>
+ <textarea id="why" rows="3" maxlength="900"></textarea><button type="button" class="go" id="next">Next</button></div>
+</div>
+<div id="end" hidden><p id="sum"></p><ol id="diff"></ol><p id="more" class="row"></p></div>
+<p class="q" id="note" hidden>Answers you give here, and your reasons, are saved in the site's public code, where the editor reads them.</p>
+</main><script>
+(() => {
+const $ = i => document.getElementById(i), store = { get() { try { return localStorage.desk } catch {} }, set(v) { try { localStorage.desk = v } catch {} } };
+const key = new URLSearchParams(location.hash.slice(1)).get("k") || store.get();
+let pairs = [], answers = {}, at = 0;
+const say = t => { $("h").textContent = t };
+const fail = t => { $("err").textContent = t || ""; $("err").hidden = !t };
+const api = (body) => fetch("/api/pairs", { method: body ? "POST" : "GET", headers: { authorization: "Bearer " + key, ...(body && { "content-type": "application/json" }) },
+  body: body && JSON.stringify(body), cache: "no-store" });
+
+async function save(id) {
+  const x = answers[id];
+  try {
+    const r = await api({ id, pick: x.pick, why: x.why });
+    if (r.status === 410) { fail("A new set of pairs has replaced this one. Reload the page to get it."); return false }
+    if (!r.ok) throw 0;
+    x.saved = true; fail(); return true;
+  } catch { x.saved = false; fail("That answer wasn't saved. Check your connection and press Next to try again."); return false }
+}
+
+function show(n) {
+  at = n; fail();
+  if (n >= pairs.length) return finish();
+  const p = pairs[n], x = answers[p.id];
+  for (const k of ["a", "b"]) {
+    const c = $(k); c.classList.toggle("on", x?.pick === k);
+    c.querySelector("button").setAttribute("aria-pressed", x?.pick === k);
+    c.querySelector("b").textContent = p[k].title; c.querySelector("span").textContent = p[k].summary;
+    const l = c.querySelector("a"); l.hidden = !/^https?:/.test(p[k].link); l.href = l.hidden ? "#" : p[k].link;
+  }
+  $("pair").classList.toggle("picked", x?.pick === "a" || x?.pick === "b");
+  $("same").classList.toggle("on", x?.pick === "same");
+  $("why").value = x?.why || ""; $("after").hidden = !x; $("back").hidden = !n;
+  $("n").textContent = `${n + 1} of ${pairs.length}`;
+  say("Which matters more?"); $("pair").hidden = $("note").hidden = false; $("end").hidden = true;
+}
+
+function pick(v) {
+  const p = pairs[at]; answers[p.id] = { pick: v, why: $("why").value.trim() }; show(at); save(p.id);
+}
+const move = n => { show(n); scrollTo(0, 0); $("h").focus({ preventScroll: true }) };
+
+function finish() {
+  $("pair").hidden = true; $("end").hidden = $("note").hidden = false; $("n").textContent = "";
+  const done = pairs.filter(p => answers[p.id]), left = pairs.length - done.length;
+  const of = done.filter(p => answers[p.id].pick !== "same" && p.a.total !== p.b.total);
+  const other = of.filter(p => (answers[p.id].pick === "a") !== (p.a.total > p.b.total));
+  say(done.length ? "Done for now" : "Nothing answered yet");
+  $("sum").textContent = (of.length ? `You and the editor agreed on ${of.length - other.length} of ${of.length}. ` : "")
+    + (other.length ? "Here is where you differed. A reason from you helps most on these." : "") + (done.length ? " New pairs come after each of the editor's two daily runs." : "");
+  $("diff").replaceChildren(...other.map(p => {
+    const mine = answers[p.id].pick, its = mine === "a" ? "b" : "a", li = document.createElement("li");
+    const line = (t, c) => { const e = document.createElement("p"); e.textContent = t; if (c) e.className = c; return e };
+    const b = document.createElement("button"); b.type = "button"; b.textContent = answers[p.id].why ? "Change" : "Say why"; b.onclick = () => { move(pairs.indexOf(p)); $("why").focus() };
+    li.append(line("You: " + p[mine].title), line("Editor: " + p[its].title), line("Its reason: " + p[its].why, "q"), b); return li;
+  }));
+  $("more").replaceChildren();
+  if (left) { const b = document.createElement("button"); b.type = "button"; b.textContent = `Go to the ${left} you skipped`; b.onclick = () => move(pairs.findIndex(p => !answers[p.id])); $("more").append(b) }
+}
+
+$("a").querySelector("button").onclick = () => pick("a");
+$("b").querySelector("button").onclick = () => pick("b");
+$("same").onclick = () => pick("same");
+$("skip").onclick = () => move(at + 1);
+$("back").onclick = () => move(at - 1);
+$("next").onclick = async () => {
+  const x = answers[pairs[at].id], why = $("why").value.trim();
+  if (why !== x.why || !x.saved) { x.why = why; $("next").disabled = true; const ok = await save(pairs[at].id); $("next").disabled = false; if (!ok) return }
+  const rest = pairs.findIndex((p, i) => i > at && !answers[p.id]);
+  move(rest < 0 ? pairs.length : rest);
+};
+
+(async () => {
+  if (!key) return say("This page is private");
+  let r; try { r = await api() } catch { say("Couldn't load"); return fail("Check your connection and reload.") }
+  if (r.status === 401) return say("This link isn't right");
+  if (!r.ok) { say("Couldn't load"); return fail("Try again in a few minutes.") }
+  store.set(key);
+  const d = await r.json(); pairs = d.pairs || [];
+  for (const p of pairs) if (d.answers[p.id]) answers[p.id] = { ...d.answers[p.id], saved: true };
+  if (!pairs.length) { say("No pairs yet"); return }
+  const first = pairs.findIndex(p => !answers[p.id]); show(first < 0 ? pairs.length : first);
+})();
+})();
+</script></body></html>
