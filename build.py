@@ -740,22 +740,25 @@ def trouble(v):
     return (0 if gift else WALLS.get(outlet(v["credit"]), 0)) + (host in MIDDLEMEN)
 
 
+def alike(a, b):
+    """How much two headlines say the same thing, 0 to 1, by the words they share (first five letters, so forms match)."""
+    a, b = ({w[:5] for w in words(t)} for t in (a, b))
+    return 2 * len(a & b) / ((len(a) + len(b)) or 1)
+
+
 def open_version(s):
     """s, or a copy with the easiest version to open among outlets whose headline says about the same."""
     if not trouble(s):
         return s
-    stem = lambda t: {w[:5] for w in words(t)}
-    mine = stem(s["title"])
     newest = min([s["age"]] + [a["age"] for a in s.get("also", []) if "age" in a])
     found = []
     for a in s.get("also", []):
         t = a.get("title") or ""
-        theirs = stem(t)
-        alike = 2 * len(mine & theirs) / ((len(mine) + len(theirs)) or 1)
-        if (trouble(a) < trouble(s) and alike >= ALIKE and len(t.split()) >= BANNER_WORDS
+        same = alike(s["title"], t)
+        if (trouble(a) < trouble(s) and same >= ALIKE and len(t.split()) >= BANNER_WORDS
                 and not LEFTOVER.search(t) and not t.rstrip(" ’”'\"").endswith("?") and not t.isupper()
                 and a.get("age", newest) <= newest + BANNER_STALE_H):
-            found.append((trouble(a), -alike, len(t), a["link"], a))
+            found.append((trouble(a), -same, len(t), a["link"], a))
     if not found:
         return s
     best = min(found)[-1]
