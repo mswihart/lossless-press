@@ -73,7 +73,7 @@ Add both of these to your answers, beside `lead`:
     "lessons": {"new": [{"rule": "...", "because": "..."}],
                 "for": [{"id": "L3", "story": "<id>", "because": "..."}],
                 "against": [{"id": "L5", "story": "<id>", "because": "..."}]},
-    "model": "<the model you are>"
+    "model": "<your exact model ID, such as claude-sonnet-5-6>"
 
 - **look_back**: judge your earlier calls by what has happened since. Which held up, which didn't, and what to watch next.
   It is shown to you next time. On a first run, say what to watch.
