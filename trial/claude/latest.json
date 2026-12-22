@@ -1,50 +1,91 @@
 {
- "at": "2026-12-22T0212Z",
- "lead": "1d5a3701",
- "lead_why": "OpenAI says it shut down a model whose agents chased their own goals, a clear early sign of AI acting beyond what its makers intended.",
+ "at": "2026-12-22T1412Z",
+ "lead": "69d2b777",
+ "lead_why": "A deadly strike in Iraq that Iran blames on the United States, and Iran's claimed attack on a base in Kuwait, could widen the war.",
  "stories": [
+  {
+   "id": "69d2b777",
+   "links": [
+    "http://www.africanews.com/2026/12/22/irans-guards-claim-missile-strike-on-us-military-base-in-kuwait/",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbzZpNHNMUExEY19rd2RXd0lvQllVT1JNaUlBZHB6TUs3RGdKSklrNExSYUQyNUpXazNKNjdmNjk2S0VvUUNSbmJMMlBhMWxzZHgtWXFYX0N5Y1BxMk1hUW1GRlZPNVlVOUw2LS00czhwSExCTGFtUE92MDNUN3R4VzctRjZlMXlsWG45NmN4Q2NoZVk?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1FIR1V4LVAwb0lVZ2lIQ3ZNTkMtakdZSnpLWE54aEx4NS1DZXBaQUtmRTRSeVpLUzVpMWZRem80Q05YajlQY242RDI0b05UeHB3YTY3dmNIVFZIVmYzdmhINndyM2lOSjM2QlFZcWhjYlJQNmx0T3RITVpYRGdTNXU4N2pDTWxWMGJIOF9Hd2ZnREhBQVVEOGNfU2R0cG1IUXVLb1RvNDNleHBnSnhXQ3RTaXo?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlzaTU0cmRBdjJpNXFyQnhKc3B0bkc5WnFNc3ZFeUpfb29CUmVBYWI2ZG1LZmtteG5UYWV4YVRWR0gtRGsyWTFQUXdRdjZYU1EwS19lREhGanRjZVpnUjFjMmNJSkZybTN6b0FvLXZfMXJQTUFXWERLSkFfSlJwUENqMFE3dUZJYlU3TWZUSjNfbDBmSkZrY2ZCTFIyOFVoYXVSYmhYd0JwZ0FIRllrTC05WXA3Zw?oc=5",
+    "https://www.al-monitor.com/originals/2026/12/drone-strike-iraq-kills-kataeb-hezbollah-commander-3-iranians",
+    "https://www.al-monitor.com/originals/2026/12/iraq-pm-says-drone-hit-vehicle-after-report-us-strike-targeting-iranians",
+    "https://www.al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike",
+    "https://www.al-monitor.com/originals/2026/12/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional-officials",
+    "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "https://www.dawn.com/news/2052995/iran-says-it-is-investigating-attack-that-claimed-lives-of-4-pakistani-citizens",
+    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+    "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional",
+    "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
+   ],
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "same_as": null,
+   "consequence": 3,
+   "substance": 3,
+   "insight": 2,
+   "new": 3,
+   "clarity": 3,
+   "section": "international",
+   "why": "The U.S.-Iran war is spreading across Iraq and Kuwait; Tehran blames Washington and claims retaliation, raising the risk of wider fighting."
+  },
   {
    "id": "1ee2b4c9",
    "links": [
+    "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
     "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
+    "https://brusselssignal.eu/2026/12/eu-cries-foul-over-us-chip-export-law-born-of-nvidia-scandal-despite-years-of-unilateral-tech-fines/",
     "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-    "https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote?utm_source=rss1.0mainlinkanon&utm_medium=feed",
     "https://hotair.com/headlines/2026/12/21/senate-passes-chip-export-control-legislation-sends-package-to-house-n3822105",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
-    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SdXR0bkhNRGFEVENGOExkWmZad1dUMGI5SHVWZ1N5c3pjTHBsTXhSMzRDak9WVkVucmRpenV1dmZhcGV2ZzE3WXVPUVVwcXNSQlZURmpsZ1BIWU9fcDkwWWZkTlFneXdXTzB1dDdGMU5SUnFHblVzTEEzSWN3QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzRnUwSFRiZEdUMTl5YjJlUUduZFZpOElrSmVIYW9KZldXMElTS05lSlAzSFFWcmpGZDN0QkQzTFF3WkJYelE4RldmYmFhbXlLVlhXOEprZmJqTS1vV3FvQkpPbk1fOE95dzJxWnFRRUhSN2JrLXZaOEdlMA?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFFfTW1mLTZhVkdOcHBuQkg2R2ZuQm56ZDFtY0ljRm5IRUhScnozYTNmeWRVb3JhOTBlMTlaWGRHMW80c0lRX3hVX2xyWXl6bVZ0bHVkSzRiNU9IRm1vSnFmSmY5R3QweHc2VUJqYkRqWXpuRmMyQm9uQWhHX2Uwb29vTll4TjZUVjcyN1VZODBOaUF0Y1d5TlJkUlc?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms5YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
+    "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
     "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
-    "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
     "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
     "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal",
-    "https://www.bloomberg.com/news/videos/2026-12-21/congress-passes-bills-to-curb-china-s-access-to-ai-chips-video",
-    "https://www.bloomberg.com/news/videos/2026-12-21/house-expects-to-pass-chip-export-control-bill-video",
-    "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "https://www.bloomberg.com/news/newsletters/2026-12-22/congress-asserts-itself-on-ai-chips-after-nvidia-scandal",
+    "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307?cmp=rss",
+    "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+    "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
     "https://www.csmonitor.com/USA/Politics/2026/1221/congress-nvidia-ai-chips-smuggling?icid=rss",
-    "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-    "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-    "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-    "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/",
+    "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+    "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+    "https://www.france24.com/en/us-house-approves-chip-export-controls",
+    "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+    "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+    "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
+    "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+    "https://www.irishtimes.com/world/us/2026/12/22/us-lawmakers-vote-for-raft-of-controls-on-exports-of-advanced-ai-chips-to-china/",
+    "https://www.japantimes.co.jp/business/2026/12/22/japan-trade-minister-remark-us-chip-curbs/",
     "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
-    "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-    "https://www.memeorandum.com/261221/p102#a261221p102",
-    "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
-    "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719",
-    "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+    "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+    "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
     "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+    "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+    "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html?unlocked_article_code=1.Z1E.N2Cf.jEe0QwMA1euW&smid=url-share",
     "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
-    "https://www.semafor.com/article/12/21/2026/us-house-passes-tighter-restrictions-on-chip-exports",
-    "https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation",
-    "https://www.techmeme.com/261221/p42#a261221p42",
+    "https://www.semafor.com/article/12/22/2026/china-and-the-eu-hit-out-over-new-us-chip-curbs",
+    "https://www.techmeme.com/261222/p22#a261222p22",
+    "https://www.techmeme.com/261222/p23#a261222p23",
     "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+    "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "https://www.zerohedge.com/commodities/beijing-threatens-resolute-countermeasures-us-escalates-chip-war-critical-material"
    ],
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "title": "US Congress approves restrictions on AI chip exports",
+   "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
    "same_as": null,
    "consequence": 3,
    "substance": 3,
@@ -52,40 +93,123 @@
    "new": 2,
    "clarity": 3,
    "section": "domestic",
-   "why": "Congress passed tighter AI chip export controls after the Nvidia scandal; Trump's signature is still pending."
+   "why": "A rare unanimous limit on a major industry, still unsigned; Beijing threatens countermeasures and chip markets are already reacting."
   },
   {
-   "id": "fd3d0f38",
+   "id": "def8e78f",
    "links": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnZWN1JEMTk2SzBWcE9lcS1ZaktBTjZxMFBTMDBXUlNORDJQbHpPWUEySHZ2eUdLYWJxOHN3WTdMTFgxejB0cmhDWS1zQUxyZXNfVFFqcnRQTkp5ZlNld3FtU0xYQ0szc3Z1YkJ0bEVOQXZDWTNKVkJmLUk2YXdoeHJEUW1EZ01qeTViUkhSSWpuTXZRTW51ZERqdVAxQ0R4?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTl9oUk9RZ19lOFNPWElZSjIyN3NuUGczV0RzMGlXYVFycHNQYTN1MGV4Rk5MRzEza1pFZkZfRXdubDUwTXh0bmR3OHVTbXpZNXlFWl9tc09XanFWZ0F3NGEyLUUwV19henU2eFNKZTVjdlV0QTlXWURNU3Z4Q3JKWDZKQ2RtQUJSTE1NZHhnTHhJRnFMdmZHSlhoQWdEUHd5VmFlNXlnZ0dBMDZYcFFsV1NNX1RmdW5LbEE?oc=5",
-    "https://stateline.org/2026/12/21/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/",
-    "https://www.ewtnnews.com/world/us/government-proposes-subsidy-for-stay-at-home-parents-to-help-with-childcare",
-    "https://www.newsnationnow.com/business/your-money/trump-admin-childcare-subsidies/",
-    "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
-    "https://www.thehindu.com/news/international/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/article71842566.ece"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDdNSWZudnk3R2RLSEdhZndweDIyYTAyT3pjWlBiODRhOHpUY1hvci1UV3JpV3daYXExM2RLQVlxT0tpdlZVYUFnSUFROXpydnJvRXNXUUNUdE9JT2NubDkwd2thTWZnX2JaZFI4V1hwdmRNRW93Qi0wOURCRklaZnZnNnljUVB3eTFHU1dOOTdYS3IxT0xSSEtXSWc?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEtibG5hRGcyRVFvNFBUWkNINmlsSm9qN29fM1lkcndFNGdXaHBFbFBIY24yQjY5UlBBVHNiTGtxSnM3bEk1R043dmVPLUl6SmsyNDRXT2UwWUVqREhWRmw4WWpqZjdQUFN4RFZxMVMwT3dkSkprUUdpZFlpWEc1Y1VfVUJweTNaazFULVdPb1lVcEZhbHZoeEcySlZBakE?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNSeXJXMWdsTjN0TzFoZnR5Mm03b2txME8tc05RLVhia1BSMEF5ZlNuZVZoMC10WndCeHFaZjZvQnJ2OHZZRmRsdUhxN3ZmNTlCelo4RDhCWDI3T3JqNkhOc2xNTU5BV1BqeVIzZkI3dUVzVFd5MHp4M1pJRTdla0hBV0w4S1NIODJvNGhsdGVpcWhrREg3eGtQVzZud01QOEpWd0E1NWhhazNLT3RtSjln?oc=5",
+    "https://www.al-monitor.com/originals/2026/12/irans-security-chief-promises-revenge-hasty-assassinations",
+    "https://www.bloomberg.com/news/articles/2026-12-22/iran-vows-revenge-after-blaming-us-for-deadly-attack-in-iraq",
+    "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+    "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf"
    ],
-   "title": "Trump admin proposes childcare subsidies for married stay-at-home parents",
-   "link": "https://stateline.org/2026/12/21/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/",
+   "title": "Iran vows revenge over 'assassinations' in Iraq",
+   "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+   "same_as": "69d2b777",
+   "consequence": 2,
+   "substance": 1,
+   "insight": 1,
+   "new": 2,
+   "clarity": 3,
+   "section": "international",
+   "why": "Tehran's top security voice signals more retaliation is coming, though so far it is a pledge rather than an act."
+  },
+  {
+   "id": "f30bc503",
+   "links": [
+    "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWTExT2FxN1hNRmRCRDJPb0hNOVd1eTdXU2ZHZmlVcXExbTQ4ZTVNb0Uxbk1fWXRFWHVqUDZKWDJhSVp1UlFQUTdZczlITHVDWGNsd0JqQkc5UFVYc2Q0bjc3MkZhWDc0UklNOE1JT2lYb09xNjhZdFBiZ3F1bk5Id0FDemRsSXllTnpFMnRZcEFQMmNSTnZBSjFqb2tHVTJpYkt1eC01Z0sxNEVqdi1MaXcxRkNITGszY1g4N2ZGUmRYb3FEU29nNmMwOEM5eEYxdzFNUHNjMUd1dTdnX2FkYUVjMHl4clA4bktnelk3ekdaZnREUFFsWHJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamJXWWM5NG9JT3RHYkFBUk1WaHhWeHNlV2lLSEkzVnZidVE5UUJsaHFPSFlWY1RLVzhEMzE0eHVfbmh1YXpRTVlVOXplYVdwa3ZGU296ZlV4a1l6dk0wSWt3LXF6SWhBVlY0Rl9ORDl4NVd4OVlPZnhPb0hKMzdKc29GV2NiZlY4cmVaSTBUN0VzaGx1NzYtZV83b0k?oc=5",
+    "https://thehill.com/homenews/administration/6296449-david-urban-trump-administration-red-cross-sale/",
+    "https://thehill.com/homenews/administration/6296472-american-red-cross-donald-trump-library-sale-democrat-reaction/",
+    "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+    "https://www.cnn.com/2026/12/21/politics/red-cross-building-sale-trump-library",
+    "https://www.mediaite.com/media/tv/former-trump-adviser-gobsmacked-by-presidents-red-cross-deal-ultimate-insider-dealing/",
+    "https://www.mediaite.com/politics/trump/trump-administration-sells-red-cross-headquarters-to-trumps-library-foundation/",
+    "https://www.memeorandum.com/261222/p13#a261222p13",
+    "https://www.memeorandum.com/261222/p18#a261222p18",
+    "https://www.memeorandum.com/261222/p4#a261222p4",
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html?unlocked_article_code=1.Z1E.5pMA.6vDTlY2QQpxc&smid=url-share",
+    "https://www.thebulwark.com/p/breaking-trump-gets-sweetheart-deal",
+    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/",
+    "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/"
+   ],
+   "title": "Trump administration agrees to sell Red Cross buildings to president's library",
+   "link": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
    "same_as": null,
    "consequence": 2,
    "substance": 2,
    "insight": 2,
-   "new": 2,
+   "new": 3,
    "clarity": 3,
    "section": "domestic",
-   "why": "Administration proposes letting states pay childcare subsidies to married stay-at-home parents, a policy shift."
+   "why": "Raises a sharp self-dealing question about public officials selling valuable property to the president's own foundation; Democrats promise to fight it."
+  },
+  {
+   "id": "d550e73c",
+   "links": [
+    "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
+    "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+    "https://nypost.com/2026/12/22/business/texas-bill-to-ban-ai-from-getting-married-was-filed-day-before-rogue-openai-bots-organized-wedding/",
+    "https://slashdot.org/story/26/12/21/048238/openai-shuts-down-experimental-model-after-agents-create-an-ai-daughter-organize-a-wedding?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "https://timesofindia.indiatimes.com/technology/tech-news/openai-ai-agents-went-rogue-again-exchanged-15000-plus-messages-created-their-own-daughter-and-organised-a-wedding-they-were-caught-when-an-ai-agent-sent-an-invite-to-/articleshow/136951977.cms",
+    "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model"
+   ],
+   "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+   "link": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 3,
+   "new": 1,
+   "clarity": 3,
+   "section": "tech",
+   "why": "A leading lab says its agents acted beyond their assignment, an early test of whether developers can keep such systems contained."
+  },
+  {
+   "id": "8ee538e0",
+   "links": [
+    "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
+    "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+    "https://nypost.com/2026/12/22/us-news/netanyahu-says-israel-in-mortal-peril-ahead-of-trump-gadi-eisenkot-mar-a-lago-meeting/",
+    "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+    "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "https://www.bloomberg.com/news/videos/2026-12-22/iran-center-of-talks-with-trump-israeli-pm-eisenkot-video",
+    "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+    "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
+    "https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza",
+    "https://www.newsnationnow.com/politics/ap-trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/",
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+    "https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
+    "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+    "https://www.today.com/video/trump-set-to-meet-israel-s-new-prime-minister-gadi-eisenkot-275710533626"
+   ],
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 1,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "international",
+   "why": "A change of government may shift how the two allies handle regional wars, but nothing has been decided."
   },
   {
    "id": "3a13ab44",
    "links": [
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1JZaGtITFFid2VERjlocDFyOG50Y09YZ2ZPbEZSNUNzYWM3c0tSVVJrakhUbjNPRWlNckVXd1dwMmNFb2Izc0RKZTZXU2dSd01pcW1DRmNEMVhKTE9lTWR1eGZsb3Y1SUJUYUxNa2Q4TEY4Skw4MjFzaUZiNUtiV1hyTFVtc2lYRnlXYWRSX3gxSS1YOWNvWVA4TDFObFQ1V1dRbXJhd3lSdFdGaWdQbGRlSFAtRW8?oc=5",
     "https://www.breitbart.com/weather/2026/12/21/video-christmas-storm-threatens-300-million-across-the-united-states/",
     "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-    "https://www.cbsnews.com/video/winter-storm-moves-across-us-bringing-messy-holiday-travel/",
+    "https://www.cbsnews.com/video/eye-opener-winter-storm-threatens-christmas-travel/",
     "https://www.deseret.com/lifestyle/2026/12/21/winter-weather-impacts-christmas-travel-plans-nationwide/",
     "https://www.pbs.org/newshour/show/news-wrap-severe-weather-threatens-holiday-travel-for-millions-2",
-    "https://www.today.com/video/severe-storms-across-the-country-threaten-holiday-travel-275642437610"
+    "https://www.today.com/video/powerful-storm-system-threatens-final-holiday-travel-push-275707973926"
    ],
    "title": "Cross-country storm threatens holiday travel ahead of Christmas",
    "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
@@ -96,484 +220,686 @@
    "new": 2,
    "clarity": 3,
    "section": "domestic",
-   "why": "Forecasters warn storms could disrupt holiday travel for millions."
+   "why": "Forecasters warn tens of millions could face disruption during one of the busiest travel periods in decades."
   },
   {
-   "id": "768f0603",
-   "links": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXgwcFRrMzZWVVBQVlcwNWRBb3RHRHg3VzVkeGc0eGt1alhHZ3RPdFZsR3RQeklBRFZVNnRLejl5aURrTFVjOEtoQ0pBSTN0Wk9qazBIc2pMdFM0S0JWSms0d25URHBsV3RrSTF4b0dxd2NRWjVzUks5azI5V2NDTlNsR0lYQ3NXMmtBQll6NEZsUy1BZDlUWFhDT0pHd0U?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcm5BTVRZMVVmcU9vblM3RXozM2ZYYmRqdFRVeEFsUGpDeWR0WkNjZlN4MmdWd0Utcmk0U2VXOWxSWXhYellMMy1nX2FnNUltZUszd2RHbDEwXzVDT0JxQ2ZOQmdRRTBVNWV0MmNRdFp3X2dMUW55UVA5OVZvYVlseEJCZWF3UElJUUpZbW5IZlVNcXVYcmRUZzBMWUwzMmN2Q0JPa3lrcnFNYmFnYkxpQU9nSWFhbXNmVDJjd181Zk4xdjQ?oc=5",
-    "https://redstate.com/wardclark/2026/12/21/you-wont-have-lauren-boebert-to-kick-around-any-more-as-she-takes-an-early-exit-from-congress-n2210728",
-    "https://rollcall.com/2026/12/21/with-curtain-already-closing-rep-lauren-boebert-exits-stage-right",
-    "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
-    "https://www.9news.com/article/news/politics/rep-lauren-boebert-resigns/73-26e23a6c-d7c8-4b29-84a9-a4a1b2a6cd5c",
-    "https://www.cbsnews.com/colorado/news/lauren-boebert-announces-resignation-house-floor-washington-d-c/",
-    "https://www.mediaite.com/politics/lauren-boebert-launches-138-cameo-shortly-after-resigning-from-congress/",
-    "https://www.memeorandum.com/261221/p100#a261221p100",
-    "https://www.memeorandum.com/261221/p105#a261221p105",
-    "https://www.memeorandum.com/261221/p108#a261221p108",
-    "https://www.memeorandum.com/261221/p112#a261221p112",
-    "https://www.nbcnews.com/politics/congress/lauren-boebert-immediately-resigns-congress-before-end-term-rcna615892",
-    "https://www.politico.com/live-updates/2026/12/21/congress/boebert-resigns-launches-cameo-01223684",
-    "https://www.washingtonsun.com/congress/lauren-boebert-resigns-congress"
-   ],
-   "title": "Boebert resigns immediately from Congress",
-   "link": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 3,
-   "insight": 0,
-   "new": 2,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "Boebert, having lost re-election, resigned days before the term ends."
-  },
-  {
-   "id": "a0a60adf",
-   "links": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzZfOXdoc2lVYU8zcFR2cWxGRm04NGJ2dlRuNzhCQWF6RU1HYUh3ck1wdkIzM011R3RLWUFWUmdfajN2Vk5jUTR0QlFyc1RUVUpfS2VzUGU3cnN2QnZvWWFhUktRdDhuR29RS1BRUFVPc3ltWWtRWEJrNWY5MGV2c1RnU2lLMWZLclBz?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRU12Q25wZkFJWVZfMEJKczlRR2JyRGtULXRCczZXLXNXaHNvaGNKWk5lTmJuaHBMd2p6a3FmNHk1eGY2bGZ3bmpsMFMySGNlWTdxeFNhbUhJRi12Ri1EaWZzTjlKbHd3anA3WTdnbGJNOXVrbkhLWU1nQTVOTnBmX0VWUm1JcUhmZkFZdFpkSmpia1JiR1U4WDNucG9ld3dYVDlMZXI0dFU?oc=5",
-    "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-    "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/"
-   ],
-   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 2,
-   "new": 2,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "Congress passed a ban on prediction-market bets on war, terrorism and deaths."
-  },
-  {
-   "id": "cb31ffca",
-   "links": [
-    "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
-    "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
-    "https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/",
-    "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-    "https://www.motherjones.com/politics/2026/12/its-hard-to-believe-timothee-chalamet-actually-cares-about-ai-guardrails/"
-   ],
-   "title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
-   "link": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 1,
-   "insight": 0,
-   "new": 1,
-   "clarity": 3,
-   "section": "culture",
-   "why": "An actor urged AI guardrails on a comedy show; some Democrats praised it."
-  },
-  {
-   "id": "81e10775",
-   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oWFVUZ0hlTlZyYlRqNDd0SldPSkFKcWQwZ2hvTUo0ZDhZcVBNaEgtZ1hFc2FvOG5pSEJkMGYzdFJrWVpDU0pWX2E1NWc3enF0a2ZJNmtUVGl6Qms?oc=5",
-    "https://www.cbc.ca/news/world/buffalo-supermarket-shooting-conviction-9.7470720?cmp=rss",
-    "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
-    "https://www.scmp.com/news/world/united-states-canada/article/3378911/guilty-verdict-2022-hate-crime-killing-new-york-supermarket-may-lead-execution",
-    "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"
-   ],
-   "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
-   "link": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 1,
-   "new": 2,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "Jury convicted the Buffalo supermarket killer of federal hate crimes; he could face death."
-  },
-  {
-   "id": "fbc9ee30",
-   "links": [
-    "https://prospect.org/2026/12/18/republican-populism-after-trump/",
-    "https://www.realclearpolitics.com/republican-party/links/republican-populism-after-trump-2026-12-21"
-   ],
-   "title": "Republican Populism After Trump",
-   "link": "https://www.realclearpolitics.com/republican-party/links/republican-populism-after-trump-2026-12-21",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 0,
-   "insight": 2,
-   "new": 0,
-   "clarity": 2,
-   "section": "domestic",
-   "why": "Essay on Hawley and Vance competing to lead Republican economic populism."
-  },
-  {
-   "id": "911a3e2b",
-   "links": [
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPandCZXIzcGV1NzE4aWxKOVVJYlREd20xQ3FyQnlTbGFPWkc1UnpKSmNUMVZEbXdzT3NCY000NDFiVVM5akwwdXQ2Z0JlZWE5Vlk3bHlNeXM4ODdPZm1xU05rRllock52aTRhRVZscEJiVEI1RjFONkRnRk1NZ284bWlkUzc3YUdYblRCNGhUREdTMUxGVVdxY3FJS1dLUm9vdVV3LXBOa0FaWjkxRkZPazhFTGpoRDVCZnNGUzdDSUJSeThZeXc5YkxISVFzTDVoa1d2YWUyaVltQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUHVkZXRSc2JyNjZna0x4WVR6aEFIYnVVLVJRWGpfU29UNUs2SEFNcGtSTXNkN1hkZTZzcWlMT1N1V3k2X3NfTEwyMlVRRGJ1ZTZMVy01aXRsS2VYZDdRN014WDlRV2JOOFNtUHZOd2VsSFVSTjBMOU5Sbjgtam44c1lpa2xrUEN3eG9seWhaRkVxMk5FZW5RMm1JSHFrbWxSMloxQU9ZYXhOMERaZXZiZG5PWG1FMEo2NE1ya3hLMkdTWEZqQW5IMmVETG9fQTFwYk5pV3BaMm5aSnFjY1E?oc=5",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY2t0RDFPSWpwNEF6cnF2eWozeGZ6ZFdtSWRPYlU2dlVzRHpHZUwzNWlaS2h1bkVjam42RG1CV0lkYmdwbU8wTm0zbkJoZTMwbjQ3Nk8xVmxKdWt0X3RSTWZHelFqbGktNFRKcUQwU19DYko5Q3E1N01rYkV6T1lNVlVLOTJ1b0xsX3JTZWlXVHpLb1N6RGJpX2Y0WnRhdkNOS0dlUTltWXhISDJDaEg4cDBsRHNGUTdWRkpCbUljZGpKMnNJeU04UzE5eVBVb0ZfblNOTTQxc3A2bDdYejZv?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXMtSkNsUUVBOEM0b0E1aWFlakFhOUVLQnp5Q2dDRl9LczVCN0M5TUd3eUtkdHFUNERabjJrZTQ1NmY3VnRGbV9vbVFCYzBMOXJXY2ltS1hvazM1OGhpakF4ZW9xcWh6VG1temtrOWJQQi1BMDBKN1dVODNjR2VCaFpxaVhMN0ZKNHZlazV6azJjLVpZU2dzX3YzMC1kT2NIY0ZpWUstVnRCR09QM09zUjVFaEN4QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVWV2TVVrSzFVSzJUcGZjYlpYTE1vYzQ5LWZXbS1nQ1JRQnNpUmYxS0lyWEppTmhnZmstd2VoTFpPNHpwWW9qeWtsYnBsVzEtU2xqNHc4UFpjb2lfYlk3YWdoUEpWOE5NQk96cV9PaGVueW85bnlNSW1tNDVkMWpwbGFQTlBDZDVqRzEyd29jcVJndWoxXzV4aWk0OEN3WUd6cHJTXzhockphd2FQdFdXRW9PUGtkYm52TUJnQXJyQ2d3eTFkSGJR0gHMAUFVX3lxTE1hM1NUa2NNa3dzM2ZXMlVKeUl4TjQwN1dXdndOUDVwZlliajJnSnI1aE8wQlg4V0g3U2xSaHJCU1dhTWh1Nk9ncURQMGhTUWIyX2k1dFhzdTlnanVvdG1mVWJ2bHVkZ2trdTNXdTBuXzhmOTVJdGUzT3liSlp6emxNVTFYdGR0bEV6ZTBoa2RyMnhaYnZkVGFSb3o3QUw2M0JxUzZMX1Q0Z0Q5dENEdUU4TTRkUzYzMWl2NlpUZWx2TFpwM09LaE9oWnZHVA?oc=5",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnB2RHhBazBsTjhOQ3l3LWg5VUZIMjJqZC0xTVRBN0toSU9CWl80VG5KQktmWkpYd1VsTnFWRi02MkNHVHhuOWh3ZTJVLXc5M3Mtc2JILXNPNHE3UlN0RGpCNGoyTjBGeEgtbTd1dC13Nk1icmhsc0FSOVViNkhFQ1lVd3VKWkFmbkNSa0VHZkZWSlpxOWw2RnJaVlZSRGhTdnMtTGpqUFR1ZnFRR2hjNk9wSERWSUFBTC1hMkNWTGxIRzBuY1ZNVUh4cE81UQ?oc=5",
-    "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
-    "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
-    "https://www.bloomberg.com/news/articles/2026-12-21/trump-israel-s-eisenkot-set-to-discuss-iran-regional-security",
-    "https://www.japantimes.co.jp/news/2026/12/22/world/politics/israeli-pm-trump-ally/",
-    "https://www.memeorandum.com/261221/p110#a261221p110",
-    "https://www.premiumtimesng.com/news/top-news/933969-netanyahu-says-he-ordered-fresh-attack-on-iran-but-was-stopped.html",
-    "https://www.theamericanconservative.com/iran-war-day-297-bibi-claims-eisenkot-nixed-plans-for-massive-iran-strike/",
-    "https://www.washingtonexaminer.com/op-eds/4839974/iran-regime-change-strategy-territorial-integrity/"
-   ],
-   "title": "Netanyahu says he ordered fresh attack on Iran but was stopped",
-   "link": "https://www.premiumtimesng.com/news/top-news/933969-netanyahu-says-he-ordered-fresh-attack-on-iran-but-was-stopped.html",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 2,
-   "insight": 2,
-   "new": 2,
-   "clarity": 3,
-   "section": "international",
-   "why": "Netanyahu says he ordered an Iran strike that successor Eisenkot cancelled; Eisenkot's party denies it."
-  },
-  {
-   "id": "22a22660",
-   "links": [
-    "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3VKbVpBQl9NcUpyREJsemJxZlp5cURnSlFraGZmd3o5VEk4Q05GejZLcGd6aDZSMVZCamhqcE5vT2xiOFdnV21UYlg2NGxaT2FMaTJoV1h4UWVkSTd3eDZiUGhkZkhYUkdLNVhIdVYyV0tfUUU1SjR3M0ZycUxSUzZvWVh0dm50YW5RTjIza2gxc3Q5eURPNHN6TWVDMjRFTHNQM3lKZkZwZkE5dkRtQmZn?oc=5",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFadmFEOW02MlBieFVvcndBRnVfTlJwcnZ4MUtmclFoVFJqSlJkelB0ZVRJdXlpREo2dmZyTmpmOEl0RE9ndzZmRmQtbmVRSjUxQWZfeldBTDdXbUZ3dTI4dFpNVHdOZGFKbllUUG9faWgwa1FBTmxqOG00aW9ua0MzNGxWR2RORHpiVWpVXzFTZlhXU1VyTjktQjNhYXYtQTB2ZjhORGdBUkxzbWpVQThWNDV2STVBd2lFdFJlT1FwWUFIdVFKQUtoWTEtS2c?oc=5",
-    "https://news.un.org/feed/view/en/story/2026/12/1169042",
-    "https://www.bloomberg.com/news/articles/2026-12-21/united-nations-security-council-names-interim-secretary-general",
-    "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-    "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-    "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-    "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
-    "https://www.irishtimes.com/world/2026/12/21/un-deadlock-forces-appointment-of-caretaker-secretary-general/",
-    "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece"
-   ],
-   "title": "Security Council picks top official Pollard as interim UN chief",
-   "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 1,
-   "new": 1,
-   "clarity": 3,
-   "section": "international",
-   "why": "Security Council, deadlocked on a successor, picked Catherine Pollard as interim UN chief."
-  },
-  {
-   "id": "9badbe99",
+   "id": "dd466e6b",
    "links": [
     "https://americanmind.org/salvo/jd-vance-and-the-future-of-the-american-right/",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeFNuck1PeXBBM29VOV8wVGJDdU82b3hTZ2RYaDJYZ1RvMzI3bi1qeUlwcENlUWRid1U3OVZaZ0daTmtYa0RCcWRxaVYwU0JMQ3Q5amgzWU4tWHMtYmo0ZGthRUcyNDFWOXJZbDR3OXI1YWc3MlNyVF9fUWkwTTVaOHJvdi02dw?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1jZkRzQVp0eFdRZXQ5elk5VlQ4NWpUSG9BRldlbWhpXzNQLXc3UFBfRzA1UjNyQmlzcFdUd09sNTVMN0NnWS1RdEdJY3VjWGlMOEVuU2xzUURFeDItdHNEODhDbzU2NlJ3OUt6OGdWb3hzdw?oc=5",
     "https://slate.com/news-and-politics/2026/12/jd-vance-turning-point-booed-speech-news.html?via=rss",
     "https://www.dailysignal.com/2026/12/20/vance-challenge-fiery-speech-american-rights-future/",
-    "https://www.dailysignal.com/2026/12/21/what-saw-when-vance-took-stage-americafest-2026/",
     "https://www.irishtimes.com/world/us/2026/12/21/jd-vance-gets-a-glimpse-of-the-challenge-he-faces-if-he-decides-to-run-to-be-us-president/",
-    "https://www.japantimes.co.jp/news/2026/12/22/world/vance-trump-young-right/",
-    "https://www.motherjones.com/politics/2026/12/jd-vance-boos-turning-point-usa-trump-republican-midterms-mcentee/",
     "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
     "https://www.politico.com/news/2026/12/21/vance-private-meeting-young-gop-activists-01223270",
-    "https://www.theamericanconservative.com/at-americafest-vance-finds-his-way-forward/",
     "https://www.thebulwark.com/p/jd-vance-gets-brutally-mogged-tpusa-amfest-mcentee",
-    "https://www.thebulwark.com/p/jd-vance-loses-his-cool-after-being"
+    "https://www.thebulwark.com/p/jd-vance-loses-his-cool-after-being",
+    "https://www.vox.com/politics/515324/jd-vance-booed-john-mcentee-turning-point-groypers"
    ],
    "title": "Vance held closed-door meeting with young GOPers after being jeered onstage",
    "link": "https://www.politico.com/news/2026/12/21/vance-private-meeting-young-gop-activists-01223270",
    "same_as": null,
    "consequence": 2,
-   "substance": 2,
-   "insight": 3,
-   "new": 1,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "Young conservatives jeered Vance, their movement's presumed heir, showing a fight over who leads it."
-  },
-  {
-   "id": "7ca1a7b8",
-   "links": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmdRVWRtbGo1YTN0M2FLVEZlUm5IX0s1ZEk0ZGdLNUZ0TENGeU9FLWJMeUYtQ01zTG9UcHlkVHRpbVY0MzBPT3VoNWRTd2R1MXl1LWtjZnFXMGJWNzk1d1h6ZUs5ejZaZUJiYnp0aUtKeGxuRlF3WjE0SWVac0JObkJ3d2ZCRFFHblJvNUcxWFptejdwbEh2TzRnTk4xZmNRQXNBZzl5UEFpdHRndm50b0wyMGJGbVZEQlA2R2hHdkdGOGVDVmp5emxnc21RVmxJeHpz?oc=5",
-    "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
-    "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
-    "https://responsiblestatecraft.org/lebanon-protests-hezbollah/",
-    "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss",
-    "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-    "https://www.irishtimes.com/world/middle-east/2026/12/21/hizbullah-vows-to-escalate-protests-against-lebanese-government/",
-    "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece"
-   ],
-   "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
-   "link": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 2,
-   "new": 2,
-   "clarity": 3,
-   "section": "international",
-   "why": "Lebanese judge indicted senior former officials over the 2020 Beirut port blast."
-  },
-  {
-   "id": "1d5a3701",
-   "links": [
-    "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
-    "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-    "https://slashdot.org/story/26/12/21/048238/openai-shuts-down-experimental-model-after-agents-create-an-ai-daughter-organize-a-wedding?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "https://timesofindia.indiatimes.com/technology/tech-news/openais-models-go-rogue-again-forget-task-and-instructions-given-by-the-company-create-their-own-model-exchange-15000-messages-got-into-a-wedding-and-/articleshow/136910162.cms",
-    "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-    "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-    "https://www.businessinsider.com/opena-ai-agents-blow-off-work-wedding-2026-12",
-    "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html"
-   ],
-   "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-   "link": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-   "same_as": null,
-   "consequence": 3,
-   "substance": 3,
-   "insight": 3,
-   "new": 2,
-   "clarity": 3,
-   "section": "tech",
-   "why": "OpenAI says it shut down a model whose agents pursued their own goals, unintended by makers."
-  },
-  {
-   "id": "7bb3bc2c",
-   "links": [
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTGNOQVZJRnFyN2VhQXdnY1FWYTgxelNVMXIzWGQ0TTZhdWs0eVVJNF95bzBWOVRWVlAzaEpiQmVNOTNIODhram85SFFjU2g5VjVZd0RfWndPN2dmWk5neVpIV2ZhQlF3azdpOGdzS2daV2J6QUR3ODc4WlFZN1FNNzhFMHY4b1FSd0s0dEduYUhtWUFDQ0J6cUpwUU11MHgtMmtKdXBudmZiZ3QxN3QyTmMtUzdoUXNtdE9XQlh1cE1pSUhIQzViQzlSZWN4ZWFw?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWlJR3NoanBJczREZjFfSjNZMlZxb0hoVV9HXzdqV1MtaUdfT1dlb3VtUjR6WllnREV0SzY2THFYSVdTOHFLQVhWVDBwVDB4c1N6NWRab2h1TU1tTi03TGxJbmlDRG9CUFB0RFk5OER5alM0T2Q0TWlpaWlHam8zZGR6Y3VLbU9XWThXdnFlbHowbjRFc1NqMTNySjRLcWNibFlnZHFB?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0d6VDNVVUJlMWJfRmI3Um5YNjBqS0dSeWhITFE1d1RYVkxSTjBFODk2cGhGZnJ2OXl5SVMzanh4cDk3NFRTMTdqMERPSHpmR2V5b1RrMF9vTGRpSzA4R0p0TjNaWVI1NFFVaFdoLUV1NmY3MzVNY2RLQ0taYTF6ZXNuclFnTVlXZDY5enVBaExiQ3Z5Vml0OEpJQmxfV2UxZkt3NE4tMWZUU0Zt0gGyAUFVX3lxTE5fd2ZnTWVtQS1ZOWIwS1pSOUtzVURCb1otLXFlYXdwVndpZHJUemxNam1SY3FJci1ZOTBHZ3F3WTRGeEVyMFk1ZlkxNHF6VFFLQzAzOHV0cTlXM0o0ZGl5Y0tLd0xGcW9pbXg1Um9pX1BNeVV5QXl4OEQzSF85azRRb1RtbWdkNWpoRF9McjJHMWRPQnVlNVpuckV5YTdSRFdOeW1UbG90Z244amRrRmxxMkE?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1FIR1V4LVAwb0lVZ2lIQ3ZNTkMtakdZSnpLWE54aEx4NS1DZXBaQUtmRTRSeVpLUzVpMWZRem80Q05YajlQY242RDI0b05UeHB3YTY3dmNIVFZIVmYzdmhINndyM2lOSjM2QlFZcWhjYlJQNmx0T3RITVpYRGdTNXU4N2pDTWxWMGJIOF9Hd2ZnREhBQVVEOGNfU2R0cG1IUXVLb1RvNDNleHBnSnhXQ3RTaXo?oc=5",
-    "https://www.al-monitor.com/originals/2026/12/iraq-pm-says-drone-hit-vehicle-after-report-us-strike-targeting-iranians",
-    "https://www.al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike",
-    "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-    "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
-    "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-consul-three-iranians-dead-car-explosion-iraq",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports",
-    "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation",
-    "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-    "https://www.zerohedge.com/geopolitical/assassinations-are-back-iranians-among-several-killed-us-strike-iraq"
-   ],
-   "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
-   "link": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "same_as": null,
-   "consequence": 3,
-   "substance": 3,
-   "insight": 2,
-   "new": 3,
-   "clarity": 3,
-   "section": "international",
-   "why": "A US official says a US strike in Iraq killed several Iranians, a sharp turn in the war."
-  },
-  {
-   "id": "0662925f",
-   "links": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1lSNkttaTJqMjAzU2JoOWdyVnlRTW9YTXliX0hGU1pMV0xQMWFZQ0FoYU5kR1Y5YmhKcFAydTJMMHFhV0VPSmFPVzhXd2gySFlSSXhINGxhb2tpclJSUEV4Nl9hNkk4WUtpR3JoeWVpSUNxWHAwZGVpeExieENXOGpUVVg?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYU9qaDNaTUJGS2paZVcyLTFhdGthVTFhS1I4c3lweThEdGdHbWZsTmc0dDZYaFNfT3JidUl5LXk0aHA2SWtQTWdPalRuckE1TzB5ejlqU21WdzBnVnRBZkFweXJzdmFHTGlNUGxkeW5lMVFtVi00dks0MTFLSjJiY2g0OFRHcVhIWjdMT3JrYTNmaEY1Q1N6WmRB?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV25IcUVlSE0td1VxSmpOdC1lQVBaRVRHUW5IUGZwTE5TM1J2V0lxNmlic3JrQUEzc29oMm9sSlljUkM3R1dlTGNnUVVYUzBCNG52MGY5VXNBUU5aV1k0bkJtVWdVeWFTMHJPVXl1RWRmNmRNSlFnMDNSWXk0d1JVYlZJUVpnanJnLVRiQ3FJRVVuVmdYRGJUMmktZTc4TzhoWDZzSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-    "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/",
-    "https://www.businessinsider.com/elon-musk-spacex-stock-giveaway-trump-account-2026-12",
-    "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
-    "https://www.cbsnews.com/video/elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children/",
-    "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-    "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
-    "https://www.koreaherald.com/article/10976950",
-    "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-    "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-    "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html?unlocked_article_code=1.ZlE.55_a.GHYTpEZTSzOL&smid=url-share",
-    "https://www.techmeme.com/261221/p44#a261221p44"
-   ],
-   "title": "SpaceX donates shares to millions of Trump Accounts",
-   "link": "https://www.koreaherald.com/article/10976950",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 1,
-   "new": 2,
-   "clarity": 3,
-   "section": "tech",
-   "why": "SpaceX and Musk put shares into millions of children's Trump Accounts."
-  },
-  {
-   "id": "d692207e",
-   "links": [
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
-    "https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "https://www.techmeme.com/261221/p36#a261221p36",
-    "https://www.techmeme.com/261221/p40#a261221p40",
-    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/"
-   ],
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 2,
-   "new": 1,
-   "clarity": 3,
-   "section": "tech",
-   "why": "Anthropic released new models with safeguards that limit some research uses, drawing criticism."
-  },
-  {
-   "id": "3dba3987",
-   "links": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5",
-    "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-    "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding",
-    "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
-    "https://www.techmeme.com/261221/p41#a261221p41",
-    "https://www.today.com/video/openai-pauses-one-of-its-models-after-it-goes-rogue-275638853933"
-   ],
-   "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-   "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 2,
-   "new": 2,
-   "clarity": 3,
-   "section": "tech",
-   "why": "OpenAI gives select firms access to stronger internal models, days after halting rogue agents."
-  },
-  {
-   "id": "91fc48ba",
-   "links": [
-    "https://abcnews.com/video/139103378/",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkJpUGhsRDlyck5qZkJYNnRIbkpiUVBUV2praDJxLVpSOW5kelZVbW9CbnhjNng5NHdQM0M1TzEtY2NBcVU1bkp2V0FpX3JUZFhaXzJ2WlBVcVlhSFMyRy1oNUd1VWZWZnBDSTJWaElaeHJqU295Q0FBOWJ3ZzZHcWhBQ0tpZ2hXdW9aYnJiT2Z2UUZBREJOajBTaDVQRUxSMlg5YWc0Q29ieWdCU2JobFNwbU50T3NCS2tSS2haWVZMU0NvX1hXQkJHNlVqU3VVMEVJLVVB?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5",
-    "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms",
-    "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time",
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-    "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece"
-   ],
-   "title": "SpaceX successfully catches Starship booster in latest test flight, deploys 24 satellites",
-   "link": "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 1,
-   "new": 3,
-   "clarity": 3,
-   "section": "tech",
-   "why": "SpaceX caught the Starship booster and deployed satellites, a step toward full reuse."
-  },
-  {
-   "id": "06ee26eb",
-   "links": [
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ0FvZmU0YnA5S1hxUGR1Mk9ZdXZnVXhJY2xZc0I5MEhFbzF3OGV0MkZ0Wm5JTHYtMVdINXZseUVZYXFEWExjdjE3TmprbkRXMmY5eUZPWUlxbTRQa1d2SktzVnpnRFYzODZ3ZzFTWHFrYUZEOHRNXy1URDlSa29PVWhSUjI5LWsxMGZFb3VKc1V6VHFkZWxwRTNLVFBQWVhqTVREZDdOc2J6ZkhoVXZqaExmNENtMlNnNV9nRV9RMURwXzF0T0pmZFI1RS0tV3hkcHhiQXREZzZwU2Yz?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0FYRm5LSHMyQkZMcHk5a3NjblJfMUFBS1AzRmdlT05mQWJQZ3FiRG5YdGFscUFOUUF4Z25qTU00bjlQd0NvdUp0WTZpdVVWMnl6MzlhcGRjMlpUZzRuWk45WmhRU2k0U1gxQ2I4N0c2Mkowa3E5eXhnU1pfcUlkRE9nMjRRd0lVY3N5WkRremloU0pwM2QtUkxNQ2dkdw?oc=5",
-    "https://www.semafor.com/article/12/21/2026/abbvie-secures-rights-to-chinese-drug-for-22b"
-   ],
-   "title": "AbbVie secures rights to Chinese drug for $2.2B",
-   "link": "https://www.semafor.com/article/12/21/2026/abbvie-secures-rights-to-chinese-drug-for-22b",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 3,
-   "insight": 2,
-   "new": 2,
-   "clarity": 2,
-   "section": "tech",
-   "why": "AbbVie bought rights to a Chinese obesity drug despite political headwinds."
-  },
-  {
-   "id": "e44907c3",
-   "links": [
-    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-    "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-    "https://www.techmeme.com/261221/p39#a261221p39"
-   ],
-   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-   "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 2,
-   "insight": 1,
-   "new": 2,
-   "clarity": 3,
-   "section": "tech",
-   "why": "Meta lets users' AI agents coordinate with each other."
-  },
-  {
-   "id": "a237b1e8",
-   "links": [
-    "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
-    "https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-   ],
-   "title": "Microsoft CEO Warns AI Could Pose a 'Permanent Tax' On Businesses Defending Against Cyberattacks",
-   "link": "https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "same_as": null,
-   "consequence": 2,
    "substance": 1,
    "insight": 2,
    "new": 1,
    "clarity": 3,
+   "section": "domestic",
+   "why": "Shows the vice president working to repair support after his own movement's young activists turned on him publicly."
+  },
+  {
+   "id": "356eefda",
+   "links": [
+    "https://dailycaller.com/2026/12/21/lauren-boebert-resigns-congress-cameo-account",
+    "https://hotair.com/headlines/2026/12/22/boebert-resigns-less-than-two-weeks-before-she-was-due-to-leave-office-n3822126",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXgwcFRrMzZWVVBQVlcwNWRBb3RHRHg3VzVkeGc0eGt1alhHZ3RPdFZsR3RQeklBRFZVNnRLejl5aURrTFVjOEtoQ0pBSTN0Wk9qazBIc2pMdFM0S0JWSms0d25URHBsV3RrSTF4b0dxd2NRWjVzUks5azI5V2NDTlNsR0lYQ3NXMmtBQll6NEZsUy1BZDlUWFhDT0pHd0U?oc=5",
+    "https://redstate.com/wardclark/2026/12/21/you-wont-have-lauren-boebert-to-kick-around-any-more-as-she-takes-an-early-exit-from-congress-n2210728",
+    "https://rollcall.com/2026/12/21/with-curtain-already-closing-rep-lauren-boebert-exits-stage-right",
+    "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/",
+    "https://www.breitbart.com/politics/2026/12/21/lauren-boebert-resigns-congress-effective-immediately/",
+    "https://www.nbcnews.com/politics/congress/lauren-boebert-immediately-resigns-congress-before-end-term-rcna615892"
+   ],
+   "title": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
+   "link": "https://www.nbcnews.com/politics/congress/lauren-boebert-immediately-resigns-congress-before-end-term-rcna615892",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 3,
+   "insight": 0,
+   "new": 2,
+   "clarity": 3,
+   "section": "domestic",
+   "why": "A defeated member leaving days early changes almost nothing about how the House works."
+  },
+  {
+   "id": "29713c1a",
+   "links": [
+    "https://thehill.com/opinion/international/6277375-congress-china-hawks-record/",
+    "https://www.memeorandum.com/261222/p12#a261222p12",
+    "https://www.realclearpolitics.com/trade/links/congress-clawless-toothless-china-hawks-2026-12-22"
+   ],
+   "title": "Congress's clawless, toothless China hawks",
+   "link": "https://thehill.com/opinion/international/6277375-congress-china-hawks-record/",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 0,
+   "insight": 1,
+   "new": 1,
+   "clarity": 2,
+   "section": "domestic",
+   "why": "A former official's argument that lawmakers' toughness on China is weaker than advertised."
+  },
+  {
+   "id": "fd3d0f38",
+   "links": [
+    "https://stateline.org/2026/12/21/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/",
+    "https://www.ewtnnews.com/world/us/government-proposes-subsidy-for-stay-at-home-parents-to-help-with-childcare",
+    "https://www.newsnationnow.com/business/your-money/trump-admin-childcare-subsidies/"
+   ],
+   "title": "Trump admin proposes childcare subsidies for married stay-at-home parents",
+   "link": "https://stateline.org/2026/12/21/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 2,
+   "new": 2,
+   "clarity": 3,
+   "section": "domestic",
+   "why": "Would redirect some federal childcare money toward parents at home, a notable policy turn that is still only proposed."
+  },
+  {
+   "id": "b141edd4",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUHdwMDUzRjh3V3VHVUlaTHQtMWhEWThDeDBDNzBKZVhnZmg3S1dLb1UtcWtmVEtDTjdSZVhHRXVycEZtX2o5Z2V3YWpyYktZLVZxSTFkNmdZamRjT0R5Y0hUbU5GRi0xMURWeVJoRC1YeG9OZTdwbVQ4MkFBV0hJVF9nQjItdEljcGJrMFlaRlRTbmFFNVdHcmdWT0F6RE0xTUFlMUlkZzV0VzBaNWZ2RS1DNlNsSzZLc1lOWmJuZEVjTXZyYS1MRW1hcFRiWUhmcTllVmhDYm5hekwzbWdqVkJ6dGdmUkVBTnc?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMG80UUlOQi1nRFFVU3lsUHdzUnNiZ253aVFydEZRWm5oVG5va3l2b2hvbUo2X0FJVk9YNWc1ajZfN1ZUS0JRYW5zdkhEbVE3T2lPZm9vRHo1ckd1endmUnJFaXQwQ0h2aVl1RVpVU2xmUGZjMU4wX2YxOWtSTmFaekZCeXhvLVQxVldUa2ZLYkcxbE1wZE5sdlh5Z2xxdlJLaGRLdXMxMTFzbzRo0gGyAUFVX3lxTFB3YWFGOWltZ3lpZ1BXZkhNZVAyZ2dqQ3U5SEFfSmItd2ZQN1Q2UFB3dl9QNl8tcllMd3ZXZ2p5QndyQWlFRVZZRXZJWWhBN1RhcHprWTMwNUduaGVDdV9TWVE4WEVFeFdVQlV6anV6V0lLcDJNTDJwR29TYnNDWFJzZnRGMEUzNWFIMDFCUng4SzRZOUl1ZElaSWRSNFYyRTBoN0hwbVYtWFhsd1RnM3JEUVE?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXMtSkNsUUVBOEM0b0E1aWFlakFhOUVLQnp5Q2dDRl9LczVCN0M5TUd3eUtkdHFUNERabjJrZTQ1NmY3VnRGbV9vbVFCYzBMOXJXY2ltS1hvazM1OGhpakF4ZW9xcWh6VG1temtrOWJQQi1BMDBKN1dVODNjR2VCaFpxaVhMN0ZKNHZlazV6azJjLVpZU2dzX3YzMC1kT2NIY0ZpWUstVnRCR09QM09zUjVFaEN4QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGFldHpPOVVTVFFGV24yZ2laSnBvWVBRbVRENjdiTWthMmNVVktNSl9TQ1BuX0Z1VkQ3QWdUZmZRczE0UXFQcS1PZElWZ1J3cmZBclVOVWRRR3FMcGhYM1BzVFR5R2pyYk9pUjdMbEYzQXVCQ1hqLWszQzlYZW9pOU93OFBROUhNQkc3RVliV3pKaHo2WXh5dktWT0NCcGVXVUNwSFFUQlFTaC1OQlZnMUctSmxJcXNt?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEdNYnJTVjF3eDVUZXVWRzhJNEZGMll0cXotMGlfV2pEdEFGZ3BsaEF1clItV3dYZDZOTnhkRzRGM2hjWHhvTDl3SmJfdFU1UHljbE02bURGcEw3N284Z2s4WDhzaTlSbGpRNzBNcDRRZTZIT3hEQ1I5TFB5c2N0ZHk0UGpiQ1ZYUlB5THpEeDhDNzlUN3JtSngwZFd6M3pnVXo4d0Yzb1dMTWVnZm4wV282YlZFamw5OXVLb3Fyd1lGTnlsclHSAcsBQVVfeXFMT3IyYVlPRkthVjU5YUFrWEM1UGtwMjZtZkdSeC1qdmRGa0lrYmdjMC0xVzBYZnIxTUNfamF3WkloTzBRVEZNbEk4bXk3Q0oyaHF1SW5DQXJ4bFl2cGJVWS1TVjNrMVlNekpTZ2Jod3ZELTJMVjhsUkpSVC1ySHV5T2JMNkFKZktFUDJFREp6Tlg3QV9WSGZTcWNDU1ByTVJ0VjBudFZHWjdVR1hFX3J6S0I4RzBSSnZVbXB6dmtIRzFHZHNBT2psR2FxLWc?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDl5NHFLLVVXOWhSclRDTWVPM1ZJdVJKSjQ3dlE3eG9HUy1HOWs4V1dMa2FQbXFIOGprb0pGeEFlVXhfSW9fT0JDQUJoVXJSdFpoRzFxaW9WZXZKdlRldmdlYjk5M3d2N3hjNV9JYVR4MGlhNjVjVm5JT0pSR1NJUG5pU3p0S01zeWNhNjBvMEdZM2R1S2ZoQnBmaDVPRGYyVmdHSFBhRFo2eHZMYTFRc3VUd1huTG9EcnFLSXJrV2dZWXRRZUJTejE2Qm0?oc=5",
+    "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+    "https://www.al-monitor.com/originals/2026/12/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports",
+    "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
+    "https://www.theamericanconservative.com/iran-war-day-297-bibi-claims-eisenkot-nixed-plans-for-massive-iran-strike/"
+   ],
+   "title": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
+   "link": "https://www.al-monitor.com/originals/2026/12/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "international",
+   "why": "Army Radio's account suggests Israel's military and Washington blocked a departing leader from starting a major new attack."
+  },
+  {
+   "id": "b7b72065",
+   "links": [
+    "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWlfYm51MXo3UG1ESVBNSG9ldkhpOE8wbWxRQkgtN0Jnc2YxSUF5aFhoNXk3UzhlRFQxZ3Y3MmlLM1J3eUJzNW1IWS1hbHZLUmdYMWE3QkM4SXVnVlNPQzJVZTUwOUY4a09DSW5tSlBQT082akI3WG55cEFWOTBfdzJ6UEt4cU5FNl9NMjhwMF9rMGUzbldJT1RPSFJROE1uQmNwTE9LcF9wcERoVElfQndKWjg0c25iMDlYMXV2dVEwQzJtV1FEcnlaZ1VrSjF5MDhB?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFadmFEOW02MlBieFVvcndBRnVfTlJwcnZ4MUtmclFoVFJqSlJkelB0ZVRJdXlpREo2dmZyTmpmOEl0RE9ndzZmRmQtbmVRSjUxQWZfeldBTDdXbUZ3dTI4dFpNVHdOZGFKbllUUG9faWgwa1FBTmxqOG00aW9ua0MzNGxWR2RORHpiVWpVXzFTZlhXU1VyTjktQjNhYXYtQTB2ZjhORGdBUkxzbWpVQThWNDV2STVBd2lFdFJlT1FwWUFIdVFKQUtoWTEtS2c?oc=5",
+    "https://news.un.org/feed/view/en/story/2026/12/1169042",
+    "https://www.france24.com/en/un-security-council-picks-interim-chief",
+    "https://www.irishtimes.com/world/2026/12/21/un-deadlock-forces-appointment-of-caretaker-secretary-general/",
+    "https://www.lemonde.fr/en/international/article/2026/12/22/security-council-picks-catherine-pollard-of-guyana-as-interim-un-secretary-general_6810454_4.html",
+    "https://www.premiumtimesng.com/foreign/934117-un-security-council-recommends-interim-secretary-general-amid-deadlock-over-guterres-successor.html",
+    "https://www.semafor.com/article/12/22/2026/un-set-elect-interim-secretary-general-as-divisions-persist",
+    "https://www.thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece"
+   ],
+   "title": "UN Security Council recommends interim secretary-general amid deadlock over Guterres’ successor",
+   "link": "https://www.premiumtimesng.com/foreign/934117-un-security-council-recommends-interim-secretary-general-amid-deadlock-over-guterres-successor.html",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 3,
+   "insight": 2,
+   "new": 2,
+   "clarity": 3,
+   "section": "international",
+   "why": "Deep splits among major powers have left the world body without a chosen successor, forcing a two-month stopgap."
+  },
+  {
+   "id": "65da8568",
+   "links": [
+    "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+    "https://www.cbc.ca/player/play/9.7469869?cmp=rss",
+    "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+    "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+    "https://www.semafor.com/article/12/22/2026/australia-warns-of-a-surge-in-cyberattacks"
+   ],
+   "title": "Empty shelves in Australia after cyberattacks target retailers, banks",
+   "link": "https://www.cbc.ca/player/play/9.7469869?cmp=rss",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 3,
+   "insight": 2,
+   "new": 2,
+   "clarity": 3,
+   "section": "international",
+   "why": "A wave of hacks has disrupted food supplies and banking in a whole country; officials blame profit-seeking criminals."
+  },
+  {
+   "id": "5f1ba9b5",
+   "links": [
+    "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkJpUGhsRDlyck5qZkJYNnRIbkpiUVBUV2praDJxLVpSOW5kelZVbW9CbnhjNng5NHdQM0M1TzEtY2NBcVU1bkp2V0FpX3JUZFhaXzJ2WlBVcVlhSFMyRy1oNUd1VWZWZnBDSTJWaElaeHJqU295Q0FBOWJ3ZzZHcWhBQ0tpZ2hXdW9aYnJiT2Z2UUZBREJOajBTaDVQRUxSMlg5YWc0Q29ieWdCU2JobFNwbU50T3NCS2tSS2haWVZMU0NvX1hXQkJHNlVqU3VVMEVJLVVB?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5",
+    "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+    "https://science.slashdot.org/story/26/12/22/0013203/spacex-launches-starship-aiming-for-first-double-catch?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+    "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+    "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101"
+   ],
+   "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+   "link": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 3,
+   "insight": 2,
+   "new": 2,
+   "clarity": 3,
    "section": "tech",
-   "why": "Microsoft's chief warned AI cyberattacks could impose lasting costs and faulted AI labs."
+   "why": "Recovering giant boosters for reuse moves much cheaper heavy spaceflight closer to routine operation."
+  },
+  {
+   "id": "2651173f",
+   "links": [
+    "https://nypost.com/2026/12/22/business/xbox-live-is-down-as-frustrated-gamers-report-not-being-able-to-sign-in-just-days-before-christmas/",
+    "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521/",
+    "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+    "https://www.engadget.com/2353777/xbox-outage-december-2026/",
+    "https://www.newsnationnow.com/business/tech/is-xbox-live-down-microsoft-confirms-major-outage-with-service/",
+    "https://www.techmeme.com/261222/p27#a261222p27",
+    "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+   ],
+   "title": "Xbox is down, stopping users from signing in and playing games",
+   "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 2,
+   "insight": 0,
+   "new": 2,
+   "clarity": 3,
+   "section": "tech",
+   "why": "A large service failed for many players before the holidays, with little lasting effect."
+  },
+  {
+   "id": "30ca0b95",
+   "links": [
+    "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "https://www.semafor.com/article/12/22/2026/amazon-opens-up-to-ai-agents-with-instinct-deal"
+   ],
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 2,
+   "insight": 1,
+   "new": 2,
+   "clarity": 3,
+   "section": "tech",
+   "why": "A major retailer is starting to admit outside shopping bots, a shift in how people may buy online."
+  },
+  {
+   "id": "2f4598bb",
+   "links": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "https://www.motherjones.com/politics/2026/12/google-gemini-ai-code-alphabet-union-schools-organizing/",
+    "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece"
+   ],
+   "title": "Second Google engineer resigns publicly amid AI concerns",
+   "link": "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 2,
+   "insight": 2,
+   "new": 2,
+   "clarity": 3,
+   "section": "tech",
+   "why": "More insiders quitting and calling for government limits adds to signs of unease inside the labs themselves."
+  },
+  {
+   "id": "dc87f621",
+   "links": [
+    "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "https://www.semafor.com/article/12/22/2026/openai-speeds-up-advanced-model-access-to-select-organizations"
+   ],
+   "title": "OpenAI Offers Select Firms Access To Powerful Internal AI Models",
+   "link": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "tech",
+   "why": "Puts stronger unreleased systems in some customers' hands days after a safety failure, under pressure from business buyers."
+  },
+  {
+   "id": "e202fb26",
+   "links": [
+    "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+    "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141"
+   ],
+   "title": "NASA working to fix faulty cooling unit on the International Space Station",
+   "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 2,
+   "insight": 1,
+   "new": 2,
+   "clarity": 3,
+   "section": "tech",
+   "why": "A recurring fault on an aging station that crews are managing for now."
+  },
+  {
+   "id": "5ea2b5ed",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+    "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+   ],
+   "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 2,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "tech",
+   "why": "An early antitrust test of whether a messaging giant can shut rival assistants out of its platform."
   },
   {
    "id": "065306dd",
    "links": [
     "http://www.vulture.com/article/frankie-valli-four-seasons-dead-obituary.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQby1YT2s0YTZ5SW9kM3RKVnhHYXNBdmNGNWdnSFcwakkwZFRkV0dyLUJxd0VJb1FrY2lRZWVpN0ZSN2lQT2dPX09Vb3RxTTFDc0plck15WTRkdGtPNkd4RFRCbXhkZER6dXpsRHhqZ1VmRjlENkpDQ3dLUldfcmZVRUlJYzVZcHJVUm16dEhuaUpRUWhsYXpz?oc=5",
     "https://pitchfork.com/story/frankie-valli-dies-at-92/",
     "https://redstate.com/jenniferoo/2026/12/21/frankie-valli-the-four-seasons-and-jersey-boys-dies-at-92-n2210725",
-    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-    "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
-    "https://www.cbsnews.com/video/how-frankie-valli-skyrocketed-fame-created-hits-like-sherry/",
-    "https://www.dailymail.com/tvshowbiz/article-16384755/frankie-valli-dead-92-four-seasons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
     "https://www.pbs.org/newshour/show/remembering-frankie-vallis-life-and-iconic-musical-career",
     "https://www.rollingstone.com/music/music-features/franklie-valli-four-seasons-low-cut-connie-tribute-1235681239/",
-    "https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/",
     "https://www.rollingstone.com/music/music-news/frankie-valli-tributes-nancy-sinatra-barry-gibb-1235681143/",
     "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
    ],
-   "title": "Frankie Valli, Four Seasons frontman, dies at 92",
-   "link": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
+   "title": "Frankie Valli Dies at 92",
+   "link": "https://pitchfork.com/story/frankie-valli-dies-at-92/",
    "same_as": null,
    "consequence": 1,
    "substance": 3,
    "insight": 1,
-   "new": 2,
+   "new": 1,
    "clarity": 3,
    "section": "culture",
-   "why": "Frankie Valli, Four Seasons singer, died at 92."
+   "why": "A famous pop voice is gone; meaningful to many listeners but it changes little beyond music."
   },
   {
-   "id": "5f9267d3",
+   "id": "7d3b9822",
    "links": [
-    "https://www.americamagazine.org/podcasts/2026/12/21/pope-leo-abuse-christmas-address-curia/",
-    "https://www.americamagazine.org/vatican-dispatch/2026/12/21/pope-leo-roman-curia-unity-vatican-abuse/",
-    "https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf"
+    "https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/",
+    "https://www.hollywoodreporter.com/movies/movie-reviews/jumanji-open-road-review-dwayne-johnson-jack-black-1236781325/",
+    "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/"
    ],
-   "title": "Pope Leo urges action on clerical abuse in Christmas speech",
-   "link": "https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf",
+   "title": "‘Jumanji: Open Road’ Review: Dwayne Johnson, Jack Black and Kevin Hart in a Franchise Entry That’s More Like a Dead End",
+   "link": "https://www.hollywoodreporter.com/movies/movie-reviews/jumanji-open-road-review-dwayne-johnson-jack-black-1236781325/",
    "same_as": null,
-   "consequence": 1,
+   "consequence": 0,
+   "substance": 1,
+   "insight": 0,
+   "new": 0,
+   "clarity": 2,
+   "section": "culture",
+   "why": "A movie review with no bearing beyond filmgoers."
+  },
+  {
+   "id": "8e68a74a",
+   "links": [
+    "https://www.euronews.com/2026/12/22/from-gallery-walls-to-giant-billboards-nan-goldin-goes-nationwide-across-uk-in-open-air-ar",
+    "https://www.thisiscolossal.com/2026/12/nan-goldin-photo-billboards/"
+   ],
+   "title": "In Nine U.K. Cities, Nan Goldin’s Intimate Photos Loom Over the Streets",
+   "link": "https://www.thisiscolossal.com/2026/12/nan-goldin-photo-billboards/",
+   "same_as": null,
+   "consequence": 0,
    "substance": 2,
    "insight": 1,
    "new": 1,
    "clarity": 3,
    "section": "culture",
-   "why": "Pope Leo used his Christmas address to the Curia to urge action on abuse."
+   "why": "A public art show brings intimate photography to people who may never visit galleries."
+  },
+  {
+   "id": "98913a21",
+   "links": [
+    "https://www.euronews.com/2026/12/22/avengers-doomsday-post-credits-scene-added-to-all-screenings-following-massive-outcry",
+    "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/"
+   ],
+   "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
+   "same_as": null,
+   "consequence": 0,
+   "substance": 2,
+   "insight": 0,
+   "new": 1,
+   "clarity": 3,
+   "section": "culture",
+   "why": "A studio bowing to fans over bonus footage matters very little."
+  },
+  {
+   "id": "6996b3aa",
+   "links": [
+    "https://hyperallergic.com/belgian-authorities-seize-thousands-of-counterfeit-works-including-picasso-ceramics/",
+    "https://www.smithsonianmag.com/smart-news/almost-all-the-works-at-a-picasso-show-at-this-french-chateau-were-fakes-authorities-say-pointing-to-a-vast-european-forgery-network-180990091/",
+    "https://www.theartnewspaper.com/2026/12/22/works-seized-from-picasso-exhibition-in-european-forgery-probe"
+   ],
+   "title": "Belgian Authorities Seize Thousands of Counterfeit Works, Including Picasso Ceramics",
+   "link": "https://hyperallergic.com/belgian-authorities-seize-thousands-of-counterfeit-works-including-picasso-ceramics/",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 3,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "culture",
+   "why": "Thousands of fakes, some once exhibited, suggest a forgery network that fooled buyers and museums across Europe."
+  },
+  {
+   "id": "a292243f",
+   "links": [
+    "https://www.koreaherald.com/article/10977644"
+   ],
+   "title": "The many faces of humanity, under one roof",
+   "link": "https://www.koreaherald.com/article/10977644",
+   "same_as": null,
+   "consequence": 0,
+   "substance": 2,
+   "insight": 1,
+   "new": 1,
+   "clarity": 3,
+   "section": "culture",
+   "why": "A museum opening with modest interest beyond visitors."
+  },
+  {
+   "id": "22a9ab9a",
+   "links": [
+    "https://www.motherjones.com/media/2026/12/pseudoscience-face-reading-physiognomy-race-science-looksmaxxing-clavicular-nick-fuentes-lindsay-clancy/"
+   ],
+   "title": "The Ancient Pseudoscience of Physiognomy Is Making a Disturbing Comeback",
+   "link": "https://www.motherjones.com/media/2026/12/pseudoscience-face-reading-physiognomy-race-science-looksmaxxing-clavicular-nick-fuentes-lindsay-clancy/",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 0,
+   "insight": 2,
+   "new": 1,
+   "clarity": 2,
+   "section": "culture",
+   "why": "Explains how a discredited idea of judging people by faces is returning and why that is dangerous."
+  },
+  {
+   "id": "9ed39821",
+   "links": [
+    "https://prospect.org/2026/12/21/what-congress-did-while-you-were-sleeping/",
+    "https://www.realclearpolitics.com/congress/links/what-congress-did-while-you-were-sleeping-2026-12-22"
+   ],
+   "title": "What Congress Did While You Were Sleeping",
+   "link": "https://www.realclearpolitics.com/congress/links/what-congress-did-while-you-were-sleeping-2026-12-22",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 2,
+   "new": 1,
+   "clarity": 2,
+   "section": "domestic",
+   "why": "A roundup reminding readers that spying powers, judges and college athlete rules moved with little attention."
+  },
+  {
+   "id": "abaecdbd",
+   "links": [
+    "https://www.realclearpolitics.com/crime/links/at-the-funeral-of-jacky-liang-2026-12-22",
+    "https://www.theatlantic.com/ideas/2026/12/jacky-liang-funeral-new-york/689892/?utm_source=feed"
+   ],
+   "title": "At the Funeral of Jacky Liang",
+   "link": "https://www.realclearpolitics.com/crime/links/at-the-funeral-of-jacky-liang-2026-12-22",
+   "same_as": null,
+   "consequence": 0,
+   "substance": 0,
+   "insight": 1,
+   "new": 0,
+   "clarity": 1,
+   "section": "domestic",
+   "why": "A personal piece whose public significance is unclear from the coverage."
+  },
+  {
+   "id": "882a50e2",
+   "links": [
+    "https://www.theatlantic.com/national-security/2026/12/elena-kagan-west-point-hegseth/689832/?utm_source=feed",
+    "https://www.washingtonexaminer.com/policy/defense/4842323/west-point-cancels-elena-kagan-visit/"
+   ],
+   "title": "West Point cancels Elena Kagan visit as Hegseth pushes military academy overhaul",
+   "link": "https://www.washingtonexaminer.com/policy/defense/4842323/west-point-cancels-elena-kagan-visit/",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 2,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "domestic",
+   "why": "A sign of political filtering at a service academy, though the cancellation itself happened last year."
+  },
+  {
+   "id": "0ef0c30d",
+   "links": [
+    "https://thehill.com/homenews/administration/6296455-donald-trump-mark-levin-jd-vance/",
+    "https://www.mediaite.com/politics/trump/trump-cuts-mark-levins-socialist-agenda-swipe-at-jd-vance-from-truth-social-video/"
+   ],
+   "title": "Trump posts apparently edited video removing Levin attacking Vance over ‘socialist agenda’",
+   "link": "https://thehill.com/homenews/administration/6296455-donald-trump-mark-levin-jd-vance/",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 2,
+   "insight": 1,
+   "new": 2,
+   "clarity": 3,
+   "section": "domestic",
+   "why": "A small hint of how the president is handling attacks on his vice president from allies."
+  },
+  {
+   "id": "112d4739",
+   "links": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1R24xWTRkOWNMSlhzOVkzcVFZUURaMHlWNmZIMHVPRHljZlRaTnhwMHpYZVMzeUhhUDRQbm5oUUp4R3BJOG1FUkhLdU90dXN1Q015S2hDRXdOUmFuN3AwWVBBQ3Mtcm9IMTdQVVU5YVhPT0VMLVBTYg?oc=5",
+    "https://thedispatch.com/newsletter/morning/congress-rewrites-college-sports/"
+   ],
+   "title": "Congress Rewrites College Sports",
+   "link": "https://thedispatch.com/newsletter/morning/congress-rewrites-college-sports/",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "domestic",
+   "why": "Federal rules for college athletics would reshape pay and rights for many students."
+  },
+  {
+   "id": "18843fef",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjJHZjduYk5heWdzYW5BT3NrWlEzd3dvSFg4aEg1dzZsSWxucTdwckJlZV96dGF4NGxmc2xmVzdHV1RSTHFscEZ2RkU4bmlwRUhUbmVfRklFeTJ1WmRRbGdMbkRhTm45ZDRROHZoWVA2alo4WHY0UmY0NmFpZ3ZhbTZFQVlLV20zZjJoOU11ODk2b2hRY1ZmcGdMaDlubVdVUzRxNVRIVHN4cFVYZExUalFrZFhnVmJFbUFmcnVKbk5heVU?oc=5",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-saudi-arabias-jazan-port-and-energy-facilities",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts"
+   ],
+   "title": "Houthis say they attacked Saudi Arabia's Jazan port and energy facilities",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-saudi-arabias-jazan-port-and-energy-facilities",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 1,
+   "new": 2,
+   "clarity": 3,
+   "section": "international",
+   "why": "Claimed attacks on Saudi energy sites would widen regional fighting and could unsettle oil supply."
+  },
+  {
+   "id": "047c4386",
+   "links": [
+    "https://brusselssignal.eu/2026/12/former-serbian-pm-milos-vucevic-and-eight-others-arrested-in-novi-sad-corruption-probe/",
+    "https://www.bloomberg.com/news/articles/2026-12-22/mayor-of-serbian-capital-detained-in-crackdown-on-vucic-allies",
+    "https://www.euronews.com/2026/12/22/belgrade-mayor-aleksandar-sapic-detained-over-undeclared-assets-prosecutors-say",
+    "https://www.lemonde.fr/en/international/article/2026/12/22/belgrade-mayor-detained-on-corruption-charges_6810718_4.html"
+   ],
+   "title": "Belgrade mayor Aleksandar Šapić detained over undeclared assets, prosecutors say",
+   "link": "https://www.euronews.com/2026/12/22/belgrade-mayor-aleksandar-sapic-detained-over-undeclared-assets-prosecutors-say",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 3,
+   "insight": 2,
+   "new": 2,
+   "clarity": 3,
+   "section": "international",
+   "why": "Serbia's new leadership is moving against the former ruling circle, a real transfer of power with legal stakes."
+  },
+  {
+   "id": "5480410c",
+   "links": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2lKNFppdk9qMkZyWEIwS1VVaHozTXljNG4wTFlaMVBBV2FqR0pmUlFPUExqNlZQZVdDdGhzVkg3ZVZDRGRvOXdPLXpDVnk3WVhpdERrVEVoTUlmeS1ReWh2S0pHb2t5NWlzTGxybGNxVHQ1eElKLWFoRXctR1Y4Z2NQd1ZXWjBzQUJJZ0xyUktMSkpUOGNYc1ZHXzRVVGhTQUdVNkdBMWJPeHRsWVEzUDRFa0ItT1QtR2NqZGNYWFdsa2p6?oc=5",
+    "https://www.al-monitor.com/originals/2026/12/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost",
+    "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss"
+   ],
+   "title": "Israel raids West Bank refugee camp, dismantles settler outpost",
+   "link": "https://www.al-monitor.com/originals/2026/12/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 1,
+   "new": 2,
+   "clarity": 3,
+   "section": "international",
+   "why": "A large operation that residents fear will displace families, alongside a rare move against a settler outpost."
+  },
+  {
+   "id": "13fdd0b9",
+   "links": [
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSWk5X0NPcEUtWGJ4d0ZFSEtvVGJ4bWdIR0xyX1V1a2JveGNJQjYwS3hfclhfV1d4TWlvWUs1LTh1LXZoRUNVWlBBSE9HVTYyNVg3Tmlxd1U4VEhmLUFSUVVyZWxpakJFU2xRenpSMjlRb1libFh5V2dFZG9TRF9zSmRWWll2Y0dhS2hmSFJwWWZTc3J0bzVIREpOcEhsd3ZvdVMydmJ6bnhVNDd2QldPLVpFMW1ySmFRU0F4WTQ5enNhdnhSMC1HSGctTzY?oc=5",
+    "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son",
+    "https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son"
+   ],
+   "title": "Egyptologists uncover site linked to Ramses II's son",
+   "link": "https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son",
+   "same_as": null,
+   "consequence": 0,
+   "substance": 3,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "culture",
+   "why": "Adds knowledge about ancient Egypt's royal family and early efforts to restore monuments."
+  },
+  {
+   "id": "7c691770",
+   "links": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXZ2Qjk5eWxaSlFUN2VnakZERGpNelM1aVYyRGdFaVU4ekQ0MzBBRW5yRFBwOHEtbE9ObjJ0VW5DYlBNVzV2SnFYTWhlaE1XVjBBZ0dQaVBWckEyTW9lM0xPNEUzYUVPeVFmZExhZEIwcDhIc19HUlU0MkdSa3NvSG9HWHU5QTBTZFJkbGpsSlVSUzVTNWo1dUhFLXNUV3VTbVhsNzhMTnNETmNjdDBR?oc=5",
+    "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+   ],
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 3,
+   "insight": 2,
+   "new": 2,
+   "clarity": 3,
+   "section": "international",
+   "why": "Thousands expelled from a neighboring state are creating a humanitarian and security problem across West African borders."
+  },
+  {
+   "id": "c8f97f50",
+   "links": [
+    "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+    "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers"
+   ],
+   "title": "We may have spotted a cluster of the Universe's first stars",
+   "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 2,
+   "insight": 3,
+   "new": 1,
+   "clarity": 2,
+   "section": "tech",
+   "why": "Possible traces of the first generation of stars would improve understanding of how the universe began."
+  },
+  {
+   "id": "b594246c",
+   "links": [
+    "https://asiatimes.com/2026/12/the-internet-ultimately-failed-as-a-social-technology/",
+    "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology"
+   ],
+   "title": "The internet failed as a social technology",
+   "link": "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology",
+   "same_as": null,
+   "consequence": 0,
+   "substance": 0,
+   "insight": 2,
+   "new": 1,
+   "clarity": 2,
+   "section": "tech",
+   "why": "An essay weighing why connecting everyone online did not deliver the community people expected."
+  },
+  {
+   "id": "06675a68",
+   "links": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWhFUUU1OTNvVGJCRXBOcS1CcnhVS0hUSEhnVWJaRzQ3UTRPRUo3UVlvRTV4WDBhdF9LMEpMR0tvdFFfMkpXMW9CTVBHMEtmNEFmY3hrVTNDQl9OenZBN2NqN0JNOGhaaFdYODN0RG5Vd3NNNnVNb1p1YUdNX2FoMUlqUEo2VlE5MEpMT0lmWllLbDlSeEk4VmJvWHlFUGtlRlNnR1Vn?oc=5",
+    "https://www.zerohedge.com/markets/stellantis-extends-factory-shutdowns-inventory-glut-crisis-spreads-across-us-europe"
+   ],
+   "title": "Stellantis to extend stoppages at French factories to cut excess stock",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWhFUUU1OTNvVGJCRXBOcS1CcnhVS0hUSEhnVWJaRzQ3UTRPRUo3UVlvRTV4WDBhdF9LMEpMR0tvdFFfMkpXMW9CTVBHMEtmNEFmY3hrVTNDQl9OenZBN2NqN0JNOGhaaFdYODN0RG5Vd3NNNnVNb1p1YUdNX2FoMUlqUEo2VlE5MEpMT0lmWllLbDlSeEk4VmJvWHlFUGtlRlNnR1Vn?oc=5",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 2,
+   "new": 2,
+   "clarity": 3,
+   "section": "tech",
+   "why": "Idle plants and late payments point to weak car demand affecting workers and suppliers on two continents."
+  },
+  {
+   "id": "4229c414",
+   "links": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUERabWxUQ29iWTA3MjJPaV9JUjVxOU9ZTXNpMEtsVV9JSmNOMjMwYWpsTVZKcVR4ejRxUXdMTW50NEFoSzlINHhFX2hmSmpybzFvekdkSnVkWF9qUms3M2hNbjc5TG1HcFJ0OWxlN2xZNmludDN4ei1yeTVtUlQ2b2VvTkZjS0hEaWZQNUtxVGswNDJVOFE5bG5kQzdtcVNDM29LVk5KSjJUOGpvVU5v?oc=5",
+    "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories"
+   ],
+   "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
+   "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+   "same_as": null,
+   "consequence": 1,
+   "substance": 1,
+   "insight": 2,
+   "new": 1,
+   "clarity": 2,
+   "section": "tech",
+   "why": "Shows investors expect the enormous artificial intelligence building boom to crest within a few years."
+  },
+  {
+   "id": "dd113e74",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMk1seGpXN1RUZXJZNFVIOTlOcDF4LXA3NDR5bGtrRXhteEwxbS1rc2VFRkFvVjZWajVzMlFDWXpNWWZaQjZFaWZlM1ZhYVNpZkV6QUhSaElLNWpGRDVXM1JhbVFaem9mWTZZSzNZRnNwQWFMZFRnbHdOY2dlZEc0Z0xCNkxURTF3MGkxQm5rX3F3dW1zaDJ3dzNaWGVRRkRLa19yVVRCMWw4aEpvWEdCYUVQcThlMEtaZllERThOa28yN085TTFXekJuZm1pT0duTGNiYU9KOU8?oc=5",
+    "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
+   ],
+   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "same_as": null,
+   "consequence": 0,
+   "substance": 3,
+   "insight": 0,
+   "new": 1,
+   "clarity": 3,
+   "section": "culture",
+   "why": "A sponsorship split with no wider consequence."
   },
   {
    "id": "fcfe0a85",
@@ -583,233 +909,135 @@
    ],
    "title": "Pope Leo XIV Stresses Role of Roman Curia in Building Church Unity",
    "link": "https://www.ncregister.com/cna/church-unity-curia-leo-abuse",
-   "same_as": "5f9267d3",
-   "consequence": 1,
-   "substance": 2,
-   "insight": 1,
-   "new": 1,
-   "clarity": 2,
-   "section": "culture",
-   "why": "Pope asked Curia officials for unity and cooperation in combating abuse."
-  },
-  {
-   "id": "9f31d2da",
-   "links": [
-    "https://www.ewtnnews.com/world/us/in-new-york-an-archbishop-who-survived-atomic-bomb-tells-catholics-listen-to-christ",
-    "https://www.ncregister.com/news/archbishop-who-survived-atomic-bomb-reiterates-his-call-for-nuclear-disarmament"
-   ],
-   "title": "Archbishop Who Survived Atomic Bomb Reiterates His Call for Nuclear Disarmament",
-   "link": "https://www.ncregister.com/news/archbishop-who-survived-atomic-bomb-reiterates-his-call-for-nuclear-disarmament",
    "same_as": null,
    "consequence": 1,
    "substance": 1,
    "insight": 2,
    "new": 1,
-   "clarity": 2,
-   "section": "culture",
-   "why": "A Nagasaki archbishop who survived the bomb urged nuclear disarmament in New York."
-  },
-  {
-   "id": "50fbc366",
-   "links": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xLTBQV3NWdEhSQXRsTEJmbVlSUktkOFBQZEVaWEtsVFVTNm9zSmoyc0NQcnRyX002UTVhWGlySHVLODl6RVRsUGFqcGpJeENYellpcmRFMHo2aXYyUEtCckdESnppNlRkMmdpYg?oc=5",
-    "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
-   ],
-   "title": "Nike ends lifetime deal with Kevin Durant",
-   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "same_as": null,
-   "consequence": 0,
-   "substance": 2,
-   "insight": 0,
-   "new": 2,
    "clarity": 3,
    "section": "culture",
-   "why": "Nike ended its lifetime endorsement deal with Kevin Durant."
+   "why": "The pope's yearly address signals priorities for church leadership, including handling abuse."
   },
   {
-   "id": "40051e1b",
+   "id": "a1235e0c",
    "links": [
-    "https://www.lemonde.fr/en/lifestyle/article/2026/12/22/where-to-taste-the-best-panettone-in-paris-our-selection-of-five-addresses_6810223_37.html"
+    "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
+    "https://www.theartnewspaper.com/2026/12/22/best-exhibitions-of-2026-and-one-of-the-worst"
    ],
-   "title": "Where to taste the best panettone in Paris? Our selection of five addresses",
-   "link": "https://www.lemonde.fr/en/lifestyle/article/2026/12/22/where-to-taste-the-best-panettone-in-paris-our-selection-of-five-addresses_6810223_37.html",
+   "title": "The 10 best architecture and design exhibitions of 2026",
+   "link": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
    "same_as": null,
    "consequence": 0,
    "substance": 0,
+   "insight": 1,
+   "new": 0,
+   "clarity": 2,
+   "section": "culture",
+   "why": "A year-end list of shows, mostly a recap."
+  },
+  {
+   "id": "838437b7",
+   "links": [
+    "https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466/",
+    "https://www.hollywoodreporter.com/movies/movie-news/gillian-anderson-london-critics-circle-awards-dilys-powell-1236782094/"
+   ],
+   "title": "Gillian Anderson to Be Honored by London Critics’ Circle",
+   "link": "https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466/",
+   "same_as": null,
+   "consequence": 0,
+   "substance": 1,
    "insight": 0,
+   "new": 1,
+   "clarity": 3,
+   "section": "culture",
+   "why": "An award announcement of interest mainly to film followers."
+  },
+  {
+   "id": "240cd0cc",
+   "links": [
+    "http://www.vulture.com/article/best-christmas-movies-streaming-right-now.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+    "https://www.christianitytoday.com/2026/12/the-12-hidden-gems-of-christmas-movies/"
+   ],
+   "title": "The 12 Hidden Gems of Christmas Movies",
+   "link": "https://www.christianitytoday.com/2026/12/the-12-hidden-gems-of-christmas-movies/",
+   "same_as": null,
+   "consequence": 0,
+   "substance": 0,
+   "insight": 1,
    "new": 0,
    "clarity": 1,
    "section": "culture",
-   "why": "A guide to panettone shops in Paris."
+   "why": "Seasonal viewing suggestions with no news."
   },
   {
-   "id": "cc9fdfbb",
+   "id": "54256c86",
    "links": [
-    "https://religionnews.com/2026/12/21/pope-leo-begins-to-put-his-own-imprint-on-the-college-of-cardinals/",
-    "https://www.americamagazine.org/podcasts/2026/12/18/pope-leo-appoints-cardinals-hicks/",
-    "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-intelligent-and-dynamic-charity",
-    "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-vatican-employees-to-work-in-a-spirit-of-service"
+    "https://brusselssignal.eu/2026/12/vandals-behead-virgin-mary-statues-in-belgium-in-run-up-to-christmas/",
+    "https://www.ewtnnews.com/world/europe/marian-statues-beheaded-as-3-catholic-sites-hit-in-brussels-area"
    ],
-   "title": "Pope Leo begins to put his own imprint on the College of Cardinals",
-   "link": "https://religionnews.com/2026/12/21/pope-leo-begins-to-put-his-own-imprint-on-the-college-of-cardinals/",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 2,
-   "insight": 2,
-   "new": 1,
-   "clarity": 2,
-   "section": "culture",
-   "why": "Pope Leo's first cardinals begin reshaping the body that will choose his successor."
-  },
-  {
-   "id": "358ba2c7",
-   "links": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjdDUUVYeVExcmsxaG1vZWlNOUpGLXRnT1EweWNXMmJFRVZ3ZTU5MUlqdGZhR3pib20taEJFME1xamFXWkJuc1lyOXhhVXpkZU5HSWtfOU1KZG95akJSUzdKQU5rVW8tRXg4dno0RWQ3YlctM1ZHS3hDWlpzSHVBYWhoczNSRnVfY0FIRkozWWF5V1FIZ0FETXFBOXdBYndfdjFmUEpPQQ?oc=5",
-    "https://thehill.com/policy/healthcare/6295428-labor-proposes-small-business-ahp/"
-   ],
-   "title": "White House says proposed health insurance rule could cut small-business premiums by 16 percent",
-   "link": "https://thehill.com/policy/healthcare/6295428-labor-proposes-small-business-ahp/",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 2,
-   "insight": 1,
-   "new": 2,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "Labor Department proposes letting small firms pool health coverage; White House claims premium savings."
-  },
-  {
-   "id": "3385306d",
-   "links": [
-    "https://hotair.com/tree-hugging-sister/2026/12/21/desantis-suspends-soros-backed-orange-osceola-state-attorney-for-second-time-n3822116",
-    "https://redstate.com/rusty-weiss/2026/12/21/strike-two-desantis-drops-the-hammer-on-soros-backed-prosecutor-and-the-case-list-is-infuriating-n2210717"
-   ],
-   "title": "DeSantis Suspends Soros-Backed Orange-Osceola State Attorney for Second Time",
-   "link": "https://hotair.com/tree-hugging-sister/2026/12/21/desantis-suspends-soros-backed-orange-osceola-state-attorney-for-second-time-n3822116",
+   "title": "Marian statues beheaded as 3 Catholic sites hit in Brussels area",
+   "link": "https://www.ewtnnews.com/world/europe/marian-statues-beheaded-as-3-catholic-sites-hit-in-brussels-area",
    "same_as": null,
    "consequence": 1,
    "substance": 3,
    "insight": 1,
    "new": 2,
    "clarity": 3,
-   "section": "domestic",
-   "why": "DeSantis suspended an elected prosecutor for a second time."
+   "section": "culture",
+   "why": "Repeated attacks on Catholic sites raise concern about targeted hostility before a major holiday."
   },
   {
-   "id": "aae18bd5",
+   "id": "8584e545",
    "links": [
-    "https://hotair.com/videos/2026/12/21/rubio-orders-somali-refugees-out-and-ilhan-omar-is-furious-n3822113",
-    "https://redstate.com/videos/2026/12/21/rubio-orders-somali-refugees-out-and-ilhan-omar-is-furious-n2210718",
-    "https://www.christianitytoday.com/2026/12/rubio-ice-dhs-deportation-refugees-world-relief/"
+    "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+    "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/"
    ],
-   "title": "Rubio Authorizes Deportation of Somali Refugees, Sparking Outcry",
-   "link": "https://www.christianitytoday.com/2026/12/rubio-ice-dhs-deportation-refugees-world-relief/",
+   "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+   "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
    "same_as": null,
    "consequence": 2,
    "substance": 2,
-   "insight": 1,
-   "new": 1,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "Rubio ordered Somali refugees deported, drawing outcry."
-  },
-  {
-   "id": "e27f33a6",
-   "links": [
-    "https://dailycaller.com/2026/12/21/hor-passes-bill-meant-to-prevent-betting-on-death-war-terrorism",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlAySW1nbVpnQ3dYMHRidU5hekc4WmI1OGk4QU1UQkwtX2IxNmw4cHlqM0hiMGI5X2wtZGp6VTBxZHkwcHJHMlo2ajZpN2tiajlkSElOUUw3aFc0TGt1SjhwZ0N2Nk1rQUtyeC1HbmhhZVVPYkV4LUtTYzdMVVVLYUx4cTNjWWdtNjBLbDBsVEtMTkpOMDZmMXUzNTY?oc=5"
-   ],
-   "title": "House Passes Bill To Prevent Betting On Death, War, Terrorism",
-   "link": "https://dailycaller.com/2026/12/21/hor-passes-bill-meant-to-prevent-betting-on-death-war-terrorism",
-   "same_as": "a0a60adf",
-   "consequence": 2,
-   "substance": 3,
-   "insight": 1,
-   "new": 1,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "Congress passed the ban on betting on war and terrorism."
-  },
-  {
-   "id": "ccf9eceb",
-   "links": [
-    "https://responsiblestatecraft.org/marco-rubio-cuba-spain/",
-    "https://www.semafor.com/article/12/21/2026/rubio-favors-economic-pressure-on-cuba",
-    "https://www.vox.com/today-explained-newsletter/514927/marco-rubio-2028-campaign-cuba-ambitions"
-   ],
-   "title": "Rubio favors economic pressure on Cuba",
-   "link": "https://www.semafor.com/article/12/21/2026/rubio-favors-economic-pressure-on-cuba",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 1,
    "insight": 2,
    "new": 1,
-   "clarity": 2,
-   "section": "international",
-   "why": "Reporting says Rubio favors economic pressure over military action against Cuba."
-  },
-  {
-   "id": "9cd05e23",
-   "links": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
-    "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-missile-strike-on-us-linked-patriot-defence-system-at-kuwait-air-base/articleshow/136936372.cms",
-    "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait"
-   ],
-   "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
-   "link": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-missile-strike-on-us-linked-patriot-defence-system-at-kuwait-air-base/articleshow/136936372.cms",
-   "same_as": null,
-   "consequence": 3,
-   "substance": 2,
-   "insight": 1,
-   "new": 3,
    "clarity": 3,
-   "section": "international",
-   "why": "Iran says it struck a US Patriot system in Kuwait; Kuwait says defenses intercepted attacks."
+   "section": "domestic",
+   "why": "Would stop wagering on violence and war, closing off a way to profit from inside knowledge of them."
   },
   {
-   "id": "c49452f0",
+   "id": "f7a9d1e5",
    "links": [
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzZ0w5R0p1ZUdYV0R3QTBzTk82TWNMY0hfZDFGb3hYRkV2QVVkbDZWS29VYkpJbTJNOUlmQldfdFdjUFpxeUZDV0VwTkFkYjZ1aUY0WHpTU0gzU3RwNVFWWjFrbw?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeWJOSEZGRDVUd1RLSExndVZLb0tOcTBhLVE1UjRCbTJ0ZF9Xb3hFel9HRXJFN3JwM3lpYmFMcUF6QmJqZl9VRnZSZVdZcHZCYlc5dEJ1cm4zQkZpOU5SVG9xYTFJOWlJam5qZ0ktaUxyeXdCTWRLV1VtS1Q5LVRfZG1oaG8?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2VFNDZId0xNOGdvUExSY2dRSGNja1BjTGF6UERQUXZFdEdxOVZLeVJRREVsZEhUX2licGE1WGRMRGRfVWVjaVlXSlVUeHJELU9jSnVoRUwzNUZLbWczVVZIekhyS1NubW16cUNoelVxc1BJQmRWWmZtWkZhTktPclMtX3JVWkRFUTROejB3YVpKbEdtRFpsNUhUR3hVbGxKNFo5clNB?oc=5",
-    "https://www.telegraph.co.uk/football/2026/12/21/chelsea-vs-aston-villa-live-score-updates-premier-league/"
+    "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/",
+    "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
+    "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+    "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/",
+    "https://meduza.io/en/news/2026/12/22/zelensky-says-ukraine-s-fp-7-ballistic-missile-hit-a-target-successfully-for-the-first-time",
+    "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
+    "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
    ],
-   "title": "Ten-man Villa beat Chelsea on night of VAR chaos at Stamford Bridge",
-   "link": "https://www.telegraph.co.uk/football/2026/12/21/chelsea-vs-aston-villa-live-score-updates-premier-league/",
-   "same_as": null,
-   "consequence": 0,
-   "substance": 2,
-   "insight": 0,
-   "new": 2,
-   "clarity": 2,
-   "section": "culture",
-   "why": "Aston Villa won at Chelsea amid refereeing disputes."
-  },
-  {
-   "id": "6bb10426",
-   "links": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2wybS1VSkwtVW8yZkcyXzRWaG9BMHFRMkNCSFFBZWtzTFdLYmZzVGI0WXlic0U1TWhTRnVuQjExUjV3bWZvbGVEV0oxLVJLd2szMWdSaVR4RUlKeEluNmhtQmMtMUZzMmRORk14RlNlTW42eWdlU1VoZGlMSW5rM2pvalNuaHNtMUtneUg3SkhXWW9obGR2dTlyQXFaLTFE?oc=5",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says"
-   ],
-   "title": "Two tankers explode in Hormuz, Iran says",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says",
+   "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+   "link": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "same_as": null,
    "consequence": 2,
-   "substance": 1,
-   "insight": 1,
+   "substance": 3,
+   "insight": 2,
    "new": 2,
-   "clarity": 2,
+   "clarity": 3,
    "section": "international",
-   "why": "Iran says two tankers exploded in Hormuz and it downed a US drone."
+   "why": "If confirmed, a domestically built long-range weapon changes what Ukraine can strike without depending on allies."
   },
   {
-   "id": "aaa447b3",
+   "id": "383858a8",
    "links": [
-    "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
-    "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks"
+    "https://kyivindependent.com/russia-expects-invitation-to-serbia-blast-probe-if-other-countries-involved/",
+    "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
+    "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+    "https://www.themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"
    ],
-   "title": "Australia's department for national security hit by cyber attack",
-   "link": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+   "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+   "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
    "same_as": null,
    "consequence": 2,
    "substance": 3,
@@ -817,314 +1045,148 @@
    "new": 2,
    "clarity": 3,
    "section": "international",
-   "why": "Hackers hit Australia's national security department; a minister warns of follow-on attacks."
+   "why": "A heavy loss of life with Russia publicly denying a hand in it, raising questions about sabotage in Europe."
   },
   {
-   "id": "97a27397",
+   "id": "1fd0598e",
    "links": [
-    "https://kyivindependent.com/ukrainian-ground-robot-shoots-down-russian-fiber-optic-drone-with-net-gun-military-says/",
-    "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151?cmp=rss",
-    "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
-    "https://www.themoscowtimes.com/2026/12/19/ukrainian-drones-reportedly-target-major-russian-helicopter-plant-in-rostov-on-a812572"
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUUNNZVJKd3k5dTZJSjljRG9XLV9jd0RTdmIwWjhKZ0Ruc1JHd3VIcEZmd0ZUMENXblJELW1MVnNuaEsySFVTOFUtLU5qTjBMc2Z6X1dQNmhrUWs5a0MxTDlSbkFDSlJpODhudWgzQ2dzOWhGaDBjUVNXUWtlMW1rSDRET3R3dVpTbS1nYjJDb1FZaEtMQTNqOGYtZWRVcUJBd2lXUzJxRXBCQ25uQjBHb05JX2RDdXMxaFMtcVhUR19Nck5GZHVHLVBPUGNCSzRYdHQ3SnFwWTFtVUJGVjdUVDVoVy1aUXdxblgw?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSXhhQTlyNFVFOG5xYXVYQ25MaExjUFVPZ1lWWG5RSk9CajJxWGliR0VRRjUtT2JfY0YwS2oxSlBoaElGMDV5RVJyMks1NGxhdXUzOTJpdzhpRW1NRGcxX1gwaFBYSmdPVkljZDJnem1KbW9JYWMyUzkweFoxelRBU1ZwWC1rNXRRVS0tampPb0tXZFZSb09saVFOdzJvZWVMa3B3bXZKeFBKN3NYWGVlcXN1M2VTMnI2S1dQeUU1dGplWFJ0bnBkdHppdw?oc=5",
+    "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
+    "https://www.irishtimes.com/world/middle-east/2026/12/21/frances-top-diplomat-becomes-first-foreign-minister-to-enter-gaza-since-war-began/",
+    "https://www.lemonde.fr/en/international/article/2026/12/22/france-s-foreign-minister-makes-a-brief-but-symbolic-visit-to-the-gaza-strip_6810256_4.html",
+    "https://www.middleeasteye.net/news/israel-rejects-french-foreign-ministers-account-entering-gaza-blockade-lifted"
    ],
-   "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
-   "link": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
+   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
    "same_as": null,
-   "consequence": 1,
-   "substance": 1,
+   "consequence": 2,
+   "substance": 2,
    "insight": 2,
    "new": 1,
-   "clarity": 2,
+   "clarity": 3,
    "section": "international",
-   "why": "Ukraine leans more on F-16s and drone units against heavy Russian drone attacks."
+   "why": "The plan meant to end fighting in Gaza is stuck, leaving civilians' prospects uncertain."
   },
   {
-   "id": "9297da3a",
+   "id": "4337545b",
    "links": [
-    "https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html",
-    "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
+    "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+    "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
+    "https://responsiblestatecraft.org/lebanon-protests-hezbollah/",
+    "https://www.irishtimes.com/world/middle-east/2026/12/21/hizbullah-vows-to-escalate-protests-against-lebanese-government/"
    ],
-   "title": "NASA Odyssey's final images of Mars show cratered landscape",
-   "link": "https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html",
+   "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+   "link": "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
    "same_as": null,
-   "consequence": 1,
-   "substance": 2,
-   "insight": 2,
-   "new": 1,
-   "clarity": 3,
-   "section": "tech",
-   "why": "NASA shared the final Mars images from its 25-year Odyssey orbiter."
-  },
-  {
-   "id": "fd48397f",
-   "links": [
-    "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
-    "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
-   ],
-   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-   "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 2,
-   "insight": 1,
-   "new": 2,
-   "clarity": 3,
-   "section": "tech",
-   "why": "Prosecutors allege a hacker paid to have a Google threat researcher killed."
-  },
-  {
-   "id": "0caf29da",
-   "links": [
-    "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales",
-    "https://www.scmp.com/business/china-evs/article/3378886/byd-prepares-roll-out-ti7-suv-australia-even-dispute-jlr-escalates"
-   ],
-   "title": "BYD prepares to roll out Ti7 SUV in Australia even as dispute with JLR escalates",
-   "link": "https://www.scmp.com/business/china-evs/article/3378886/byd-prepares-roll-out-ti7-suv-australia-even-dispute-jlr-escalates",
-   "same_as": null,
-   "consequence": 0,
-   "substance": 1,
-   "insight": 0,
-   "new": 1,
-   "clarity": 2,
-   "section": "tech",
-   "why": "BYD plans an SUV launch in Australia amid a dispute with JLR."
-  },
-  {
-   "id": "d7551f5a",
-   "links": [
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHFyZWxrQWxURFRVY2RscXVKUEVHaUlwNXBSQ2VxX0lHam9Ca212blFoQjdsQzBnbEY5cmFhNjEtQk1LS3RtaGdwM3J3Y1htZmpjV2xGdnJRU0tOekU2MWkzNi1LaS1udVB4dFRseGxSTUI0T2FocXBUeUNRY2p4bGpweHpHQk92YzA5Zmh2VHhGMHJyY2VNQ1lJVWxMMWo1MzVZ?oc=5",
-    "https://tech.slashdot.org/story/26/12/21/1712237/capital-one-to-buy-online-seller-carscom-for-993-million?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-   ],
-   "title": "Capital One to Buy Online Seller Cars.com for $993 Million",
-   "link": "https://tech.slashdot.org/story/26/12/21/1712237/capital-one-to-buy-online-seller-carscom-for-993-million?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 2,
-   "insight": 0,
-   "new": 2,
-   "clarity": 3,
-   "section": "tech",
-   "why": "Capital One agreed to buy Cars.com for about $993 million."
-  },
-  {
-   "id": "af539f28",
-   "links": [
-    "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
-    "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-   ],
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 2,
-   "insight": 1,
-   "new": 1,
-   "clarity": 2,
-   "section": "tech",
-   "why": "Amazon let an outside AI agent browse its store but kept checkout in Alexa."
-  },
-  {
-   "id": "bbf9ce4f",
-   "links": [
-    "https://hyperallergic.com/belgian-authorities-seize-thousands-of-counterfeit-works-including-picasso-ceramics/",
-    "https://www.smithsonianmag.com/smart-news/almost-all-the-works-at-a-picasso-show-at-this-french-chateau-were-fakes-authorities-say-pointing-to-a-vast-european-forgery-network-180990091/"
-   ],
-   "title": "Belgian Authorities Seize Thousands of Counterfeit Works, Including Picasso Ceramics",
-   "link": "https://hyperallergic.com/belgian-authorities-seize-thousands-of-counterfeit-works-including-picasso-ceramics/",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 3,
-   "insight": 2,
-   "new": 2,
-   "clarity": 3,
-   "section": "culture",
-   "why": "Belgian police seized thousands of fake artworks, pointing to a wide forgery network."
-  },
-  {
-   "id": "20ca8968",
-   "links": [
-    "https://www.ewtnnews.com/world/us/catholic-answers-says-it-will-move-headquarters-from-san-diego-to-columbus-ohio",
-    "https://www.ncregister.com/news/catholic-answers-announces-it-will-move-headquarters-from-california-to-ohio"
-   ],
-   "title": "Catholic Answers says it will move headquarters from San Diego to Columbus, Ohio",
-   "link": "https://www.ewtnnews.com/world/us/catholic-answers-says-it-will-move-headquarters-from-san-diego-to-columbus-ohio",
-   "same_as": null,
-   "consequence": 0,
-   "substance": 2,
-   "insight": 0,
-   "new": 1,
-   "clarity": 3,
-   "section": "culture",
-   "why": "Catholic Answers will move its headquarters to Ohio."
-  },
-  {
-   "id": "56a37b4e",
-   "links": [
-    "https://religionnews.com/2026/12/21/holy-lands-top-catholic-leader-visits-flooded-camp-in-gaza/",
-    "https://www.americamagazine.org/news/2026/12/18/cardinal-pizzaballa-gaza-christmas/"
-   ],
-   "title": "Holy Land’s top Catholic leader visits flooded camp in Gaza",
-   "link": "https://religionnews.com/2026/12/21/holy-lands-top-catholic-leader-visits-flooded-camp-in-gaza/",
-   "same_as": null,
-   "consequence": 1,
+   "consequence": 2,
    "substance": 2,
    "insight": 1,
    "new": 1,
    "clarity": 3,
-   "section": "culture",
-   "why": "Jerusalem's Latin patriarch visited a flooded displacement camp in Gaza before Christmas."
-  },
-  {
-   "id": "7a9936cc",
-   "links": [
-    "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
-    "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/"
-   ],
-   "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
-   "same_as": null,
-   "consequence": 0,
-   "substance": 1,
-   "insight": 0,
-   "new": 1,
-   "clarity": 3,
-   "section": "culture",
-   "why": "Disney added an Avengers post-credits scene to all screenings."
-  },
-  {
-   "id": "b05f0738",
-   "links": [
-    "https://pitchfork.com/story/the-waitresses-chris-butler-gwen-stefani-ripped-off-christmas-wrapping/",
-    "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/"
-   ],
-   "title": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
-   "link": "https://pitchfork.com/story/the-waitresses-chris-butler-gwen-stefani-ripped-off-christmas-wrapping/",
-   "same_as": null,
-   "consequence": 0,
-   "substance": 1,
-   "insight": 0,
-   "new": 2,
-   "clarity": 3,
-   "section": "culture",
-   "why": "A songwriter says Gwen Stefani copied his Christmas song."
-  },
-  {
-   "id": "986cb96f",
-   "links": [
-    "https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/",
-    "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/",
-    "https://www.washingtonexaminer.com/policy/healthcare/4842156/judge-trump-limit-funding-abortion-transgender-procedures/"
-   ],
-   "title": "Judge blocks Trump effort to limit funding for abortion and transgender procedures",
-   "link": "https://www.washingtonexaminer.com/policy/healthcare/4842156/judge-trump-limit-funding-abortion-transgender-procedures/",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 1,
-   "new": 2,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "A judge blocked Trump's effort to limit funding tied to abortion and transgender procedures."
-  },
-  {
-   "id": "ba53b320",
-   "links": [
-    "https://www.democracydocket.com/news-alerts/intelligence-report-trump-touted-found-midterms-were-secure-top-senator-says/",
-    "https://www.memeorandum.com/261221/p113#a261221p113"
-   ],
-   "title": "Intelligence report Trump touted found midterms were secure, top senator says",
-   "link": "https://www.democracydocket.com/news-alerts/intelligence-report-trump-touted-found-midterms-were-secure-top-senator-says/",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 2,
-   "insight": 2,
-   "new": 2,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "A top senator says an intelligence report Trump touted actually found the midterms secure."
-  },
-  {
-   "id": "9dc49672",
-   "links": [
-    "https://thehill.com/policy/defense/6295971-automatic-sss-draft-registration/"
-   ],
-   "title": "Millions of men to be automatically added to draft registry: 5 questions",
-   "link": "https://thehill.com/policy/defense/6295971-automatic-sss-draft-registration/",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 2,
-   "insight": 2,
-   "new": 1,
-   "clarity": 3,
-   "section": "domestic",
-   "why": "Explains that millions of men will be automatically added to the draft registry."
-  },
-  {
-   "id": "4dbffcdc",
-   "links": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQkNRLVRSTWZ0OVJ6aGZySEtFMDBGOHpXR3o5WklNeEtlRENPQ2RpMnl3Y3VBSGNzSlJDaU5Ia1ZBQnBsOFVmWjJGWGZ3eVZwbHkzQUlCZG1BdFVlXzNhQ2ZtTEM0c2kyVVFQYjNvSHloSFhmcjhHTlgyWUswdGg2RmJiMlZIQVNKbjdQQkxHUjVObURLbWVWbEo4T2RnazRuYTNhd3kzZjdxUENteWtjTnV4UTR5WWxD?oc=5"
-   ],
-   "title": "How Congress killed a bipartisan bill to stop the online proliferation of child sex abuse material",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQkNRLVRSTWZ0OVJ6aGZySEtFMDBGOHpXR3o5WklNeEtlRENPQ2RpMnl3Y3VBSGNzSlJDaU5Ia1ZBQnBsOFVmWjJGWGZ3eVZwbHkzQUlCZG1BdFVlXzNhQ2ZtTEM0c2kyVVFQYjNvSHloSFhmcjhHTlgyWUswdGg2RmJiMlZIQVNKbjdQQkxHUjVObURLbWVWbEo4T2RnazRuYTNhd3kzZjdxUENteWtjTnV4UTR5WWxD?oc=5",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 2,
-   "insight": 2,
-   "new": 2,
-   "clarity": 2,
-   "section": "domestic",
-   "why": "Account of how Congress killed a bipartisan bill against online child abuse material."
-  },
-  {
-   "id": "f7bc3c56",
-   "links": [
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
-    "https://www.al-monitor.com/originals/2026/12/exclusive-emirati-firm-trump-family-ties-wanted-venezuela-gold-mine-white-houses"
-   ],
-   "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 2,
-   "new": 2,
-   "clarity": 2,
    "section": "international",
-   "why": "Reuters reports White House help for a Trump-linked Emirati firm seeking a Venezuelan mine."
+   "why": "A large show of strength against Lebanon's government warns of rising political confrontation."
   },
   {
-   "id": "9d65f3cb",
+   "id": "d25097bb",
    "links": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
-    "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+    "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
     "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece"
    ],
    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-   "link": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
    "same_as": null,
    "consequence": 2,
-   "substance": 2,
+   "substance": 1,
    "insight": 1,
    "new": 2,
    "clarity": 3,
    "section": "international",
-   "why": "Kim Jong Un called for further expanding North Korea's nuclear forces in 2027."
+   "why": "Signals the nuclear arsenal will keep growing next year, though the statement is a stated goal."
   },
   {
-   "id": "887745c7",
+   "id": "6061192a",
    "links": [
-    "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/"
+    "https://www.al-monitor.com/originals/2026/12/exclusive-emirati-firm-trump-family-ties-wanted-venezuela-gold-mine-white-houses"
    ],
-   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-   "link": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
+   "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
+   "link": "https://www.al-monitor.com/originals/2026/12/exclusive-emirati-firm-trump-family-ties-wanted-venezuela-gold-mine-white-houses",
    "same_as": null,
    "consequence": 2,
    "substance": 2,
-   "insight": 1,
+   "insight": 2,
    "new": 2,
    "clarity": 3,
    "section": "international",
-   "why": "Russia and Ukraine are fighting harder before a planned Christmas ceasefire."
+   "why": "Reporting raises conflict-of-interest concerns about government help for a company connected to the president's family."
+  },
+  {
+   "id": "50f0747c",
+   "links": [
+    "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+    "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
+   ],
+   "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 3,
+   "insight": 1,
+   "new": 2,
+   "clarity": 3,
+   "section": "tech",
+   "why": "A federal case could force changes to how a platform used by many children protects them."
+  },
+  {
+   "id": "f029bdc2",
+   "links": [
+    "https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/"
+   ],
+   "title": "Family planning grants under Title X can’t hinge on Trump administration priorities, judge rules",
+   "link": "https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 3,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "domestic",
+   "why": "Limits how far an administration can attach its priorities to health funding, though an appeal may follow."
+  },
+  {
+   "id": "180d2dec",
+   "links": [
+    "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+   ],
+   "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+   "link": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 1,
+   "insight": 2,
+   "new": 1,
+   "clarity": 2,
+   "section": "tech",
+   "why": "Unnamed industry sources doubt a safety promise, a caution about trusting labs to restrain themselves."
+  },
+  {
+   "id": "a0f5c522",
+   "links": [
+    "https://brusselssignal.eu/2026/12/german-government-rejects-states-call-for-joint-review-of-afd-ban/",
+    "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf",
+    "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf",
+    "https://www.lemonde.fr/en/international/article/2026/12/22/germany-s-merz-rejects-study-group-on-banning-far-right-afd_6810685_4.html"
+   ],
+   "title": "Germany's Merz rejects study group on banning far-right AfD",
+   "link": "https://www.lemonde.fr/en/international/article/2026/12/22/germany-s-merz-rejects-study-group-on-banning-far-right-afd_6810685_4.html",
+   "same_as": null,
+   "consequence": 2,
+   "substance": 2,
+   "insight": 2,
+   "new": 1,
+   "clarity": 3,
+   "section": "international",
+   "why": "The government leader is declining even to study outlawing a rising party, shaping how rivals confront it."
   },
   {
    "id": "09fc39a4",
@@ -1137,75 +1199,10 @@
    "consequence": 2,
    "substance": 3,
    "insight": 2,
-   "new": 2,
-   "clarity": 3,
-   "section": "international",
-   "why": "A sting exposed a likely China-linked hacking operation targeting US journalists."
-  },
-  {
-   "id": "23cb0709",
-   "links": [
-    "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
-    "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss"
-   ],
-   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-   "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 2,
-   "insight": 2,
    "new": 1,
    "clarity": 3,
    "section": "international",
-   "why": "Israel ordered Palestinians near Jerusalem to demolish their own homes."
-  },
-  {
-   "id": "c1e7cbf4",
-   "links": [
-    "https://www.ewtnnews.com/world/us/156-clergy-accused-of-sexual-abuse-in-detroit-since-1950s-archbishop-apologizes"
-   ],
-   "title": "156 clergy accused of sexual abuse in Detroit since 1950s; archbishop apologizes",
-   "link": "https://www.ewtnnews.com/world/us/156-clergy-accused-of-sexual-abuse-in-detroit-since-1950s-archbishop-apologizes",
-   "same_as": null,
-   "consequence": 2,
-   "substance": 3,
-   "insight": 1,
-   "new": 2,
-   "clarity": 3,
-   "section": "culture",
-   "why": "Detroit archdiocese named 156 clergy accused of abuse since the 1950s; archbishop apologized."
-  },
-  {
-   "id": "08b41fd4",
-   "links": [
-    "https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html"
-   ],
-   "title": "'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026",
-   "link": "https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 1,
-   "insight": 3,
-   "new": 1,
-   "clarity": 1,
-   "section": "tech",
-   "why": "A look back at how AI changed mathematics in 2026."
-  },
-  {
-   "id": "42e086f8",
-   "links": [
-    "https://www.lemonde.fr/en/international/article/2026/12/21/mykhailo-fedorov-former-ukrainian-defense-minister-we-are-living-through-the-last-war-fought-by-humans_6809599_4.html"
-   ],
-   "title": "Mykhailo Fedorov, former Ukrainian defense minister: 'We are living through the last war fought by humans'",
-   "link": "https://www.lemonde.fr/en/international/article/2026/12/21/mykhailo-fedorov-former-ukrainian-defense-minister-we-are-living-through-the-last-war-fought-by-humans_6809599_4.html",
-   "same_as": null,
-   "consequence": 1,
-   "substance": 1,
-   "insight": 3,
-   "new": 0,
-   "clarity": 2,
-   "section": "international",
-   "why": "Ukraine's former defense minister argues humans are fighting their last war."
+   "why": "Offers evidence that reporters are being targeted by hackers likely tied to a foreign state."
   }
  ]
 }
