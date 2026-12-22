@@ -418,17 +418,15 @@ CSS = """
 --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
 --term:"VT323",var(--mono);color-scheme:light}
 /* Dark mode is the same page inverted. */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;--halo:5;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0a0a0a;--ink:#fff;--off:#757575;--rule:#1a1a1a;--sig:#4ff0b8;--noi:#ff5c74;--sigt:#4ff0b8;--noit:#ff5c74;--halo:5;color-scheme:dark}
 body{background:var(--paper);color:var(--ink);font:13px/1.5 var(--mono);-webkit-text-size-adjust:100%}
 .w{max-width:34rem;margin:0 auto;padding-block:28px 48px;
 padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
 display:grid;gap:36px}
 header{display:grid;gap:6px}
-/* The name is set so its first and last letters meet the edges of the screen below it, at any width: "Lossless Press"
-   is 5.345em of ink in VT323, with .0714em of blank before the L. */
-header{container-type:inline-size;grid-template-columns:minmax(0,1fr)}
-h1{font:400 calc(100cqw/5.345)/.85 var(--term);margin:0 -.06em 0 -.0714em;letter-spacing:-.01em;position:relative}
+:root{--mast:clamp(52px,16vw,84px)}
+h1{font:400 var(--mast)/.85 var(--term);margin:0;letter-spacing:-.01em;position:relative}
 /* Now and then the masthead glitches: a canvas copy takes its place for about a second. */
 h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;height:calc(100% + .4em);pointer-events:none}
 /* The December hat sits on the P, its brim on the letter's top row and its pom-pom over the r. */
@@ -436,20 +434,21 @@ h1.g{color:transparent}h1 canvas{position:absolute;left:0;top:-.2em;width:100%;h
 .pre{grid-area:1/1;color:var(--off);font-size:11px;margin:0}
 [hidden]{display:none!important}
 /* The cycle's signal percent, with its waveform: static when the cycle is noisy, a clean wave when it is signal. */
-.dial{display:grid;gap:8px;margin:0;color:var(--off);font-size:10px;letter-spacing:.04em;text-transform:uppercase}
-.dial b{color:var(--ink);font-weight:400}.dial .ct{display:flex;justify-content:space-between;gap:12px;white-space:nowrap}
-@media (max-width:400px){.dial{letter-spacing:.02em}}
-/* The oscilloscope: a dark screen in both themes, as wide as the page, so it brings its own colours. */
-.wave{display:block;width:100%;height:132px;min-width:0;border-radius:6px;background:#0a0b0a;
-color:#fff;--off:#757575;--sig:#4ff0b8;--noi:#ff5c74;--halo:5}
-@media (min-width:600px){.wave{height:150px}}
+/* The wave is exactly as wide as "Lossless" above it (8 VT323 letters at .39em each); the cycle text sits at the right. */
+.dial{display:grid;grid-template-columns:calc(var(--mast) * 3.12) 1fr;align-items:center;gap:12px;margin:0;color:var(--off);font-size:10px;letter-spacing:.04em;text-transform:uppercase}
+.dial b{color:var(--ink);font-weight:400}.dial>span{justify-self:end;text-align:right;white-space:nowrap}
+@media (max-width:400px){.dial{gap:8px;font-size:9px;letter-spacing:.02em}}
+/* Wider screens set the masthead on one line, so the wave runs on to the cycle text instead. */
+@media (min-width:600px){.dial{grid-template-columns:1fr auto;gap:20px}}
+.wave{display:block;width:100%;height:48px;min-width:0;color:var(--ink)}
 /* Tap the wave (or its percent) and the scope opens to its readout: what moved this cycle off an even 50,
    one channel per category, each a segmented bar either side of the centre line, signal right, noise left. */
 .scope{display:grid}
 button.dial{font:inherit;font-size:10px;color:var(--off);background:none;border:0;padding:0;margin:0;width:100%;text-align:left;
 cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media (max-width:400px){button.dial{font-size:9px}}
 .dial .x::after{content:" +"}.dial[aria-expanded="true"] .x::after{content:" \\2212"}
-.dial:hover .ct,.dial[aria-expanded="true"] .ct{color:var(--ink)}
+.dial:hover>span,.dial[aria-expanded="true"]>span{color:var(--ink)}
 .dial:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
 .why{margin-top:14px;padding:14px 0 2px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
 .wh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 6px;color:var(--off);
@@ -685,81 +684,13 @@ document.querySelectorAll("section:not(.b) a[data-id]").forEach(a=>{const b=docu
    if(m&&built&&m[1]!==built)location.reload()}catch(e){}};
  document.addEventListener("visibilitychange",fresh);addEventListener("pageshow",e=>{if(e.persisted)fresh()})}
 const cv=document.querySelector(".wave"),cx=cv.getContext("2d");let ph=0,last=0,seen=true;
-// The masthead's oscilloscope is drawn like a real one's screen, by a small shader: a beam sweeps left to right, the
-// phosphor holds what it drew for a moment, the hottest part of the line burns nearly white, and it all glows. Where the
-// browser can't run the shader, the plain wave below is drawn instead.
-const VERT="attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0,1);}",
- FADE="precision mediump float;varying vec2 v;uniform sampler2D now,was;uniform float keep;void main(){gl_FragColor=vec4(max(texture2D(now,v).rgb,texture2D(was,v).rgb*keep-.004),1.);}",
- BLUR=`precision mediump float;varying vec2 v;uniform sampler2D now;uniform vec2 dir;
-vec3 at(float d){return texture2D(now,v+dir*d).rgb+texture2D(now,v-dir*d).rgb;}
-void main(){gl_FragColor=vec4(texture2D(now,v).rgb*.1964+at(1.411)*.2969+at(3.294)*.0945+at(5.176)*.0104,1.);}`,
- GLASS=`precision mediump float;varying vec2 v;uniform sampler2D now,near,wide;
-void main(){vec2 c=v*2.-1.;vec3 k=texture2D(now,v).rgb;float m=max(k.r,max(k.g,k.b)),red=step(k.g,k.r);
-vec3 col=mix(k,vec3(m),mix(.8,.38,red)*smoothstep(.25,.95,m))+texture2D(near,v).rgb+texture2D(wide,v).rgb*1.4*smoothstep(0.,.3,.5-abs(v.y-.5));
-vec3 g=mix(vec3(.105,.118,.104),vec3(.036,.041,.037),smoothstep(0.,1.1,dot(c,c)));
-vec2 q=(c-vec2(.74,.5))*mat2(.93,-.36,.36,.93);g+=vec3(.08)*(1.-smoothstep(0.,1.,length(q/vec2(.2,.42))));
-gl_FragColor=vec4(1.-(1.-g)*(1.-min(col,1.)),1.);}`;
-const gc=document.createElement("canvas"),sc=document.createElement("canvas"),sx=sc.getContext("2d");let scope=null,head=0;
-const setup=()=>{const gl=gc.getContext("webgl",{alpha:false,antialias:false});if(!gl)return null;
- const prog=f=>{const p=gl.createProgram();for(const[t,c]of[[gl.VERTEX_SHADER,VERT],[gl.FRAGMENT_SHADER,f]]){const o=gl.createShader(t);
-   gl.shaderSource(o,c);gl.compileShader(o);gl.attachShader(p,o)}
-  gl.bindAttribLocation(p,0,"a");gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error("shader");
-  const at={};return{p,u:n=>n in at?at[n]:at[n]=gl.getUniformLocation(p,n)}};
- const tex=()=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);for(const[k,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],
-  [gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v);return t};
- const pane=(w,h)=>{w=Math.max(8,Math.round(w));h=Math.max(8,Math.round(h));const t=tex(),f=gl.createFramebuffer();
-  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);gl.bindFramebuffer(gl.FRAMEBUFFER,f);
-  gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);return{t,f,w,h}};
- const F=prog(FADE),B=prog(BLUR),G=prog(GLASS);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
- gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
- gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);const src=tex();let P=[];
- const bind=(i,t)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t)};
- const to=o=>{gl.bindFramebuffer(gl.FRAMEBUFFER,o?o.f:null);gl.viewport(0,0,o?o.w:gc.width,o?o.h:gc.height);gl.drawArrays(gl.TRIANGLES,0,3)};
- const blur=(a,b,x,y)=>{bind(0,a.t);gl.uniform2f(B.u("dir"),x/b.w,y/b.h);to(b)};
- // P: the phosphor now and a moment ago, then the halo (two panes) and the wide bloom (two, a quarter the size).
- return{draw(w,h,keep){gl.activeTexture(gl.TEXTURE0);
-  if(!P.length||P[0].w!==gc.width||P[0].h!==gc.height){P.forEach(o=>{gl.deleteTexture(o.t);gl.deleteFramebuffer(o.f)});
-   P=[pane(gc.width,gc.height),pane(gc.width,gc.height),pane(w,h),pane(w,h),pane(w/4,h/4),pane(w/4,h/4)]}
-  bind(0,src);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,sc);
-  [P[0],P[1]]=[P[1],P[0]];bind(1,P[1].t);gl.useProgram(F.p);gl.uniform1i(F.u("now"),0);gl.uniform1i(F.u("was"),1);gl.uniform1f(F.u("keep"),keep);to(P[0]);
-  gl.useProgram(B.p);gl.uniform1i(B.u("now"),0);blur(P[0],P[2],1.3,0);blur(P[2],P[3],0,1.3);
-  blur(P[3],P[4],1.5,0);blur(P[4],P[5],0,1.5);blur(P[5],P[4],1.5,0);blur(P[4],P[5],0,1.5);
-  bind(0,P[0].t);bind(1,P[3].t);bind(2,P[5].t);gl.useProgram(G.p);["now","near","wide"].forEach((n,i)=>gl.uniform1i(G.u(n),i));to(null)}}};
-const start=()=>{try{scope=setup()}catch(e){scope=null}gc.hidden=!scope;cv.hidden=!!scope};
-gc.className="wave";gc.setAttribute("aria-hidden","true");cv.after(gc);start();
-gc.addEventListener("webglcontextlost",e=>{e.preventDefault();scope=null;gc.hidden=true;cv.hidden=false});gc.addEventListener("webglcontextrestored",start);
-// A noisy cycle makes the line unsteady: smooth noise that drifts, not scratches.
-const rnd=n=>{const r=Math.sin(n*127.1)*43758.5453;return(r-Math.floor(r))*2-1},
- rough=(x,t)=>{const i=Math.floor(x),u=x-i,e=u*u*(3-2*u),k=Math.floor(t),z=t-k,f=s=>rnd(i+s)*(1-e)+rnd(i+1+s)*e;return f(k*57)*(1-z)+f((k+1)*57)*z};
-const beam=(t,w,h,p)=>{const d=Math.min(2,devicePixelRatio||1),calm=still.matches,W=Math.round(w*d),H=Math.round(h*d);
- for(const c of[sc,gc])if(c.width!==W||c.height!==H){c.width=W;c.height=H}
- if(!calm){ph+=.066;head=(head+.016)%1.12}ring=Math.max(0,ring-.034);
- sx.setTransform(d,0,0,d,0,0);sx.fillStyle="#000";sx.fillRect(0,0,w,h);sx.lineCap="square";
- // The baseline and its tick marks.
- sx.strokeStyle="rgba(74,222,146,.42)";sx.lineWidth=1.6;sx.beginPath();sx.moveTo(0,h/2);sx.lineTo(w,h/2);sx.stroke();
- sx.strokeStyle="rgba(74,222,146,.3)";sx.lineWidth=1;sx.beginPath();
- for(let i=-Math.floor(w/12);i<=w/12;i++){const x=w/2+i*6,a=i%5?2.5:4;sx.moveTo(x,h/2-a);sx.lineTo(x,h/2+a)}sx.stroke();
- // The line is drawn in square cells, like the letters of the name above it, and a noisier cycle shakes more of them.
- const n=Math.max(2,Math.round(w/130)),snap=v=>h/2+Math.round((v-h/2)/n)*n,pts=[],hot=[];
- for(let x=0;x<=w;x+=n){const g=x/w-ring,k=ring?.6*Math.exp(-g*g/.008)*Math.sin(x/2.4):0,
-  q=[x,snap(h/2+h*.44*Math.max(-1,Math.min(1,p*.85*Math.sin(x/13-ph)+(1-p)*(1-p)*(.35*rough(x/8,calm?0:t/170)+(calm?0:.8*(Math.random()-.5)))+k)))];
-  pts.push(q);if(k&&hue&&Math.abs(g)<.17)hot.push(q)}
- const trace=(q,c)=>{sx.strokeStyle=c;sx.lineWidth=n;sx.beginPath();
-  q.forEach((v,i)=>{if(!i)return sx.moveTo(v[0],v[1]);sx.lineTo(v[0],q[i-1][1]);sx.lineTo(v[0],v[1])});sx.stroke()};
- // Brightest where the beam has just passed, with its hot head in front.
- if(calm)trace(pts,"rgb(74,222,146)");
- else{for(let i=0;i<pts.length-1;i+=4){let b=head-pts[i][0]/w;if(b<0)b+=1.12;const a=.62+.38*Math.exp(-b*2.6);
-   trace(pts.slice(i,i+5),"rgb("+[74,222,146].map(c=>Math.round(c*a))+")")}
-  if(head<=1){const e=Math.round(head*(pts.length-1));trace(pts.slice(Math.max(0,e-6),e+1),"#dfffee")}}
- if(hot.length)trace(hot,hue==="--sig"?"rgb(110,255,190)":"rgb(255,70,92)");
- scope.draw(w,h,calm?0:.84)};
-const wave=t=>{if(t-last<40&&t)return;last=t;if(scope)return gc.clientWidth?beam(t,gc.clientWidth,gc.clientHeight,+cv.dataset.p):0;const w=cv.clientWidth,h=cv.clientHeight,d=devicePixelRatio||1,p=+cv.dataset.p;
+const wave=t=>{if(t-last<40&&t)return;last=t;const w=cv.clientWidth,h=cv.clientHeight,d=devicePixelRatio||1,p=+cv.dataset.p;
  if(cv.width!==Math.round(w*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
  cx.setTransform(d,0,0,d,0,0);cx.clearRect(0,0,w,h);
  // An oscilloscope's centre line, dashed and grey, under the wave (as on the link-preview card).
  cx.strokeStyle=getComputedStyle(cv).getPropertyValue("--off");cx.lineWidth=1;cx.setLineDash([4,4]);
  cx.beginPath();cx.moveTo(0,Math.round(h/2)+.5);cx.lineTo(w,Math.round(h/2)+.5);cx.stroke();cx.setLineDash([]);
- // The trace has a faint green glow behind it, like an old scope's phosphor.
+ // In the dark the trace has a faint green glow behind it, like an old scope's phosphor; on white it would only look smudged.
  const css=getComputedStyle(cv);cx.shadowBlur=d*(+css.getPropertyValue("--halo")||0);cx.shadowColor=css.getPropertyValue("--sig");
  cx.strokeStyle=css.color;cx.lineWidth=1.25;cx.lineJoin="round";
  const near=[];cx.beginPath();ph+=.12;ring=Math.max(0,ring-.03);for(let x=0;x<=w;x+=2){const g=x/w-ring,k=ring?.6*Math.exp(-g*g/.008)*Math.sin(x/2.4):0,
@@ -768,7 +699,7 @@ const wave=t=>{if(t-last<40&&t)return;last=t;if(scope)return gc.clientWidth?beam
   near.forEach((q,i)=>i?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]));cx.stroke()}
  cx.shadowBlur=0};
 const run=t=>{if(!seen||still.matches)return;wave(t);requestAnimationFrame(run)};
-new IntersectionObserver(([e])=>{const was=seen;seen=e.isIntersecting;if(seen&&!was)requestAnimationFrame(run)}).observe(db||cv.parentElement);
+new IntersectionObserver(([e])=>{const was=seen;seen=e.isIntersecting;if(seen&&!was)requestAnimationFrame(run)}).observe(cv);
 wave(0);requestAnimationFrame(run);
 // The masthead glitch, every 8 to 14 seconds while it is on screen, in four beats: a one-frame flicker,
 // bands of the word tear sideways over a faint echo, blocks scramble and a scanline drops, then a cursor
@@ -1056,8 +987,8 @@ def render(ranked, preview, banner_id, now, fragment, pct, prev=None):
                    + (GH.format(html.escape(SOURCE, True)) if SOURCE else "") + '</span>' if KOFI or SOURCE else "")
                 + '</header>'
                 f'<div class="scope"><button type="button" class="dial" aria-expanded="false" aria-controls="why" title="What moved this cycle">'
-                f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span class="ct"><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span></span>'
-                '<span class="nx" hidden>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct, prev) + '</div>')
+                f'<canvas class="wave" data-p="{pct / 100}" aria-hidden="true"></canvas><span>This cycle: <b>{pct}%</b> signal<span class="x" aria-hidden="true"></span>'
+                '<span class="nx" hidden><br>Next cycle <b class="next"></b></span></span></button>' + why_panel(ranked, pct, prev) + '</div>')
     if banner:
         body.append(f'<section class="b"><ul>{line(shown(banner, lead=True))}</ul></section>')
     for key, name in SECTIONS.items():
