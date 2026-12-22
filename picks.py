@@ -30,7 +30,6 @@ NEW_LEAD_REACH = 15  # ...and to become the main headline (it must also be more 
 WORTH = {"consequence": 1.0, "substance": 0.8, "insight": 0.9, "new": 0.5, "clarity": 0.4}
 CREDIBLE = {1: 0.0, 2: 0.5}      # outlets carrying it; three or more all count the same
 CREDIBLE_MAX, FRESH = 0.8, 1.0
-RISING = 0.5         # a nudge for a story outlets are picking up right now (rising.py): it settles close calls, no more
 
 
 def value(s, j):
@@ -134,10 +133,10 @@ def apply(ranked, now):
     order = []
     for key in SECTIONS:
         here = [s for s in ranked if s["section"] == key and s["id"] != lead]
-        judged = sorted((s for s in here if s["id"] in got), key=lambda s: -value(s, got[s["id"]]) - RISING * bool(s.get("rising")))
+        judged = sorted((s for s in here if s["id"] in got), key=lambda s: -value(s, got[s["id"]]))
         weak = lambda s: value(s, got[s["id"]]) < WEAK
         live = sorted((s for s in here if s["id"] not in got), key=lambda s: -s["s"])
-        new = sorted((s for s in live if s in fresh), key=lambda s: not s.get("rising"))[:len(NEW_SLOTS)]  # rising ones first
+        new = [s for s in live if s in fresh][:len(NEW_SLOTS)]
         row = [s for s in judged if not weak(s)]
         for at, s in zip(NEW_SLOTS, new):
             row.insert(at, s)
