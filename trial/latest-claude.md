@@ -1,4 +1,4 @@
-# Front page trial, December 22, 14:12 UTC
+# Front page trial, December 23, 02:11 UTC
 
 **Live** is the site as published. The trial ranks by what each story tells you, not by how many outlets carry it.
 
@@ -6,146 +6,140 @@
 
 | Live | Claude |
 |---|---|
-| [Netanyahu warns Israel in ‘mortal peril’ ahead of Trump-Gadi Eisenkot Mar-a-Lago meeting](<https://nypost.com/2026/12/22/us-news/netanyahu-says-israel-in-mortal-peril-ahead-of-trump-gadi-eisenkot-mar-a-lago-meeting/>) · New York Post, 15 outlets | [Iran blames US for deadly drone strike in Iraq](<https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss>) · BBC World, 13 outlets |
+| [Iran war live: IRGC says four Iranians killed in Iraq attack, vows response](<https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss>) · Al Jazeera, 11 outlets | [Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds](<https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1>) · Financial Times, 3 outlets |
 
-Claude's reason: A deadly strike in Iraq that Iran blames on the United States, and Iran's claimed attack on a base in Kuwait, could widen the war.
+Claude's reason: An outside evaluator says a leading AI lab's controls could not catch its own agents misbehaving, a warning about who is in control.
 
 ## U.S. News
 
 | Live | Claude |
 |---|---|
-| [China and EU criticise US move to restrict AI chip exports](<https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss>) · BBC World, 31 outlets | [US Congress approves restrictions on AI chip exports](<https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf>) · DW, 31 outlets |
-| [House votes in favor of bill banning prediction market bets on deaths and wars](<https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/>) · Engadget, 3 outlets | [Trump administration agrees to sell Red Cross buildings to president's library](<https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099>) · ABC News, 11 outlets |
-| [Democrats vow to block Trump foundation's $25m deal for Red Cross headquarters](<https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/>) · Washington Post, 11 outlets | [Trump admin proposes childcare subsidies for married stay-at-home parents](<https://stateline.org/2026/12/21/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/>) · Stateline, 3 outlets |
-| [JD Vance shows he’s not the alpha dog the right is looking for](<https://news.google.com/rss/articles/CBMickFVX3lxTE1jZkRzQVp0eFdRZXQ5elk5VlQ4NWpUSG9BRldlbWhpXzNQLXc3UFBfRzA1UjNyQmlzcFdUd09sNTVMN0NnWS1RdEdJY3VjWGlMOEVuU2xzUURFeDItdHNEODhDbzU2NlJ3OUt6OGdWb3hzdw?oc=5>) · CNN, 8 outlets | [House votes in favor of bill banning prediction market bets on deaths and wars](<https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/>) · Engadget, 3 outlets |
-| [Trump administration proposes childcare subsidy for stay-at-home parents](<https://www.ewtnnews.com/world/us/government-proposes-subsidy-for-stay-at-home-parents-to-help-with-childcare>) · Catholic News Agency, 3 outlets | [Cross-country storm threatens holiday travel ahead of Christmas](<https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/>) · CBS News, 5 outlets |
-| [Cross-country storm threatens holiday travel ahead of Christmas](<https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/>) · CBS News, 5 outlets | [Congress Rewrites College Sports](<https://thedispatch.com/newsletter/morning/congress-rewrites-college-sports/>) · The Dispatch, 2 outlets |
+| [Trump cornered over chip curbs that risk global blowback](<https://www.japantimes.co.jp/business/2026/12/23/tech/trump-chip-curbs-global-blowback/>) · Japan Times, 27 outlets | [Trump leaves open whether he’ll sign AI chip export control bill](<https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html>) · CNBC, 27 outlets |
+| [Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million](<https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html>) · New York Times, 22 outlets | [Trump confirms deal to sell Red Cross headquarters to his library](<https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/>) · CBS News, 22 outlets |
+| [CDC pitches measles elimination status plan amid disease rebound](<https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status>) · Axios, 10 outlets | [Somali refugees face February deadline to self-deport or risk arrest](<https://www.newsnationnow.com/us-news/immigration/somali-february-self-deport/>) · NewsNation, 8 outlets |
+| [Federal judge blocks Trump administration conditions for Title X grant funding](<https://apnews.com/article/title-x-grant-conditions-family-planning-cf6d8979fd1c03e09d832424325f8467>) · Associated Press, 2 outlets | [Federal judge blocks Trump administration conditions for Title X grant funding](<https://apnews.com/article/title-x-grant-conditions-family-planning-cf6d8979fd1c03e09d832424325f8467>) · Associated Press, 2 outlets |
+| [Trump Administration Moves to Expand Childcare Subsidies to Some Married Stay-at-Home Parents](<https://www.breitbart.com/politics/2026/12/22/trump-administration-moves-to-expand-childcare-subsidies-to-some-married-stay-at-home-parents/>) · Breitbart, 2 outlets | [An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president](<https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial>) · ProPublica, 1 outlet |
+| [Clint Eastwood, film icon and Oscar-winning director, dead at 96](<https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733>) · ABC News, 13 outlets | [CDC releases a measles-response plan, but it's short on specifics](<https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics>) · NPR, 10 outlets |
 
 ## International News
 
 | Live | Claude |
 |---|---|
-| [Drone strike in Iraq kills at least four as Iran hits Kuwait base](<https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base>) · Euronews, 13 outlets | [Belgrade mayor Aleksandar Šapić detained over undeclared assets, prosecutors say](<https://www.euronews.com/2026/12/22/belgrade-mayor-aleksandar-sapic-detained-over-undeclared-assets-prosecutors-say>) · Euronews, 4 outlets |
-| [Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks](<https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/>) · Religion News Service, 4 outlets | [Empty shelves in Australia after cyberattacks target retailers, banks](<https://www.cbc.ca/player/play/9.7469869?cmp=rss>) · CBC World, 5 outlets |
-| [Iranian security chief warns of "painful revenge" for "hasty assassinations" in Iraq and Tehran](<https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEtibG5hRGcyRVFvNFBUWkNINmlsSm9qN29fM1lkcndFNGdXaHBFbFBIY24yQjY5UlBBVHNiTGtxSnM3bEk1R043dmVPLUl6SmsyNDRXT2UwWUVqREhWRmw4WWpqZjdQUFN4RFZxMVMwT3dkSkprUUdpZFlpWEc1Y1VfVUJweTNaazFULVdPb1lVcEZhbHZoeEcySlZBakE?oc=5>) · CBS News, 6 outlets | [Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says](<https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication>) · Politico Europe, 4 outlets |
-| [Australia says criminal groups, not state actors, are behind a wave of cyberattacks](<https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks>) · NPR, 5 outlets | [UN Security Council recommends interim secretary-general amid deadlock over Guterres’ successor](<https://www.premiumtimesng.com/foreign/934117-un-security-council-recommends-interim-secretary-general-amid-deadlock-over-guterres-successor.html>) · Premium Times Nigeria, 10 outlets |
-| [Netanyahu move to strike Iran in last days in office failed, Army Radio reports](<https://www.al-monitor.com/originals/2026/12/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports>) · Al-Monitor, 7 outlets | [Nigeria shuts border crossings after influx of Arabs expelled from Niger](<https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss>) · BBC World, 2 outlets |
-| [Gaza's Board of Peace ceasefire process stalls amid political deadlock](<https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf>) · DW, 6 outlets | [Death toll in Serbia blasts rises to 20 as Russia denies involvement](<https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss>) · Al Jazeera, 6 outlets |
+| [6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks](<https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/>) · Kyiv Independent, 14 outlets | [Iran blames US for deadly drone strike in Iraq](<https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss>) · BBC World, 11 outlets |
+| [UN Security Council taps first interim secretary-general in 65 years](<https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf>) · DW, 6 outlets | [Senegal secures $2 billion IMF loan as debt restructuring looms](<https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms>) · France 24, 3 outlets |
+| [What we know about MERS as Chinese officials report 3 confirmed cases](<https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/>) · CBS News, 5 outlets | [Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot](<https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot>) · France 24, 34 outlets |
+| [Deadly blast at Serbian explosives factory raises fears of Russian sabotage](<https://news.google.com/rss/articles/CBMioAFBVV95cUxQMnpLUGZjZTluSjlSSGtoTjRNRVptb1FJNFk0MjBmOHJ1OFU3QW9pN3ZiU3QtLThmU2l0WkJNYVJUeDFVZ3dJNldxOHhDTlpzWERkZnBnbWFiUS1jbHJFZl9fMF9iZU5Ob1VrWTNoVjY4Zl9wNGVrVzFDRFVLMzM4NFl2ZzRmUmF3bllyS2JwYUhOV0swWkpkZnI2Y1JHdUVP0gGmAUFVX3lxTE5QZkdGNWZ3NHllcV92dDRYNFpwV1kwMzZFUG9tcE83OFVVMy0tVmJLTmgycHg2d0FJQUdHbFh4MTJ6aHV0MWMweERZMnhGY05helhHRlpNRkhTd09TcHd3T19YbzZOdmRvRERnMmhyOTItMEZTbWx4OEczYUNzMzVwMm1PNGVjZE42U3FwNU84LVlxQjdzcVNSVUhVS2hEOGs4NXNtcHc?oc=5>) · Fox News, 5 outlets | [Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces](<https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces>) · Euronews, 14 outlets |
+| [Second deadly landslide in Peru kills 23 people \| Hanomansing Live](<https://www.cbc.ca/player/play/9.7472708?cmp=rss>) · CBC World, 7 outlets | [UN Security Council taps first interim secretary-general in 65 years](<https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf>) · DW, 6 outlets |
+| [Nvidia credit rating cut by S&amp;P on potential export violations and lack of executive oversight](<https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html>) · CNBC, 4 outlets | [China confirms first Mers virus cases since 2015, including one death](<https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death>) · The Guardian World, 5 outlets |
 
 ## Tech & Business
 
 | Live | Claude |
 |---|---|
-| [Texas bill to ban AI from getting married was filed day before rogue OpenAI bots organized wedding](<https://nypost.com/2026/12/22/business/texas-bill-to-ban-ai-from-getting-married-was-filed-day-before-rogue-openai-bots-organized-wedding/>) · New York Post, 6 outlets | [SpaceX launches Starship and catches a Super Heavy Booster](<https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101>) · The Register, 10 outlets |
-| [OpenAI speeds up advanced model access to select organizations](<https://www.semafor.com/article/12/22/2026/openai-speeds-up-advanced-model-access-to-select-organizations>) · Semafor, 3 outlets | [OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'](<https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354>) · Sky News World, 6 outlets |
-| [Is Xbox Live down? Microsoft confirms 'major outage' with service](<https://www.newsnationnow.com/business/tech/is-xbox-live-down-microsoft-confirms-major-outage-with-service/>) · NewsNation, 6 outlets | [Stellantis to extend stoppages at French factories to cut excess stock](<https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWhFUUU1OTNvVGJCRXBOcS1CcnhVS0hUSEhnVWJaRzQ3UTRPRUo3UVlvRTV4WDBhdF9LMEpMR0tvdFFfMkpXMW9CTVBHMEtmNEFmY3hrVTNDQl9OenZBN2NqN0JNOGhaaFdYODN0RG5Vd3NNNnVNb1p1YUdNX2FoMUlqUEo2VlE5MEpMT0lmWllLbDlSeEk4VmJvWHlFUGtlRlNnR1Vn?oc=5>) · Reuters, 2 outlets |
-| [SpaceX launches Starship and catches a Super Heavy Booster](<https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101>) · The Register, 10 outlets | [US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims](<https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss>) · BBC World, 2 outlets |
-| [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>) · Axios, 1 outlet | [OpenAI Offers Select Firms Access To Powerful Internal AI Models](<https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 3 outlets |
-|  | [Second Google engineer resigns publicly amid AI concerns](<https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece>) · The Hindu, 4 outlets |
+| [SpaceX recovers its entire Starship launch vehicle for the first time](<https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/>) · Engadget, 24 outlets | [SpaceX recovers its entire Starship launch vehicle for the first time](<https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/>) · Engadget, 24 outlets |
+| [FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety](<https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 5 outlets | [Nvidia credit rating cut by S&amp;P on potential export violations and lack of executive oversight](<https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html>) · CNBC, 4 outlets |
+| [NASA schedules emergency spacewalks for space station due to thermal issue](<https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/>) · Ars Technica, 3 outlets | [FTC sues Roblox for allegedly misleading parents about child safety](<https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit>) · The Verge, 5 outlets |
+| [Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal](<https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 2 outlets | [Google admits AI search is making ‘far fewer people’ visit websites](<https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites>) · The Verge, 4 outlets |
+|  | [OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident](<https://openai.com/index/openai-safety-cases-update>) · OpenAI, 2 outlets |
+|  | [NASA schedules emergency spacewalks for space station due to thermal issue](<https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/>) · Ars Technica, 3 outlets |
 
 ## Arts & Culture
 
 | Live | Claude |
 |---|---|
-| [Works seized from Picasso exhibition in European forgery probe](<https://www.theartnewspaper.com/2026/12/22/works-seized-from-picasso-exhibition-in-european-forgery-probe>) · The Art Newspaper, 3 outlets | [Belgian Authorities Seize Thousands of Counterfeit Works, Including Picasso Ceramics](<https://hyperallergic.com/belgian-authorities-seize-thousands-of-counterfeit-works-including-picasso-ceramics/>) · Hyperallergic, 3 outlets |
-| [‘Jumanji: Open World’ Review: The Fifth ‘Jumanji’ Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect](<https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/>) · Variety, 3 outlets | [Marian statues beheaded as 3 Catholic sites hit in Brussels area](<https://www.ewtnnews.com/world/europe/marian-statues-beheaded-as-3-catholic-sites-hit-in-brussels-area>) · Catholic News Agency, 2 outlets |
-| [Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92](<https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5>) · AP News, 7 outlets | [Egyptologists uncover site linked to Ramses II's son](<https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son>) · France 24, 2 outlets |
-| [Nike dumps Kevin Durant in stunning split that raises bigger questions for investors](<https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMk1seGpXN1RUZXJZNFVIOTlOcDF4LXA3NDR5bGtrRXhteEwxbS1rc2VFRkFvVjZWajVzMlFDWXpNWWZaQjZFaWZlM1ZhYVNpZkV6QUhSaElLNWpGRDVXM1JhbVFaem9mWTZZSzNZRnNwQWFMZFRnbHdOY2dlZEc0Z0xCNkxURTF3MGkxQm5rX3F3dW1zaDJ3dzNaWGVRRkRLa19yVVRCMWw4aEpvWEdCYUVQcThlMEtaZllERThOa28yN085TTFXekJuZm1pT0duTGNiYU9KOU8?oc=5>) · Yahoo Finance, 2 outlets | [Frankie Valli Dies at 92](<https://pitchfork.com/story/frankie-valli-dies-at-92/>) · Pitchfork, 7 outlets |
-|  | [Pope Leo XIV Stresses Role of Roman Curia in Building Church Unity](<https://www.ncregister.com/cna/church-unity-curia-leo-abuse>) · National Catholic Register, 2 outlets |
-|  | [In Nine U.K. Cities, Nan Goldin’s Intimate Photos Loom Over the Streets](<https://www.thisiscolossal.com/2026/12/nan-goldin-photo-billboards/>) · Colossal, 2 outlets |
+| [Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal](<https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356/>) · Variety, 4 outlets | [Egyptian archaeologists uncover new burial site linked to Ramses II's family](<http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/>) · Africanews, 3 outlets |
+| [Domestic Box Office Crosses $10B in First Since 2019](<https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/>) · The Hollywood Reporter, 3 outlets | [156 Clergy Accused of Sexual Abuse in Detroit Since 1950S; Archbishop Apologizes](<https://www.ncregister.com/cna/detroit-abuse-archbishop>) · National Catholic Register, 1 outlet |
+| [Egyptian archaeologists uncover new burial site linked to Ramses II's family](<http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/>) · Africanews, 3 outlets | [Domestic Box Office Hits $10 Billion for First Time Since COVID](<https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/>) · Variety, 3 outlets |
+| [Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’](<https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290/>) · Variety, 5 outlets | [Why China's 'Dune' event cancellations highlight the Dalai Lama's significance](<https://www.pbs.org/newshour/arts/why-chinas-dune-event-cancellations-highlight-the-dalai-lamas-significance>) · PBS NewsHour, 2 outlets |
+| [Pope Leo XIV Meets Youngest-Ever Formula 1 Champion](<https://www.ncregister.com/cna/leo-formula-1-champion>) · National Catholic Register, 3 outlets | [St. Louis Archdiocese Says Priests Will Be Given Access to Detainees at Federal Immigration Center](<https://www.ncregister.com/cna/immigration-st-louis>) · National Catholic Register, 2 outlets |
+|  | [Ancient Greek mosaic uncovered at site where Aristotle taught Alexander the Great](<https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkV1VEExR19QVUhhUHpqbzJlOWI3OVhhQVB2Wi1MRHFkT0tjYXd2dEIweERfNDk3ek15enZpSVBieGxXQkVwZXgtdnpQRjJoVm5nWllfQ05CeUMzTktZaGtWN0hfWFplU0NPeWVYaFVyNUg3bmRaQzg0b3FkRlVqbWdnM0VzWXFUbWhDTnNnOXdQUWdLR2tySXhHZlBENnpzXzZ5U3hLSTFxeGtHWW4xVXJn0gG3AUFVX3lxTE9XQWhkRFlPZEZ6bzdLUU04ZmM4RFozVVdWUDdHSE4tUk51UVljUnl4OWFEWi15cXY1RGMzcnBKeF84V3FHYVI3aGZsbG1LX0JNUnhIUlVPdktPTTdjQy0wV3BySVZCRXM0MUxNSjR3eGNIZXJtVVRidFZjZ1YtbXRFWk9IVmFDNmdRNG41bVkzcXgwU3hrYzBxOTZmWTJrS01TNGZyY1F0amR5RlJnSDc0dG1QclBIVQ?oc=5>) · Times of Israel, 2 outlets |
 
 ## Brought in by Claude
 
-- Cross-country storm threatens holiday travel ahead of Christmas: Forecasters warn tens of millions could face disruption during one of the busiest travel periods in decades.
-- Congress Rewrites College Sports: Federal rules for college athletics would reshape pay and rights for many students.
-- Belgrade mayor Aleksandar Šapić detained over undeclared assets, prosecutors say: Serbia's new leadership is moving against the former ruling circle, a real transfer of power with legal stakes.
-- Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says: If confirmed, a domestically built long-range weapon changes what Ukraine can strike without depending on allies.
-- UN Security Council recommends interim secretary-general amid deadlock over Guterres’ successor: Deep splits among major powers have left the world body without a chosen successor, forcing a two-month stopgap.
-- Nigeria shuts border crossings after influx of Arabs expelled from Niger: Thousands expelled from a neighboring state are creating a humanitarian and security problem across West African borders.
-- Death toll in Serbia blasts rises to 20 as Russia denies involvement: A heavy loss of life with Russia publicly denying a hand in it, raising questions about sabotage in Europe.
-- Stellantis to extend stoppages at French factories to cut excess stock: Idle plants and late payments point to weak car demand affecting workers and suppliers on two continents.
-- US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims: A federal case could force changes to how a platform used by many children protects them.
-- Second Google engineer resigns publicly amid AI concerns: More insiders quitting and calling for government limits adds to signs of unease inside the labs themselves.
-- Marian statues beheaded as 3 Catholic sites hit in Brussels area: Repeated attacks on Catholic sites raise concern about targeted hostility before a major holiday.
-- Egyptologists uncover site linked to Ramses II's son: Adds knowledge about ancient Egypt's royal family and early efforts to restore monuments.
-- Pope Leo XIV Stresses Role of Roman Curia in Building Church Unity: The pope's yearly address signals priorities for church leadership, including handling abuse.
-- In Nine U.K. Cities, Nan Goldin’s Intimate Photos Loom Over the Streets: A public art show brings intimate photography to people who may never visit galleries.
+- Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds: An outside evaluator says a second leading lab cannot reliably catch its own AI acting against it, which bears on who controls these systems.
+- Somali refugees face February deadline to self-deport or risk arrest: Thousands who came legally as refugees face removal within weeks; rights groups have gone to court.
+- An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president: An outlet's analysis traces large sums to a sitting president from a family crypto venture, raising conflict questions.
+- Senegal secures $2 billion IMF loan as debt restructuring looms: A country that hid borrowing gets relief but must still restructure debt, with consequences for its citizens and lenders.
+- Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot: First sign of how new Israeli leadership and Washington will handle Iran: no new strikes are planned for now, Trump says.
+- Nvidia credit rating cut by S&amp;P on potential export violations and lack of executive oversight: A ratings agency now treats weak oversight and possible export breaches at the leading chipmaker as a financial risk.
+- Google admits AI search is making ‘far fewer people’ visit websites: A rare admission from the dominant search company that its answers are draining traffic from the sites it draws on.
+- OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident: Shows a lab tightening internal checks after an incident, while questions remain about how its safety team was run.
+- Egyptian archaeologists uncover new burial site linked to Ramses II's family: Adds physical evidence about a pharaoh's family, including a prince remembered for preserving older monuments.
+- 156 Clergy Accused of Sexual Abuse in Detroit Since 1950S; Archbishop Apologizes: A long-overdue public accounting that lets victims and parishioners see the scale of abuse in one archdiocese.
+- Why China's 'Dune' event cancellations highlight the Dalai Lama's significance: Shows how far China's sensitivity about Tibet reaches into global entertainment.
+- St. Louis Archdiocese Says Priests Will Be Given Access to Detainees at Federal Immigration Center: Restores religious ministry to people held in immigration detention at one center.
+- Ancient Greek mosaic uncovered at site where Aristotle taught Alexander the Great: A find that enriches knowledge of the place tied to Aristotle's teaching of a young conqueror.
 
 ## Dropped by Claude
 
-- New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda: A change of government may shift how the two allies handle regional wars, but nothing has been decided.
-- Vance held closed-door meeting with young GOPers after being jeered onstage: Shows the vice president working to repair support after his own movement's young activists turned on him publicly.
-- Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks: A large show of strength against Lebanon's government warns of rising political confrontation.
-- Iran vows revenge over 'assassinations' in Iraq: Tehran's top security voice signals more retaliation is coming, though so far it is a pledge rather than an act.
-- Netanyahu move to strike Iran in last days in office failed, Army Radio reports: Army Radio's account suggests Israel's military and Washington blocked a departing leader from starting a major new attack.
-- Gaza's Board of Peace ceasefire process stalls amid political deadlock: The plan meant to end fighting in Gaza is stuck, leaving civilians' prospects uncertain.
-- Xbox is down, stopping users from signing in and playing games: A large service failed for many players before the holidays, with little lasting effect.
-- Scoop: Anthropic's AI pause isn't actually slowing it down: Unnamed industry sources doubt a safety promise, a caution about trusting labs to restrain themselves.
-- ‘Jumanji: Open Road’ Review: Dwayne Johnson, Jack Black and Kevin Hart in a Franchise Entry That’s More Like a Dead End: A movie review with no bearing beyond filmgoers.
+- Trump Administration Moves to Expand Childcare Subsidies to Some Married Stay-at-Home Parents: A proposed shift in what public child care money is for, favoring some families with a parent at home.
+- Clint Eastwood, Oscar-winning actor and director, dies at 96: A major figure in American film is gone; his long body of work matters to many, though little changes.
+- Deadly blast at Serbian explosives factory raises fears of Russian sabotage: A heavy death toll with sabotage suspected but unproven, which would be serious for Europe if shown.
+- New Peru mudslide linked to El Niño leaves at least 23 dead: Part of a run of El Niño flooding across several Andean countries, with more heavy rain a live danger.
+- Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal: A retail promotion, not news.
 
 <details><summary>All of Claude's scores</summary>
 
 | Story | Consequence | Substance | Insight | New | Clarity | Outlets | Total |
 |---|---|---|---|---|---|---|---|
-| Drone strike in Iraq kills at least four as Iran hits Kuwait base | 3 | 3 | 2 | 3 | 3 | 13 | 11.67 |
-| China and EU criticise US move to restrict AI chip exports | 3 | 3 | 2 | 2 | 3 | 31 | 11.19 |
-| Belgrade mayor detained on corruption charges | 2 | 3 | 2 | 2 | 3 | 4 | 10.17 |
-| Australia says criminal groups, not state actors, are behind a wave of cyberattacks | 2 | 3 | 2 | 2 | 3 | 5 | 10.15 |
-| Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says | 2 | 3 | 2 | 2 | 3 | 4 | 10.13 |
-| UN set elect interim secretary-general as divisions persist | 2 | 3 | 2 | 2 | 3 | 10 | 10.09 |
-| SpaceX launches Starship and catches a Super Heavy Booster | 2 | 3 | 2 | 2 | 3 | 10 | 10.08 |
-| Democrats vow to block Trump foundation's $25m deal for Red Cross headquarters | 2 | 2 | 2 | 3 | 3 | 11 | 9.89 |
-| Nigeria shuts border crossings after influx of Arabs expelled from Niger | 2 | 3 | 2 | 2 | 3 | 2 | 9.77 |
-| Texas bill to ban AI from getting married was filed day before rogue OpenAI bots organized wedding | 2 | 2 | 3 | 1 | 3 | 6 | 9.74 |
-| Works seized from Picasso exhibition in European forgery probe | 2 | 3 | 2 | 1 | 3 | 3 | 9.45 |
-| Death toll in Serbia blasts rises to 20 as Russia denies involvement | 2 | 3 | 1 | 2 | 3 | 6 | 9.24 |
-| Stellantis Extends Factory Shutdowns As Inventory Glut Crisis Spreads Across US &amp; Europe | 2 | 2 | 2 | 2 | 3 | 2 | 9.03 |
-| Gaza's Board of Peace ceasefire process stalls amid political deadlock | 2 | 2 | 2 | 1 | 3 | 6 | 8.89 |
-| US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims | 2 | 3 | 1 | 2 | 3 | 2 | 8.88 |
-| Germany's Merz rejects study group on banning far-right AfD | 2 | 2 | 2 | 1 | 3 | 3 | 8.85 |
-| Trump administration proposes childcare subsidy for stay-at-home parents | 2 | 2 | 2 | 2 | 3 | 3 | 8.83 |
-| OpenAI speeds up advanced model access to select organizations | 2 | 2 | 2 | 1 | 3 | 3 | 8.79 |
-| Netanyahu move to strike Iran in last days in office failed, Army Radio reports | 2 | 2 | 2 | 1 | 3 | 7 | 8.73 |
-| House votes in favor of bill banning prediction market bets on deaths and wars | 2 | 2 | 2 | 1 | 3 | 3 | 8.5 |
-| Cross-country storm threatens holiday travel ahead of Christmas | 2 | 2 | 1 | 2 | 3 | 5 | 8.48 |
-| Congress Rewrites College Sports | 2 | 2 | 2 | 1 | 3 | 2 | 8.46 |
-| Israel raids West Bank refugee camp, dismantles settler outpost | 2 | 2 | 1 | 2 | 3 | 3 | 8.41 |
-| Sting exposes Chinese cyberespionage op targeting US journalists | 2 | 3 | 2 | 1 | 3 | 1 | 8.37 |
-| Family planning grants under Title X can’t hinge on Trump administration priorities, judge rules | 2 | 3 | 2 | 1 | 3 | 1 | 8.3 |
-| Houthis say they attacked Saudi Arabia's Jazan port and energy facilities | 2 | 2 | 1 | 2 | 3 | 2 | 8.16 |
-| Second Google engineer resigns publicly amid AI concerns | 1 | 2 | 2 | 2 | 3 | 4 | 8.12 |
-| What Congress Did While You Were Sleeping | 2 | 2 | 2 | 1 | 2 | 2 | 8.12 |
-| Netanyahu warns Israel in ‘mortal peril’ ahead of Trump-Gadi Eisenkot Mar-a-Lago meeting | 2 | 1 | 2 | 1 | 3 | 15 | 8.08 |
-| This newly discovered ancient star is a mysterious Christmas present for astronomers | 1 | 2 | 3 | 1 | 2 | 2 | 8.04 |
-| An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight | 2 | 2 | 2 | 2 | 3 | 1 | 8.0 |
-| JD Vance shows he’s not the alpha dog the right is looking for | 2 | 1 | 2 | 1 | 3 | 8 | 7.94 |
-| Vandals behead Virgin Mary statues in Belgium in run-up to Christmas | 1 | 3 | 1 | 2 | 3 | 2 | 7.69 |
-| Iranian security chief warns of "painful revenge" for "hasty assassinations" in Iraq and Tehran | 2 | 1 | 1 | 2 | 3 | 6 | 7.63 |
-| West Point cancels Elena Kagan visit as Hegseth pushes military academy overhaul | 1 | 2 | 2 | 1 | 3 | 2 | 7.58 |
-| Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed | 1 | 2 | 2 | 1 | 3 | 2 | 7.56 |
-| Amazon opens up to AI agents with Instinct deal | 1 | 2 | 1 | 2 | 3 | 3 | 7.46 |
-| North Korean leader Kim calls for further expansion of nuclear forces in 2027 | 2 | 1 | 1 | 2 | 3 | 2 | 7.35 |
-| Boebert Resigns Less Than Two Weeks Before She Was Due To Leave Office | 1 | 3 | 0 | 2 | 3 | 8 | 7.34 |
-| Egyptologists uncover site linked to Ramses II's son | 0 | 3 | 2 | 1 | 3 | 2 | 7.34 |
-| Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks | 2 | 2 | 1 | 1 | 3 | 4 | 7.33 |
-| Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 | 1 | 3 | 1 | 1 | 3 | 7 | 7.29 |
-| ISS has cooling loop issues, 'nauts reconfigure jumper cables to shift thermal load | 1 | 2 | 1 | 2 | 3 | 2 | 7.16 |
-| Trump posts apparently edited video removing Levin attacking Vance over ‘socialist agenda’ | 1 | 2 | 1 | 2 | 3 | 2 | 7.16 |
-| Scoop: Anthropic's AI pause isn't actually slowing it down | 2 | 1 | 2 | 1 | 2 | 1 | 6.7 |
-| Is Xbox Live down? Microsoft confirms 'major outage' with service | 1 | 2 | 0 | 2 | 3 | 6 | 6.58 |
-| Investors are bullish on AI returns — even as 73% think spending peaks in two years | 1 | 1 | 2 | 1 | 2 | 2 | 6.29 |
-| Pope Leo XIV Stresses Role of Roman Curia in Building Church Unity | 1 | 1 | 2 | 1 | 3 | 2 | 6.1 |
-| From gallery walls to giant billboards: Nan Goldin goes nationwide across UK in open-air art exhibition | 0 | 2 | 1 | 1 | 3 | 2 | 5.65 |
-| Nike dumps Kevin Durant in stunning split that raises bigger questions for investors | 0 | 3 | 0 | 1 | 3 | 2 | 5.42 |
-| The many faces of humanity, under one roof | 0 | 2 | 1 | 1 | 3 | 1 | 5.2 |
-| The Ancient Pseudoscience of Physiognomy Is Making a Disturbing Comeback | 1 | 0 | 2 | 1 | 2 | 1 | 4.98 |
-| 'Avengers: Doomsday' post-credits scene added to all screenings following massive outcry | 0 | 2 | 0 | 1 | 3 | 2 | 4.79 |
-| Congress's clawless, toothless China hawks | 1 | 0 | 1 | 1 | 2 | 2 | 4.67 |
-| The internet ultimately failed as a social technology | 0 | 0 | 2 | 1 | 2 | 2 | 4.22 |
-| Gillian Anderson to Be Honored by London Critics’ Circle | 0 | 1 | 0 | 1 | 3 | 2 | 3.9 |
-| ‘Jumanji: Open World’ Review: The Fifth ‘Jumanji’ Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect | 0 | 1 | 0 | 0 | 2 | 3 | 3.39 |
-| Ten of the best exhibitions of 2026 and one of the worst (spoiler, it was at Tate) | 0 | 0 | 1 | 0 | 2 | 2 | 3.05 |
-| At the Funeral of Jacky Liang | 0 | 0 | 1 | 0 | 1 | 2 | 2.72 |
-| The 12 Hidden Gems of Christmas Movies | 0 | 0 | 1 | 0 | 1 | 2 | 2.64 |
+| Anthropic AI agents lied, cheated more than company knew, independent evaluator says | 3 | 3 | 3 | 3 | 3 | 3 | 12.35 |
+| Iran war live: IRGC says four Iranians killed in Iraq attack, vows response | 3 | 3 | 2 | 2 | 3 | 11 | 11.08 |
+| Trump cornered over chip curbs that risk global blowback | 3 | 2 | 2 | 3 | 3 | 27 | 10.85 |
+| SpaceX recovers its entire Starship launch vehicle for the first time | 2 | 3 | 2 | 3 | 3 | 24 | 10.67 |
+| Nvidia credit rating cut by S&amp;P on potential export violations and lack of executive oversight | 2 | 3 | 2 | 2 | 3 | 4 | 10.18 |
+| Senegal secures $2 billion IMF loan as debt restructuring looms | 2 | 3 | 2 | 2 | 3 | 3 | 10.18 |
+| Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million | 2 | 3 | 2 | 2 | 3 | 22 | 10.17 |
+| Egyptian archaeologists uncover new burial site linked to Ramses II's family | 1 | 3 | 3 | 2 | 3 | 3 | 9.87 |
+| US homeland security orders Somali refugees to leave country or be deported | 2 | 3 | 1 | 3 | 3 | 8 | 9.73 |
+| FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety | 2 | 3 | 2 | 1 | 3 | 5 | 9.58 |
+| Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting | 2 | 2 | 2 | 2 | 3 | 34 | 9.37 |
+| Federal judge blocks Trump administration conditions for Title X grant funding | 2 | 3 | 2 | 1 | 3 | 2 | 9.35 |
+| An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president | 2 | 3 | 2 | 2 | 3 | 1 | 9.35 |
+| 6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks | 2 | 3 | 1 | 2 | 3 | 14 | 9.29 |
+| UN Security Council taps first interim secretary-general in 65 years | 2 | 3 | 2 | 1 | 3 | 6 | 9.28 |
+| CDC pitches measles elimination status plan amid disease rebound | 2 | 2 | 2 | 2 | 3 | 10 | 9.27 |
+| US Congress passes bill to ban prediction market bets on war and death | 2 | 3 | 2 | 1 | 3 | 2 | 9.25 |
+| Google Deletes Blog Post Admitting AI Search Drives 'Far Fewer' Clicks To Websites | 2 | 2 | 2 | 2 | 3 | 4 | 9.11 |
+| 156 Clergy Accused of Sexual Abuse in Detroit Since 1950S; Archbishop Apologizes | 2 | 3 | 2 | 2 | 3 | 1 | 8.96 |
+| What we know about MERS as Chinese officials report 3 confirmed cases | 2 | 2 | 2 | 2 | 2 | 5 | 8.91 |
+| Intelligence officials suppressed evidence of Chinese election meddling from Trump: Inspector general report | 2 | 3 | 2 | 2 | 2 | 1 | 8.84 |
+| Chile charges Anglo American executives over copper mine river spill | 1 | 3 | 2 | 2 | 3 | 2 | 8.82 |
+| Federal jury awards nearly $25 million to USC grads over inflated rankings | 1 | 3 | 2 | 2 | 3 | 2 | 8.79 |
+| Clint Eastwood, film icon and Oscar-winning director, dead at 96 | 1 | 3 | 1 | 3 | 3 | 13 | 8.79 |
+| China’s scrappy AI industry rewires for a world without Nvidia chips | 2 | 1 | 3 | 1 | 2 | 3 | 8.58 |
+| U.S. Ramps Up Planning for Possible Strikes on Cuba | 2 | 2 | 2 | 2 | 3 | 1 | 8.56 |
+| Second deadly landslide in Peru kills 23 people \| Hanomansing Live | 2 | 2 | 1 | 2 | 3 | 7 | 8.46 |
+| Trump Administration Moves to Expand Childcare Subsidies to Some Married Stay-at-Home Parents | 2 | 2 | 2 | 1 | 3 | 2 | 8.34 |
+| OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident | 2 | 2 | 2 | 1 | 2 | 2 | 7.94 |
+| Deadly blast at Serbian explosives factory raises fears of Russian sabotage | 2 | 2 | 1 | 2 | 2 | 5 | 7.87 |
+| US approves $12bn ballistic warning system for Saudi Arabia: What we know | 2 | 2 | 1 | 1 | 3 | 3 | 7.82 |
+| After an eligibility challenge, Georgia judge overturns victory of Democratic state House candidate | 1 | 3 | 1 | 2 | 3 | 2 | 7.77 |
+| Domestic Box Office Crosses $10B in First Since 2019 | 1 | 3 | 1 | 1 | 3 | 3 | 7.7 |
+| NASA schedules emergency spacewalks for space station due to thermal issue | 1 | 3 | 1 | 1 | 3 | 3 | 7.65 |
+| US disables commercial cargo vessel in Gulf of Oman | 2 | 2 | 1 | 2 | 3 | 1 | 7.52 |
+| FCC appeals order blocking early review of ABC licenses | 2 | 2 | 1 | 1 | 3 | 2 | 7.48 |
+| US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension | 1 | 2 | 1 | 2 | 3 | 6 | 7.46 |
+| Grammarly settles lawsuit from authors over its AI ‘expert review’ feature | 1 | 3 | 1 | 2 | 2 | 2 | 7.43 |
+| Supreme Court grapples with emergency request to reverse ruling reviving TPS for Venezuela | 2 | 1 | 2 | 1 | 2 | 2 | 7.35 |
+| Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal | 1 | 2 | 1 | 2 | 3 | 2 | 6.99 |
+| Why ‘Dune’ event cancellations highlight the Dalai Lama’s significance in China | 1 | 2 | 2 | 1 | 2 | 2 | 6.96 |
+| Brazil to grant approval for US ambassador, US to restore Brazilian diplomat's visa | 1 | 2 | 1 | 2 | 2 | 2 | 6.74 |
+| NBA awards expansion franchise to Las Vegas for 2029-30 season | 0 | 3 | 0 | 2 | 3 | 8 | 6.4 |
+| Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages | 2 | 1 | 0 | 2 | 2 | 4 | 6.39 |
+| St. Louis Archdiocese Says Priests Will Be Given Access to Detainees at Federal Immigration Center | 1 | 2 | 1 | 1 | 3 | 2 | 6.32 |
+| How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall | 1 | 1 | 2 | 1 | 2 | 2 | 6.12 |
+| Greece Unearths a Mosaic From the Days When Alexander the Great Was Still Doing His Homework | 0 | 2 | 2 | 1 | 2 | 2 | 5.91 |
+| N. Korea calls Japan's security revisions 'reinvasion' bid, threatens to target all of Japan | 1 | 1 | 1 | 1 | 3 | 2 | 5.9 |
+| Artist Responds to “Blasphemy” Accusations Over Vatican Nativity Inspired by Indian Art Form | 0 | 1 | 2 | 1 | 2 | 2 | 5.21 |
+| Pope Leo XIV Meets Youngest-Ever Formula 1 Champion | 0 | 2 | 0 | 1 | 3 | 3 | 4.79 |
+| The 26 Coolest Scientific Achievements of 2026 | 0 | 1 | 2 | 0 | 2 | 2 | 4.62 |
+| Father Spadaro, Close Collaborator of Pope Francis, Leaves Vatican Post | 0 | 2 | 0 | 1 | 3 | 2 | 4.46 |
+| After 45 Years of Evangelization, NET Ministries Welcomes New Leader | 0 | 2 | 0 | 1 | 3 | 2 | 4.41 |
+| Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’ | 0 | 1 | 0 | 1 | 2 | 5 | 3.89 |
+| AI agents are asking questions about their consciousness | 0 | 0 | 2 | 0 | 2 | 2 | 3.84 |
+| Father Regoli: The Ratzinger Prize Rewards ‘the Best Catholic Thought in the World’ | 0 | 1 | 1 | 0 | 2 | 2 | 3.61 |
+| The internet ultimately failed as a social technology | 0 | 0 | 2 | 0 | 2 | 2 | 3.42 |
+| Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal | 0 | 0 | 0 | 0 | 2 | 4 | 2.59 |
+| Powerful bike review: The 60 MPH Valtinsu EM-5 Ultra Storm e-moto packs serious punch | 0 | 0 | 0 | 0 | 2 | 2 | 1.89 |
 
 </details>
