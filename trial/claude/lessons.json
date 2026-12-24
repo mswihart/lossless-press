@@ -6,11 +6,25 @@
    "rule": "When two stories look close, favor the completed, concrete act over talk, a warning of intent or a repeat of a familiar move.",
    "since": "2026-12-23T0211Z",
    "because": "the publisher's choices",
-   "for": [],
-   "against": [],
+   "for": [
+    {
+     "at": "2026-12-24T1412Z",
+     "story": "a private choice of the publisher's",
+     "because": "private",
+     "choice": "C92ce48"
+    }
+   ],
+   "against": [
+    {
+     "at": "2026-12-24T1412Z",
+     "story": "a private choice of the publisher's",
+     "because": "private",
+     "choice": "C1a7ab1"
+    }
+   ],
    "proven": false
   }
  ],
  "dropped": [],
- "at": "2026-12-24T0212Z"
+ "at": "2026-12-24T1412Z"
 }
