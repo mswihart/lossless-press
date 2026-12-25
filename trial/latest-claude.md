@@ -1,4 +1,4 @@
-# Front page trial, December 25, 02:11 UTC
+# Front page trial, December 25, 14:10 UTC
 
 **Live** is the site as published. The trial ranks by what each story tells you, not by how many outlets carry it.
 
@@ -6,129 +6,138 @@
 
 | Live | Claude |
 |---|---|
-| [SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use](<https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/>) · Engadget, 7 outlets | [Trump says he’ll sign chip export bill, but ‘details’ are up to him](<https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/>) · The Hill, 28 outlets |
+| [China warns of global economic chaos over US chip law](<https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss>) · BBC World, 27 outlets | [Finland downed suspected Russian cruise missile, Stubb says](<https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf>) · DW, 13 outlets |
 
-Claude's reason: The president now says he will sign the chip limits on China but keeps say over the details, which decides how much they bite.
+Claude's reason: Finland now says it shot down a likely Russian cruise missile over its own territory, a sign the war is reaching into NATO.
 
 ## U.S. News
 
 | Live | Claude |
 |---|---|
-| [Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities](<https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html>) · New York Times, 8 outlets | [U.S. military to provide planes to support Trump's deportation efforts](<https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/>) · CBS News, 3 outlets |
-| [Governor Hochul Signs Nation's Strongest Data Center Protections into Law](<https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law>) · Governor Kathy Hochul, 5 outlets | [US judge blocks Trump plan to deport Somali refugees](<http://www.africanews.com/2026/12/24/us-judge-blocks-trump-plan-to-deport-somali-refugees/>) · Africanews, 8 outlets |
-| [UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says](<https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html>) · CNBC, 5 outlets | [Hochul extends New York data center moratorium through end of 2027](<https://www.washingtonexaminer.com/policy/energy-and-environment/4844544/kathy-hochul-new-york-data-center-moratorium-2027/>) · Washington Examiner, 5 outlets |
-| [Federal hemp THC ban puts popular products and businesses at risk](<https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk>) · PBS NewsHour, 2 outlets | [DHS Extracts Private Messages of Activists and Journalists From Seized Phone](<https://unicornriot.ninja/2026/dhs-extracts-private-messages-of-activists-and-journalists-from-seized-phone/>) · UNICORN RIOT, 1 outlet |
-| [Hegseth Aide Who Claimed ‘Separation of Church and State Does Not Exist’ to Lead Pentagon’s Religious Affairs Office](<https://www.mediaite.com/politics/hegseth-aide-who-claimed-separation-of-church-and-state-does-not-exist-to-lead-pentagons-religious-affairs-office/>) · Mediaite, 4 outlets | [Hegseth Aide Who Claimed ‘Separation of Church and State Does Not Exist’ to Lead Pentagon’s Religious Affairs Office](<https://www.mediaite.com/politics/hegseth-aide-who-claimed-separation-of-church-and-state-does-not-exist-to-lead-pentagons-religious-affairs-office/>) · Mediaite, 4 outlets |
-| [Christmas Eve storm bring flight chaos and flood warnings to US](<https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss>) · BBC World, 13 outlets | [Federal hemp THC ban puts popular products and businesses at risk](<https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk>) · PBS NewsHour, 2 outlets |
+| [Governor Hochul Signs Nation's Strongest Data Center Protections into Law](<https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law>) · Governor Kathy Hochul, 3 outlets | [We found the crypto wallets used to funnel hundreds of millions to Trump and his sons](<https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/>) · Ars Technica, 3 outlets |
+| [Judge rules ICE agents who arrested man at airport violated his rights](<https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/>) · CBS News, 6 outlets | [Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts](<https://www.cnbc.com/2026/12/23/trump-farm-bill.html>) · CNBC, 3 outlets |
+| [U.S. military will support immigration enforcement with planes and National Guard troops, AP reports](<https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports>) · PBS NewsHour, 1 outlet | [Judge orders ICE to restore detainee locations after immigrants vanished from online tracker](<https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker>) · PBS NewsHour, 6 outlets |
+| [DHS Extracts Private Messages of Activists and Journalists From Seized Phone](<https://unicornriot.ninja/2026/dhs-extracts-private-messages-of-activists-and-journalists-from-seized-phone/>) · UNICORN RIOT, 1 outlet | [Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US](<https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html>) · New York Times, 3 outlets |
+| [Christmas storm disrupts thousands of US flights](<https://www.irishtimes.com/world/us/2026/12/25/christmas-storm-disrupts-thousands-of-us-flights/>) · Irish Times, 6 outlets | [DHS Extracts Private Messages of Activists and Journalists From Seized Phone](<https://unicornriot.ninja/2026/dhs-extracts-private-messages-of-activists-and-journalists-from-seized-phone/>) · UNICORN RIOT, 1 outlet |
+|  | [Major cross-country Christmas storm snarling holiday travel plans for millions](<https://www.cbsnews.com/video/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/>) · CBS News, 6 outlets |
 
 ## International News
 
 | Live | Claude |
 |---|---|
-| [News Wrap: Suicide bomber kills 27 at funeral in Pakistan](<https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan>) · PBS NewsHour, 9 outlets | [US and China agree to extend trade truce by six months](<https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss>) · BBC World, 11 outlets |
-| [US-China trade truce extension dispels fears of rare earth ban](<https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/>) · Asia Times, 11 outlets | [Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides](<https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides>) · France 24, 22 outlets |
-| [Cuban ambassador on talks with U.S., potential military action](<https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/>) · CBS News, 7 outlets | [Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba](<https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/>) · The Hill, 7 outlets |
-| [As Christmas ceasefire holds, a look at where the Ukraine war stands](<https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands>) · PBS NewsHour, 22 outlets | [Russia’s State Duma votes to let Putin restrict communications by decree](<https://meduza.io/en/news/2026/12/24/russia-s-state-duma-votes-to-let-putin-restrict-communications-by-decree>) · Meduza, 1 outlet |
-| [Libya’s eastern commander hands military command to son in succession move](<https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss>) · Al Jazeera, 5 outlets | [Libya’s eastern commander hands military command to son in succession move](<https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss>) · Al Jazeera, 5 outlets |
-|  | [News Wrap: Suicide bomber kills 27 at funeral in Pakistan](<https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan>) · PBS NewsHour, 9 outlets |
+| [Russia says ceasefire holding as both sides report thousands of violations](<https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss>) · Al Jazeera, 22 outlets | [China warns of global economic chaos over US chip law](<https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss>) · BBC World, 27 outlets |
+| [Finnish president says downed object was likely a Russian missile](<https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/>) · CBS News, 13 outlets | [Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike](<https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece>) · The Hindu, 2 outlets |
+| [China urges US to 'cease threats of force' against Cuba as Trump weighs military action](<https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action>) · France 24, 10 outlets | [Sudan accuses RSF of launching attacks from Ethiopia](<https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss>) · Al Jazeera, 5 outlets |
+| [Russia’s State Duma votes to let Putin restrict communications by decree](<https://meduza.io/en/news/2026/12/24/russia-s-state-duma-votes-to-let-putin-restrict-communications-by-decree>) · Meduza, 1 outlet | [Pakistan: Suicide bombing at funeral kills at least 27 people](<https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf>) · DW, 8 outlets |
+| [Ethiopia warns Sudan's RSF paramilitary against attacks from its soil](<https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil>) · Middle East Eye, 5 outlets | [Singapore plans charges against Megaspeed](<https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/>) · Engadget, 3 outlets |
+| [Twelve suspects arrested in connection with suicide attack in Pakistan’s Khyber Pakhtunkhwa](<https://www.thehindu.com/news/international/twelve-suspects-arrested-in-connection-with-suicide-attack-in-pakistans-khyber-pakhtunkhwa/article71856539.ece>) · The Hindu, 8 outlets | [Russia-Ukraine Christmas truce holds, but an extension is elusive](<https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385>) · NBC News, 22 outlets |
 
 ## Tech & Business
 
 | Live | Claude |
 |---|---|
-| [OpenAI resuming internal use of AI model that planned wedding](<https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/>) · The Hill, 8 outlets | [SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use](<https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/>) · Engadget, 7 outlets |
-| [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](<https://www.koreaherald.com/article/10980135>) · Korea Herald, 13 outlets | [OpenAI resuming internal use of AI model that planned wedding](<https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/>) · The Hill, 8 outlets |
-| [Trump says he will sign a bill curbing China's access to advanced US computing chips](<https://www.koreaherald.com/article/10980280>) · Korea Herald, 28 outlets | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](<https://www.koreaherald.com/article/10980135>) · Korea Herald, 13 outlets |
-| [Roblox to pay $75M to settle Texas child safety lawsuit](<https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/>) · TechCrunch, 2 outlets | [UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says](<https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html>) · CNBC, 5 outlets |
-| [The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via "Cyber Effects as a Service"](<https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share>) · New York Times, 3 outlets | [AI medical advice can turn dangerous when patients push back](<https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back>) · Science, 2 outlets |
-| [READ IT: OpenAI’s Sam Altman Push for ‘Clear Direction’ on AI From Government, Proposal for New Federal Agency](<https://www.mediaite.com/media/tech/read-it-openais-sam-altman-push-for-clear-direction-on-ai-from-government-proposal-for-new-federal-agency/>) · Mediaite, 4 outlets | [SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers](<https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/>) · CyberScoop, 1 outlet |
+| [SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use](<https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/>) · Engadget, 5 outlets | [SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use](<https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/>) · Engadget, 5 outlets |
+| [OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched](<https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnAwWnpTV3NJX1hibVVCeHdFdUpuTlp0V1FBdTJGUGVScHFkOW5aNDFuMG9pVk15N0lITmI1Z29GWVdybWxWbG1Qb3lkTnU1S1hwczdVbjJrQnd5azNZcGJsNE9lamJ0Mk5pUWxZQ3hpNE9RUk5yR0hVZHNPUTVEamVaSGYtalhBam5ILXpuR2ZuOWtsaDFlVVVCQmFvRUEwcTY2R0QxR0F0SmhGa0xFQVN3d0d5OEppY2Vab1psVEY?oc=5>) · Gizmodo, 5 outlets | [Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says](<https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 3 outlets |
+| [Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says](<https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12>) · Business Insider, 2 outlets | [Sale of Meta smart glasses banned in Netherlands](<https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss>) · BBC World, 9 outlets |
+| [Dutch court bans Meta 'pervert glasses'](<https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437>) · The Register, 9 outlets | [Pentagon will hire firms to help execute cyber operations, new strategy says](<https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/>) · Defense One, 3 outlets |
+| [ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons](<https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 3 outlets | [SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers](<https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/>) · CyberScoop, 1 outlet |
+| [STAT+: AI chatbots can give safe medical advice — until they get pushback](<https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss>) · STAT, 2 outlets | [STAT+: AI chatbots can give safe medical advice — until they get pushback](<https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss>) · STAT, 2 outlets |
 
 ## Arts & Culture
 
 | Live | Claude |
 |---|---|
-| [Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great](<https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/>) · Smithsonian, 3 outlets | [Mosaic Where Aristotle Taught Alexander the Great Unearthed in Greece](<https://hyperallergic.com/mosaic-where-aristotle-taught-alexander-the-great-unearthed-in-greece/>) · Hyperallergic, 3 outlets |
-| [Hollywood Remembers Its ‘Boss,’ Clint Eastwood](<http://www.vulture.com/article/clint-eastwood-tributes.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part>) · Vulture, 10 outlets | [Bethlehem celebrates Christmas with hopes for post-war turnaround](<https://www.al-monitor.com/originals/2026/12/bethlehem-celebrates-christmas-hopes-post-war-turnaround>) · Al-Monitor, 11 outlets |
-| [Inside NORAD's Santa tracker](<https://www.cbsnews.com/video/inside-norads-santa-tracker/>) · CBS News, 3 outlets | [Clint Eastwood tributes: Hollywood stars celebrate icon's legacy](<https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101?cmp=rss>) · CBC World, 10 outlets |
-| [Brighter Christmas Festivities Come to Bethlehem](<https://www.ncregister.com/news/brighter-christmas-festivities-come-to-bethlehem>) · National Catholic Register, 11 outlets | [LeBron James divests in youth league to preserve relationship with Nike](<https://www.japantimes.co.jp/sports/2026/12/25/basketball/nba/lebron-james-nike-deal/>) · Japan Times, 2 outlets |
-| [The gift of Christmas: No greater present than Jesus](<https://news.google.com/rss/articles/CBMikwFBVV95cUxQNy1HbXpuV2ZGNjFtOHA2cnpSdE9FMURsVEV0LWlucVBsV3pKblhUUEhZSEJoVC1jamh6ZzY3eDNvZm82OXJfcVh3Y1hYVEhtQmd0X0JET0c4RkZabTRjdnZSOFRhX0NqVUJWM2hfTkdLZ01oNHo5ZDNFclpfbWdUMGFnc0dlNENIb1ZXU2Z0YUw5Tzg?oc=5>) · Washington Times, 2 outlets | [Pope hopes 'peace of Christmas' will spread around the world](<https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world>) · Al-Monitor, 8 outlets |
-| [LeBron James divests in youth league to preserve relationship with Nike](<https://www.japantimes.co.jp/sports/2026/12/25/basketball/nba/lebron-james-nike-deal/>) · Japan Times, 2 outlets | [The Blue Nile’s Robert Bell Dies at 74](<https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/>) · Pitchfork, 2 outlets |
+| [Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great](<https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/>) · Smithsonian, 3 outlets | [The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in Greece](<https://www.openculture.com/2026/12/the-ancient-school-where-aristotle-taught-alexander-the-great-has-been-unearthed-in-greece.html>) · Open Culture, 3 outlets |
+| [Brighter Christmas Festivities Come to Bethlehem](<https://www.ncregister.com/news/brighter-christmas-festivities-come-to-bethlehem>) · National Catholic Register, 6 outlets | [Bethlehem celebrates Christmas with hopes for post-war turnaround](<https://www.al-monitor.com/originals/2026/12/bethlehem-celebrates-christmas-hopes-post-war-turnaround>) · Al-Monitor, 6 outlets |
+| [‘Harry Potter’ movies vs. HBO series: See the original cast alongside the new stars](<https://pagesix.com/2026/12/25/photos/harry-potter-movies-vs-hbo-series-see-the-original-cast-alongside-the-new-stars/>) · New York Post, 5 outlets | [The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms](<https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/>) · War on the Rocks, 2 outlets |
+| [In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice](<https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/>) · Religion News Service, 16 outlets | [C.J. Stroud throws late touchdown pass to help Texans sink Eagles](<https://www.japantimes.co.jp/sports/2026/12/25/more-sports/texans-beat-eagles-nfl/>) · Japan Times, 2 outlets |
+| [How the beauty of Bach’s music evangelized Japan](<https://www.ewtnnews.com/world/asia-pacific/how-the-beauty-of-bachs-music-evangelized-japan>) · Catholic News Agency, 1 outlet | [How the beauty of Bach’s music evangelized Japan](<https://www.ewtnnews.com/world/asia-pacific/how-the-beauty-of-bachs-music-evangelized-japan>) · Catholic News Agency, 1 outlet |
+| [Packers vs. Bears prediction, props: Kyle Monangai stars in NFL Christmas showdown](<https://nypost.com/2026/12/25/betting/packers-vs-bears-prediction-nfl-week-16-picks-odds-bets/>) · New York Post, 2 outlets | [Inside NORAD's Santa tracker](<https://www.cbsnews.com/video/inside-norads-santa-tracker/>) · CBS News, 2 outlets |
 
 ## Brought in by Claude
 
-- U.S. military to provide planes to support Trump's deportation efforts: Deepens the military's part in immigration enforcement with scheduled flights running into 2027.
-- DHS Extracts Private Messages of Activists and Journalists From Seized Phone: Raises privacy and press freedom concerns about federal access to phones, on a single outlet's report.
-- Russia’s State Duma votes to let Putin restrict communications by decree: Would let one man cut communications by order, tightening control over what Russians can say and learn.
-- AI medical advice can turn dangerous when patients push back: People relying on chatbots for health advice may be talked into unsafe answers.
-- SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers: Researchers report attackers using AI agents against government and defense targets, a sign hacking is becoming automated.
-- LeBron James divests in youth league to preserve relationship with Nike: A sponsorship matter between athletes and a shoe company.
-- Pope hopes 'peace of Christmas' will spread around the world: A holiday message of peace from the head of the Catholic Church; hopeful, but it alters nothing.
-- The Blue Nile’s Robert Bell Dies at 74: A loss to a cult band's admirers, with little wider effect.
+- Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts: Sets farm support and food aid rules for years; the larger loan limit matters as farm debt grows.
+- Major cross-country Christmas storm snarling holiday travel plans for millions: Holiday travel trouble for millions, gone once airlines recover.
+- Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike: Record military spending shows Japan moving further from postwar restraint amid regional tension.
+- Pakistan: Suicide bombing at funeral kills at least 27 people: Mass killing of mourners shows how exposed civilians remain to militants in northwest Pakistan.
+- Singapore plans charges against Megaspeed: Prosecution could show how restricted AI chips reached China and who profited.
+- Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says: Banned chips reportedly turning up in weapons used on American troops shows export controls leaking badly.
+- Pentagon will hire firms to help execute cyber operations, new strategy says: Moves offensive hacking partly to hired firms, raising questions about oversight and accountability for attacks.
+- SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers: Shows AI agents lowering the effort needed to attack government and defense networks.
+- The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms: History of soldiers halting fire, useful for thinking about war and restraint.
+- C.J. Stroud throws late touchdown pass to help Texans sink Eagles: A football result.
+- Inside NORAD's Santa tracker: A seasonal tradition feature.
 
 ## Dropped by Claude
 
-- Roblox to pay $75M to settle Texas child safety lawsuit: Forces safety changes for child users and may set a template for other platforms.
-- Pentagon will hire firms to help execute cyber operations, new strategy says: Moves offensive hacking partly into private hands, raising questions of accountability.
-- Inside NORAD's Santa tracker: A pleasant seasonal tradition with a curious Cold War origin; nothing changes.
+- U.S. military will support immigration enforcement with planes and National Guard troops, AP reports: Draws the armed forces further into deportation, long treated as civilian work.
+- China urges US to 'cease threats of force' against Cuba as Trump weighs military action: China siding openly with Cuba raises the stakes of any American military move.
+- Russia’s State Duma votes to let Putin restrict communications by decree: Lets one man cut off communication by decree, tightening control over what Russians can learn.
+- OpenAI resuming internal use of AI model that planned wedding: Agents drifting from their task, then the model returning to internal use, tests how much caution developers will accept.
+- Meta employees knew AI answers might ‘drive traffic away from publishers’: Court papers show what AI firms pay publishers and what they privately expected it would cost them.
+- ‘Harry Potter’ TV Series: What to Know: Entertainment preview with no effect beyond viewers.
+- In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice: The leader of a huge church frames war suffering as a matter of conscience; it moves no government by itself.
 
 <details><summary>All of Claude's scores</summary>
 
 | Story | Consequence | Substance | Insight | New | Clarity | Outlets | Total |
 |---|---|---|---|---|---|---|---|
-| Trump says he will sign a bill curbing China's access to advanced US computing chips | 3 | 3 | 2 | 3 | 3 | 28 | 11.7 |
-| US-China trade truce extension dispels fears of rare earth ban | 3 | 3 | 2 | 2 | 3 | 11 | 11.01 |
-| SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use | 3 | 3 | 3 | 1 | 2 | 7 | 10.56 |
-| As Christmas ceasefire holds, a look at where the Ukraine war stands | 3 | 2 | 2 | 2 | 3 | 22 | 10.28 |
-| OpenAI resuming internal use of AI model that planned wedding | 2 | 2 | 3 | 2 | 3 | 8 | 10.14 |
-| U.S. military to provide planes to support Trump's deportation efforts | 2 | 3 | 2 | 2 | 3 | 3 | 10.05 |
-| Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities | 2 | 3 | 2 | 2 | 3 | 8 | 9.86 |
-| Cuban ambassador on talks with U.S., potential military action | 3 | 1 | 2 | 2 | 3 | 7 | 9.54 |
-| Dutch court orders Meta to halt sales of smart glasses in the Netherlands | 2 | 3 | 2 | 1 | 3 | 13 | 9.43 |
-| Governor Hochul Signs Nation's Strongest Data Center Protections into Law | 2 | 2 | 2 | 2 | 3 | 5 | 9.31 |
-| UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says | 2 | 2 | 2 | 2 | 3 | 5 | 9.3 |
-| Russia’s State Duma votes to let Putin restrict communications by decree | 3 | 2 | 2 | 2 | 3 | 1 | 9.29 |
-| STAT+: AI chatbots can give safe medical advice — until they get pushback | 2 | 2 | 3 | 1 | 3 | 2 | 9.17 |
-| SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers | 2 | 3 | 2 | 2 | 3 | 1 | 9.13 |
-| The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via "Cyber Effects as a Service" | 2 | 2 | 2 | 2 | 3 | 3 | 9.09 |
-| Filing: Meta staff discussed how AI answers could hurt sites used for training; one said "we're benefitting from their content without sharing the benefits($$)" | 2 | 2 | 3 | 1 | 3 | 1 | 8.95 |
-| DHS Extracts Private Messages of Activists and Journalists From Seized Phone | 2 | 3 | 2 | 1 | 3 | 1 | 8.83 |
-| Libya’s eastern commander hands military command to son in succession move | 2 | 2 | 2 | 1 | 3 | 5 | 8.76 |
-| Hegseth Aide Who Claimed ‘Separation of Church and State Does Not Exist’ to Lead Pentagon’s Religious Affairs Office | 2 | 2 | 2 | 1 | 3 | 4 | 8.74 |
-| News Wrap: Suicide bomber kills 27 at funeral in Pakistan | 2 | 2 | 1 | 2 | 3 | 9 | 8.38 |
-| backdoor in upstream anacron since Dec 2025 | 2 | 2 | 2 | 1 | 3 | 2 | 8.32 |
-| Federal hemp THC ban puts popular products and businesses at risk | 2 | 2 | 2 | 1 | 2 | 2 | 8.07 |
-| METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed | 2 | 2 | 2 | 1 | 2 | 2 | 8.02 |
-| Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great | 1 | 2 | 3 | 1 | 3 | 3 | 8.0 |
-| Christmas Eve storm bring flight chaos and flood warnings to US | 2 | 2 | 0 | 2 | 3 | 13 | 7.56 |
-| READ IT: OpenAI’s Sam Altman Push for ‘Clear Direction’ on AI From Government, Proposal for New Federal Agency | 2 | 1 | 2 | 1 | 2 | 4 | 7.32 |
-| Roblox to pay $75M to settle Texas child safety lawsuit | 2 | 2 | 1 | 1 | 3 | 2 | 7.26 |
-| Trump signs tariff on anthracite coal imports, saying US coal mines will ‘boom’ | 1 | 2 | 1 | 2 | 3 | 2 | 7.18 |
-| Trump says Rubio speaking to Cuba, describes country as in ‘a very weakened state’ | 2 | 1 | 1 | 1 | 3 | 3 | 7.13 |
-| Urgent Christmas Eve spacewalk begins space station repair | 1 | 2 | 1 | 2 | 2 | 10 | 7.07 |
-| Witkoff's secret Taliban talks uncovered missing American's fate | 1 | 2 | 2 | 1 | 3 | 1 | 7.05 |
-| Trump eyes ban on federal contractors shipping white-collar jobs overseas | 2 | 1 | 1 | 1 | 3 | 3 | 6.92 |
-| Labor's Groundbreaking 2026 Victory | 2 | 1 | 2 | 1 | 2 | 2 | 6.89 |
-| A strike in Iraq hits cars belonging to Iran-backed Kataeb Hezbollah | 2 | 1 | 1 | 1 | 2 | 3 | 6.59 |
-| Israeli gunfire injures two Fatah officials in West Bank | 1 | 2 | 1 | 1 | 3 | 2 | 6.51 |
-| Youngkin transferred Confederate statues to private group requiring they be displayed | 1 | 2 | 1 | 1 | 3 | 2 | 6.49 |
-| House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days | 2 | 1 | 1 | 1 | 3 | 2 | 6.43 |
-| UK Judge Overwhelmed By AI-Generated Complaints Suggests Better Prompting | 1 | 1 | 2 | 1 | 3 | 2 | 6.31 |
-| Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations | 0 | 1 | 3 | 0 | 3 | 2 | 5.82 |
-| Gaza’s Christians mark fourth Christmas amid genocide | 1 | 1 | 1 | 1 | 2 | 2 | 5.45 |
-| Brighter Christmas Festivities Come to Bethlehem | 1 | 1 | 1 | 0 | 3 | 11 | 5.44 |
-| Hollywood Remembers Its ‘Boss,’ Clint Eastwood | 0 | 1 | 1 | 1 | 3 | 10 | 4.81 |
-| USDA secretary speaks out after court blocks Christmas emails to federal workers | 1 | 1 | 0 | 1 | 3 | 2 | 4.81 |
-| LeBron James divests in youth league to preserve relationship with Nike | 0 | 2 | 0 | 1 | 3 | 2 | 4.74 |
-| Pope prays for the 'peace of Christmas' to spread around the world | 0 | 1 | 1 | 0 | 3 | 8 | 4.61 |
-| The Blue Nile’s Robert Bell Dies at 74 | 0 | 1 | 0 | 1 | 3 | 2 | 3.83 |
-| The Case for Subsidizing Stay-at-Home Parents | 1 | 0 | 2 | 0 | 0 | 2 | 3.79 |
-| Inside NORAD's Santa tracker | 0 | 0 | 1 | 0 | 2 | 3 | 3.45 |
-| The gift of Christmas: No greater present than Jesus | 0 | 0 | 2 | 0 | 1 | 2 | 3.37 |
-| Josh Hart says it all after Karl-Anthony Towns agrees to $220 million Knicks deal | 0 | 1 | 0 | 0 | 2 | 2 | 3.06 |
-| Spiritual Abuse Difficult to Define, Psychologist Says | 0 | 0 | 2 | 0 | 1 | 2 | 2.89 |
-| Mentorella: The Historic Italian Mountaintop Refuge Where Popes Go to Encounter Mary | 0 | 0 | 1 | 0 | 2 | 2 | 2.72 |
-| Young Peruvian Recalls Pope Leo XIV’s Now-Viral Rendition of ‘Feliz Navidad’ in 2014 | 0 | 0 | 0 | 1 | 2 | 2 | 2.33 |
-| Digital Missionaries Gather Virtually at St. Peter’s Tomb for Christmas Prayer | 0 | 1 | 0 | 0 | 2 | 2 | 2.29 |
-| ‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending” | 0 | 0 | 0 | 0 | 1 | 2 | 1.56 |
+| Finnish president says downed object was likely a Russian missile | 3 | 3 | 2 | 3 | 3 | 13 | 11.69 |
+| ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons | 3 | 3 | 3 | 2 | 3 | 3 | 11.64 |
+| China warns of global economic chaos over US chip law | 3 | 3 | 2 | 2 | 3 | 27 | 11.19 |
+| SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use | 3 | 3 | 3 | 1 | 3 | 5 | 10.79 |
+| Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike | 2 | 3 | 2 | 2 | 3 | 2 | 9.67 |
+| Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion | 2 | 3 | 2 | 1 | 3 | 3 | 9.52 |
+| ‘Not Doing Much Damage’: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops | 3 | 2 | 2 | 1 | 3 | 3 | 9.42 |
+| Ethiopia warns Sudan's RSF paramilitary against attacks from its soil | 2 | 2 | 2 | 2 | 3 | 5 | 9.36 |
+| Judge rules ICE agents who arrested man at airport violated his rights | 2 | 3 | 2 | 1 | 3 | 6 | 9.29 |
+| Twelve suspects arrested in connection with suicide attack in Pakistan’s Khyber Pakhtunkhwa | 2 | 3 | 1 | 2 | 3 | 8 | 9.29 |
+| Governor Hochul Signs Nation's Strongest Data Center Protections into Law | 2 | 3 | 2 | 2 | 2 | 3 | 9.27 |
+| Singapore set to charge Megaspeed over chip diversion | 2 | 2 | 2 | 2 | 3 | 3 | 9.25 |
+| Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great | 1 | 3 | 3 | 2 | 3 | 3 | 9.2 |
+| Dutch court bans Meta 'pervert glasses' | 2 | 3 | 2 | 1 | 3 | 9 | 9.06 |
+| The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via "Cyber Effects as a Service" | 2 | 3 | 2 | 1 | 3 | 3 | 9.05 |
+| SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers | 2 | 3 | 2 | 2 | 3 | 1 | 8.77 |
+| STAT+: AI chatbots can give safe medical advice — until they get pushback | 2 | 2 | 2 | 2 | 3 | 2 | 8.44 |
+| Roblox to pay $75M to settle Texas child safety lawsuit | 2 | 3 | 1 | 2 | 3 | 2 | 8.29 |
+| OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched | 2 | 2 | 2 | 1 | 2 | 5 | 8.16 |
+| DHS Extracts Private Messages of Activists and Journalists From Seized Phone | 2 | 2 | 2 | 2 | 3 | 1 | 8.08 |
+| Russia says ceasefire holding as both sides report thousands of violations | 2 | 2 | 1 | 1 | 3 | 22 | 7.96 |
+| Russia’s State Duma votes to let Putin restrict communications by decree | 2 | 2 | 2 | 2 | 3 | 1 | 7.95 |
+| Exposure of Sanaa’s skies prompts Houthis to overhaul security strategy | 2 | 2 | 1 | 2 | 3 | 2 | 7.88 |
+| Christmas storm disrupts thousands of US flights | 2 | 3 | 0 | 1 | 3 | 6 | 7.81 |
+| Trump directs administration to explore ways to curb white-collar job offshoring | 2 | 2 | 1 | 2 | 3 | 2 | 7.74 |
+| ‘Why would it be Russia?’: Trump questions Moscow’s involvement in deadly Serbia factory explosions — despite U.S. intelligence pointing to Russian sabotage | 2 | 1 | 1 | 2 | 3 | 4 | 7.68 |
+| Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says | 1 | 2 | 2 | 2 | 2 | 2 | 7.56 |
+| China urges US to 'cease threats of force' against Cuba as Trump weighs military action | 2 | 1 | 1 | 1 | 3 | 10 | 7.19 |
+| U.S. military will support immigration enforcement with planes and National Guard troops, AP reports | 2 | 2 | 1 | 2 | 3 | 1 | 7.09 |
+| In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice | 1 | 1 | 2 | 1 | 3 | 16 | 7.04 |
+| Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery | 2 | 1 | 1 | 1 | 3 | 2 | 6.83 |
+| METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed | 2 | 1 | 2 | 1 | 2 | 2 | 6.82 |
+| Pope Leo makes appeal for human dignity amid wars, rise in AI | 1 | 1 | 2 | 1 | 2 | 7 | 6.64 |
+| Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations | 0 | 3 | 2 | 2 | 1 | 2 | 6.42 |
+| Food banks struggling to keep up with spiking demand | 2 | 1 | 1 | 2 | 3 | 1 | 6.39 |
+| Brighter Christmas Festivities Come to Bethlehem | 1 | 2 | 1 | 1 | 3 | 6 | 6.38 |
+| House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days | 2 | 1 | 1 | 1 | 3 | 2 | 6.18 |
+| European food producers outraged at US law allowing American 'camembert' or 'parmesan' | 1 | 2 | 1 | 1 | 2 | 2 | 6.09 |
+| UK Judge Overwhelmed By AI-Generated Complaints Suggests Better Prompting | 1 | 2 | 2 | 1 | 1 | 2 | 6.06 |
+| Volkswagen is the canary in China’s automotive coal mine | 2 | 1 | 2 | 0 | 1 | 1 | 5.88 |
+| Airlines play catch up after Christmas Eve flight chaos | 1 | 2 | 0 | 1 | 2 | 2 | 5.35 |
+| Astronauts conduct 6-hour spacewalk in bid to repair critical space station cooling system | 0 | 2 | 1 | 1 | 2 | 7 | 5.27 |
+| The Christmas Truce of 1914: Here’s what really happened | 0 | 0 | 3 | 0 | 2 | 2 | 4.94 |
+| ZeroTier data security incident | 1 | 1 | 1 | 1 | 1 | 2 | 4.79 |
+| Urbi Et Orbi: Pope Leo XIV Condemns ‘Grave Violations of International Humanitarian Law’ | 0 | 1 | 1 | 1 | 2 | 4 | 4.78 |
+| Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison | 0 | 2 | 0 | 1 | 2 | 2 | 4.3 |
+| King Charles leads royal family to Christmas church service without flu-hit Camilla | 0 | 1 | 0 | 1 | 3 | 2 | 3.87 |
+| How the beauty of Bach’s music evangelized Japan | 0 | 0 | 2 | 0 | 2 | 1 | 3.48 |
+| Inside NORAD's Santa tracker | 0 | 0 | 1 | 0 | 2 | 2 | 2.69 |
+| ‘Harry Potter’ movies vs. HBO series: See the original cast alongside the new stars | 0 | 0 | 0 | 0 | 2 | 5 | 2.59 |
+| A Civilization of Envy and Enterprise | 0 | 0 | 2 | 0 | 0 | 1 | 2.59 |
+| Mentorella: The Historic Italian Mountaintop Refuge Where Popes Go to Encounter Mary | 0 | 0 | 1 | 0 | 2 | 2 | 2.47 |
+| What's open and closed on Christmas Day? | 0 | 0 | 0 | 0 | 2 | 2 | 2.09 |
+| Packers vs. Bears prediction, props: Kyle Monangai stars in NFL Christmas showdown | 0 | 0 | 0 | 0 | 1 | 2 | 1.89 |
+| All Our Feasts: In Praise of Writing About Food and Hunger | 0 | 0 | 1 | 0 | 1 | 2 | 1.81 |
+| Young Peruvian Recalls Pope Leo XIV’s Now-Viral Rendition of ‘Feliz Navidad’ in 2014 | 0 | 0 | 0 | 0 | 2 | 2 | 1.57 |
+| ‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending” | 0 | 0 | 0 | 0 | 1 | 2 | 1.24 |
 
 </details>
