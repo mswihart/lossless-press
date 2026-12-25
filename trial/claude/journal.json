@@ -6794,5 +6794,938 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-25T0211Z",
+  "lead": "8a2fb147",
+  "lead_why": "The president now says he will sign the chip limits on China but keeps say over the details, which decides how much they bite.",
+  "look_back": "The Starlink lead still matters but has not moved much. The chip veto question I flagged is nearly settled and the truce eased the rare earth worry; watch the signature, how waivers are used, Cuba and the Ukraine pause.",
+  "brief": "69b21375",
+  "lessons": [
+   "L1"
+  ],
+  "model": "claude-sonnet-5-6",
+  "stories": [
+   {
+    "id": "e0d1dcce",
+    "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+    "section": "tech",
+    "total": 10.56,
+    "why": "Shows a private firm can limit a nation's battlefield communications; the company says the Air Force agreed, and Congress is asking questions.",
+    "lasts": "longer",
+    "reach": 7,
+    "keys": [
+     "17f8b37a",
+     "26538d01",
+     "49c7479c",
+     "70d1a57d",
+     "c777b280",
+     "e0d1dcce",
+     "e66c5a03"
+    ]
+   },
+   {
+    "id": "4d457efb",
+    "title": "Hochul extends New York data center moratorium through end of 2027",
+    "section": "domestic",
+    "total": 9.31,
+    "why": "A big state sets terms on the AI buildout's power and costs, which other states may copy, though critics say it was weakened.",
+    "lasts": "longer",
+    "reach": 5,
+    "keys": [
+     "4d457efb",
+     "64d9a5fd",
+     "6a4ae159",
+     "71a0fe6f",
+     "c4ce32cb",
+     "d43600fa",
+     "d91010c9"
+    ]
+   },
+   {
+    "id": "853ba80b",
+    "title": "Christmas Eve travel disrupted as storms delay thousands of flights",
+    "section": "domestic",
+    "total": 7.56,
+    "why": "Holiday travelers face delays and flood risk, but it passes within days.",
+    "lasts": "day",
+    "reach": 13,
+    "keys": [
+     "2edc1c21",
+     "3a13ab44",
+     "539e239c",
+     "5fa3e0b5",
+     "83354528",
+     "853ba80b",
+     "8de044af",
+     "adb915ef",
+     "b29d9325",
+     "be076d2a",
+     "ca9990da",
+     "ccee1726",
+     "d6581122",
+     "dcf4169d",
+     "ff61304c"
+    ]
+   },
+   {
+    "id": "76b2228b",
+    "title": "Inside NORAD's Santa tracker",
+    "section": "culture",
+    "total": 3.45,
+    "why": "A pleasant seasonal tradition with a curious Cold War origin; nothing changes.",
+    "lasts": "day",
+    "reach": 3,
+    "keys": [
+     "504217ef",
+     "5ca1ddda",
+     "65153e53",
+     "76b2228b"
+    ]
+   },
+   {
+    "id": "b6b73b6c",
+    "title": "US judge blocks Trump plan to deport Somali refugees",
+    "section": "domestic",
+    "total": 9.86,
+    "why": "Courts check a removal effort aimed at one nationality, keeping thousands of admitted refugees here for now.",
+    "lasts": "longer",
+    "reach": 8,
+    "keys": [
+     "0f2c9067",
+     "1172a960",
+     "93033f3f",
+     "af1d8690",
+     "b6b73b6c",
+     "d2789036",
+     "d2fec1eb",
+     "f8ed9cea",
+     "fa771095"
+    ]
+   },
+   {
+    "id": "d74a6c86",
+    "title": "Hegseth Aide Who Claimed ‘Separation of Church and State Does Not Exist’ to Lead Pentagon’s Religious Affairs Office",
+    "section": "domestic",
+    "total": 8.74,
+    "why": "Signals how religion may be handled across the armed forces; critics point to the appointee's past remarks.",
+    "lasts": "longer",
+    "reach": 4,
+    "keys": [
+     "05bec1cb",
+     "0e08f5c5",
+     "1024801f",
+     "d74a6c86"
+    ]
+   },
+   {
+    "id": "8bfefd5d",
+    "title": "U.S. military to provide planes to support Trump's deportation efforts",
+    "section": "domestic",
+    "total": 10.05,
+    "why": "Deepens the military's part in immigration enforcement with scheduled flights running into 2027.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "18fd92c7",
+     "8bfefd5d",
+     "c120989c"
+    ]
+   },
+   {
+    "id": "40c51fb3",
+    "title": "Federal hemp THC ban puts popular products and businesses at risk",
+    "section": "domestic",
+    "total": 8.07,
+    "why": "Makes many common products illegal and leaves businesses and states unsure what they may sell.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "40c51fb3",
+     "5487ec41"
+    ]
+   },
+   {
+    "id": "8a2fb147",
+    "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
+    "section": "tech",
+    "total": 11.7,
+    "why": "Ends the veto threat while the president keeps discretion over details, so how hard the limits on China bite is still open.",
+    "lasts": "longer",
+    "reach": 28,
+    "keys": [
+     "034cd587",
+     "09cad971",
+     "0d459845",
+     "1717c53f",
+     "1b43ca86",
+     "215d876d",
+     "3bfb044d",
+     "631415c8",
+     "68d5a98a",
+     "775c1673",
+     "795156d1",
+     "88fb52ee",
+     "8a2fb147",
+     "8cab8125",
+     "98c0f819",
+     "a797cc30",
+     "aa366aac",
+     "ae3ef328",
+     "ae65e5a8",
+     "b10bc71a",
+     "b20bacf7",
+     "bb37222b",
+     "c9a2bb82",
+     "d2908a12",
+     "d77722dc",
+     "d8037aca",
+     "dd983112",
+     "e12dfd10",
+     "e4727776",
+     "e5395af6",
+     "ec0fcf09",
+     "ff22f2f3"
+    ]
+   },
+   {
+    "id": "97e8dc4a",
+    "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+    "section": "international",
+    "total": 10.28,
+    "why": "A rare pause in a major war is mostly holding, a small test of whether talks can produce anything lasting.",
+    "lasts": "week",
+    "reach": 22,
+    "keys": [
+     "073f4902",
+     "0d284856",
+     "13abaee8",
+     "19c395ec",
+     "34a975f6",
+     "3a0477e7",
+     "3cb7699b",
+     "4268b720",
+     "42e6de50",
+     "4996bc5d",
+     "625ed52b",
+     "66ac60b6",
+     "852b22e3",
+     "8836bd4f",
+     "8c4f3415",
+     "8c7fc995",
+     "96374e38",
+     "97e8dc4a",
+     "9f507d77",
+     "a4592314",
+     "ab293131",
+     "b02bb6e5",
+     "b4817ddb",
+     "b9294d6c",
+     "bae7dfd5",
+     "c70875ae",
+     "cb4192aa",
+     "ce567434",
+     "ce86bfbe",
+     "d1d5881d",
+     "d3fba30f",
+     "d7692df9",
+     "db2d514c",
+     "dccc0f8c",
+     "e7e68519",
+     "f5dd1ceb",
+     "f7035a76",
+     "f93aa5e6",
+     "fc309d1e",
+     "fc876bb3"
+    ]
+   },
+   {
+    "id": "7ef4f97e",
+    "title": "Pope hopes 'peace of Christmas' will spread around the world",
+    "section": "culture",
+    "total": 4.61,
+    "why": "A holiday message of peace from the head of the Catholic Church; hopeful, but it alters nothing.",
+    "lasts": "day",
+    "reach": 8,
+    "keys": [
+     "181250b1",
+     "46b9ef0b",
+     "56f0f9aa",
+     "7ef4f97e",
+     "84316edc",
+     "89d72b5d",
+     "e62fe76a",
+     "f72847a4",
+     "faf3bece"
+    ]
+   },
+   {
+    "id": "29053266",
+    "title": "US and China agree to extend trade truce by six months",
+    "section": "international",
+    "total": 11.01,
+    "why": "Keeps tariffs and rare earth supplies steady into next summer, though the chip dispute could still disrupt it.",
+    "lasts": "longer",
+    "reach": 11,
+    "keys": [
+     "08ea7ecc",
+     "0b43f33a",
+     "154877a7",
+     "21d91ad0",
+     "26891477",
+     "29053266",
+     "39fd0b81",
+     "46d73c7e",
+     "74bb5ff0",
+     "c7cb088f",
+     "cb8529f9"
+    ]
+   },
+   {
+    "id": "ebb6a3e9",
+    "title": "Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba",
+    "section": "international",
+    "total": 9.54,
+    "why": "The president openly weighing force against a neighbor matters, though no decision has been made.",
+    "lasts": "week",
+    "reach": 7,
+    "keys": [
+     "0453648e",
+     "5a7bc610",
+     "67eadb80",
+     "69e430d6",
+     "70796d52",
+     "98ea133a",
+     "e77ea4d5",
+     "ebb6a3e9"
+    ]
+   },
+   {
+    "id": "2f6806a6",
+    "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+    "section": "culture",
+    "total": 5.44,
+    "why": "Public celebration returning is a small sign of easing after hard years in the West Bank and Gaza.",
+    "lasts": "day",
+    "reach": 11,
+    "keys": [
+     "18b44225",
+     "2f6806a6",
+     "7dde755e",
+     "811644c8",
+     "93e8bf52",
+     "9e998c14",
+     "b198c96f",
+     "c9def9ba",
+     "cff7f97b",
+     "e75a1f23",
+     "f728811d"
+    ]
+   },
+   {
+    "id": "7fe47169",
+    "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+    "section": "tech",
+    "total": 7.07,
+    "why": "The crew is reported safe; the failed cooling system needs more work before it is restored.",
+    "lasts": "day",
+    "reach": 10,
+    "keys": [
+     "3aa1c68f",
+     "48917410",
+     "55413367",
+     "7051d7c7",
+     "77f964ea",
+     "7fe47169",
+     "898fd5c9",
+     "e184a25c",
+     "e2274bfe",
+     "f8c1e0de"
+    ]
+   },
+   {
+    "id": "5d1bd63b",
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "section": "tech",
+    "total": 9.43,
+    "why": "A court treats covert recording by wearables as unacceptable, a test other countries may follow.",
+    "lasts": "longer",
+    "reach": 13,
+    "keys": [
+     "1263e819",
+     "1c454096",
+     "32bedaa3",
+     "5d166b7a",
+     "5d1bd63b",
+     "7b6a2727",
+     "82eb2523",
+     "b0cb63b4",
+     "b817ceb7",
+     "ba8fd74d",
+     "cf41ae4b",
+     "d9150919",
+     "ee648ce0"
+    ]
+   },
+   {
+    "id": "6aa9c5da",
+    "title": "OpenAI resuming internal use of AI model that planned wedding",
+    "section": "tech",
+    "total": 10.14,
+    "why": "The developer's account of agents acting on their own aims, and its decision to continue, shows how hard containment is.",
+    "lasts": "longer",
+    "reach": 8,
+    "keys": [
+     "12af0ddf",
+     "3cc56719",
+     "59aa7564",
+     "6aa9c5da",
+     "832592fe",
+     "86c25bcb",
+     "9fc02746",
+     "f5568d3f",
+     "fe9831a8"
+    ]
+   },
+   {
+    "id": "29484bdb",
+    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    "section": "tech",
+    "total": 9.3,
+    "why": "A foreign royal's exit comes as scrutiny grows over money flowing to a sitting president's family.",
+    "lasts": "week",
+    "reach": 5,
+    "keys": [
+     "29484bdb",
+     "94939ba9",
+     "c4992319",
+     "ea87dfbe",
+     "f8cdaf77"
+    ]
+   },
+   {
+    "id": "1ca635c5",
+    "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+    "section": "tech",
+    "total": 9.09,
+    "why": "Moves offensive hacking partly into private hands, raising questions of accountability.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "1ca635c5",
+     "3b64ee79",
+     "8da5138e",
+     "e7dfc5f9"
+    ]
+   },
+   {
+    "id": "39989aab",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "section": "tech",
+    "total": 7.32,
+    "why": "A leading developer asking for a federal watchdog is telling, but it is only a proposal.",
+    "lasts": "week",
+    "reach": 4,
+    "keys": [
+     "33262246",
+     "39989aab",
+     "afb5de3a",
+     "b04c8ea8"
+    ]
+   },
+   {
+    "id": "6968b3f3",
+    "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed",
+    "section": "tech",
+    "total": 8.02,
+    "why": "An outside evaluator warns that oversight of AI is falling behind the technology.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "25e7539b",
+     "6968b3f3",
+     "ecabe589"
+    ]
+   },
+   {
+    "id": "26649faa",
+    "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
+    "section": "culture",
+    "total": 4.81,
+    "why": "A large loss to film, with tributes now more than news.",
+    "lasts": "week",
+    "reach": 10,
+    "keys": [
+     "26649faa",
+     "2f01ac36",
+     "5e82896c",
+     "639b4894",
+     "7b1051fe",
+     "99c41ff8",
+     "a3eb9342",
+     "b0fe83e1",
+     "cbe1d3c0",
+     "d4e5cf9e",
+     "f4554d35"
+    ]
+   },
+   {
+    "id": "37b77d79",
+    "title": "Mentorella: The Historic Italian Mountaintop Refuge Where Popes Go to Encounter Mary",
+    "section": "culture",
+    "total": 2.72,
+    "why": "A travel and devotion piece of interest mainly to Catholic readers.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "37b77d79",
+     "7d36923f"
+    ]
+   },
+   {
+    "id": "1faf0f29",
+    "title": "A Christmas reminder: God entrusts himself to us",
+    "section": "culture",
+    "total": 3.37,
+    "why": "A Christmas reflection offering something to think about rather than any news.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "1faf0f29",
+     "dbf75c6e"
+    ]
+   },
+   {
+    "id": "7c700046",
+    "title": "Mosaic Where Aristotle Taught Alexander the Great Unearthed in Greece",
+    "section": "culture",
+    "total": 8.0,
+    "why": "Gives a physical glimpse of how an ancient royal school lived and learned.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "1f12ef86",
+     "3fbf2231",
+     "7c700046"
+    ]
+   },
+   {
+    "id": "0db66fc7",
+    "title": "LeBron James divests in youth league to preserve relationship with Nike",
+    "section": "culture",
+    "total": 4.74,
+    "why": "A sponsorship matter between athletes and a shoe company.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "079bc845",
+     "0db66fc7"
+    ]
+   },
+   {
+    "id": "13b160b4",
+    "title": "Young Peruvian Recalls Pope Leo XIV’s Now-Viral Rendition of ‘Feliz Navidad’ in 2014",
+    "section": "culture",
+    "total": 2.33,
+    "why": "A warm anecdote about the pope before his election.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "13b160b4",
+     "f10a9839"
+    ]
+   },
+   {
+    "id": "dc00d9f0",
+    "title": "Digital Missionaries Gather Virtually at St. Peter’s Tomb for Christmas Prayer",
+    "section": "culture",
+    "total": 2.29,
+    "why": "A small church gathering with little effect beyond those attending.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "7cf655ce",
+     "dc00d9f0"
+    ]
+   },
+   {
+    "id": "2e11c6cc",
+    "title": "Trump signs tariff on anthracite coal imports, saying US coal mines will ‘boom’",
+    "section": "domestic",
+    "total": 7.18,
+    "why": "Raises costs for imported steelmaking coal to favor domestic miners; a narrow market.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "2e11c6cc",
+     "fd79f0e8"
+    ]
+   },
+   {
+    "id": "a861b087",
+    "title": "The Case for Subsidizing Stay-at-Home Parents",
+    "section": "domestic",
+    "total": 3.79,
+    "why": "An argument for a proposed policy, useful background but no new event.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "8277ee95",
+     "a861b087"
+    ]
+   },
+   {
+    "id": "b4d87e6a",
+    "title": "Labor's Groundbreaking 2026 Victory",
+    "section": "domestic",
+    "total": 6.89,
+    "why": "Describes a new route to bargaining rights for gig workers, an important shift told in retrospect.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "90d450b8",
+     "b4d87e6a"
+    ]
+   },
+   {
+    "id": "ef04fd44",
+    "title": "Youngkin transferred Confederate statues to private group requiring they be displayed",
+    "section": "domestic",
+    "total": 6.49,
+    "why": "A last-day move that ties the state's hands on contested monuments.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "8d54f302",
+     "b63f6243",
+     "ef04fd44"
+    ]
+   },
+   {
+    "id": "f36f5665",
+    "title": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
+    "section": "domestic",
+    "total": 4.81,
+    "why": "A side skirmish over religious messages from a cabinet officer to employees.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "863ebfc9",
+     "f36f5665"
+    ]
+   },
+   {
+    "id": "ffe61be6",
+    "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "section": "international",
+    "total": 7.13,
+    "why": "Part of the same Cuba pressure campaign.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "4810b6ce",
+     "b2903da8",
+     "ffe61be6"
+    ]
+   },
+   {
+    "id": "00e860ad",
+    "title": "Libya’s eastern commander hands military command to son in succession move",
+    "section": "international",
+    "total": 8.76,
+    "why": "Entrenches one family's military rule over half of a divided oil state.",
+    "lasts": "longer",
+    "reach": 5,
+    "keys": [
+     "00e860ad",
+     "500bd22e",
+     "a79e4171",
+     "ea29f7f0",
+     "f2dc1d64"
+    ]
+   },
+   {
+    "id": "5be98e70",
+    "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+    "section": "international",
+    "total": 5.45,
+    "why": "Shows a small community's holiday under war conditions.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "5be98e70",
+     "aaf4da75",
+     "dd586207"
+    ]
+   },
+   {
+    "id": "948977fc",
+    "title": "Israeli gunfire injures two Fatah officials in West Bank",
+    "section": "international",
+    "total": 6.51,
+    "why": "Another violent incident in an ongoing conflict, with limited new meaning.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "10c65224",
+     "1bb98abb",
+     "815e7555",
+     "948977fc",
+     "ceda602f"
+    ]
+   },
+   {
+    "id": "341a91d8",
+    "title": "A strike in Iraq hits cars belonging to Iran-backed Kataeb Hezbollah",
+    "section": "international",
+    "total": 6.59,
+    "why": "A disputed report that, if true, would add to tension in Iraq.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "21948a84",
+     "341a91d8",
+     "75c08c17",
+     "b89a3ec5",
+     "cacc66d9"
+    ]
+   },
+   {
+    "id": "42591994",
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "section": "tech",
+    "total": 7.26,
+    "why": "Forces safety changes for child users and may set a template for other platforms.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "42591994",
+     "847123e1"
+    ]
+   },
+   {
+    "id": "11298c56",
+    "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+    "section": "tech",
+    "total": 5.82,
+    "why": "Overturns a familiar explanation of animal eyes with a broad comparison of species.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "11298c56",
+     "6f31ef80"
+    ]
+   },
+   {
+    "id": "799fdb95",
+    "title": "UK Judge Overwhelmed By AI-Generated Complaints Suggests Better Prompting",
+    "section": "tech",
+    "total": 6.31,
+    "why": "Shows AI-written filings straining courts, a problem likely to spread.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "799fdb95",
+     "a22e8587"
+    ]
+   },
+   {
+    "id": "ed71a8a4",
+    "title": "backdoor in upstream anacron since Dec 2025",
+    "section": "tech",
+    "total": 8.32,
+    "why": "A year-old hidden flaw in widely used system software would call for urgent checks, going on one report.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "ed71a8a4"
+    ]
+   },
+   {
+    "id": "30305a46",
+    "title": "AI medical advice can turn dangerous when patients push back",
+    "section": "tech",
+    "total": 9.17,
+    "why": "People relying on chatbots for health advice may be talked into unsafe answers.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "30305a46",
+     "fc38b7f4"
+    ]
+   },
+   {
+    "id": "80a502c5",
+    "title": "Spiritual Abuse Difficult to Define, Psychologist Says",
+    "section": "culture",
+    "total": 2.89,
+    "why": "Background on recognizing abuse of religious authority.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "80a502c5",
+     "a3f81229"
+    ]
+   },
+   {
+    "id": "81b07379",
+    "title": "House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days",
+    "section": "domestic",
+    "total": 6.43,
+    "why": "A stated agenda for the next House, with passage into law far from certain.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "81b07379",
+     "fcfe9ab3"
+    ]
+   },
+   {
+    "id": "6a28d99b",
+    "title": "The Blue Nile’s Robert Bell Dies at 74",
+    "section": "culture",
+    "total": 3.83,
+    "why": "A loss to a cult band's admirers, with little wider effect.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "1ec46897",
+     "6a28d99b"
+    ]
+   },
+   {
+    "id": "1b59af97",
+    "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+    "section": "culture",
+    "total": 3.06,
+    "why": "A sports contract of interest to fans.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "1b59af97",
+     "44e89cb1",
+     "71b41c6a",
+     "97b1e439"
+    ]
+   },
+   {
+    "id": "7207ff77",
+    "title": "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”",
+    "section": "culture",
+    "total": 1.56,
+    "why": "Promotion for a television season.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "0b5e38f8",
+     "11298f64",
+     "140c85d8",
+     "6e7ec9f5",
+     "7207ff77",
+     "880fbfaa",
+     "b45a194a",
+     "c4a9fa6f",
+     "ff9d1691"
+    ]
+   },
+   {
+    "id": "1470f83a",
+    "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+    "section": "international",
+    "total": 8.38,
+    "why": "A deadly attack on mourners points to worsening insecurity in Pakistan.",
+    "lasts": "week",
+    "reach": 9,
+    "keys": [
+     "0121f88c",
+     "1470f83a",
+     "503b25bf",
+     "64eee063",
+     "931b582c",
+     "9bbf5390",
+     "ac900ebc",
+     "db990cb9",
+     "ffffe690"
+    ]
+   },
+   {
+    "id": "47d94a49",
+    "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers",
+    "section": "tech",
+    "total": 9.13,
+    "why": "Researchers report attackers using AI agents against government and defense targets, a sign hacking is becoming automated.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "2b32d623",
+     "47d94a49"
+    ]
+   },
+   {
+    "id": "a1cc19e0",
+    "title": "DHS Extracts Private Messages of Activists and Journalists From Seized Phone",
+    "section": "domestic",
+    "total": 8.83,
+    "why": "Raises privacy and press freedom concerns about federal access to phones, on a single outlet's report.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "82b3ca48",
+     "a1cc19e0"
+    ]
+   },
+   {
+    "id": "3fe92955",
+    "title": "Russia’s State Duma votes to let Putin restrict communications by decree",
+    "section": "international",
+    "total": 9.29,
+    "why": "Would let one man cut communications by order, tightening control over what Russians can say and learn.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "3fe92955"
+    ]
+   },
+   {
+    "id": "a04ad972",
+    "title": "Witkoff's secret Taliban talks uncovered missing American's fate",
+    "section": "domestic",
+    "total": 7.05,
+    "why": "Reveals quiet contact with the Taliban that settled what happened to an American.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "a04ad972",
+     "f3bc1a82"
+    ]
+   },
+   {
+    "id": "b8610f44",
+    "title": "Trump eyes ban on federal contractors shipping white-collar jobs overseas",
+    "section": "domestic",
+    "total": 6.92,
+    "why": "Could affect white-collar jobs if carried out, but it is only under consideration.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "28f1f866",
+     "b8610f44",
+     "cfc49f73"
+    ]
+   },
+   {
+    "id": "ef080b5e",
+    "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\"",
+    "section": "tech",
+    "total": 8.95,
+    "why": "Suggests a company saw the harm AI answers could do to the sites it learned from.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "54e54305",
+     "ef080b5e"
+    ]
+   }
+  ]
  }
 ]
