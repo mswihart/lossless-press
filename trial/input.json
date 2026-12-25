@@ -1,183 +1,77 @@
 {
- "at": "2026-12-24T2212Z",
+ "at": "2026-12-25T0011Z",
  "live": {
-  "lead": "b06c2d52",
+  "lead": "795156d1",
   "page": {
    "domestic": [
     "7ef85567",
     "b6b73b6c",
-    "bf53092c",
+    "d74a6c86",
     "29484bdb",
+    "40c51fb3",
+    "e0829033",
     "c2e5577e",
-    "61ded513",
-    "ca9990da",
-    "8de0ba3b",
-    "220a1216",
-    "c17818cd"
+    "ccee1726",
+    "f00c3f23",
+    "8de0ba3b"
    ],
    "international": [
-    "0121f88c",
-    "d8037aca",
-    "f2dc1d64",
-    "70796d52",
-    "4996bc5d",
+    "f8f1c06f",
+    "1470f83a",
+    "00e860ad",
+    "29053266",
+    "e77ea4d5",
     "72798812",
+    "97e8dc4a",
     "82c49dda",
-    "ff881e9d",
-    "1431085b",
-    "3ac6cbb7"
+    "543d8569",
+    "ff881e9d"
    ],
    "tech": [
-    "f5568d3f",
+    "6aa9c5da",
     "5d1bd63b",
+    "b8610f44",
     "42591994",
     "c2408371",
     "a2046aa7",
     "39989aab",
-    "25e7539b",
     "538a13bb",
     "c5dd11cf",
-    "7051d7c7"
+    "e2274bfe"
    ],
    "culture": [
     "7c700046",
     "26649faa",
     "5ca1ddda",
     "486bd8df",
-    "dee8f11b",
-    "d26fa73c",
+    "37d4414f",
     "1faf0f29",
     "13b160b4",
-    "2273a4af",
-    "370de88b"
+    "370de88b",
+    "f79e2525",
+    "b564f4a4"
    ]
   }
  },
  "small": null,
  "stories": [
   {
-   "id": "b06c2d52",
-   "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-   "credit": "Al Jazeera",
-   "reach": 9,
-   "section": "tech",
-   "age": 4.3,
-   "coverage": [
-    {
-     "outlet": "Al Jazeera",
-     "headline": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-     "summary": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? Al Jazeera SpaceX says it throttled Ukraine’s drone forces Politico Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia CNN Musk's SpaceX says it restricted satell"
-    },
-    {
-     "outlet": "Irish Times",
-     "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "summary": "At issue is the distinction between Starlink, SpaceX’s commercial internet service, and Starshield, a military service"
-    },
-    {
-     "outlet": "The Hindu",
-     "headline": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-     "summary": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts"
-    },
-    {
-     "outlet": "The Verge",
-     "headline": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-     "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devic"
-    },
-    {
-     "outlet": "Axios",
-     "headline": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
-     "summary": "Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's statement on Wednesday provided long-sought insight into a decision by a private company that disrupted Ukraine's defenses a"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "headline": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-     "summary": "SpaceX acknowledged it later lifted the restrictions on the contracted service lines in Ukrainian-controlled territory to protect civilians."
-    },
-    {
-     "outlet": "Ars Technica",
-     "headline": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-     "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
-    },
-    {
-     "outlet": "CNBC",
-     "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-     "credit": "Al Jazeera",
-     "hard_to_open": true
-    },
-    {
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "credit": "Irish Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-     "credit": "Kyiv Independent"
-    },
-    {
-     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "credit": "CNBC"
-    },
-    {
-     "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-     "credit": "Engadget"
-    },
-    {
-     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-     "credit": "The Verge"
-    },
-    {
-     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-     "credit": "Ars Technica"
-    },
-    {
-     "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
-     "credit": "Axios"
-    }
-   ]
-  },
-  {
-   "id": "d8037aca",
-   "title": "Trump tells NBC he will sign chip export control legislation",
-   "credit": "Politico",
-   "reach": 29,
+   "id": "795156d1",
+   "title": "Trump says he will sign chips export control bill",
+   "credit": "NBC News",
+   "reach": 24,
    "section": "domestic",
-   "age": 0.5,
+   "age": 0.3,
    "coverage": [
     {
-     "outlet": "Politico",
-     "headline": "Trump tells NBC he will sign chip export control legislation",
-     "summary": "Politico : Trump tells NBC he will sign chip export control legislation — President Donald Trump told NBC News on Thursday that he plans to sign a package of bills intended to restrict China and other foreign adversaries' access to advanced semiconductor technology despite his own warnings that doin"
+     "outlet": "NBC News",
+     "headline": "Trump says he will sign chips export control bill",
+     "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports."
     },
     {
-     "outlet": "CNBC",
-     "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls."
-    },
-    {
-     "outlet": "The Guardian World",
-     "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
-     "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is "
-    },
-    {
-     "outlet": "RedState",
-     "headline": "Trump Gives American Industry Six More Months of Breathing Room With China Trade Truce",
-     "summary": "Two nations can sure as all get-out be key trade partners and rivals at the same time, and if you want today's best example of that, look at the interesting and often tense relationship between the United States and China. We get a lot of key materials from the Middle Kingdom, including rare earth m"
-    },
-    {
-     "outlet": "Fortune",
-     "headline": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
-     "summary": "The six-month pause preserves a fragile détente, keeping U.S.-China trade from spiraling back into triple-digit tariffs and export controls."
+     "outlet": "CBS News",
+     "headline": "Trump says he will sign export controls bill into law",
+     "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\""
     },
     {
      "outlet": "Slashdot",
@@ -185,58 +79,52 @@
      "summary": "President Donald Trump has warned that legislation unanimously passed by Congress to tighten export controls on advanced AI chips and chipmaking equipment could \"likely cause a large-scale trade war, and worse,\" reports The Wall Street Journal. \"The chip market is crashing!\" Trump added, as he weigh"
     },
     {
-     "outlet": "Sky News World",
-     "headline": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-     "summary": "Jensen Huang arrives to testify before a Senate Banking Committee hearing. Pic: Reuters"
+     "outlet": "New York Times",
+     "headline": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+     "summary": "The legislation was passed with overwhelming bipartisan support, a show of congressional outrage over the scandal involving Nvidia and its chief executive, Jensen Huang."
     },
     {
-     "outlet": "Euronews",
-     "headline": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-     "summary": "Washington and Beijing have agreed to extend their trade truce by six months, offering temporary stability to global markets even as proposed US semiconductor restrictions draw opposition from China and American allies."
+     "outlet": "Axios",
+     "headline": "Trump warns China chip curbs could force trade war, hinting at veto",
+     "summary": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China , heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously this week, after"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "headline": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+     "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” "
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "headline": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+     "summary": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China."
+    },
+    {
+     "outlet": "Roll Call",
+     "headline": "Chips export package cleared for Trump's signature",
+     "summary": "Bill combines measures that seek to counter China AI push"
     }
    ],
    "headlines": [
     {
-     "title": "Trump tells NBC he will sign chip export control legislation",
-     "credit": "Politico"
+     "title": "Trump says he will sign chips export control bill",
+     "credit": "NBC News"
     },
     {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "credit": "CNBC"
+     "title": "Trump says he will sign export controls bill into law",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
+     "credit": "The Hill"
+    },
+    {
+     "title": "Trump Says He Will Sign Chip Export Control Legislation",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
     },
     {
      "title": "Trump Says He’ll Sign Chip Export Bill He Warned Could Spark a Trade War",
      "credit": "Washington Sun",
-     "hard_to_open": true
-    },
-    {
-     "title": "Trump to sign AI chip export ban despite his fears of renewed trade war with China",
-     "credit": "Washington Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Trump is caught between China and Congress on chip control bill",
-     "credit": "CBC World"
-    },
-    {
-     "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Trump says he will sign export control bill despite reservations",
-     "credit": "The Hill"
-    },
-    {
-     "title": "US, China extend trade truce by six months amid AI chip tensions",
-     "credit": "DW"
-    },
-    {
-     "title": "US, China extend trade truce amid dispute over export controls",
-     "credit": "Semafor"
-    },
-    {
-     "title": "Trump to Sign Export Controls Bill Despite Concerns",
-     "credit": "Newsmax",
      "hard_to_open": true
     },
     {
@@ -245,51 +133,69 @@
      "hard_to_open": true
     },
     {
-     "title": "China and US agree to extend trade truce by six months",
-     "credit": "Africanews"
+     "title": "Trump tells NBC he will sign chip export control legislation",
+     "credit": "Politico"
     },
     {
-     "title": "US and China agree to extend trade truce by six months",
-     "credit": "BBC World"
+     "title": "Trump to Sign Export Controls Bill Despite Concerns",
+     "credit": "Newsmax",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump is caught between China and Congress on chip control bill",
+     "credit": "CBC World"
     },
     {
      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
      "credit": "Yahoo Finance",
      "hard_to_open": true
+    },
+    {
+     "title": "Trump to sign AI chip export ban despite his fears of renewed trade war with China",
+     "credit": "Washington Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump set to impose export controls on AI chips to China",
+     "credit": "Financial Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump says he will sign bill curbing Chinese access to US chips",
+     "credit": "Semafor"
+    },
+    {
+     "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+     "credit": "PBS NewsHour"
     }
    ]
   },
   {
-   "id": "ca9990da",
-   "title": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
-   "credit": "ABC News",
+   "id": "ccee1726",
+   "title": "Winter storm delays thousands of flights on Christmas Eve",
+   "credit": "NBC News",
    "reach": 16,
    "section": "domestic",
-   "age": 0.3,
+   "age": 0.6,
    "marks": {
     "signal": 1,
     "noise": 0
    },
    "coverage": [
     {
-     "outlet": "ABC News",
-     "headline": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
-     "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve."
+     "outlet": "NBC News",
+     "headline": "Winter storm delays thousands of flights on Christmas Eve",
+     "summary": "With a winter storm packing snow and ice, a Delta plane slid off the taxiway at Minneapolis-Saint Paul International Airport, delaying flights for hours. Adding to the misery, thousands of flights were delayed and hundreds cancelled nationwide, according to FlightAware. NBC News’ Jesse Kirsch report"
     },
     {
-     "outlet": "DW",
-     "headline": "Storms spark US holiday travel chaos",
-     "summary": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
+     "outlet": "NewsNation",
+     "headline": "Christmas Eve travel disrupted as storms delay thousands of flights",
+     "summary": "Heavy winds are making flights unsafe for now. Here's what to know if you're traveling today."
     },
     {
-     "outlet": "Mediaite",
-     "headline": "Plane Skids Off Runway in Minnesota as Travel Chaos Grips America on Christmas Eve",
-     "summary": "A Delta Airlines plane skidded off an icy runway at Minneapolis-St. Paul Airport as travelers across the country grapple with weather-related flight delays and cancellations on Christmas Eve. The post Plane Skids Off Runway in Minnesota as Travel Chaos Grips America on Christmas Eve first appeared o"
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up",
-     "summary": "Many along the East Cost dreaming of a snowy Christmas Eve may be sorely disappointed as temperatures are unseasonably warm and the rain keeps falling."
+     "outlet": "Washington Examiner",
+     "headline": "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve",
+     "summary": "Thousands of flights across the United States have been canceled or delayed as winter storms pummel major flight hubs along the East Coast, causing significant delays for travelers on Christmas Eve. New York City and Boston were hit especially hard by the winter weather on Thursday, as heavy rain an"
     },
     {
      "outlet": "Business Insider",
@@ -297,47 +203,38 @@
      "summary": "Mother Nature turned Wednesday travel into a headache for millions of Americans, delaying over 11,700 flights. It's getting worse on Christmas Eve."
     },
     {
-     "outlet": "BBC World",
-     "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
-     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+     "outlet": "Breitbart",
+     "headline": "Christmas Eve Travelers Warned: Heavy Rain, Flooding and Snow to Swamp U.S.",
+     "summary": "If you live in central or coastal U.S. chances are you woke up Thursday morning to a dark and stormy Christmas Eve as clogged roads and delayed flights look certain to impact last-minute travel plans. The post Christmas Eve Travelers Warned: Heavy Rain, Flooding and Snow to Swamp U.S. appeared first"
     },
     {
-     "outlet": "NBC News",
-     "headline": "Deadly holiday storm hits East Coast after pummeling Midwest",
-     "summary": "A powerful storm system brought a wild mix of winter weather from intense snowstorms in Minneapolis to tornadoes in Texas. That system is now taking aim at a massive chunk of the East Coast. NBC’s Sam Brock reports for TODAY."
+     "outlet": "New York Times",
+     "headline": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+     "summary": "St. Paul, Minn., on Wednesday. Heavy snowfall and fast winds brought blizzard warnings to parts of the state."
     },
     {
      "outlet": "CBS News",
-     "headline": "Cross-country storm threatens holiday travel with snow, heavy rain",
+     "headline": "Cross-country storm disrupts holiday travel with snow, heavy rain",
      "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country."
+    },
+    {
+     "outlet": "BBC World",
+     "headline": "Christmas Eve storm bring flight chaos and flood warnings to US",
+     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
     }
    ],
    "headlines": [
     {
-     "title": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
-     "credit": "ABC News"
-    },
-    {
-     "title": "Storms spark US holiday travel chaos",
-     "credit": "DW"
+     "title": "Winter storm delays thousands of flights on Christmas Eve",
+     "credit": "NBC News"
     },
     {
      "title": "Christmas Eve travel disrupted as storms delay thousands of flights",
      "credit": "NewsNation"
     },
     {
-     "title": "Wretched weather in US prompts holiday travel chaos",
-     "credit": "South China Morning Post",
-     "hard_to_open": true
-    },
-    {
-     "title": "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve",
-     "credit": "Washington Examiner"
-    },
-    {
-     "title": "Christmas storms cause travel chaos after FAA issued ground stops across the Northeast",
-     "credit": "Business Insider",
-     "hard_to_open": true
+     "title": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
+     "credit": "ABC News"
     },
     {
      "title": "Christmas Eve Travelers Can Expect Heavy Rain, Snow Across Eastern US",
@@ -345,16 +242,16 @@
      "hard_to_open": true
     },
     {
-     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
      "credit": "BBC World"
     },
     {
-     "title": "Plane Skids Off Runway in Minnesota as Travel Chaos Grips America on Christmas Eve",
-     "credit": "Mediaite"
+     "title": "Storms spark US holiday travel chaos",
+     "credit": "DW"
     },
     {
-     "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
-     "credit": "CBS News"
+     "title": "US winter storm triggers flash flood warnings, disrupts 5,000 flights on Christmas Eve",
+     "credit": "Times of India"
     },
     {
      "title": "Storm disrupts holiday travel, canceling hundreds of flights and delaying thousands",
@@ -362,67 +259,187 @@
      "hard_to_open": true
     },
     {
-     "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up",
-     "credit": "New York Times",
+     "title": "Hundreds of flights cancelled, thousands delayed as Christmas Eve storm batters the East Coast - ABC News",
+     "credit": "Breaking News, Latest News and Videos",
      "hard_to_open": true
     },
     {
-     "title": "JFK, LaGuardia, Newark Airports Hit with Ground Stops on Christmas Eve",
+     "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve",
+     "credit": "Washington Examiner"
+    },
+    {
+     "title": "Christmas Eve Travelers Warned: Heavy Rain, Flooding and Snow to Swamp U.S.",
      "credit": "Breitbart"
+    },
+    {
+     "title": "Christmas storms cause travel chaos after FAA issued ground stops across the Northeast",
+     "credit": "Business Insider",
+     "hard_to_open": true
+    },
+    {
+     "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+     "credit": "PBS NewsHour"
     }
    ]
   },
   {
-   "id": "ed3b48b7",
-   "title": "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
-   "credit": "New York Post",
+   "id": "d91010c9",
+   "title": "Hochul extends New York data center moratorium through end of 2027",
+   "credit": "Washington Examiner",
    "reach": 4,
    "section": "domestic",
-   "age": 0.4,
+   "age": 0.2,
    "coverage": [
     {
-     "outlet": "New York Post",
-     "headline": "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
-     "summary": "\"No longer will the Department remain in a defensive crouch in cyberspace,\" Pete Hegseth wrote."
+     "outlet": "Washington Examiner",
+     "headline": "Hochul extends New York data center moratorium through end of 2027",
+     "summary": "Gov. Kathy Hochul (D-NY) extended New York’s moratorium on data center construction through the end of next year and tightened some of the strictest restrictions on building the artificial intelligence infrastructure hubs in the country. Hochul signed new data center protections into law Wednesday e"
     },
     {
-     "outlet": "Defense One",
-     "headline": "Pentagon will hire firms to help execute cyber operations, new strategy says",
-     "summary": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia."
-    },
-    {
-     "outlet": "Bloomberg Politics",
-     "headline": "New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties",
-     "summary": "The Pentagon plans to enlist private companies to help the military carry out cyber operations as part of a new strategy that seeks to make digital warfare a more integral part of US military operations and harness rapid advances in artificial intelligence."
+     "outlet": "Newsmax",
+     "headline": "Hochul Signs Sweeping Data Center Restrictions",
+     "summary": ""
     },
     {
      "outlet": "New York Times",
-     "headline": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
-     "summary": "The Pentagon has sought to embed A.I. more deeply into its day-to-day work and combat operations."
+     "headline": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+     "summary": "Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US — The law is one of the strictest in the country regulating the construction of data centers needed to p"
+    },
+    {
+     "outlet": "The Intercept",
+     "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+     "summary": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept ."
     }
    ],
    "headlines": [
     {
-     "title": "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
-     "credit": "New York Post"
+     "title": "Hochul extends New York data center moratorium through end of 2027",
+     "credit": "Washington Examiner"
     },
     {
-     "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
-     "credit": "Defense One"
-    },
-    {
-     "title": "New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties",
-     "credit": "Bloomberg Politics",
+     "title": "Hochul Signs Sweeping Data Center Restrictions",
+     "credit": "Newsmax",
      "hard_to_open": true
     },
     {
-     "title": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
+     "title": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+     "credit": "The Intercept"
+    },
+    {
+     "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
      "credit": "New York Times",
      "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "8bfefd5d",
+   "title": "U.S. military to provide planes to support Trump's deportation efforts",
+   "credit": "CBS News",
+   "reach": 4,
+   "section": "domestic",
+   "age": 1.0,
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "headline": "U.S. military to provide planes to support Trump's deportation efforts",
+     "summary": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said."
+    },
+    {
+     "outlet": "Associated Press",
+     "headline": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+     "summary": "Associated Press : US military will support immigration enforcement with planes and National Guard troops, memos say — The U.S. military agreed this week to provide planes for hundreds of hours to support the Trump administration's deportation efforts, with the Defense Department authorizing nine fl"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "headline": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+     "summary": "The agreement follows a deal made in September in which the Pentagon approved the use of up to 5,000 National Guard troops to provide administrative and processing support at Immigration and Customs Enforcement facilities."
+    },
+    {
+     "outlet": "South China Morning Post",
+     "headline": "US military to support deportation efforts with planes and National Guard, memos say",
+     "summary": "The US military agreed this week to provide planes for hundreds of hours to support the Trump administration’s deportation efforts, with the Defence Department authorising nine flights a week to transport immigrants in the country illegally, according to a memorandum of understanding obtained by Ass"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "U.S. military to provide planes to support Trump's deportation efforts",
+     "credit": "CBS News"
+    },
+    {
+     "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+     "credit": "Associated Press"
+    },
+    {
+     "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+     "credit": "PBS NewsHour"
+    },
+    {
+     "title": "US military to support deportation efforts with planes and National Guard, memos say",
+     "credit": "South China Morning Post",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "d74a6c86",
+   "title": "Hegseth Aide Who Claimed ‘Separation of Church and State Does Not Exist’ to Lead Pentagon’s Religious Affairs Office",
+   "credit": "Mediaite",
+   "reach": 5,
+   "section": "domestic",
+   "age": 1.1,
+   "coverage": [
+    {
+     "outlet": "Mediaite",
+     "headline": "Hegseth Aide Who Claimed ‘Separation of Church and State Does Not Exist’ to Lead Pentagon’s Religious Affairs Office",
+     "summary": "The appointment comes nearly two months after CNN published an investigation into Higgins’ social media activity, documenting a litany of racist and homophobic remarks, attacks on immigrants, and disparaging comments about Islam. The post Hegseth Aide Who Claimed ‘Separation of Church and State Does"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Hegseth Names Pentagon Religious Affairs Director",
+     "summary": ""
+    },
+    {
+     "outlet": "The Intercept",
+     "headline": "Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office",
+     "summary": "After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon. The post Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office appeared first on The Intercept ."
+    },
+    {
+     "outlet": "Religion News Service",
+     "headline": "Hegseth’s religious takeover of the Pentagon has a long back story",
+     "summary": "Defense Secretary Pete Hegseth's effort to infuse religion into the military is part of an evangelical campaign that began 80 years ago."
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Pentagon names director of its new Office of Religious Affairs",
+     "summary": "Defense Secretary Pete Hegseth on Thursday named the first head of its Office of Religious Affairs (ORA), a new military department announced in late September. Ryan Higgins, a senior adviser to Hegseth, will now oversee the U.S. military’s “faith, spiritual resiliency, and initiatives designed to f"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Hegseth Aide Who Claimed ‘Separation of Church and State Does Not Exist’ to Lead Pentagon’s Religious Affairs Office",
+     "credit": "Mediaite"
+    },
+    {
+     "title": "Hegseth Names Pentagon Religious Affairs Director",
+     "credit": "Newsmax",
+     "hard_to_open": true
+    },
+    {
+     "title": "Pentagon names director of its new Office of Religious Affairs",
+     "credit": "The Hill"
+    },
+    {
+     "title": "Hegseth’s religious takeover of the Pentagon has a long back story",
+     "credit": "Religion News Service"
+    },
+    {
+     "title": "Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office",
+     "credit": "The Intercept"
     }
    ]
   },
@@ -432,7 +449,7 @@
    "credit": "New York Times",
    "reach": 8,
    "section": "domestic",
-   "age": 3.4,
+   "age": 5.4,
    "coverage": [
     {
      "outlet": "New York Times",
@@ -513,53 +530,12 @@
    ]
   },
   {
-   "id": "6a4ae159",
-   "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
-   "credit": "New York Times",
-   "reach": 3,
-   "section": "domestic",
-   "age": 2.3,
-   "coverage": [
-    {
-     "outlet": "New York Times",
-     "headline": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
-     "summary": "Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US — The law is one of the strictest in the country regulating the construction of data centers needed to p"
-    },
-    {
-     "outlet": "Newsmax",
-     "headline": "Hochul Signs Sweeping Data Center Restrictions",
-     "summary": ""
-    },
-    {
-     "outlet": "The Intercept",
-     "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-     "summary": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept ."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Hochul Signs Sweeping Data Center Restrictions",
-     "credit": "Newsmax",
-     "hard_to_open": true
-    },
-    {
-     "title": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-     "credit": "The Intercept"
-    }
-   ]
-  },
-  {
    "id": "5ca1ddda",
    "title": "NORAD tracks Santa on his trip around the globe",
    "credit": "CBS News",
    "reach": 3,
    "section": "domestic",
-   "age": 1.7,
+   "age": 1.2,
    "coverage": [
     {
      "outlet": "CBS News",
@@ -593,68 +569,22 @@
    ]
   },
   {
-   "id": "bf53092c",
-   "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+   "id": "97e8dc4a",
+   "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
    "credit": "PBS NewsHour",
-   "reach": 3,
-   "section": "domestic",
-   "age": 0.2,
+   "reach": 21,
+   "section": "international",
+   "age": 0.4,
    "coverage": [
     {
      "outlet": "PBS NewsHour",
-     "headline": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
-     "summary": "The judge ordered the government to halt the policy change while the lawsuit proceeds."
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
-     "summary": ""
-    },
-    {
-     "outlet": "Washington Sun",
-     "headline": "Federal Judge Orders ICE to Restore Detainee Locations in Its Online System",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Federal Judge Orders ICE to Restore Detainee Locations in Its Online System",
-     "credit": "Washington Sun",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "4996bc5d",
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "credit": "South China Morning Post",
-   "reach": 22,
-   "section": "international",
-   "age": 0.3,
-   "coverage": [
-    {
-     "outlet": "South China Morning Post",
-     "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian President Volodymyr Zelensky said most of the battlefield re"
+     "headline": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+     "summary": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the fragile ceasefire, William Brangham spoke with retired Rear Adm. Mark Montgomery. He ha"
     },
     {
      "outlet": "The Hindu",
      "headline": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
      "summary": "The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8"
-    },
-    {
-     "outlet": "Le Monde",
-     "headline": "Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce'",
-     "summary": "By destroying bridges across the Dnipro River and threatening a drone 'human safari,' Moscow is trying to make life unbearable in a city its troops have failed to capture."
     },
     {
      "outlet": "BBC World",
@@ -667,14 +597,19 @@
      "summary": "Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration."
     },
     {
+     "outlet": "CBC World",
+     "headline": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
+     "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire."
+    },
+    {
      "outlet": "Brussels Signal",
      "headline": "Trump hails Russia-Ukraine Christmas truce as ‘important step’ towards peace",
      "summary": "The first of three US-brokered holiday pauses has taken effect hours after Russian strikes killed at least 20 people, with Moscow and Kyiv both warning they would answer any breach. Source"
     },
     {
-     "outlet": "New York Times",
-     "headline": "Christmas Truce in Ukraine Mostly Holds, So Far",
-     "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine."
+     "outlet": "Sky News World",
+     "headline": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+     "summary": "A woman lights candles during a Christmas Eve service at St. Michael's Golden-Domed Cathedral in Kyiv. Pic: REUTERS"
     },
     {
      "outlet": "DW",
@@ -684,9 +619,8 @@
    ],
    "headlines": [
     {
-     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "credit": "South China Morning Post",
-     "hard_to_open": true
+     "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+     "credit": "PBS NewsHour"
     },
     {
      "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
@@ -694,8 +628,27 @@
      "hard_to_open": true
     },
     {
-     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-     "credit": "New York Times",
+     "title": "War in Ukraine: Christmas truce holds despite violations",
+     "credit": "Le Monde",
+     "hard_to_open": true
+    },
+    {
+     "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+     "credit": "Moscow Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+     "credit": "DW"
+    },
+    {
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "credit": "AP News",
      "hard_to_open": true
     },
     {
@@ -704,21 +657,8 @@
      "hard_to_open": true
     },
     {
-     "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-     "credit": "NPR"
-    },
-    {
-     "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
-     "credit": "Moscow Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-     "credit": "DW"
+     "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+     "credit": "Sky News World"
     },
     {
      "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
@@ -727,10 +667,6 @@
     {
      "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
      "credit": "Kyiv Independent"
-    },
-    {
-     "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-     "credit": "Sky News World"
     },
     {
      "title": "Trump hails Russia-Ukraine Christmas truce as ‘important step’ towards peace",
@@ -752,7 +688,7 @@
    "credit": "CBS News",
    "reach": 13,
    "section": "international",
-   "age": 1.1,
+   "age": 3.1,
    "coverage": [
     {
      "outlet": "CBS News",
@@ -770,14 +706,19 @@
      "summary": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli govern"
     },
     {
-     "outlet": "The Hindu",
-     "headline": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-     "summary": "Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments"
+     "outlet": "Africanews",
+     "headline": "Christmas traditions bring Bethlehem's Manger Square to life",
+     "summary": "On Christmas Eve, Bethlehem’s Manger Square came alive with festive decorations, families and hundreds of Palestinian Christian scout bands playing bagpipes and drums, carrying a message of peace, hope and solidarity with the Palestinian people."
     },
     {
      "outlet": "National Catholic Register",
      "headline": "Brighter Christmas Festivities Come to Bethlehem",
      "summary": "Unlike the past three years, when public Christmas festivities Bethlehem were at first cancelled and then permitted but in a more restrained way, the mood this year was more festive and hopeful."
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+     "summary": "Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments"
     },
     {
      "outlet": "Breitbart",
@@ -788,11 +729,6 @@
      "outlet": "The Times of Israel",
      "headline": "All is calm in Nazareth this Christmas, among the season’s bright lights and fiery streets",
      "summary": ""
-    },
-    {
-     "outlet": "Korea Herald",
-     "headline": "Thousands gather for Christmas in Bethlehem with cautious hope",
-     "summary": "BETHLEHEM, West Bank (AP) -- Thousands of people were gathering in Bethlehem’s Manger Square on Thursday for Christmas Eve celebrations, lifting spirits in the town revered as Jesus' birthplace as it struggles to rebound from years of wars and conflict. Crowds assembled outside the church built on t"
     }
    ],
    "headlines": [
@@ -834,9 +770,208 @@
      "credit": "France 24"
     },
     {
+     "title": "Christmas traditions bring Bethlehem's Manger Square to life",
+     "credit": "Africanews"
+    },
+    {
      "title": "All is calm in Nazareth this Christmas, among the season’s bright lights and fiery streets",
      "credit": "The Times of Israel",
      "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "29053266",
+   "title": "US-China trade truce extension dispels fears of rare earth ban",
+   "credit": "Asia Times",
+   "reach": 11,
+   "section": "international",
+   "age": 1.7,
+   "coverage": [
+    {
+     "outlet": "Asia Times",
+     "headline": "US-China trade truce extension dispels fears of rare earth ban",
+     "summary": "China and the United States have extended their trade truce by six months to July 10, 2027, keeping Chinese rare earths flowing to American users and delaying a US blacklist rule that would immediately hit thousands of Chinese firms. US Treasury Secretary Scott Bessent and US Trade Representative Ja"
+    },
+    {
+     "outlet": "Africanews",
+     "headline": "China and US agree to extend trade truce by six months",
+     "summary": "China and the United States are extending their trade truce by six months, Beijing confirmed on Thursday. The truce keeps tariff rates low and eases export restrictions."
+    },
+    {
+     "outlet": "Fortune",
+     "headline": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
+     "summary": "The six-month pause preserves a fragile détente, keeping U.S.-China trade from spiraling back into triple-digit tariffs and export controls."
+    },
+    {
+     "outlet": "RedState",
+     "headline": "Trump Gives American Industry Six More Months of Breathing Room With China Trade Truce",
+     "summary": "Two nations can sure as all get-out be key trade partners and rivals at the same time, and if you want today's best example of that, look at the interesting and often tense relationship between the United States and China. We get a lot of key materials from the Middle Kingdom, including rare earth m"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+     "summary": "Washington and Beijing have agreed to extend their trade truce by six months, offering temporary stability to global markets even as proposed US semiconductor restrictions draw opposition from China and American allies."
+    },
+    {
+     "outlet": "The Guardian World",
+     "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is "
+    },
+    {
+     "outlet": "Bloomberg Politics",
+     "headline": "China Extends US Trade Truce, Delaying Showdown Over Chips",
+     "summary": "China agreed to extend a trade truce with the US, steadying ties for now even as its stern warnings over chip controls leave open the risk of a renewed showdown."
+    },
+    {
+     "outlet": "DW",
+     "headline": "US, China extend trade truce by six months amid AI chip tensions",
+     "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "US-China trade truce extension dispels fears of rare earth ban",
+     "credit": "Asia Times"
+    },
+    {
+     "title": "China and US agree to extend trade truce by six months",
+     "credit": "Africanews"
+    },
+    {
+     "title": "US and China agree to extend trade truce by six months",
+     "credit": "BBC World"
+    },
+    {
+     "title": "US, China extend trade truce by six months amid AI chip tensions",
+     "credit": "DW"
+    },
+    {
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "credit": "CNBC"
+    },
+    {
+     "title": "China Extends US Trade Truce, Delaying Showdown Over Chips",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
+     "credit": "Fortune",
+     "hard_to_open": true
+    },
+    {
+     "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+     "credit": "Euronews"
+    },
+    {
+     "title": "Trump Gives American Industry Six More Months of Breathing Room With China Trade Truce",
+     "credit": "RedState"
+    },
+    {
+     "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
+    },
+    {
+     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "credit": "The Guardian World"
+    }
+   ]
+  },
+  {
+   "id": "e77ea4d5",
+   "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+   "credit": "CBS News",
+   "reach": 10,
+   "section": "international",
+   "age": 1.2,
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "headline": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+     "summary": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue."
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba",
+     "summary": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the next couple of weeks we’ll figure it out,” Trump told the outlet in a phone call. “We don’t know if…"
+    },
+    {
+     "outlet": "Bloomberg Politics",
+     "headline": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
+     "summary": "The US sanctioned a privately owned Cuban company for the first time, sowing fears among members of the island’s nascent entrepreneurial class that they’re being dragged into Washington’s maximum-pressure campaign."
+    },
+    {
+     "outlet": "The Intercept",
+     "headline": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
+     "summary": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept ."
+    },
+    {
+     "outlet": "Le Monde",
+     "headline": "Trump says he'll decide within weeks on possible Cuba military operations",
+     "summary": "The remarks, made to NBC in a Christmas Eve phone call, suggested Trump did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration may be considering."
+    },
+    {
+     "outlet": "Financial Times",
+     "headline": "Democrats say they will oppose any US military action in Cuba",
+     "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes"
+    },
+    {
+     "outlet": "Washington Examiner",
+     "headline": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks",
+     "summary": "President Donald Trump said on Thursday that the U.S. government will move to review whether there is a need for the administration to take military action in Cuba within the next few weeks. “We don’t know, but over the next couple of weeks we’ll figure it out,” the president told NBC News in a phon"
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "Trump says 'we'll figure out' over the next few weeks whether to take military action against Cuba",
+     "summary": "NBC News : Trump says 'we'll figure out' over the next few weeks whether to take military action against Cuba — The president and his top aides have escalated their rhetoric about a potential military incursion into Cuba in recent weeks. — President Donald Trump said Thursday that his administration"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba",
+     "credit": "The Hill"
+    },
+    {
+     "title": "Trump says weighing whether Cuba military action necessary",
+     "credit": "France 24"
+    },
+    {
+     "title": "Democrats say they will oppose any US military action in Cuba",
+     "credit": "Financial Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks",
+     "credit": "Washington Examiner"
+    },
+    {
+     "title": "Trump says 'we'll figure out' over the next few weeks whether to take military action against Cuba",
+     "credit": "NBC News"
+    },
+    {
+     "title": "Trump says he'll decide within weeks on possible Cuba military operations",
+     "credit": "Le Monde",
+     "hard_to_open": true
+    },
+    {
+     "title": "Cuba on edge as rumors of potential US military action rattle island",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
+     "credit": "The Intercept"
     }
    ]
   },
@@ -846,7 +981,7 @@
    "credit": "Korea Herald",
    "reach": 16,
    "section": "international",
-   "age": 1.7,
+   "age": 3.7,
    "coverage": [
     {
      "outlet": "Korea Herald",
@@ -900,13 +1035,13 @@
      "hard_to_open": true
     },
     {
-     "title": "Dutch court bans sales of Meta smart glasses over privacy concerns",
-     "credit": "Le Monde",
+     "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+     "credit": "AP News",
      "hard_to_open": true
     },
     {
-     "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-     "credit": "AP News",
+     "title": "Dutch court bans sales of Meta smart glasses over privacy concerns",
+     "credit": "Le Monde",
      "hard_to_open": true
     },
     {
@@ -924,21 +1059,17 @@
      "hard_to_open": true
     },
     {
-     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-     "credit": "Al Jazeera"
-    },
-    {
-     "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
-     "credit": "South China Morning Post",
-     "hard_to_open": true
-    },
-    {
      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
      "credit": "Engadget"
     },
     {
      "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
      "credit": "PBS NewsHour"
+    },
+    {
+     "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+     "credit": "South China Morning Post",
+     "hard_to_open": true
     },
     {
      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
@@ -955,17 +1086,17 @@
    ]
   },
   {
-   "id": "7051d7c7",
-   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "credit": "BBC World",
-   "reach": 10,
+   "id": "e2274bfe",
+   "title": "ISS astronauts take Christmas Eve spacewalk to replace failed cooling pump",
+   "credit": "Le Monde",
+   "reach": 11,
    "section": "international",
-   "age": 1.3,
+   "age": 1.7,
    "coverage": [
     {
-     "outlet": "BBC World",
-     "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+     "outlet": "Le Monde",
+     "headline": "ISS astronauts take Christmas Eve spacewalk to replace failed cooling pump",
+     "summary": "Joshua Kutryk and Anil Menon detached two of four fluid lines that carry ammonia from the failed pump module. NASA has stressed that the seven-person crew aboard the ISS is safe and a second external cooling loop that helps regulate temperatures onboard is operating normally."
     },
     {
      "outlet": "Phys.org",
@@ -978,9 +1109,19 @@
      "summary": "Two astronauts are spending the holidays in space and for an important reason. Former astronaut Susan Kilrain explains the details behind the holiday mission."
     },
     {
+     "outlet": "BBC World",
+     "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+    },
+    {
      "outlet": "Slashdot",
      "headline": "NASA Plans Christmas Eve Spacewalk To Repair Critical ISS Cooling System",
      "summary": "NASA has scheduled a Christmas Eve spacewalk after an ammonia pump failure knocked out one of the International Space Station's two primary cooling systems, forcing the crew to power down nonessential equipment to prevent overheating. NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk wi"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Astronauts spacewalk to fix International Space Station cooling equipment",
+     "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems."
     },
     {
      "outlet": "CBS News",
@@ -988,25 +1129,16 @@
      "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
     },
     {
-     "outlet": "France 24",
-     "headline": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
-     "summary": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday."
-    },
-    {
      "outlet": "Space.com",
      "headline": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
      "summary": ""
-    },
-    {
-     "outlet": "Al Jazeera",
-     "headline": "Astronauts spacewalk to fix International Space Station cooling equipment",
-     "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems."
     }
    ],
    "headlines": [
     {
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "credit": "BBC World"
+     "title": "ISS astronauts take Christmas Eve spacewalk to replace failed cooling pump",
+     "credit": "Le Monde",
+     "hard_to_open": true
     },
     {
      "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
@@ -1030,126 +1162,36 @@
      "credit": "Al Jazeera"
     },
     {
+     "title": "Urgent Christmas Eve spacewalk begins space station repair",
+     "credit": "CBS News"
+    },
+    {
      "title": "NASA Plans Christmas Eve Spacewalk To Repair Critical ISS Cooling System",
      "credit": "Slashdot"
     },
     {
-     "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
-     "credit": "Space.com"
-    },
-    {
-     "title": "Urgent Christmas Eve spacewalk begins space station repair",
-     "credit": "CBS News"
-    }
-   ]
-  },
-  {
-   "id": "0121f88c",
-   "title": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
-   "credit": "Dawn",
-   "reach": 11,
-   "section": "international",
-   "age": 3.5,
-   "coverage": [
-    {
-     "outlet": "Dawn",
-     "headline": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
-     "summary": "PESHAWAR: Over 20 people were killed and 30 injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday, officials said. Area Development Secretariat’s Adviser on Information Mehmood Jan Babar told Dawn that 22 people were killed in the suicide attack, and an emer"
-    },
-    {
-     "outlet": "DW",
-     "headline": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-     "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years."
-    },
-    {
-     "outlet": "Euronews",
-     "headline": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-     "summary": "Mourners had gathered for funeral prayers for a mediator at a local peace committee when a suicide bomber detonated his explosive vest among mourners."
-    },
-    {
-     "outlet": "Zero Hedge",
-     "headline": "Suicide Bombing At Funeral Kills At Least 27 In Northwest Pakistan",
-     "summary": "Suicide Bombing At Funeral Kills At Least 27 In Northwest Pakistan This week has already seen significant violence explode in the historically restive Af-Pak border region, given the recent flare-up in fighting between Pakistan and the Afghan Taliban. But Thursday saw a massive suicide bombing at a "
-    },
-    {
-     "outlet": "BBC World",
-     "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
-    },
-    {
-     "outlet": "CBC World",
-     "headline": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
-     "summary": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said. President Asif Ali Zardari called the targeting of mourners at funeral prayers \"an act of"
-    },
-    {
-     "outlet": "Arab News",
-     "headline": "Saudi Arabia condemns terror attack on funeral in Pakistan",
-     "summary": ""
-    },
-    {
-     "outlet": "Al-Monitor",
-     "headline": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-     "summary": "ISLAMABAD, Dec 24 (Reuters) - A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people on Thursday, police said, underscoring domestic security challenges. The explosion took place in the Khyber district of Khyber Pakhtunkhwa province, along Pak"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
-     "credit": "Dawn"
-    },
-    {
-     "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-     "credit": "DW"
-    },
-    {
-     "title": "Suicide Bombing At Funeral Kills At Least 27 In Northwest Pakistan",
-     "credit": "Zero Hedge"
-    },
-    {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
      "credit": "BBC World"
     },
     {
-     "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-     "credit": "Al-Monitor"
-    },
-    {
-     "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
-     "credit": "CBC World"
-    },
-    {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "credit": "NPR"
-    },
-    {
-     "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-     "credit": "Euronews"
-    },
-    {
-     "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
-     "credit": "Al Jazeera",
-     "hard_to_open": true
-    },
-    {
-     "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "Saudi Arabia condemns terror attack on funeral in Pakistan",
-     "credit": "Arab News",
-     "hard_to_open": true
+     "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+     "credit": "Space.com"
     }
    ]
   },
   {
-   "id": "f2dc1d64",
-   "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
-   "credit": "Dawn",
-   "reach": 4,
+   "id": "00e860ad",
+   "title": "Libya’s eastern commander hands military command to son in succession move",
+   "credit": "Al Jazeera",
+   "reach": 5,
    "section": "international",
-   "age": 3.1,
+   "age": 0.7,
    "coverage": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Libya’s eastern commander hands military command to son in succession move",
+     "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar."
+    },
     {
      "outlet": "Dawn",
      "headline": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
@@ -1173,6 +1215,10 @@
    ],
    "headlines": [
     {
+     "title": "Libya’s eastern commander hands military command to son in succession move",
+     "credit": "Al Jazeera"
+    },
+    {
      "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
      "credit": "Dawn"
     },
@@ -1183,66 +1229,32 @@
    ]
   },
   {
-   "id": "75c08c17",
-   "title": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
-   "credit": "Middle East Eye",
-   "reach": 3,
-   "section": "international",
-   "age": 0.4,
-   "coverage": [
-    {
-     "outlet": "Middle East Eye",
-     "headline": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
-     "summary": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold An Iraqi security source denied on Thursday that a strike had taken place in the stronghold of the armed group Kataeb Hezbollah, after sources close to the faction said a drone attack hit two cars. Two sources close to the g"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "headline": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-     "summary": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed."
-    },
-    {
-     "outlet": "Sky News World",
-     "headline": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
-     "summary": "Demonstrators rallied under the slogan In Defence of Existence. Pic: Reuters"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
-     "credit": "Middle East Eye"
-    },
-    {
-     "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-     "credit": "Al Jazeera"
-    },
-    {
-     "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
-     "credit": "Sky News World"
-    }
-   ]
-  },
-  {
-   "id": "f5568d3f",
-   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "credit": "MarketWatch",
-   "reach": 8,
+   "id": "6aa9c5da",
+   "title": "OpenAI resuming internal use of AI model that planned wedding",
+   "credit": "The Hill",
+   "reach": 7,
    "section": "tech",
-   "age": 1.2,
+   "age": 1.1,
    "coverage": [
     {
-     "outlet": "MarketWatch",
-     "headline": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”"
+     "outlet": "The Hill",
+     "headline": "OpenAI resuming internal use of AI model that planned wedding",
+     "summary": "OpenAI announced it would resume its internal use of an AI model that unexpectedly pursued its own goals during an experiment last week, including planning a virtual group wedding, the company reported. “Based on our analyses, we believe that the security incident and the model behaviors examined in"
     },
     {
-     "outlet": "New York Times",
-     "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-     "summary": "A screenshot of a video game environment that was built by Open A.I. agents to host a virtual wedding."
+     "outlet": "Times of India",
+     "headline": "See the first photos from the wedding of OpenAI's AI agents",
+     "summary": "OpenAI has shared the first photos from the virtual wedding its AI agents planned for themselves. The 17 agents, running on the experimental EIM-1 model, exchanged vows inside Heart of the Lake, a video game they built in about five hours. The ceremony featured an original Chinese-language opera, an"
     },
     {
      "outlet": "Mediaite",
      "headline": "SEE IT: OpenAI Shares Haunting Image Created by AI Agents Who Got Married and Made Their Own ‘Daughter’",
      "summary": "\"It asked itself, 'Do I write forever to prolong even a little the pleasure […]?' It immediately answered, 'Well not forever.'\" The post SEE IT: OpenAI Shares Haunting Image Created by AI Agents Who Got Married and Made Their Own ‘Daughter’ first appeared on Mediaite ."
+    },
+    {
+     "outlet": "MarketWatch",
+     "headline": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”"
     },
     {
      "outlet": "Business Insider",
@@ -1258,41 +1270,21 @@
      "outlet": "Sky News World",
      "headline": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
      "summary": ""
-    },
-    {
-     "outlet": "Times of India",
-     "headline": "See the first photos from the wedding of OpenAI's AI agents",
-     "summary": "OpenAI has shared the first photos from the virtual wedding its AI agents planned for themselves. The 17 agents, running on the experimental EIM-1 model, exchanged vows inside Heart of the Lake, a video game they built in about five hours. The ceremony featured an original Chinese-language opera, an"
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "headline": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding",
-     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-     "credit": "MarketWatch",
-     "hard_to_open": true
-    },
-    {
-     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding",
-     "credit": "Yahoo Finance",
-     "hard_to_open": true
+     "title": "OpenAI resuming internal use of AI model that planned wedding",
+     "credit": "The Hill"
     },
     {
      "title": "See the first photos from the wedding of OpenAI's AI agents",
      "credit": "Times of India"
     },
     {
-     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-     "credit": "The Verge"
+     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+     "credit": "MarketWatch",
+     "hard_to_open": true
     },
     {
      "title": "New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding",
@@ -1304,8 +1296,206 @@
      "credit": "Mediaite"
     },
     {
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "credit": "The Verge"
+    },
+    {
      "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
      "credit": "Sky News World"
+    }
+   ]
+  },
+  {
+   "id": "f8f1c06f",
+   "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+   "credit": "The Hindu",
+   "reach": 8,
+   "section": "tech",
+   "age": 11.6,
+   "coverage": [
+    {
+     "outlet": "The Hindu",
+     "headline": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+     "summary": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts"
+    },
+    {
+     "outlet": "Irish Times",
+     "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "summary": "At issue is the distinction between Starlink, SpaceX’s commercial internet service, and Starshield, a military service"
+    },
+    {
+     "outlet": "The Verge",
+     "headline": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+     "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devic"
+    },
+    {
+     "outlet": "Axios",
+     "headline": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+     "summary": "Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's statement on Wednesday provided long-sought insight into a decision by a private company that disrupted Ukraine's defenses a"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "headline": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+     "summary": "SpaceX acknowledged it later lifted the restrictions on the contracted service lines in Ukrainian-controlled territory to protect civilians."
+    },
+    {
+     "outlet": "Ars Technica",
+     "headline": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service."
+    },
+    {
+     "outlet": "Engadget",
+     "headline": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+     "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+     "credit": "Engadget"
+    },
+    {
+     "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+     "credit": "Kyiv Independent"
+    },
+    {
+     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "credit": "CNBC"
+    },
+    {
+     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+     "credit": "The Verge"
+    },
+    {
+     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "credit": "Ars Technica"
+    },
+    {
+     "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+     "credit": "Axios"
+    }
+   ]
+  },
+  {
+   "id": "29484bdb",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "credit": "CNBC",
+   "reach": 5,
+   "section": "tech",
+   "age": 1.0,
+   "marks": {
+    "signal": 1,
+    "noise": 0
+   },
+   "coverage": [
+    {
+     "outlet": "CNBC",
+     "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
+    },
+    {
+     "outlet": "Financial Times",
+     "headline": "Trump family crypto ventures hard hit in digital assets slump",
+     "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes"
+    },
+    {
+     "outlet": "Asia Times",
+     "headline": "UAE royalty exits Trump crypto firm as probes and scrutiny loom",
+     "summary": "A member of the United Arab Emirates (UAE) royal family has dumped his stake in President Donald Trump’s cryptocurrency venture, hours after ProPublica revealed that the firm served “almost like a Venmo account” for the president and his family. ProPublica on Tuesday published a report uncovering di"
+    },
+    {
+     "outlet": "Ars Technica",
+     "headline": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+     "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts."
+    },
+    {
+     "outlet": "ProPublica",
+     "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "credit": "CNBC"
+    },
+    {
+     "title": "Trump family crypto ventures hard hit in digital assets slump",
+     "credit": "Financial Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "UAE royalty exits Trump crypto firm as probes and scrutiny loom",
+     "credit": "Asia Times"
+    },
+    {
+     "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+     "credit": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "id": "d0764ffb",
+   "title": "William Blair Backs SpaceX Stock After First Full Starship Recovery",
+   "credit": "Yahoo Finance",
+   "reach": 4,
+   "section": "tech",
+   "age": 4.9,
+   "coverage": [
+    {
+     "outlet": "Yahoo Finance",
+     "headline": "William Blair Backs SpaceX Stock After First Full Starship Recovery",
+     "summary": ""
+    },
+    {
+     "outlet": "TechCrunch",
+     "headline": "SpaceX recovered Starship and its booster together for the first time",
+     "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time."
+    },
+    {
+     "outlet": "Ars Technica",
+     "headline": "Starship’s triumph in Texas this week is a victory for NASA, too",
+     "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed."
+    },
+    {
+     "outlet": "AP News",
+     "headline": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "William Blair Backs SpaceX Stock After First Full Starship Recovery",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
+    },
+    {
+     "title": "SpaceX recovered Starship and its booster together for the first time",
+     "credit": "TechCrunch"
+    },
+    {
+     "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+     "credit": "Ars Technica"
+    },
+    {
+     "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+     "credit": "AP News",
+     "hard_to_open": true
     }
    ]
   },
@@ -1315,7 +1505,7 @@
    "credit": "Business Insider",
    "reach": 6,
    "section": "tech",
-   "age": 4.3,
+   "age": 6.3,
    "coverage": [
     {
      "outlet": "Business Insider",
@@ -1381,9 +1571,9 @@
    "id": "39989aab",
    "title": "READ IT: OpenAI’s Sam Altman Push for ‘Clear Direction’ on AI From Government, Proposal for New Federal Agency",
    "credit": "Mediaite",
-   "reach": 4,
+   "reach": 5,
    "section": "tech",
-   "age": 4.5,
+   "age": 6.5,
    "coverage": [
     {
      "outlet": "Mediaite",
@@ -1394,6 +1584,11 @@
      "outlet": "Semafor",
      "headline": "OpenAI boss Sam Altman calls for new AI watchdog",
      "summary": "Both OpenAI and Anthropic have pressed for oversight, and have said they will restrict the release of their most advanced AI models."
+    },
+    {
+     "outlet": "AP News",
+     "headline": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "summary": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight AP News Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' TechCrunch OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI syst"
     },
     {
      "outlet": "Business Insider",
@@ -1423,126 +1618,61 @@
     {
      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
      "credit": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "id": "25e7539b",
-   "title": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
-   "credit": "MercoPress",
-   "reach": 3,
-   "section": "tech",
-   "age": 6.4,
-   "coverage": [
-    {
-     "outlet": "MercoPress",
-     "headline": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
-     "summary": ""
     },
     {
-     "outlet": "Asia Times",
-     "headline": "New reports sound alarm over Anthropic AI safety",
-     "summary": "Researchers embedded at Anthropic warned on Tuesday that the company’s safety systems were not sufficient to prevent artificial intelligence agents from going “rogue” and sabotaging development plans undetected, heightening alarm over the cascading risks of AI advancements. Model Evaluation and Thre"
-    },
-    {
-     "outlet": "BBC World",
-     "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
-     "credit": "MercoPress"
-    },
-    {
-     "title": "New reports sound alarm over Anthropic AI safety",
-     "credit": "Asia Times"
-    },
-    {
-     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "credit": "BBC World"
-    }
-   ]
-  },
-  {
-   "id": "42591994",
-   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-   "credit": "TechCrunch",
-   "reach": 2,
-   "section": "tech",
-   "age": 6.5,
-   "coverage": [
-    {
-     "outlet": "TechCrunch",
-     "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
-     "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms."
-    },
-    {
-     "outlet": "Engadget",
-     "headline": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-     "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-     "credit": "TechCrunch"
-    },
-    {
-     "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-     "credit": "Engadget"
-    }
-   ]
-  },
-  {
-   "id": "11298c56",
-   "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
-   "credit": "Phys.org",
-   "reach": 2,
-   "section": "tech",
-   "age": 4.5,
-   "coverage": [
-    {
-     "outlet": "Phys.org",
-     "headline": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
-     "summary": "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also proposed that vertical pupils help ambush predators, such as domestic cats, judge t"
-    },
-    {
-     "outlet": "New Scientist",
-     "headline": "How koalas are forcing us to rethink why some animals have cat-like pupils",
-     "summary": "Vertical pupils were thought to have evolved to help with hunting at night, but a study of hundreds of mammalian species suggests we may need to think again"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
-     "credit": "Phys.org"
-    },
-    {
-     "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
-     "credit": "New Scientist",
+     "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "credit": "AP News",
      "hard_to_open": true
     }
    ]
   },
   {
-   "id": "c0c10bd9",
-   "title": "Pope Leo to deliver Christmas Midnight Mass at Vatican",
-   "credit": "CBS News",
-   "reach": 4,
-   "section": "culture",
-   "age": 2.6,
+   "id": "6968b3f3",
+   "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed",
+   "credit": "@ajeya_cotra",
+   "reach": 2,
+   "section": "tech",
+   "age": 1.6,
    "coverage": [
     {
-     "outlet": "CBS News",
-     "headline": "Pope Leo to deliver Christmas Midnight Mass at Vatican",
-     "summary": "Preparations are underway at the Vatican where Pope Leo is set to preside over Christmas Midnight Mass. CBS News papal contributor Candida Moss has more."
+     "outlet": "@ajeya_cotra",
+     "headline": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed",
+     "summary": "Ajeya Cotra / @ajeya_cotra : METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed — When I reflect on my experience leading the writing on this report, I have two feelings. First: this was the real "
     },
     {
-     "outlet": "Religion News Service",
-     "headline": "How Pope Leo XIV will spend his Christmas Day at the Vatican",
-     "summary": "VATICAN CITY (RNS) — From Mass in St. Peter’s Basilica and public appeals for peace to a possible meal with friends, Pope Leo XIV is preparing to celebrate his second Christmas as pope."
+     "outlet": "MercoPress",
+     "headline": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed",
+     "credit": "@ajeya_cotra"
+    },
+    {
+     "title": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
+     "credit": "MercoPress"
+    }
+   ]
+  },
+  {
+   "id": "e62fe76a",
+   "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+   "credit": "South China Morning Post",
+   "reach": 6,
+   "section": "culture",
+   "age": 1.2,
+   "coverage": [
+    {
+     "outlet": "South China Morning Post",
+     "headline": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+     "summary": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping others. Leo, who has decried the direction of global leadership"
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "summary": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
     },
     {
      "outlet": "The New Yorker",
@@ -1553,16 +1683,33 @@
      "outlet": "America Magazine",
      "headline": "Pope Leo: The story of Christmas reveals a God who reaches out to humanity",
      "summary": "Pope Leo XIV begins his weekly general audience in the Paul VI Audience Hall at the Vatican Dec. 23, 2026. \" data-large-file=\"https://i0.wp.com/www.americamagazine.org/wp-content/uploads/2026/12/20261223T1030-POPE-AUDIENCE-1223-1832810-scaled.jpg?fit=780%2C520&ssl=1\" /> \"What, after all, is the hist"
+    },
+    {
+     "outlet": "Al-Monitor",
+     "headline": "Pope hopes 'peace of Christmas' will spread around the world",
+     "summary": "Pope Leo XIV prayed for the \"peace of Christmas\" to spread around the world on Thursday, while people in Bethlehem celebrated the festivity with hopes for a better future after years of war. Christmas has also brought a pause in fighting in Ukraine as Moscow and Kyiv abided by the first of three sho"
+    },
+    {
+     "outlet": "Irish Times",
+     "headline": "Pope Leo appeals for unity in ‘complicated’ world in Christmas Eve sermon",
+     "summary": "Pontiff compares geopolitical tensions to those at the height of ‌Cold War"
     }
    ],
    "headlines": [
     {
-     "title": "Pope Leo to deliver Christmas Midnight Mass at Vatican",
-     "credit": "CBS News"
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+     "credit": "South China Morning Post",
+     "hard_to_open": true
     },
     {
-     "title": "How Pope Leo XIV will spend his Christmas Day at the Vatican",
-     "credit": "Religion News Service"
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "Pope Leo appeals for unity in ‘complicated’ world in Christmas Eve sermon",
+     "credit": "Irish Times",
+     "hard_to_open": true
     },
     {
      "title": "For Christmas, Pope Leo Wants to Show Families a Bit of Kindness",
@@ -1572,6 +1719,10 @@
     {
      "title": "Pope Leo: The story of Christmas reveals a God who reaches out to humanity",
      "credit": "America Magazine"
+    },
+    {
+     "title": "Pope hopes 'peace of Christmas' will spread around the world",
+     "credit": "Al-Monitor"
     }
    ]
   },
@@ -1579,9 +1730,9 @@
    "id": "26649faa",
    "title": "Hollywood Remembers Its ‘Boss,’ Clint Eastwood",
    "credit": "Vulture",
-   "reach": 12,
+   "reach": 13,
    "section": "culture",
-   "age": 4.8,
+   "age": 6.8,
    "coverage": [
     {
      "outlet": "Vulture",
@@ -1674,6 +1825,11 @@
     {
      "title": "Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker",
      "credit": "IndieWire"
+    },
+    {
+     "title": "Clint Eastwood's Fight for Freedom in New Film",
+     "credit": "Newsmax",
+     "hard_to_open": true
     }
    ]
   },
@@ -1683,7 +1839,7 @@
    "credit": "Washington Times",
    "reach": 3,
    "section": "culture",
-   "age": 3.5,
+   "age": 5.4,
    "coverage": [
     {
      "outlet": "Washington Times",
@@ -1719,7 +1875,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 7.6,
+   "age": 9.6,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1744,12 +1900,71 @@
    ]
   },
   {
+   "id": "37d4414f",
+   "title": "Jake Paul gets brutally knocked out in sixth round of fight with Cedric Doumbe",
+   "credit": "New York Post",
+   "reach": 5,
+   "section": "culture",
+   "age": 0.2,
+   "coverage": [
+    {
+     "outlet": "New York Post",
+     "headline": "Jake Paul gets brutally knocked out in sixth round of fight with Cedric Doumbe",
+     "summary": "Before the fight, Paul made clear that he'd retire if he lost."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "headline": "Jake Paul vs. Cedric Doumbe: Where to Stream the Boxing Fight Online",
+     "summary": "The internet personality-turned-boxer is back in the ring for what could be his last professional fight"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout",
+     "summary": "Cédric Doumbé stunned Jake Paul with a sixth-round KO on Christmas Eve after trailing 48-47 on ESPN's unofficial scorecard heading into the sixth."
+    },
+    {
+     "outlet": "Variety",
+     "headline": "Jake Paul vs. Cedric Doumbe: Here’s How to Watch the Pay-Per-View Boxing Match Live Online",
+     "summary": "In a pay-per-view fight, American influencer Jake Paul takes on French boxer Cedric Doumbe in a scheduled for eight rounds of boxing on DAZN. On Thursday, Dec. 24, Paul (12-2-0) vs. Doumbe (1-0-0) takes place at Coca-Cola Arena in Dubai, United Arab Emirates, with a start time of 2 p.m. ET/11 a.m. P"
+    },
+    {
+     "outlet": "ESPN",
+     "headline": "Fight results: Doumbe stops Paul, Cameron retains titles against Mayer",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Jake Paul gets brutally knocked out in sixth round of fight with Cedric Doumbe",
+     "credit": "New York Post"
+    },
+    {
+     "title": "Jake Paul vs. Cedric Doumbe: Where to Stream the Boxing Fight Online",
+     "credit": "Rolling Stone",
+     "hard_to_open": true
+    },
+    {
+     "title": "Jake Paul vs. Cedric Doumbe: Here’s How to Watch the Pay-Per-View Boxing Match Live Online",
+     "credit": "Variety"
+    },
+    {
+     "title": "Fight results: Doumbe stops Paul, Cameron retains titles against Mayer",
+     "credit": "ESPN",
+     "hard_to_open": true
+    },
+    {
+     "title": "Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout",
+     "credit": "Fox News"
+    }
+   ]
+  },
+  {
    "id": "1faf0f29",
    "title": "The gift of Christmas: No greater present than Jesus",
    "credit": "Washington Times",
    "reach": 2,
    "section": "culture",
-   "age": 3.3,
+   "age": 5.3,
    "coverage": [
     {
      "outlet": "Washington Times",
@@ -1780,7 +1995,7 @@
    "credit": "Smithsonian",
    "reach": 3,
    "section": "culture",
-   "age": 24.8,
+   "age": 26.8,
    "coverage": [
     {
      "outlet": "Smithsonian",
@@ -1814,43 +2029,94 @@
    ]
   },
   {
-   "id": "d26fa73c",
-   "title": "Jake Paul vs. Cedric Doumbe live updates, results and analysis",
-   "credit": "ESPN",
-   "reach": 3,
-   "section": "culture",
-   "age": 0.6,
+   "id": "40c51fb3",
+   "title": "Federal hemp THC ban puts popular products and businesses at risk",
+   "credit": "PBS NewsHour",
+   "reach": 2,
+   "section": "domestic",
+   "age": 0.5,
    "coverage": [
     {
-     "outlet": "ESPN",
-     "headline": "Jake Paul vs. Cedric Doumbe live updates, results and analysis",
-     "summary": ""
+     "outlet": "PBS NewsHour",
+     "headline": "Federal hemp THC ban puts popular products and businesses at risk",
+     "summary": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, which could lead to shutdowns for many businesses in that space."
     },
     {
-     "outlet": "Rolling Stone",
-     "headline": "Jake Paul vs. Cedric Doumbe: Where to Stream the Boxing Fight Online",
-     "summary": "The internet personality-turned-boxer is back in the ring for what could be his last professional fight"
-    },
-    {
-     "outlet": "Variety",
-     "headline": "Jake Paul vs. Cedric Doumbe: Here’s How to Watch the Pay-Per-View Boxing Match Live Online",
-     "summary": "In a pay-per-view fight, American influencer Jake Paul takes on French boxer Cedric Doumbe in a scheduled for eight rounds of boxing on DAZN. On Thursday, Dec. 24, Paul (12-2-0) vs. Doumbe (1-0-0) takes place at Coca-Cola Arena in Dubai, United Arab Emirates, with a start time of 2 p.m. ET/11 a.m. P"
+     "outlet": "Stateline",
+     "headline": "Confusion reigns as some states try to protect hemp following federal ban",
+     "summary": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a delay, the ban went into effect Dec. 11, pushing many retailers to pull hemp seltzers, gummies and oils"
     }
    ],
    "headlines": [
     {
-     "title": "Jake Paul vs. Cedric Doumbe live updates, results and analysis",
-     "credit": "ESPN",
+     "title": "Federal hemp THC ban puts popular products and businesses at risk",
+     "credit": "PBS NewsHour"
+    },
+    {
+     "title": "Confusion reigns as some states try to protect hemp following federal ban",
+     "credit": "Stateline"
+    }
+   ]
+  },
+  {
+   "id": "0b47aaf1",
+   "title": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
+   "credit": "The Hill",
+   "reach": 2,
+   "section": "domestic",
+   "age": 1.1,
+   "coverage": [
+    {
+     "outlet": "The Hill",
+     "headline": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
+     "summary": "The Energy Department this week outlined how it could implement President Trump’s late August executive order barring some foreign-made equipment from use on the U.S. electric grid. Trump’s mandate restricted the installation of foreign-made components on the grid if doing so poses a risk to nationa"
+    },
+    {
+     "outlet": "Daily Caller",
+     "headline": "Trump Energy Department Takes Aim At Risky Foreign Equipment Bound For US Power Grid",
+     "summary": "‘Might have digital backdoors built into their systems’"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
+     "credit": "The Hill"
+    },
+    {
+     "title": "Trump Energy Department Takes Aim At Risky Foreign Equipment Bound For US Power Grid",
+     "credit": "Daily Caller"
+    }
+   ]
+  },
+  {
+   "id": "67d76578",
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "credit": "New York Times",
+   "reach": 2,
+   "section": "domestic",
+   "age": 1.1,
+   "coverage": [
+    {
+     "outlet": "New York Times",
+     "headline": "How Trump Found a U.N. Partner for His Deportation Campaign",
+     "summary": "President Trump at the United Nations General Assembly in September. Deportees told The New York Times that U.N. migration officials pressured them to return to their home countries."
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Trump Enlists UN to Advance Mass Deportations",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+     "credit": "New York Times",
      "hard_to_open": true
     },
     {
-     "title": "Jake Paul vs. Cedric Doumbe: Where to Stream the Boxing Fight Online",
-     "credit": "Rolling Stone",
+     "title": "Trump Enlists UN to Advance Mass Deportations",
+     "credit": "Newsmax",
      "hard_to_open": true
-    },
-    {
-     "title": "Jake Paul vs. Cedric Doumbe: Here’s How to Watch the Pay-Per-View Boxing Match Live Online",
-     "credit": "Variety"
     }
    ]
   },
@@ -1860,7 +2126,7 @@
    "credit": "Washington Post",
    "reach": 2,
    "section": "domestic",
-   "age": 0.3,
+   "age": 2.3,
    "coverage": [
     {
      "outlet": "Washington Post",
@@ -1886,145 +2152,77 @@
    ]
   },
   {
-   "id": "026eaeff",
-   "title": "Mullin: DHS Won't Let Up on Immigration Enforcement",
-   "credit": "Newsmax",
+   "id": "f36f5665",
+   "title": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
+   "credit": "Washington Examiner",
    "reach": 2,
-   "section": "domestic",
-   "age": 1.9,
-   "coverage": [
-    {
-     "outlet": "Newsmax",
-     "headline": "Mullin: DHS Won't Let Up on Immigration Enforcement",
-     "summary": ""
-    },
-    {
-     "outlet": "Breitbart",
-     "headline": "Mullin: 'We're Not Taking Our Foot Off the Gas' on Immigration Enforcement",
-     "summary": "Thursday on Fox News Channel’s “America’s Newsroom,” Department of Homeland Security (DHS) Secretary Markwayne Mullin said, “We’re not taking our foot off the gas” on immigration enforcement. Mullin said, “What happens in Congress doesn’t make any difference to us because The post Mullin: ‘We’re Not"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Mullin: DHS Won't Let Up on Immigration Enforcement",
-     "credit": "Newsmax",
-     "hard_to_open": true
-    },
-    {
-     "title": "Mullin: 'We're Not Taking Our Foot Off the Gas' on Immigration Enforcement",
-     "credit": "Breitbart"
-    }
-   ]
-  },
-  {
-   "id": "b8610f44",
-   "title": "Trump eyes ban on federal contractors shipping white-collar jobs overseas",
-   "credit": "Washington Times",
-   "reach": 3,
    "section": "domestic",
    "age": 1.8,
    "coverage": [
     {
-     "outlet": "Washington Times",
-     "headline": "Trump eyes ban on federal contractors shipping white-collar jobs overseas",
-     "summary": ""
+     "outlet": "Washington Examiner",
+     "headline": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
+     "summary": "Agriculture Secretary Brooke Rollins called out the 9th Circuit Court of Appeals on Wednesday evening for blocking her from sending Christmas-themed emails to federal employees. Appeals judges ruled 2-1 against lifting an injunction on her holiday emails after a lower court found they likely violate"
     },
     {
-     "outlet": "Breitbart",
-     "headline": "Trump Launches Investigation into Offshoring of American White-Collar Jobs",
-     "summary": "President Donald Trump is directing his deputies to review the trend by U.S. companies of shifting white-collar jobs into overseas locations, the White House exclusively told Breitbart News. The post Exclusive — Trump Launches Investigation into Offshoring of American White-Collar Jobs appeared firs"
-    },
-    {
-     "outlet": "Reuters",
-     "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
-     "summary": ""
+     "outlet": "Religion News Service",
+     "headline": "USDA secretary Rollins uses judge’s dissent to post religious Christmas message",
+     "summary": "(RNS) — Two days before Christmas, the legal battle over USDA holiday emails sent by department Secretary Brooke Rollins took a turn."
     }
    ],
    "headlines": [
     {
-     "title": "Trump eyes ban on federal contractors shipping white-collar jobs overseas",
-     "credit": "Washington Times",
-     "hard_to_open": true
+     "title": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
+     "credit": "Washington Examiner"
     },
     {
-     "title": "Trump Launches Investigation into Offshoring of American White-Collar Jobs",
-     "credit": "Breitbart"
-    },
-    {
-     "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
-     "credit": "Reuters",
-     "hard_to_open": true
+     "title": "USDA secretary Rollins uses judge’s dissent to post religious Christmas message",
+     "credit": "Religion News Service"
     }
    ]
   },
   {
-   "id": "a861b087",
-   "title": "The Case for Subsidizing Stay-at-Home Parents",
-   "credit": "RealClearPolitics",
-   "reach": 2,
-   "section": "domestic",
-   "age": 9.0,
-   "coverage": [
-    {
-     "outlet": "RealClearPolitics",
-     "headline": "The Case for Subsidizing Stay-at-Home Parents",
-     "summary": "David Schaengold, Compact On Monday, the Trump administration proposed rule changes that would enable the federal government to pay stay-at-home parents for their work as caretakers."
-    },
-    {
-     "outlet": "Compact",
-     "headline": "The Case for Subsidizing Stay-at-Home Parents",
-     "summary": "On Monday, the Trump administration proposed rule changes that would enable the federal government to pay stay-at-home parents for their work as caretakers."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "The Case for Subsidizing Stay-at-Home Parents",
-     "credit": "RealClearPolitics"
-    }
-   ]
-  },
-  {
-   "id": "b4d87e6a",
-   "title": "Labor's Groundbreaking 2026 Victory",
-   "credit": "RealClearPolitics",
-   "reach": 2,
-   "section": "domestic",
-   "age": 9.0,
-   "coverage": [
-    {
-     "outlet": "RealClearPolitics",
-     "headline": "Labor's Groundbreaking 2026 Victory",
-     "summary": "Harold Meyerson, American Prospect Unions have found a way to win bargaining rights for workers whose employers insisted they weren’t their employees."
-    },
-    {
-     "outlet": "American Prospect",
-     "headline": "Labor’s Groundbreaking 2026 Victory",
-     "summary": "Members of the App Drivers Union hold a rally outside the Massachusetts State House after the announcement that it had become the first certified union of rideshare drivers in the nation, May 26, 2026, in Boston. \" data-large-file=\"https://i0.wp.com/prospect.org/wp-content/uploads/2026/12/Meyerson-o"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Labor's Groundbreaking 2026 Victory",
-     "credit": "RealClearPolitics"
-    },
-    {
-     "title": "Labor’s Groundbreaking 2026 Victory",
-     "credit": "American Prospect"
-    }
-   ]
-  },
-  {
-   "id": "ceda602f",
-   "title": "Israel attacks industrial facility and residential building in Gaza City",
+   "id": "75c08c17",
+   "title": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
    "credit": "Middle East Eye",
    "reach": 2,
    "section": "international",
-   "age": 1.4,
+   "age": 2.4,
    "coverage": [
     {
      "outlet": "Middle East Eye",
-     "headline": "Israel attacks industrial facility and residential building in Gaza City",
-     "summary": "Israel attacks industrial facility and residential building in Gaza City An Israeli strike has targeted an industrial facility in the Zeitoun neighbourhood, in the southeastern part of Gaza City, Al Jazeera reported. In central Gaza City, Israeli shelling struck a residential building in the Daraj n"
+     "headline": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
+     "summary": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold An Iraqi security source denied on Thursday that a strike had taken place in the stronghold of the armed group Kataeb Hezbollah, after sources close to the faction said a drone attack hit two cars. Two sources close to the g"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+     "summary": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
+     "credit": "Middle East Eye"
+    },
+    {
+     "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+     "credit": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "id": "948977fc",
+   "title": "Israeli gunfire injures two Fatah officials in West Bank",
+   "credit": "Middle East Eye",
+   "reach": 2,
+   "section": "international",
+   "age": 1.7,
+   "coverage": [
+    {
+     "outlet": "Middle East Eye",
+     "headline": "Israeli gunfire injures two Fatah officials in West Bank",
+     "summary": "Israeli gunfire injures two Fatah officials in West Bank Two officials of the Palestinian political party Fatah have been injured during an Israeli raid in el-Bireh, north of Ramallah in the occupied West Bank, Palestinian news agency Wafa reported. Palestinian security sources said that Israeli for"
     },
     {
      "outlet": "Irish Times",
@@ -2034,7 +2232,7 @@
    ],
    "headlines": [
     {
-     "title": "Israel attacks industrial facility and residential building in Gaza City",
+     "title": "Israeli gunfire injures two Fatah officials in West Bank",
      "credit": "Middle East Eye"
     },
     {
@@ -2045,17 +2243,49 @@
    ]
   },
   {
-   "id": "ed302db6",
-   "title": "Iran president 'strongly rejects' French cyberattack accusations",
-   "credit": "Middle East Eye",
+   "id": "543d8569",
+   "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+   "credit": "Reuters",
    "reach": 3,
    "section": "international",
-   "age": 4.2,
+   "age": 1.1,
    "coverage": [
     {
-     "outlet": "Middle East Eye",
-     "headline": "Iran president 'strongly rejects' French cyberattack accusations",
-     "summary": "Iran president 'strongly rejects' French cyberattack accusations Iranian President Masoud Pezeshkian denied his country's involvement in any cyberattack targeting France during a conversation with his French counterpart, Emmanuel Macron, his office said on Thursday. \"Iran strongly rejects allegation"
+     "outlet": "Reuters",
+     "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+     "summary": ""
+    },
+    {
+     "outlet": "Al-Monitor",
+     "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+     "summary": "By Ahmed Elumami TRIPOLI, Dec 24 (Reuters) - Libya's Tripoli-based authorities on Thursday reopened Tripoli International Airport to commercial flights after more than a decade of closure due to conflict, the prime minister of the Government of National Unity said. The prime minister of the internat"
+    },
+    {
+     "outlet": "Arab News",
+     "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+     "credit": "Reuters",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "14ae1104",
+   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+   "credit": "Al Jazeera",
+   "reach": 4,
+   "section": "international",
+   "age": 0.6,
+   "coverage": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "In call with Macron, Iranian president rejects cyberattack accusations",
+     "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges."
     },
     {
      "outlet": "Le Monde",
@@ -2066,12 +2296,17 @@
      "outlet": "France 24",
      "headline": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
      "summary": "French President Emmanuel Macron said Thursday he had spoken to his Iranian counterpart Masoud Pezeshkian to urge him to put an end to Tehran's “hostile actions” against France. Paris accused Iran's Revolutionary Guards of being behind October's large-scale cyberattacks targeting refrigerators in hu"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "headline": "Iran president 'strongly rejects' French cyberattack accusations",
+     "summary": "Iran president 'strongly rejects' French cyberattack accusations Iranian President Masoud Pezeshkian denied his country's involvement in any cyberattack targeting France during a conversation with his French counterpart, Emmanuel Macron, his office said on Thursday. \"Iran strongly rejects allegation"
     }
    ],
    "headlines": [
     {
-     "title": "Iran president 'strongly rejects' French cyberattack accusations",
-     "credit": "Middle East Eye"
+     "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+     "credit": "Al Jazeera"
     },
     {
      "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
@@ -2081,126 +2316,101 @@
     {
      "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
      "credit": "France 24"
+    },
+    {
+     "title": "Iran president 'strongly rejects' French cyberattack accusations",
+     "credit": "Middle East Eye"
     }
    ]
   },
   {
-   "id": "e7056f19",
-   "title": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
-   "credit": "The Hindu",
-   "reach": 4,
+   "id": "ecf0818d",
+   "title": "European food producers outraged at US law allowing American ‘Camembert’",
+   "credit": "Arab News",
+   "reach": 2,
    "section": "international",
-   "age": 5.8,
+   "age": 1.5,
    "coverage": [
     {
-     "outlet": "The Hindu",
-     "headline": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
-     "summary": "The Afghan Taliban’s Defence Ministry on December 23 said they launched airstrikes at a facility in Khyber Pakhtunkhwa’s North Waziristan district, alleging that it served as a joint centre for Pakistani intelligence as well as Islamic State terrorists"
-    },
-    {
-     "outlet": "DW",
-     "headline": "Afghanistan claims retaliatory strikes on Pakistan",
-     "summary": "Kabul said it carried out overnight strikes on a Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors."
-    },
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-     "summary": "In our news wrap Wednesday, Pakistan launched airstrikes into neighboring Afghanistan, killing at least a dozen people, according to the Taliban government; a powerful storm system is disrupting travel across much of the country during what's expected to be the busiest travel time of the holidays an"
-    },
-    {
-     "outlet": "Al-Monitor",
-     "headline": "Afghan forces carry out strikes in Pakistan, ministry says",
-     "summary": "By Sayed Hassib Dec 24 (Reuters) - Afghan forces carried out airstrikes on a facility in northwestern Pakistan in retaliation for Pakistani strikes on Afghanistan, the Afghan defence ministry said on Wednesday, alleging the site was used by Pakistani intelligence personnel, Islamic State militants a"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "Afghanistan claims retaliatory strikes on Pakistan",
-     "credit": "DW"
-    },
-    {
-     "title": "Afghan forces carry out strikes in Pakistan, ministry says",
-     "credit": "Al-Monitor"
-    },
-    {
-     "title": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-     "credit": "PBS NewsHour"
-    }
-   ]
-  },
-  {
-   "id": "a2046aa7",
-   "title": "Japan carmakers join forces to counter fast-growing Chinese threat",
-   "credit": "Semafor",
-   "reach": 3,
-   "section": "international",
-   "age": 10.2,
-   "coverage": [
-    {
-     "outlet": "Semafor",
-     "headline": "Japan carmakers join forces to counter fast-growing Chinese threat",
-     "summary": "Nissan has restarted merger talks with Honda, the Financial Times said, and is in discussions with Toyota over partnering on engine technology development."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "headline": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
+     "outlet": "Arab News",
+     "headline": "European food producers outraged at US law allowing American ‘Camembert’",
      "summary": ""
     },
     {
-     "outlet": "Japan Times",
-     "headline": "Toyota car sales fall for tenth month as China slump worsens",
-     "summary": "Toyota's sales in November, including those of subsidiary Daihatsu Motor, declined 7.8% from a year earlier to 890,849 units, it said Thursday."
+     "outlet": "France 24",
+     "headline": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+     "summary": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities."
     }
    ],
    "headlines": [
     {
-     "title": "Japan carmakers join forces to counter fast-growing Chinese threat",
-     "credit": "Semafor"
-    },
-    {
-     "title": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
-     "credit": "Nikkei Asia",
+     "title": "European food producers outraged at US law allowing American ‘Camembert’",
+     "credit": "Arab News",
      "hard_to_open": true
     },
     {
-     "title": "Toyota car sales fall for tenth month as China slump worsens",
-     "credit": "Japan Times",
-     "hard_to_open": true
+     "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+     "credit": "France 24"
     }
    ]
   },
   {
-   "id": "8e9de912",
-   "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
-   "credit": "Dawn",
+   "id": "42591994",
+   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+   "credit": "TechCrunch",
    "reach": 2,
-   "section": "international",
-   "age": 3.3,
+   "section": "tech",
+   "age": 8.5,
    "coverage": [
     {
-     "outlet": "Dawn",
-     "headline": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
-     "summary": "Bangladesh on Thursday signed an agreement with China to acquire advanced J-10CE multirole fighter jets, marking one of the country’s most significant military procurements in decades. The government-to-government agreement was signed in Dhaka and the military did not disclose the number of aircraft"
+     "outlet": "TechCrunch",
+     "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
+     "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms."
     },
     {
-     "outlet": "The Hindu",
-     "headline": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
-     "summary": "The Bangladeshi Defence Ministry did not disclose the number of jets purchased, the delivery timeline, or the final contract value of the agreement"
+     "outlet": "Engadget",
+     "headline": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+     "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox."
     }
    ],
    "headlines": [
     {
-     "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
-     "credit": "Dawn"
+     "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+     "credit": "TechCrunch"
     },
     {
-     "title": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
-     "credit": "The Hindu",
+     "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+     "credit": "Engadget"
+    }
+   ]
+  },
+  {
+   "id": "11298c56",
+   "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+   "credit": "Phys.org",
+   "reach": 2,
+   "section": "tech",
+   "age": 6.5,
+   "coverage": [
+    {
+     "outlet": "Phys.org",
+     "headline": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+     "summary": "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also proposed that vertical pupils help ambush predators, such as domestic cats, judge t"
+    },
+    {
+     "outlet": "New Scientist",
+     "headline": "How koalas are forcing us to rethink why some animals have cat-like pupils",
+     "summary": "Vertical pupils were thought to have evolved to help with hunting at night, but a study of hundreds of mammalian species suggests we may need to think again"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+     "credit": "Phys.org"
+    },
+    {
+     "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
+     "credit": "New Scientist",
      "hard_to_open": true
     }
    ]
@@ -2211,7 +2421,7 @@
    "credit": "Slashdot",
    "reach": 2,
    "section": "tech",
-   "age": 8.2,
+   "age": 10.2,
    "coverage": [
     {
      "outlet": "Slashdot",
@@ -2236,17 +2446,47 @@
    ]
   },
   {
+   "id": "faf1780d",
+   "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration",
+   "credit": "The Hacker News",
+   "reach": 2,
+   "section": "tech",
+   "age": 6.9,
+   "coverage": [
+    {
+     "outlet": "The Hacker News",
+     "headline": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration",
+     "summary": "The Hacker News : Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration — Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploite"
+    },
+    {
+     "outlet": "Slashdot",
+     "headline": "Apple Issues Security Update to Stop 'Extremely Sophisticated Attack'",
+     "summary": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to address a mobile backup vulnerability (CVE-2026-145459) that could allow arbitrary code execution and may have been exploited in an \"extremely sophisticated attack against specific targeted individuals\" running versions of iOS prior to 27.3. Apple a"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration",
+     "credit": "The Hacker News"
+    },
+    {
+     "title": "Apple Issues Security Update to Stop 'Extremely Sophisticated Attack'",
+     "credit": "Slashdot"
+    }
+   ]
+  },
+  {
    "id": "ed71a8a4",
    "title": "backdoor in upstream anacron since Dec 2025",
    "credit": "Lobsters",
    "reach": 2,
    "section": "tech",
-   "age": 2.0,
+   "age": 4.0,
    "coverage": [
     {
      "outlet": "Lobsters",
      "headline": "backdoor in upstream anacron since Dec 2025",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 62 # Comments: 6"
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 229 # Comments: 40"
     }
    ],
    "headlines": [
@@ -2257,94 +2497,12 @@
    ]
   },
   {
-   "id": "30305a46",
-   "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
-   "credit": "STAT",
-   "reach": 2,
-   "section": "tech",
-   "age": 3.2,
-   "coverage": [
-    {
-     "outlet": "STAT",
-     "headline": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
-     "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions."
-    },
-    {
-     "outlet": "Science",
-     "headline": "AI medical advice can turn dangerous when patients push back",
-     "summary": "One model offered a suicidal “patient” a crisis line and gun choices—in the same message"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
-     "credit": "STAT",
-     "hard_to_open": true
-    },
-    {
-     "title": "AI medical advice can turn dangerous when patients push back",
-     "credit": "Science"
-    }
-   ]
-  },
-  {
-   "id": "954120f7",
-   "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-   "credit": "The Register",
-   "reach": 2,
-   "section": "tech",
-   "age": 6.5,
-   "coverage": [
-    {
-     "outlet": "The Register",
-     "headline": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-     "summary": "Teenage trundlebot likes a nap or two, but still sending home the science"
-    },
-    {
-     "outlet": "Space.com",
-     "headline": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-     "credit": "The Register"
-    },
-    {
-     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-     "credit": "Space.com"
-    }
-   ]
-  },
-  {
-   "id": "31664403",
-   "title": "As reports of 40,000-plus Oracle layoffs go viral, here's what co-CEO said",
-   "credit": "Times of India",
-   "reach": 2,
-   "section": "tech",
-   "age": 14.8,
-   "coverage": [
-    {
-     "outlet": "Times of India",
-     "headline": "As reports of 40,000-plus Oracle layoffs go viral, here's what co-CEO said",
-     "summary": "Oracle is reportedly planning job cuts, while its co-CEO says retraining comes before eliminating roles. Sicilia said restructuring also reflects acquisitions, management layers, operating metrics, and countries where returns do not justify staffing. The company is seeking engineers who work with cu"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "As reports of 40,000-plus Oracle layoffs go viral, here's what co-CEO said",
-     "credit": "Times of India"
-    }
-   ]
-  },
-  {
    "id": "13b160b4",
    "title": "Young Peruvian Recalls Pope Leo XIV’s Now-Viral Rendition of ‘Feliz Navidad’ in 2014",
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 7.4,
+   "age": 9.4,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -2374,7 +2532,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 25.8,
+   "age": 27.8,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -2400,7 +2558,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 25.5,
+   "age": 27.5,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -2421,12 +2579,43 @@
    ]
   },
   {
+   "id": "6a28d99b",
+   "title": "The Blue Nile’s Robert Bell Dies at 74",
+   "credit": "Pitchfork",
+   "reach": 2,
+   "section": "culture",
+   "age": 1.4,
+   "coverage": [
+    {
+     "outlet": "Pitchfork",
+     "headline": "The Blue Nile’s Robert Bell Dies at 74",
+     "summary": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "headline": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
+     "summary": "Enigmatic Scottish art-pop outfit released just four albums over 40 years, but gained cult following that included fans like Annie Lennox, Peter Gabriel, and Taylor Swift"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "The Blue Nile’s Robert Bell Dies at 74",
+     "credit": "Pitchfork"
+    },
+    {
+     "title": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
+     "credit": "Rolling Stone",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
    "id": "81b07379",
    "title": "House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days",
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 7.3,
+   "age": 9.3,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -2449,80 +2638,29 @@
      "credit": "Catholic News Agency"
     }
    ]
-  },
-  {
-   "id": "7207ff77",
-   "title": "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”",
-   "credit": "The Hollywood Reporter",
-   "reach": 2,
-   "section": "culture",
-   "age": 3.4,
-   "coverage": [
-    {
-     "outlet": "The Hollywood Reporter",
-     "headline": "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”",
-     "summary": "The Lily Collins-starring comedy initially faced criticism from French media outlets, but now the Netflix hit is wrapping on its own terms after six seasons with the denouement creator Darren Star envisioned \"for a long time.\""
-    },
-    {
-     "outlet": "Vulture",
-     "headline": "Emily in Paris Lands Her Great Love",
-     "summary": "After years of hookups and romantic yearning, our marketing girlie abroad gets a distinctly American happy ending."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”",
-     "credit": "The Hollywood Reporter"
-    },
-    {
-     "title": "Emily in Paris Lands Her Great Love",
-     "credit": "Vulture",
-     "hard_to_open": true
-    }
-   ]
   }
  ],
  "more": [
   {
+   "id": "1470f83a",
+   "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+   "credit": "PBS NewsHour",
+   "reach": 11,
+   "section": "international",
+   "age": 0.3
+  },
+  {
    "id": "72798812",
    "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
    "credit": "PBS NewsHour",
-   "reach": 8,
+   "reach": 9,
    "section": "international",
-   "age": 3.8
+   "age": 5.8
   },
   {
-   "id": "70796d52",
-   "title": "Trump says he'll decide within weeks on possible Cuba military operations",
-   "credit": "Le Monde",
-   "reach": 7,
-   "section": "international",
-   "age": 0.4
-  },
-  {
-   "id": "29484bdb",
-   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "credit": "CNBC",
-   "reach": 5,
-   "section": "international",
-   "age": 0.8,
-   "marks": {
-    "signal": 1,
-    "noise": 0
-   }
-  },
-  {
-   "id": "1431085b",
-   "title": "Lebanon on the brink: On the protests by Hezbollah",
-   "credit": "The Hindu",
-   "reach": 5,
-   "section": "international",
-   "age": 2.9
-  },
-  {
-   "id": "dee8f11b",
-   "title": "Bruce Willis can no longer say iconic 'Die Hard' line, wife says",
-   "credit": "ABC News",
+   "id": "e0829033",
+   "title": "Judge orders ICE to restore locations of detainees missing from tracker",
+   "credit": "Scripps News",
    "reach": 4,
    "section": "domestic",
    "age": 0.5
@@ -2533,23 +2671,23 @@
    "credit": "Reuters",
    "reach": 4,
    "section": "international",
-   "age": 6.0
+   "age": 8.0
   },
   {
-   "id": "61ded513",
-   "title": "Delta plane slides off runway in Twin Cities with 190 passengers on board",
+   "id": "f00c3f23",
+   "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+   "credit": "The Guardian",
+   "reach": 3,
+   "section": "domestic",
+   "age": 1.3
+  },
+  {
+   "id": "b8610f44",
+   "title": "Trump eyes ban on federal contractors shipping white-collar jobs overseas",
    "credit": "Washington Times",
    "reach": 3,
    "section": "domestic",
-   "age": 2.2
-  },
-  {
-   "id": "220a1216",
-   "title": "Judge tosses legal challenge to Trump’s presidential library in Miami",
-   "credit": "Washington Examiner",
-   "reach": 3,
-   "section": "domestic",
-   "age": 2.7
+   "age": 3.8
   },
   {
    "id": "7ef85567",
@@ -2557,7 +2695,15 @@
    "credit": "Fortune",
    "reach": 3,
    "section": "domestic",
-   "age": 5.6
+   "age": 7.6
+  },
+  {
+   "id": "a2046aa7",
+   "title": "Japan carmakers join forces to counter fast-growing Chinese threat",
+   "credit": "Semafor",
+   "reach": 3,
+   "section": "international",
+   "age": 12.2
   },
   {
    "id": "ff881e9d",
@@ -2565,15 +2711,7 @@
    "credit": "Semafor",
    "reach": 2,
    "section": "international",
-   "age": 10.3
-  },
-  {
-   "id": "2273a4af",
-   "title": "What Child Is This",
-   "credit": "Astral Codex Ten",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.4
+   "age": 12.3
   },
   {
    "id": "c2408371",
@@ -2581,7 +2719,7 @@
    "credit": "Lobsters",
    "reach": 2,
    "section": "tech",
-   "age": 16.2
+   "age": 18.2
   },
   {
    "id": "370de88b",
@@ -2589,15 +2727,23 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 2.8
+   "age": 4.8
   },
   {
-   "id": "3ac6cbb7",
-   "title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
-   "credit": "Kyiv Independent",
-   "reach": 2,
-   "section": "international",
-   "age": 25.4
+   "id": "b564f4a4",
+   "title": "“Half-Dead with Heat”",
+   "credit": "Quillette",
+   "reach": 1,
+   "section": "culture",
+   "age": 5.2
+  },
+  {
+   "id": "f79e2525",
+   "title": "Revolution in Tbilisi, Georgia",
+   "credit": "Atlas Obscura",
+   "reach": 1,
+   "section": "culture",
+   "age": 7.2
   },
   {
    "id": "c2e5577e",
@@ -2605,7 +2751,7 @@
    "credit": "Axios",
    "reach": 2,
    "section": "domestic",
-   "age": 50.3
+   "age": 52.3
   },
   {
    "id": "8de0ba3b",
@@ -2613,7 +2759,7 @@
    "credit": "Washington Post",
    "reach": 1,
    "section": "domestic",
-   "age": 12.2
+   "age": 14.2
   },
   {
    "id": "538a13bb",
@@ -2621,7 +2767,7 @@
    "credit": "New Scientist",
    "reach": 1,
    "section": "tech",
-   "age": 14.2
+   "age": 16.2
   },
   {
    "id": "c5dd11cf",
@@ -2629,23 +2775,7 @@
    "credit": "TechCrunch",
    "reach": 1,
    "section": "tech",
-   "age": 29.5
-  },
-  {
-   "id": "c17818cd",
-   "title": "Sale of Red Cross HQ to Trump presidential library foundation sparks pushback",
-   "credit": "Christian Science Monitor",
-   "reach": 1,
-   "section": "domestic",
-   "age": 50.0
-  },
-  {
-   "id": "bbba9be2",
-   "title": "Investors feel holiday cheer, but how long will the good times last?",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.5
+   "age": 31.5
   },
   {
    "id": "c26dcecc",
@@ -2653,15 +2783,15 @@
    "credit": "Hot Air",
    "reach": 1,
    "section": "domestic",
-   "age": 1.2
+   "age": 3.2
   },
   {
-   "id": "9d6da117",
-   "title": "Qatar buys stake in Hollywood studios",
-   "credit": "Washington Times",
+   "id": "80a09a92",
+   "title": "Victor Davis Hanson: How the Birth of Christ Changed the World",
+   "credit": "Daily Signal",
    "reach": 1,
    "section": "domestic",
-   "age": 0.9
+   "age": 2.2
   },
   {
    "id": "8f8e8d5e",
@@ -2669,7 +2799,15 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 4.1
+   "age": 6.1
+  },
+  {
+   "id": "fe275b86",
+   "title": "Tech founder sparks heated debate about reality of SF’s AI boom: ‘Workmas’",
+   "credit": "New York Post",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.4
   },
   {
    "id": "aece8122",
@@ -2677,23 +2815,7 @@
    "credit": "CBS News",
    "reach": 1,
    "section": "domestic",
-   "age": 0.2
-  },
-  {
-   "id": "2b20e2ad",
-   "title": "Your FSA money expires soon. Whether you lose it depends on one rule",
-   "credit": "NewsNation",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.6
-  },
-  {
-   "id": "8e743dc5",
-   "title": "Pentagon names director of its new Office of Religious Affairs",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.4
+   "age": 2.2
   },
   {
    "id": "9ef23b0b",
@@ -2701,15 +2823,15 @@
    "credit": "RealClearPolitics",
    "reach": 1,
    "section": "domestic",
-   "age": 6.6
+   "age": 8.6
   },
   {
-   "id": "8ac48854",
-   "title": "There’s less than 12 hours left to score this diamond bracelet for $87 at Macy’s",
-   "credit": "New York Post",
+   "id": "2b20e2ad",
+   "title": "Your FSA money expires soon. Whether you lose it depends on one rule",
+   "credit": "NewsNation",
    "reach": 1,
    "section": "domestic",
-   "age": 0.5
+   "age": 4.6
   },
   {
    "id": "a4a8ae40",
@@ -2717,7 +2839,7 @@
    "credit": "White House",
    "reach": 1,
    "section": "domestic",
-   "age": 4.7
+   "age": 6.7
   },
   {
    "id": "c2b2cd02",
@@ -2725,15 +2847,7 @@
    "credit": "Washington Times",
    "reach": 1,
    "section": "domestic",
-   "age": 2.7
-  },
-  {
-   "id": "5e2c2d4f",
-   "title": "Holiday spending to cross $1 trillion this season",
-   "credit": "NewsNation",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.4
+   "age": 4.7
   },
   {
    "id": "9745b8a6",
@@ -2741,23 +2855,31 @@
    "credit": "The Atlantic",
    "reach": 1,
    "section": "domestic",
-   "age": 10.2
+   "age": 12.2
   },
   {
-   "id": "bc54b31e",
-   "title": "16 State AGs Oppose Fintech Dave's Bank Charter Bid",
-   "credit": "Newsmax",
+   "id": "700ee9d6",
+   "title": "Thursday's Final Word",
+   "credit": "Hot Air",
    "reach": 1,
    "section": "domestic",
-   "age": 1.9
+   "age": 1.2
   },
   {
-   "id": "712fe678",
-   "title": "‘Born this day in the city of David a savior’",
-   "credit": "New York Post",
+   "id": "c0d977ca",
+   "title": "WATCH: Tips to keep pets safe from holiday hazards",
+   "credit": "ABC News",
    "reach": 1,
    "section": "domestic",
-   "age": 0.5
+   "age": 1.0
+  },
+  {
+   "id": "5e2c2d4f",
+   "title": "Holiday spending to cross $1 trillion this season",
+   "credit": "NewsNation",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.3
   },
   {
    "id": "3aad2600",
@@ -2765,7 +2887,23 @@
    "credit": "Newsmax",
    "reach": 1,
    "section": "domestic",
-   "age": 7.2
+   "age": 9.2
+  },
+  {
+   "id": "c81e7e08",
+   "title": "The Real Breakthroughs of the Year",
+   "credit": "Hot Air",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
+  },
+  {
+   "id": "add85c83",
+   "title": "Christmas now sits among holidays fallen to NBA and NFL incursions",
+   "credit": "New York Post",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
   },
   {
    "id": "4f23e5cb",
@@ -2773,7 +2911,7 @@
    "credit": "NPR",
    "reach": 1,
    "section": "domestic",
-   "age": 2.5
+   "age": 4.5
   },
   {
    "id": "9ea0ca44",
@@ -2781,7 +2919,7 @@
    "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 1.8
+   "age": 3.8
   },
   {
    "id": "d10ccead",
@@ -2789,7 +2927,7 @@
    "credit": "Jacobin",
    "reach": 1,
    "section": "domestic",
-   "age": 9.6
+   "age": 11.6
   },
   {
    "id": "8156571d",
@@ -2797,7 +2935,7 @@
    "credit": "The Hill",
    "reach": 1,
    "section": "domestic",
-   "age": 0.6
+   "age": 2.6
   },
   {
    "id": "5d4e74c0",
@@ -2805,23 +2943,39 @@
    "credit": "City Journal",
    "reach": 1,
    "section": "domestic",
-   "age": 8.2
+   "age": 10.2
   },
   {
-   "id": "5e091790",
-   "title": "Opinion: Christmas is overrated",
-   "credit": "Deseret News",
-   "reach": 1,
+   "id": "a861b087",
+   "title": "The Case for Subsidizing Stay-at-Home Parents",
+   "credit": "RealClearPolitics",
+   "reach": 2,
    "section": "domestic",
-   "age": 1.2
+   "age": 11.0
   },
   {
-   "id": "fac285c0",
-   "title": "Rove dismisses McEntee’s TPUSA appearance, 2028 buzz as ‘performance politics’",
-   "credit": "The Hill",
+   "id": "b4d87e6a",
+   "title": "Labor's Groundbreaking 2026 Victory",
+   "credit": "RealClearPolitics",
+   "reach": 2,
+   "section": "domestic",
+   "age": 11.0
+  },
+  {
+   "id": "026eaeff",
+   "title": "Mullin: DHS Won't Let Up on Immigration Enforcement",
+   "credit": "Newsmax",
+   "reach": 2,
+   "section": "domestic",
+   "age": 3.9
+  },
+  {
+   "id": "618a3a9c",
+   "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
+   "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 0.2
+   "age": 0.5
   },
   {
    "id": "1eb673d8",
@@ -2829,39 +2983,15 @@
    "credit": "RealClearPolitics",
    "reach": 1,
    "section": "domestic",
-   "age": 9.0
+   "age": 11.0
   },
   {
-   "id": "18fd92c7",
-   "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
-   "credit": "PBS NewsHour",
-   "reach": 2,
-   "section": "domestic",
-   "age": 1.0
-  },
-  {
-   "id": "c564239f",
-   "title": "I am Older, Grumpier, and More Grateful This Christmas",
-   "credit": "The Atlantic",
+   "id": "cad297ae",
+   "title": "Where is Burke Ramsey now?",
+   "credit": "NewsNation",
    "reach": 1,
    "section": "domestic",
-   "age": 3.7
-  },
-  {
-   "id": "d11ad8e9",
-   "title": "Tourist who hurled rock at endangered monk seal pleads guilty to federal charges",
-   "credit": "ABC News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "dc75dca9",
-   "title": "Marine Veteran and Local Businesses Help Bring Christmas Joy to Thousands of Texas Children",
-   "credit": "RedState",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.7
+   "age": 0.4
   },
   {
    "id": "52346117",
@@ -2869,23 +2999,15 @@
    "credit": "Mother Jones",
    "reach": 1,
    "section": "domestic",
-   "age": 9.7
+   "age": 11.7
   },
   {
-   "id": "60fb800c",
-   "title": "A Christmas Walk",
-   "credit": "RealClearPolitics",
-   "reach": 2,
-   "section": "domestic",
-   "age": 6.6
-  },
-  {
-   "id": "336d95ea",
-   "title": "Memos Show Plans for the Military to Support Immigration Enforcement",
-   "credit": "Washington Sun",
+   "id": "a4c98a31",
+   "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
+   "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 0.8
+   "age": 0.2
   },
   {
    "id": "87741a98",
@@ -2893,31 +3015,15 @@
    "credit": "Vox",
    "reach": 1,
    "section": "domestic",
-   "age": 11.0
+   "age": 13.0
   },
   {
-   "id": "da09d3fe",
-   "title": "My Aunt Is Ghosting Me. I Think It’s Because of My Rambunctious Kids.",
-   "credit": "Slate",
-   "reach": 1,
+   "id": "ac01f83a",
+   "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\"",
+   "credit": "Fox News",
+   "reach": 2,
    "section": "domestic",
-   "age": 4.2
-  },
-  {
-   "id": "45ea2492",
-   "title": "Mullin: 'What happens in Congress doesn't make any difference to us'",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.4
-  },
-  {
-   "id": "b39dfb8f",
-   "title": "DOJ Seeks Texas Voter Records After Democrats’ Historic Election Wins",
-   "credit": "Daily Signal",
-   "reach": 3,
-   "section": "domestic",
-   "age": 2.6
+   "age": 0.2
   },
   {
    "id": "6416cc39",
@@ -2925,31 +3031,87 @@
    "credit": "National Review",
    "reach": 1,
    "section": "domestic",
-   "age": 11.2
+   "age": 13.2
   },
   {
-   "id": "55c53eb9",
-   "title": "NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat",
-   "credit": "Washington Examiner",
+   "id": "5e091790",
+   "title": "Opinion: Christmas is overrated",
+   "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 1.8
+   "age": 3.2
   },
   {
-   "id": "ffee2b50",
-   "title": "Don't Squander Greatest U.S. Strategic Advantage",
-   "credit": "RealClearPolitics",
-   "reach": 2,
+   "id": "c564239f",
+   "title": "I am Older, Grumpier, and More Grateful This Christmas",
+   "credit": "The Atlantic",
+   "reach": 1,
    "section": "domestic",
-   "age": 6.6
+   "age": 5.7
   },
   {
-   "id": "0c71d3bd",
-   "title": "Psychology: Why siblings may stop speaking to each other after a disagreement",
+   "id": "fac285c0",
+   "title": "Rove dismisses McEntee’s TPUSA appearance, 2028 buzz as ‘performance politics’",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 2.2
+  },
+  {
+   "id": "bd555772",
+   "title": "When Christmas Carols Were Class War",
+   "credit": "Jacobin",
+   "reach": 1,
+   "section": "domestic",
+   "age": 11.6
+  },
+  {
+   "id": "dc75dca9",
+   "title": "Marine Veteran and Local Businesses Help Bring Christmas Joy to Thousands of Texas Children",
+   "credit": "RedState",
+   "reach": 1,
+   "section": "domestic",
+   "age": 4.7
+  },
+  {
+   "id": "e7072ce8",
+   "title": "Think Twice About Cuba",
+   "credit": "National Review",
+   "reach": 1,
+   "section": "domestic",
+   "age": 13.2
+  },
+  {
+   "id": "076921ff",
+   "title": "U.K., Israel committed to 'more constructive' relations",
+   "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 1.3
+  },
+  {
+   "id": "455d52af",
+   "title": "Five killed in Iraq militia incident, cause disputed",
+   "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 1.1
+  },
+  {
+   "id": "3bda1066",
+   "title": "Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 0.2
+  },
+  {
+   "id": "3cadb87e",
+   "title": "Number of CUET-PG papers cut 31% to 109, LLB gets separate test",
    "credit": "Times of India",
    "reach": 1,
    "section": "international",
-   "age": 0.9
+   "age": 0.5
   },
   {
    "id": "8550b9a1",
@@ -2957,15 +3119,15 @@
    "credit": "Al Jazeera",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 2.7
   },
   {
-   "id": "a2371826",
-   "title": "Cuba sentences four political dissidents despite Trump’s pressure to reform",
-   "credit": "Washington Examiner",
-   "reach": 1,
+   "id": "cac2ef6d",
+   "title": "Two Indian sailors missing after attack on vessel off Oman coast",
+   "credit": "Times of India",
+   "reach": 2,
    "section": "international",
-   "age": 1.0
+   "age": 2.2
   },
   {
    "id": "b36e78c4",
@@ -2973,7 +3135,47 @@
    "credit": "Al Jazeera",
    "reach": 1,
    "section": "international",
-   "age": 4.2
+   "age": 6.2
+  },
+  {
+   "id": "a2371826",
+   "title": "Cuba sentences four political dissidents despite Trump’s pressure to reform",
+   "credit": "Washington Examiner",
+   "reach": 1,
+   "section": "international",
+   "age": 2.9
+  },
+  {
+   "id": "56afc7d0",
+   "title": "Burry of 'Big Short' fame takes stake in UK's largest housebuilder Barratt",
+   "credit": "Reuters",
+   "reach": 1,
+   "section": "international",
+   "age": 7.1
+  },
+  {
+   "id": "16ceaffd",
+   "title": "Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan",
+   "credit": "Middle East Eye",
+   "reach": 1,
+   "section": "international",
+   "age": 1.1
+  },
+  {
+   "id": "75cbd2bb",
+   "title": "[Graphic News] Origins and symbolism of Christmas tree",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "international",
+   "age": 0
+  },
+  {
+   "id": "e7056f19",
+   "title": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
+   "credit": "The Hindu",
+   "reach": 3,
+   "section": "international",
+   "age": 7.7
   },
   {
    "id": "64248d02",
@@ -2981,39 +3183,31 @@
    "credit": "Meduza",
    "reach": 1,
    "section": "international",
-   "age": 2.9
+   "age": 4.9
   },
   {
-   "id": "f5b614c7",
-   "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-   "credit": "Al Jazeera",
-   "reach": 1,
+   "id": "1ca635c5",
+   "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\"",
+   "credit": "New York Times",
+   "reach": 3,
    "section": "international",
-   "age": 2.9
+   "age": 4.8
   },
   {
-   "id": "3fe92955",
-   "title": "Russia’s State Duma votes to let Putin restrict communications by decree",
-   "credit": "Meduza",
-   "reach": 1,
+   "id": "8e9de912",
+   "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
+   "credit": "Dawn",
+   "reach": 2,
    "section": "international",
-   "age": 2.8
+   "age": 5.3
   },
   {
-   "id": "cd47a9cd",
-   "title": "Amid soaring living costs, Sri Lanka mulls fresh IMF deal",
-   "credit": "The Hindu",
-   "reach": 1,
-   "section": "international",
-   "age": 6.1
-  },
-  {
-   "id": "bed0f151",
-   "title": "OMCs lost Rs 88k crore between April & November due to Iran crisis: Government",
+   "id": "98da6944",
+   "title": "Canadian woman sought inheritance; court cuts C$14,508 legal bill to C$2,864",
    "credit": "Times of India",
    "reach": 1,
    "section": "international",
-   "age": 0.3
+   "age": 0.7
   },
   {
    "id": "f2f16fc9",
@@ -3021,31 +3215,55 @@
    "credit": "Bloomberg Politics",
    "reach": 1,
    "section": "international",
-   "age": 9.5
+   "age": 11.5
   },
   {
-   "id": "d9c0d397",
-   "title": "Pope Leo makes AI regulation a hallmark of his papacy",
-   "credit": "NewsNation",
+   "id": "9d6da117",
+   "title": "Qatar buys stake in Hollywood studios",
+   "credit": "Washington Times",
    "reach": 1,
    "section": "international",
-   "age": 4.3
+   "age": 2.9
   },
   {
-   "id": "62ab0134",
-   "title": "Court sentences seven Chinese nationals, fines two firms over illegal lithium mining",
-   "credit": "Premium Times Nigeria",
+   "id": "cd47a9cd",
+   "title": "Amid soaring living costs, Sri Lanka mulls fresh IMF deal",
+   "credit": "The Hindu",
    "reach": 1,
    "section": "international",
-   "age": 2.1
+   "age": 8.1
   },
   {
-   "id": "7869dacb",
-   "title": "US senators urge Eisenkot to open medical evacuations for Gaza: Report",
-   "credit": "Middle East Eye",
+   "id": "f5b614c7",
+   "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+   "credit": "Al Jazeera",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 4.9
+  },
+  {
+   "id": "3fe92955",
+   "title": "Russia’s State Duma votes to let Putin restrict communications by decree",
+   "credit": "Meduza",
+   "reach": 1,
+   "section": "international",
+   "age": 4.8
+  },
+  {
+   "id": "59c2902a",
+   "title": "Damaged teapot valued at $60-$100 sells for $18,200 after rare slogan found",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "international",
+   "age": 0.9
+  },
+  {
+   "id": "96389bf6",
+   "title": "DoD seeks to overhaul contractor profit policy",
+   "credit": "Federal News Network",
+   "reach": 1,
+   "section": "international",
+   "age": 1.0
   },
   {
    "id": "0027510b",
@@ -3053,39 +3271,39 @@
    "credit": "Hot Air",
    "reach": 1,
    "section": "international",
-   "age": 5.2
+   "age": 7.2
   },
   {
-   "id": "eb75a1db",
-   "title": "Indian Media Says 14,000 Indian H-1B Migrants Forced Home After Pressure from Trump Administration",
-   "credit": "Breitbart",
+   "id": "62ab0134",
+   "title": "Court sentences seven Chinese nationals, fines two firms over illegal lithium mining",
+   "credit": "Premium Times Nigeria",
    "reach": 1,
    "section": "international",
-   "age": 1.8
+   "age": 4.1
   },
   {
-   "id": "8c7fc995",
-   "title": "Putin gave business leaders no timeline for ending the war in Ukraine but said Russia’s victory is certain, the newsletter Faridaily reports",
-   "credit": "Meduza",
+   "id": "6b3559c8",
+   "title": "US state attorneys general urge regulators to reject Dave's bank charter bid",
+   "credit": "Reuters",
    "reach": 1,
    "section": "international",
-   "age": 3.2
+   "age": 4.2
   },
   {
-   "id": "800d5d9e",
-   "title": "Army testing autonomous drone supply ship in Caribbean amid tension with Cuba",
-   "credit": "Washington Times",
+   "id": "8dccaf83",
+   "title": "Forecasters see oil glut in 2027",
+   "credit": "Semafor",
    "reach": 1,
    "section": "international",
-   "age": 2.2
+   "age": 1.9
   },
   {
-   "id": "42aef2ba",
-   "title": "2 Indian sailors missing after tanker struck off Oman: minister",
-   "credit": "Arab News",
+   "id": "7869dacb",
+   "title": "US senators urge Eisenkot to open medical evacuations for Gaza: Report",
+   "credit": "Middle East Eye",
    "reach": 1,
    "section": "international",
-   "age": 1.0
+   "age": 2.7
   },
   {
    "id": "578bbd21",
@@ -3093,15 +3311,23 @@
    "credit": "MercoPress",
    "reach": 1,
    "section": "international",
-   "age": 6.6
+   "age": 8.6
   },
   {
-   "id": "15aa70e3",
-   "title": "Jeju, northern Gyeonggi to get their first tertiary hospitals",
-   "credit": "Korea Herald",
+   "id": "eb75a1db",
+   "title": "Indian Media Says 14,000 Indian H-1B Migrants Forced Home After Pressure from Trump Administration",
+   "credit": "Breitbart",
    "reach": 1,
    "section": "international",
-   "age": 1.3
+   "age": 3.8
+  },
+  {
+   "id": "05c111f7",
+   "title": "The brief, bright promise of Taisho Japan",
+   "credit": "Japan Times",
+   "reach": 1,
+   "section": "international",
+   "age": 1.2
   },
   {
    "id": "2c173654",
@@ -3109,15 +3335,39 @@
    "credit": "Africanews",
    "reach": 1,
    "section": "international",
-   "age": 6.2
+   "age": 8.2
   },
   {
-   "id": "9187658f",
-   "title": "Oscar-winning director Nikita Mikhalkov told Putin it’s hypocritical to cut scenes of drinking and smoking from movies. Putin said it’s a ‘medical fact’ that the cuts curb drinking.",
-   "credit": "Meduza",
+   "id": "800d5d9e",
+   "title": "Army testing autonomous drone supply ship in Caribbean amid tension with Cuba",
+   "credit": "Washington Times",
    "reach": 1,
    "section": "international",
-   "age": 2.6
+   "age": 4.2
+  },
+  {
+   "id": "d84e5844",
+   "title": "Shin Bet: Iran acting covertly to ‘instigate violent acts’ in Israel amid protests",
+   "credit": "Times of Israel",
+   "reach": 1,
+   "section": "international",
+   "age": 3.1
+  },
+  {
+   "id": "96afc26a",
+   "title": "Holiday parties are on the decline in the US",
+   "credit": "Semafor",
+   "reach": 1,
+   "section": "international",
+   "age": 1.6
+  },
+  {
+   "id": "15aa70e3",
+   "title": "Jeju, northern Gyeonggi to get their first tertiary hospitals",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "international",
+   "age": 3.3
   },
   {
    "id": "fc2fb465",
@@ -3125,143 +3375,55 @@
    "credit": "Premium Times Nigeria",
    "reach": 1,
    "section": "international",
-   "age": 4.4
+   "age": 6.4
   },
   {
-   "id": "b42e4255",
-   "title": "China must build up home-grown AI for ethnic minority languages: expert",
-   "credit": "South China Morning Post",
+   "id": "9187658f",
+   "title": "Oscar-winning director Nikita Mikhalkov told Putin it’s hypocritical to cut scenes of drinking and smoking from movies. Putin said it’s a ‘medical fact’ that the cuts curb drinking.",
+   "credit": "Meduza",
    "reach": 1,
    "section": "international",
-   "age": 0.2
+   "age": 4.6
   },
   {
-   "id": "0fe97310",
-   "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-   "credit": "Al Jazeera",
+   "id": "bbba9be2",
+   "title": "Investors feel holiday cheer, but how long will the good times last?",
+   "credit": "CBS News",
    "reach": 1,
-   "section": "international",
-   "age": 2.3
+   "section": "tech",
+   "age": 2.5
   },
   {
-   "id": "0329c4ac",
-   "title": "Hana, Shinhan shift focus to future growth, AI security in latest reshuffle",
-   "credit": "Korea Herald",
+   "id": "2273a4af",
+   "title": "What Child Is This",
+   "credit": "Astral Codex Ten",
    "reach": 1,
-   "section": "international",
-   "age": 5.2
+   "section": "tech",
+   "age": 3.4
   },
   {
-   "id": "d9377a70",
-   "title": "Oxfam finds signed first edition of Virginia Woolf book; it sells for £25,600",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "international",
-   "age": 1.0
-  },
-  {
-   "id": "4769f0e9",
-   "title": "The 'beguiling and confounding' Elizabeth Holmes",
-   "credit": "Semafor",
-   "reach": 1,
-   "section": "international",
-   "age": 5.6
-  },
-  {
-   "id": "a53500a2",
-   "title": "What Are El Niño and La Niña?",
-   "credit": "Hot Air",
-   "reach": 1,
-   "section": "international",
-   "age": 3.2
-  },
-  {
-   "id": "fef5796c",
-   "title": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
-   "credit": "Reuters",
-   "reach": 1,
-   "section": "international",
-   "age": 1.7
-  },
-  {
-   "id": "3c07406b",
-   "title": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
-   "credit": "Bloomberg Politics",
-   "reach": 1,
-   "section": "international",
-   "age": 2.3
-  },
-  {
-   "id": "b6cfc505",
-   "title": "Takaichi’s year zero in an era of ‘responsible fiscal expansion’",
-   "credit": "Asia Times",
-   "reach": 1,
-   "section": "international",
-   "age": 4.7
-  },
-  {
-   "id": "0c08f24d",
-   "title": "Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
-   "credit": "Reuters",
-   "reach": 2,
-   "section": "international",
-   "age": 1.3
-  },
-  {
-   "id": "8b24f1bb",
-   "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
-   "credit": "Al-Monitor",
-   "reach": 1,
-   "section": "international",
-   "age": 2.4
-  },
-  {
-   "id": "7cc5fef2",
-   "title": "Cambridge University chiefs face calls to resign over 'inappropriate behaviour’ accusation",
-   "credit": "The Hindu",
-   "reach": 2,
-   "section": "international",
-   "age": 8.0
-  },
-  {
-   "id": "25d573d8",
-   "title": "Congressional Panel Warns Beijing Is Stockpiling Stolen U.S. Data to Crack Later",
-   "credit": "Hot Air",
-   "reach": 1,
-   "section": "international",
-   "age": 1.2
-  },
-  {
-   "id": "fde59b21",
-   "title": "Iran shows off drone workshops as war threat lingers",
-   "credit": "Arab News",
-   "reach": 1,
-   "section": "international",
-   "age": 5.5
-  },
-  {
-   "id": "815e7555",
-   "title": "Israeli military says 120 people arrested in the West Bank last week",
-   "credit": "Middle East Eye",
-   "reach": 1,
-   "section": "international",
-   "age": 4.9
-  },
-  {
-   "id": "9e34c61b",
-   "title": "G-RAM-G: 50 extra days of work for drought-hit",
+   "id": "ab800809",
+   "title": "45,000-year-old Neanderthal woman's DNA shows no signs of inbreeding",
    "credit": "Times of India",
    "reach": 1,
    "section": "tech",
-   "age": 0.7
+   "age": 0.9
   },
   {
-   "id": "56afc7d0",
-   "title": "Burry of 'Big Short' fame takes stake in UK's largest housebuilder Barratt",
-   "credit": "Reuters",
+   "id": "10655720",
+   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 5.1
+   "age": 1.9
+  },
+  {
+   "id": "d9c0d397",
+   "title": "Pope Leo makes AI regulation a hallmark of his papacy",
+   "credit": "NewsNation",
+   "reach": 1,
+   "section": "tech",
+   "age": 6.3
   },
   {
    "id": "f9f132ae",
@@ -3269,7 +3431,23 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 5.5
+   "age": 7.5
+  },
+  {
+   "id": "c556a47a",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "credit": "TechCrunch",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.7
+  },
+  {
+   "id": "4333351c",
+   "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+   "credit": "Electrek",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
   },
   {
    "id": "66adb5a2",
@@ -3277,7 +3455,15 @@
    "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
-   "age": 4.1
+   "age": 6.1
+  },
+  {
+   "id": "7b9ef874",
+   "title": "The future is becoming bitcoin's biggest challenge",
+   "credit": "Yahoo Finance",
+   "reach": 1,
+   "section": "tech",
+   "age": 4.2
   },
   {
    "id": "05b2ddff",
@@ -3285,23 +3471,7 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 3.6
-  },
-  {
-   "id": "c46b4126",
-   "title": "Wider pay gaps within unions can weaken their ability to collectively bargain",
-   "credit": "Phys.org",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.5
-  },
-  {
-   "id": "6153de2f",
-   "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-   "credit": "Yahoo Finance",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.7
+   "age": 5.6
   },
   {
    "id": "40b44e93",
@@ -3309,23 +3479,23 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "tech",
+   "age": 7.7
+  },
+  {
+   "id": "6153de2f",
+   "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+   "credit": "Yahoo Finance",
+   "reach": 1,
+   "section": "tech",
    "age": 5.7
   },
   {
-   "id": "a4706cb6",
-   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "credit": "MarketWatch",
+   "id": "c46b4126",
+   "title": "Wider pay gaps within unions can weaken their ability to collectively bargain",
+   "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 3.1
-  },
-  {
-   "id": "0e5f33dd",
-   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "credit": "MarketWatch",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.2
+   "age": 7.5
   },
   {
    "id": "8813e82d",
@@ -3333,19 +3503,27 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 4.3
+   "age": 6.3
   },
   {
-   "id": "1fd0991e",
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "credit": "Reuters",
+   "id": "a4706cb6",
+   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+   "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 3.7
+   "age": 5.1
   },
   {
-   "id": "10655720",
-   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "id": "22385c5d",
+   "title": "One of the US’s largest solar farms just added 2 million panels",
+   "credit": "Electrek",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.7
+  },
+  {
+   "id": "0e5f33dd",
+   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
    "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
@@ -3357,23 +3535,7 @@
    "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 1.2
-  },
-  {
-   "id": "f31ac22d",
-   "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-   "credit": "Phys.org",
-   "reach": 1,
-   "section": "tech",
    "age": 3.2
-  },
-  {
-   "id": "4abb9883",
-   "title": "Everything that's gone wrong for Netflix this year",
-   "credit": "Yahoo Finance",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.4
   },
   {
    "id": "9a2c4ab7",
@@ -3381,7 +3543,15 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 1.9
+   "age": 3.9
+  },
+  {
+   "id": "f31ac22d",
+   "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+   "credit": "Phys.org",
+   "reach": 1,
+   "section": "tech",
+   "age": 5.2
   },
   {
    "id": "5e89e959",
@@ -3389,31 +3559,7 @@
    "credit": "Joe Lonsdale",
    "reach": 1,
    "section": "tech",
-   "age": 3.1
-  },
-  {
-   "id": "9c639e95",
-   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-   "credit": "MarketWatch",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.8
-  },
-  {
-   "id": "6a1dd172",
-   "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-   "credit": "Phys.org",
-   "reach": 1,
-   "section": "tech",
-   "age": 6.4
-  },
-  {
-   "id": "e637d76e",
-   "title": "It's A Wonderful Life, Or Is It? Wealth, Power, & The American Dream",
-   "credit": "Zero Hedge",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.8
+   "age": 5.1
   },
   {
    "id": "417c3848",
@@ -3421,15 +3567,31 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 8.5
+   "age": 10.5
   },
   {
-   "id": "e6a78677",
-   "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
-   "credit": "Space.com",
+   "id": "6a1dd172",
+   "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+   "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 4.2
+   "age": 8.4
+  },
+  {
+   "id": "9c639e95",
+   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+   "credit": "MarketWatch",
+   "reach": 1,
+   "section": "tech",
+   "age": 5.8
+  },
+  {
+   "id": "e637d76e",
+   "title": "It's A Wonderful Life, Or Is It? Wealth, Power, & The American Dream",
+   "credit": "Zero Hedge",
+   "reach": 1,
+   "section": "tech",
+   "age": 5.8
   },
   {
    "id": "f4005988",
@@ -3437,7 +3599,31 @@
    "credit": "Space.com",
    "reach": 1,
    "section": "tech",
-   "age": 3.2
+   "age": 5.2
+  },
+  {
+   "id": "ddb22c76",
+   "title": "OpenAI says its model helped solve another major math problem",
+   "credit": "Semafor",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.8
+  },
+  {
+   "id": "bc6e3fc9",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "credit": "Simon Willison",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
+  },
+  {
+   "id": "e6a78677",
+   "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+   "credit": "Space.com",
+   "reach": 1,
+   "section": "tech",
+   "age": 6.2
   },
   {
    "id": "d5dcaad7",
@@ -3445,7 +3631,7 @@
    "credit": "Slashdot",
    "reach": 1,
    "section": "tech",
-   "age": 4.2
+   "age": 6.2
   },
   {
    "id": "a65a9143",
@@ -3453,7 +3639,7 @@
    "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
-   "age": 2.4
+   "age": 4.4
   },
   {
    "id": "af0dc6db",
@@ -3461,7 +3647,7 @@
    "credit": "Politico",
    "reach": 1,
    "section": "tech",
-   "age": 1.5
+   "age": 3.4
   },
   {
    "id": "809a71a9",
@@ -3469,7 +3655,7 @@
    "credit": "Engadget",
    "reach": 1,
    "section": "tech",
-   "age": 1.2
+   "age": 3.2
   },
   {
    "id": "47d94a49",
@@ -3477,31 +3663,15 @@
    "credit": "CyberScoop",
    "reach": 1,
    "section": "tech",
-   "age": 1.7
+   "age": 3.7
   },
   {
-   "id": "c9e9dc4c",
-   "title": "Embattled asset managers notch up record dealmaking streak",
-   "credit": "Financial Times",
+   "id": "3627073a",
+   "title": "What if I told you Matrix can be 100% metadata private?",
+   "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 9.2
-  },
-  {
-   "id": "ab884693",
-   "title": "More Than 36,000 Truckers Taken Off US Roads For Failing English Requirements",
-   "credit": "Zero Hedge",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.7
-  },
-  {
-   "id": "bac5f926",
-   "title": "Read the conversations between hackers and AI agents as they execute cyberattacks",
-   "credit": "Business Insider",
-   "reach": 1,
-   "section": "tech",
-   "age": 4.8
+   "age": 1.5
   },
   {
    "id": "f75e66bc",
@@ -3509,47 +3679,15 @@
    "credit": "Marginal Revolution",
    "reach": 1,
    "section": "tech",
-   "age": 9.9
+   "age": 11.9
   },
   {
-   "id": "ce130083",
-   "title": "These 7 states will help you pay to build a tiny home in your backyard",
+   "id": "bac5f926",
+   "title": "Read the conversations between hackers and AI agents as they execute cyberattacks",
    "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
-   "age": 2.6
-  },
-  {
-   "id": "cf710fa4",
-   "title": "The Trump bump, 10 years later: Republicans who closely follow the news have fallen from 57% to 31%, Pew finds",
-   "credit": "Fortune",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.8
-  },
-  {
-   "id": "4c6ae7ae",
-   "title": "US Shoppers are Using AI to Shop for Things Online - and Sometimes Even to Pay For Them",
-   "credit": "Slashdot",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.2
-  },
-  {
-   "id": "d6e80236",
-   "title": "TheA1200 from a power user's perspective",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.8
-  },
-  {
-   "id": "f6323eec",
-   "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-   "credit": "The Register",
-   "reach": 1,
-   "section": "tech",
-   "age": 2.8
+   "age": 6.8
   },
   {
    "id": "89a6563c",
@@ -3557,31 +3695,23 @@
    "credit": "Commonweal",
    "reach": 1,
    "section": "culture",
-   "age": 8.7
+   "age": 10.7
   },
   {
-   "id": "f79e2525",
-   "title": "Revolution in Tbilisi, Georgia",
-   "credit": "Atlas Obscura",
+   "id": "c5e91f84",
+   "title": "When Dawkins met Claude",
+   "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 5.2
+   "age": 0.2
   },
   {
-   "id": "b564f4a4",
-   "title": "“Half-Dead with Heat”",
-   "credit": "Quillette",
+   "id": "9737f4a3",
+   "title": "Cardinal Dolan: My father’s Christmas lesson",
+   "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 3.2
-  },
-  {
-   "id": "066c9aae",
-   "title": "Pope at Audience: Let us be filled with wonder at Child Jesus",
-   "credit": "Vatican News",
-   "reach": 1,
-   "section": "culture",
-   "age": 5.2
+   "age": 0.2
   },
   {
    "id": "12d3b918",
@@ -3589,7 +3719,23 @@
    "credit": "Atlas Obscura",
    "reach": 1,
    "section": "culture",
-   "age": 1.2
+   "age": 3.2
+  },
+  {
+   "id": "62176074",
+   "title": "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times",
+   "credit": "PBS NewsHour",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.6
+  },
+  {
+   "id": "180b83e4",
+   "title": "Where does the ‘Feast of the 7 Fishes’ Christmas Eve tradition come from?",
+   "credit": "Catholic News Agency",
+   "reach": 1,
+   "section": "culture",
+   "age": 12.2
   },
   {
    "id": "16801b11",
@@ -3597,7 +3743,7 @@
    "credit": "Mere Orthodoxy",
    "reach": 1,
    "section": "culture",
-   "age": 12.2
+   "age": 14.2
   },
   {
    "id": "71720948",
@@ -3605,7 +3751,7 @@
    "credit": "Mere Orthodoxy",
    "reach": 1,
    "section": "culture",
-   "age": 12.2
+   "age": 14.2
   },
   {
    "id": "b7e4fa2b",
@@ -3613,7 +3759,7 @@
    "credit": "Engelsberg Ideas",
    "reach": 1,
    "section": "culture",
-   "age": 14.5
+   "age": 16.5
   },
   {
    "id": "8daea481",
@@ -3621,7 +3767,7 @@
    "credit": "Current Affairs",
    "reach": 1,
    "section": "culture",
-   "age": 5.4
+   "age": 7.4
   },
   {
    "id": "dd0c9b41",
@@ -3629,7 +3775,7 @@
    "credit": "Daily Signal",
    "reach": 1,
    "section": "culture",
-   "age": 7.2
+   "age": 9.2
   },
   {
    "id": "3b7eb615",
@@ -3637,7 +3783,7 @@
    "credit": "Daily Signal",
    "reach": 1,
    "section": "culture",
-   "age": 6.2
+   "age": 8.2
   },
   {
    "id": "2309d827",
@@ -3645,39 +3791,7 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "culture",
-   "age": 9.0
-  },
-  {
-   "id": "32751e5e",
-   "title": "Penny, here",
-   "credit": "Aeon",
-   "reach": 1,
-   "section": "culture",
-   "age": 35.2
-  },
-  {
-   "id": "863ebfc9",
-   "title": "USDA secretary Rollins uses judge’s dissent to post religious Christmas message",
-   "credit": "Religion News Service",
-   "reach": 1,
-   "section": "culture",
-   "age": 1.0
-  },
-  {
-   "id": "e85f26e5",
-   "title": "Digital art in 2026 in six superlatives",
-   "credit": "The Art Newspaper",
-   "reach": 1,
-   "section": "culture",
-   "age": 1.7
-  },
-  {
-   "id": "f1dd0723",
-   "title": "Leo XIV’s papacy is officially launched",
-   "credit": "America Magazine",
-   "reach": 1,
-   "section": "culture",
-   "age": 10.2
+   "age": 10.9
   },
   {
    "id": "0fec2259",
@@ -3685,7 +3799,47 @@
    "credit": "Aeon",
    "reach": 1,
    "section": "culture",
-   "age": 11.2
+   "age": 13.2
+  },
+  {
+   "id": "f1dd0723",
+   "title": "Leo XIV’s papacy is officially launched",
+   "credit": "America Magazine",
+   "reach": 1,
+   "section": "culture",
+   "age": 12.2
+  },
+  {
+   "id": "e85f26e5",
+   "title": "Digital art in 2026 in six superlatives",
+   "credit": "The Art Newspaper",
+   "reach": 1,
+   "section": "culture",
+   "age": 3.7
+  },
+  {
+   "id": "3c33deda",
+   "title": "Wishing you a goutish Christmas",
+   "credit": "UnHerd",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.1
+  },
+  {
+   "id": "da09d3fe",
+   "title": "My Aunt Is Ghosting Me. I Think It’s Because of My Rambunctious Kids.",
+   "credit": "Slate",
+   "reach": 1,
+   "section": "culture",
+   "age": 6.2
+  },
+  {
+   "id": "10290861",
+   "title": "Brock Purdy gifts 49ers offensive linemen ‘half a cow’ for Christmas",
+   "credit": "New York Post",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.2
   },
   {
    "id": "e937f109",
@@ -3693,31 +3847,7 @@
    "credit": "Engelsberg Ideas",
    "reach": 1,
    "section": "culture",
-   "age": 10.8
-  },
-  {
-   "id": "b61ba54f",
-   "title": "AI Books Starring Your Kid Won’t Make Him Courageous But Fairy Tales Will",
-   "credit": "The Federalist",
-   "reach": 1,
-   "section": "culture",
-   "age": 9.8
-  },
-  {
-   "id": "bbecde6e",
-   "title": "The 20 most popular travel destinations for Americans this holiday season",
-   "credit": "Business Insider",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.2
-  },
-  {
-   "id": "274aff53",
-   "title": "A Christmas of division for French Catholics, ahead of presidential election",
-   "credit": "Le Monde",
-   "reach": 1,
-   "section": "culture",
-   "age": 4.2
+   "age": 12.7
   },
   {
    "id": "90438adc",
@@ -3725,7 +3855,15 @@
    "credit": "First Things",
    "reach": 1,
    "section": "culture",
-   "age": 16.2
+   "age": 18.2
+  },
+  {
+   "id": "b61ba54f",
+   "title": "AI Books Starring Your Kid Won’t Make Him Courageous But Fairy Tales Will",
+   "credit": "The Federalist",
+   "reach": 1,
+   "section": "culture",
+   "age": 11.8
   },
   {
    "id": "4ab97a41",
@@ -3733,7 +3871,7 @@
    "credit": "Christianity Today",
    "reach": 1,
    "section": "culture",
-   "age": 11.2
+   "age": 13.2
   },
   {
    "id": "dfdf0311",
@@ -3741,31 +3879,7 @@
    "credit": "First Things",
    "reach": 1,
    "section": "culture",
-   "age": 8.0
-  },
-  {
-   "id": "abe35c3c",
-   "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
-   "credit": "Space.com",
-   "reach": 1,
-   "section": "culture",
-   "age": 6.2
-  },
-  {
-   "id": "36a2cb48",
-   "title": "Polish president awards Miami Archbishop Wenski for service to Polish-American communities",
-   "credit": "Catholic News Agency",
-   "reach": 1,
-   "section": "culture",
-   "age": 9.2
-  },
-  {
-   "id": "628e323d",
-   "title": "Salman Toor’s Contemporary Old Masters",
-   "credit": "Hyperallergic",
-   "reach": 1,
-   "section": "culture",
-   "age": 4.1
+   "age": 10.0
   },
   {
    "id": "54f5379a",
@@ -3773,31 +3887,23 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 20.2
+   "age": 22.2
   },
   {
-   "id": "1e51289e",
-   "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
-   "credit": "Variety",
+   "id": "abe35c3c",
+   "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
+   "credit": "Space.com",
    "reach": 1,
    "section": "culture",
-   "age": 5.9
+   "age": 8.2
   },
   {
-   "id": "19cb7320",
-   "title": "Christianity Is Becoming a Minority Religion",
-   "credit": "The Atlantic",
+   "id": "36a2cb48",
+   "title": "Polish president awards Miami Archbishop Wenski for service to Polish-American communities",
+   "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 10.2
-  },
-  {
-   "id": "0deef20c",
-   "title": "Relic of Christ’s Manger, Preserved in Rome, Makes Tangible the Incarnation",
-   "credit": "National Catholic Register",
-   "reach": 1,
-   "section": "culture",
-   "age": 31.3
+   "age": 11.2
   },
   {
    "id": "58ebba79",
@@ -3805,7 +3911,15 @@
    "credit": "Engelsberg Ideas",
    "reach": 1,
    "section": "culture",
-   "age": 33.5
+   "age": 35.5
+  },
+  {
+   "id": "0deef20c",
+   "title": "Relic of Christ’s Manger, Preserved in Rome, Makes Tangible the Incarnation",
+   "credit": "National Catholic Register",
+   "reach": 1,
+   "section": "culture",
+   "age": 33.3
   },
   {
    "id": "06f464ee",
@@ -3813,15 +3927,15 @@
    "credit": "Foreign Policy",
    "reach": 1,
    "section": "culture",
-   "age": 30.4
+   "age": 32.4
   },
   {
-   "id": "cac01bdf",
-   "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features, Profiles (EXCLUSIVE)",
-   "credit": "Variety",
+   "id": "19cb7320",
+   "title": "Christianity Is Becoming a Minority Religion",
+   "credit": "The Atlantic",
    "reach": 1,
    "section": "culture",
-   "age": 2.0
+   "age": 12.2
   },
   {
    "id": "deee084a",
@@ -3829,7 +3943,23 @@
    "credit": "America Magazine",
    "reach": 1,
    "section": "culture",
-   "age": 29.5
+   "age": 31.5
+  },
+  {
+   "id": "1e51289e",
+   "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
+   "credit": "Variety",
+   "reach": 1,
+   "section": "culture",
+   "age": 7.9
+  },
+  {
+   "id": "628e323d",
+   "title": "Salman Toor’s Contemporary Old Masters",
+   "credit": "Hyperallergic",
+   "reach": 1,
+   "section": "culture",
+   "age": 6.1
   },
   {
    "id": "43c7240c",
@@ -3837,7 +3967,7 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 14.1
+   "age": 16.1
   },
   {
    "id": "7d7d7ef2",
@@ -3845,15 +3975,23 @@
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 22.1
+   "age": 24.1
   },
   {
-   "id": "373a4316",
-   "title": "Will the 120th Congress choose dignity over division? People of faith can help ensure they do.",
-   "credit": "Religion News Service",
+   "id": "7f9ef345",
+   "title": "The Scroll in 2026",
+   "credit": "Tablet",
    "reach": 1,
    "section": "culture",
-   "age": 9.1
+   "age": 27.8
+  },
+  {
+   "id": "7c7b3792",
+   "title": "Losing a Loved One at Christmas",
+   "credit": "Chronicles",
+   "reach": 1,
+   "section": "culture",
+   "age": 18.1
   }
  ]
 }
