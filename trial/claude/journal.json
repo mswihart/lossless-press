@@ -8660,5 +8660,988 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-26T0212Z",
+  "lead": "18da33e9",
+  "lead_why": "A NATO country says it shot down a likely Russian missile and has now reported another violation, which brings the war closer to the alliance.",
+  "look_back": "Finland has held up as the lead, with a summoned ambassador, allied condemnation and a further reported violation. Watch for a concrete NATO step, Chinese retaliation on chips, and any American decision on Cuba.",
+  "brief": "69b21375",
+  "lessons": [
+   "L1"
+  ],
+  "model": "claude-sonnet-5-6",
+  "stories": [
+   {
+    "id": "18da33e9",
+    "title": "Finland downed suspected Russian cruise missile, Stubb says",
+    "section": "international",
+    "total": 11.17,
+    "why": "NATO member reports using force inside its borders against a likely Russian weapon, raising the question of how the alliance answers.",
+    "lasts": "longer",
+    "reach": 21,
+    "keys": [
+     "14f11b5f",
+     "18da33e9",
+     "1bc6b6cc",
+     "1f29498a",
+     "3ce00d36",
+     "400600cc",
+     "43afb866",
+     "57089846",
+     "575a2097",
+     "677209a4",
+     "98ad0797",
+     "9d7d6c24",
+     "a5324dd4",
+     "aa0e78f9",
+     "b46298a4",
+     "c768ae3b",
+     "cbcff069",
+     "d1680df7",
+     "d6528775",
+     "e93106d7",
+     "e9be5c99",
+     "eba719f5",
+     "ee9721a2"
+    ]
+   },
+   {
+    "id": "669e2e4f",
+    "title": "Winter storms disrupt Christmas travel",
+    "section": "domestic",
+    "total": 7.82,
+    "why": "Disrupts travel and power for many families, but it is seasonal weather that will soon pass.",
+    "lasts": "day",
+    "reach": 8,
+    "keys": [
+     "5fa3e0b5",
+     "669e2e4f",
+     "6b9ea489",
+     "7c9c1e56",
+     "80131c56",
+     "9f2cc1c8",
+     "bb570d2e",
+     "d6581122",
+     "eac290f3"
+    ]
+   },
+   {
+    "id": "ea5e56eb",
+    "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+    "section": "domestic",
+    "total": 10.67,
+    "why": "A neighbor acting on fears of American force suggests the region takes the possibility of a new conflict seriously.",
+    "lasts": "week",
+    "reach": 7,
+    "keys": [
+     "06ae8965",
+     "39e50062",
+     "44bf938a",
+     "4b839c7e",
+     "9fd3ad15",
+     "c1792c67",
+     "daed5282",
+     "ea5e56eb",
+     "fa766795"
+    ]
+   },
+   {
+    "id": "7ce43f65",
+    "title": "Trump shares Christmas message on crime, midterm losses",
+    "section": "domestic",
+    "total": 4.22,
+    "why": "Holiday messaging that repeats familiar complaints and changes nothing for readers.",
+    "lasts": "day",
+    "reach": 8,
+    "keys": [
+     "23c5a9b8",
+     "34fb4105",
+     "36f2f9d8",
+     "3e363812",
+     "6ea7a66e",
+     "7ce43f65",
+     "7d470318",
+     "7fc1f6af",
+     "d33a4cad",
+     "dfe14c02",
+     "e015b175",
+     "fe87da72"
+    ]
+   },
+   {
+    "id": "bbfed888",
+    "title": "DOJ Rejects Rep. Garcia's Request for More Epstein Records",
+    "section": "domestic",
+    "total": 9.21,
+    "why": "Tests whether a law forcing disclosure can be enforced against the department holding the records.",
+    "lasts": "week",
+    "reach": 6,
+    "keys": [
+     "07cd144c",
+     "41c750cc",
+     "4ab2d4c7",
+     "5a4c1211",
+     "803b96b1",
+     "b5129289",
+     "bbfed888"
+    ]
+   },
+   {
+    "id": "0b7a4c17",
+    "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
+    "section": "domestic",
+    "total": 9.08,
+    "why": "Civilian drills show how seriously Cuba treats possible American strikes, which would open another front close to home.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "0b7a4c17",
+     "1fd8978a",
+     "7f7c05b6"
+    ]
+   },
+   {
+    "id": "ae3ae049",
+    "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
+    "section": "domestic",
+    "total": 7.37,
+    "why": "Suggests the president discounts reported intelligence on Russian sabotage, which matters for allies relying on American backing.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "56df52d9",
+     "9e8d709f",
+     "ae3ae049"
+    ]
+   },
+   {
+    "id": "a2bc40ee",
+    "title": "America's Christmas table is changing as families grow smaller, older and estranged",
+    "section": "domestic",
+    "total": 5.96,
+    "why": "Explains how smaller and older households are changing family life and loneliness.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "05626223",
+     "a2bc40ee",
+     "fb947024"
+    ]
+   },
+   {
+    "id": "c89fbb4a",
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "section": "international",
+    "total": 8.79,
+    "why": "The first holiday pause ended as expected, so civilians face strikes again with no sign of a wider settlement.",
+    "lasts": "week",
+    "reach": 21,
+    "keys": [
+     "10c81128",
+     "15ff652b",
+     "35ccb9ca",
+     "376b8917",
+     "3a0477e7",
+     "3cb7699b",
+     "421c7d8f",
+     "42e6de50",
+     "49dc3623",
+     "4f495830",
+     "5d103027",
+     "78218c3f",
+     "80245512",
+     "8c4f3415",
+     "8eb66bfe",
+     "9e66b3a5",
+     "a0fdcff8",
+     "a4592314",
+     "b11f8a71",
+     "b4817ddb",
+     "c45ba2ee",
+     "c89fbb4a",
+     "cdcbb298",
+     "d1a95c32",
+     "d4772277",
+     "da36b7b3",
+     "db3dde1e",
+     "e20fd35d",
+     "e787e54d",
+     "e8214e30",
+     "f7035a76",
+     "fa123ac0",
+     "fc876bb3"
+    ]
+   },
+   {
+    "id": "f42b24c6",
+    "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+    "section": "international",
+    "total": 8.0,
+    "why": "The pope directs a global audience to civilians in several wars, though it changes no policy by itself.",
+    "lasts": "week",
+    "reach": 15,
+    "keys": [
+     "0513d169",
+     "084c148e",
+     "12bdf552",
+     "176cdc37",
+     "46b9ef0b",
+     "4802a2fc",
+     "56f0f9aa",
+     "62530299",
+     "7ef4f97e",
+     "821ff860",
+     "83610825",
+     "84316edc",
+     "cb09c09c",
+     "cffa376f",
+     "ead09978",
+     "edc056c6",
+     "f42b24c6",
+     "f72847a4",
+     "faf3bece"
+    ]
+   },
+   {
+    "id": "35651f33",
+    "title": "China vows to retaliate against US chip export controls",
+    "section": "international",
+    "total": 9.77,
+    "why": "Threatened retaliation could hit minerals and trade, testing whether security limits on technology survive economic pressure.",
+    "lasts": "longer",
+    "reach": 21,
+    "keys": [
+     "005edc08",
+     "02124ab0",
+     "034cd587",
+     "08ea7ecc",
+     "1ba38049",
+     "35158860",
+     "35651f33",
+     "39d41e3a",
+     "45510f92",
+     "463d4e32",
+     "4a2dfcf4",
+     "550945b0",
+     "5e46fbb3",
+     "631415c8",
+     "7c1e1141",
+     "88fb52ee",
+     "90aff024",
+     "aa366aac",
+     "ae65e5a8",
+     "b0783580",
+     "bd0cbfd2",
+     "cb8529f9",
+     "d77722dc",
+     "dbfcaab2"
+    ]
+   },
+   {
+    "id": "251268db",
+    "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
+    "section": "international",
+    "total": 6.1,
+    "why": "A monarch adds his voice to worry about new technology, without any policy or power behind it.",
+    "lasts": "day",
+    "reach": 11,
+    "keys": [
+     "00030235",
+     "06c48970",
+     "0c76063c",
+     "251268db",
+     "4b510a6f",
+     "58e635d3",
+     "63cc53c4",
+     "e899608b",
+     "f5a63e4b",
+     "f72c50f8",
+     "f8c540b3"
+    ]
+   },
+   {
+    "id": "2cddc783",
+    "title": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+    "section": "international",
+    "total": 6.86,
+    "why": "Part of the same blessing, stressing his concern about artificial intelligence.",
+    "lasts": "week",
+    "reach": 11,
+    "keys": [
+     "096860a7",
+     "1a868d14",
+     "1f2d9cd6",
+     "23d7610c",
+     "27ca974d",
+     "2cddc783",
+     "4753cf04",
+     "477fec87",
+     "5ceca2ec",
+     "a4e7d0ca",
+     "d3da0bbb",
+     "dd88b44d",
+     "ec8ce2d9"
+    ]
+   },
+   {
+    "id": "f700f43f",
+    "title": "DR Congo floods kill at least 115 in Kinshasa",
+    "section": "international",
+    "total": 9.02,
+    "why": "Heavy loss of life shows how poor drainage leaves a huge city exposed, with thousands of households affected.",
+    "lasts": "week",
+    "reach": 7,
+    "keys": [
+     "0b0396f0",
+     "22acf357",
+     "54c279c3",
+     "6cc52551",
+     "7abdd145",
+     "a9a6d060",
+     "f700f43f"
+    ]
+   },
+   {
+    "id": "5ef85848",
+    "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+    "section": "tech",
+    "total": 10.23,
+    "why": "Shows a private company can limit a country's battlefield communications, a power Congress is now questioning.",
+    "lasts": "longer",
+    "reach": 4,
+    "keys": [
+     "17f8b37a",
+     "26538d01",
+     "5ef85848",
+     "70d1a57d"
+    ]
+   },
+   {
+    "id": "04c54674",
+    "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+    "section": "tech",
+    "total": 7.64,
+    "why": "A stuck line leaves station cooling repairs unfinished, a risk mainly for the crew.",
+    "lasts": "week",
+    "reach": 6,
+    "keys": [
+     "04c54674",
+     "55413367",
+     "7051d7c7",
+     "898fd5c9",
+     "9eeccbcb",
+     "e184a25c"
+    ]
+   },
+   {
+    "id": "cf41ae4b",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "section": "tech",
+    "total": 8.88,
+    "why": "A court applies privacy law to wearable cameras, which other European countries could follow.",
+    "lasts": "longer",
+    "reach": 7,
+    "keys": [
+     "1c454096",
+     "32bedaa3",
+     "7b6a2727",
+     "b817ceb7",
+     "cf41ae4b",
+     "d9150919",
+     "ee648ce0"
+    ]
+   },
+   {
+    "id": "3db37331",
+    "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+    "section": "tech",
+    "total": 7.53,
+    "why": "An endurance milestone showing how long planetary hardware can keep producing science.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "3db37331",
+     "954120f7"
+    ]
+   },
+   {
+    "id": "633d9a3b",
+    "title": "ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons",
+    "section": "tech",
+    "total": 10.88,
+    "why": "Traced payments raise serious questions about who can send money to a sitting president's family, and what they seek.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "633d9a3b",
+     "c4992319",
+     "f8cdaf77"
+    ]
+   },
+   {
+    "id": "50d7e251",
+    "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates",
+    "section": "tech",
+    "total": 5.75,
+    "why": "Explains why a much promoted way of earning a living is getting harder.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "50d7e251",
+     "56eeae1f"
+    ]
+   },
+   {
+    "id": "d7c8bdb2",
+    "title": "California takes aim at Waymo after hundreds of minors rode alone — now it faces massive fine",
+    "section": "tech",
+    "total": 8.98,
+    "why": "Tests how regulators police driverless services when children ride alone against the rules.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "d7c8bdb2"
+    ]
+   },
+   {
+    "id": "c20547bd",
+    "title": "How the beauty of Bach’s music evangelized Japan",
+    "section": "culture",
+    "total": 4.58,
+    "why": "Explores how sacred art reaches people outside the faith that produced it.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "7d5645c2",
+     "c20547bd"
+    ]
+   },
+   {
+    "id": "1280ca5d",
+    "title": "Urbi Et Orbi: Pope Leo XIV Condemns ‘Grave Violations of International Humanitarian Law’",
+    "section": "culture",
+    "total": 5.3,
+    "why": "Same papal address, told through its appeal to the laws of war.",
+    "lasts": "day",
+    "reach": 3,
+    "keys": [
+     "1280ca5d",
+     "deee084a",
+     "f0cb15b2"
+    ]
+   },
+   {
+    "id": "92417fa3",
+    "title": "Is it too soon for a Harry Potter reboot?",
+    "section": "culture",
+    "total": 3.45,
+    "why": "Entertainment reaction with no wider consequence.",
+    "lasts": "day",
+    "reach": 3,
+    "keys": [
+     "3be6a9aa",
+     "92417fa3",
+     "d550beed"
+    ]
+   },
+   {
+    "id": "ada5c418",
+    "title": "'Harry Potter' returns to its roots in new HBO Max series",
+    "section": "culture",
+    "total": 4.76,
+    "why": "A television premiere that matters mainly to fans.",
+    "lasts": "day",
+    "reach": 5,
+    "keys": [
+     "0767c9b5",
+     "2d27bf7d",
+     "69255d18",
+     "8fc62911",
+     "a018ff42",
+     "ada5c418",
+     "cf0d4ded"
+    ]
+   },
+   {
+    "id": "7c700046",
+    "title": "The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in Greece",
+    "section": "culture",
+    "total": 8.65,
+    "why": "A rare physical link to the schooling of Alexander, adding to knowledge of the ancient Greek world.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "1f12ef86",
+     "3fbf2231",
+     "7c700046"
+    ]
+   },
+   {
+    "id": "2f6806a6",
+    "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+    "section": "culture",
+    "total": 6.2,
+    "why": "Fuller celebrations hint at returning hope and visitors for a town hurt by war.",
+    "lasts": "day",
+    "reach": 4,
+    "keys": [
+     "2f6806a6",
+     "811644c8",
+     "e095c241",
+     "e75a1f23"
+    ]
+   },
+   {
+    "id": "f16a5d79",
+    "title": "The euthanasia of the West",
+    "section": "culture",
+    "total": 3.18,
+    "why": "An opinion essay with no summary given, so its argument cannot be weighed.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "f16a5d79"
+    ]
+   },
+   {
+    "id": "1279c64d",
+    "title": "Gen Z’s love affair with AI is hitting a wall",
+    "section": "domestic",
+    "total": 6.12,
+    "why": "Survey evidence that some young workers feel pushed away by workplace AI.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "1279c64d",
+     "c4c2d853"
+    ]
+   },
+   {
+    "id": "d8d0cb68",
+    "title": "WATCH: NORAD gearing up to track Santa",
+    "section": "domestic",
+    "total": 2.07,
+    "why": "A seasonal tradition with no news for anyone.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "65153e53",
+     "d8d0cb68"
+    ]
+   },
+   {
+    "id": "6a837536",
+    "title": "Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee",
+    "section": "domestic",
+    "total": 6.03,
+    "why": "A local police chase that matters only to those involved.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "6a837536",
+     "e016f6df"
+    ]
+   },
+   {
+    "id": "bd6cfa94",
+    "title": "Hilary Swank gives birth to her third child at age 52",
+    "section": "domestic",
+    "total": 5.11,
+    "why": "Celebrity family news with no wider effect.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "483e4875",
+     "bd6cfa94"
+    ]
+   },
+   {
+    "id": "28c3abda",
+    "title": "Student-debt relief is on Democratic lawmakers’ minds as they take the majority in the new year",
+    "section": "domestic",
+    "total": 5.67,
+    "why": "Signals a debate the incoming majority may reopen, with no bill yet and long odds.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "28c3abda",
+     "41174d8b",
+     "aea3d2e3"
+    ]
+   },
+   {
+    "id": "9209e1cb",
+    "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+    "section": "international",
+    "total": 8.48,
+    "why": "Reported military movements add to signs of pressure on Cuba, though they do not show a decision to strike.",
+    "lasts": "week",
+    "reach": 5,
+    "keys": [
+     "6c73bd8a",
+     "6d435afd",
+     "720b7b09",
+     "7d6d6deb",
+     "9209e1cb"
+    ]
+   },
+   {
+    "id": "de56c74b",
+    "title": "Milei acknowledges recession and softens tone ahead of 2027 campaign",
+    "section": "international",
+    "total": 8.47,
+    "why": "A government admitting recession while raising a sovereignty claim affects voters at home and relations with Britain.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "58e0fbf3",
+     "6e330829",
+     "a1a7c215",
+     "a680a3a3",
+     "de56c74b"
+    ]
+   },
+   {
+    "id": "b5c8d942",
+    "title": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
+    "section": "international",
+    "total": 8.38,
+    "why": "Fighting around Yemen's fuel port threatens supplies to civilians and could pull Saudi Arabia in further.",
+    "lasts": "week",
+    "reach": 4,
+    "keys": [
+     "03886957",
+     "18682255",
+     "b5c8d942",
+     "be3aa22b",
+     "e66599c9"
+    ]
+   },
+   {
+    "id": "1f48cc09",
+    "title": "Over 130 former Israeli lawmakers condemn anti-Arab pogroms",
+    "section": "international",
+    "total": 7.5,
+    "why": "Former leaders across parties warn of violence against Arab citizens, a sign of alarm inside Israel's establishment.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "1f48cc09",
+     "bf8f8662"
+    ]
+   },
+   {
+    "id": "47082287",
+    "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+    "section": "international",
+    "total": 10.31,
+    "why": "A claimed attack from Iraq on American forces in Kuwait draws more states toward the war.",
+    "lasts": "longer",
+    "reach": 6,
+    "keys": [
+     "19d630ae",
+     "28740b0b",
+     "3ea38931",
+     "47082287",
+     "bad5d826",
+     "ce47b3e9",
+     "df0cc8da",
+     "dfbc7b52",
+     "eeb74cf4"
+    ]
+   },
+   {
+    "id": "d3a32364",
+    "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+    "section": "tech",
+    "total": 8.47,
+    "why": "Basic brain research that could later help explain behavior and bodily functions.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "11e67c3b",
+     "d3a32364"
+    ]
+   },
+   {
+    "id": "42591994",
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "section": "tech",
+    "total": 7.65,
+    "why": "Requires changes to protect children on a popular platform and shows states can force them.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "42591994",
+     "847123e1"
+    ]
+   },
+   {
+    "id": "799fdb95",
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "section": "tech",
+    "total": 6.73,
+    "why": "Shows automated complaints straining courts, a problem other public bodies will face.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "799fdb95",
+     "a22e8587"
+    ]
+   },
+   {
+    "id": "11298c56",
+    "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+    "section": "tech",
+    "total": 6.16,
+    "why": "Revises a textbook explanation of animal eyes, of interest mainly to the curious.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "11298c56",
+     "6f31ef80"
+    ]
+   },
+   {
+    "id": "30305a46",
+    "title": "AI medical advice can turn dangerous when patients push back",
+    "section": "tech",
+    "total": 8.58,
+    "why": "People seeking health advice may get unsafe answers once they argue back.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "30305a46",
+     "fc38b7f4"
+    ]
+   },
+   {
+    "id": "37b77d79",
+    "title": "Mentorella: The historic Italian mountaintop where popes go to find Mary",
+    "section": "culture",
+    "total": 2.34,
+    "why": "A pleasant piece of religious travel history with little bearing on anyone.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "37b77d79",
+     "7d36923f"
+    ]
+   },
+   {
+    "id": "ab81ba17",
+    "title": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
+    "section": "culture",
+    "total": 6.06,
+    "why": "A game result of interest to football followers.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "3dde205a",
+     "51460075",
+     "ab81ba17"
+    ]
+   },
+   {
+    "id": "13b160b4",
+    "title": "Young woman from Peru recalls Pope Leo XIV’s now-viral rendition of ‘Feliz Navidad’ in 2014",
+    "section": "culture",
+    "total": 1.44,
+    "why": "A small personal memory of the pope.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "13b160b4",
+     "f10a9839"
+    ]
+   },
+   {
+    "id": "14be12c9",
+    "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+    "section": "culture",
+    "total": 5.62,
+    "why": "Ticket sales figures that change nothing for readers.",
+    "lasts": "day",
+    "reach": 3,
+    "keys": [
+     "14be12c9",
+     "bae55a07",
+     "e29cc92f"
+    ]
+   },
+   {
+    "id": "5b383c47",
+    "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
+    "section": "culture",
+    "total": 3.59,
+    "why": "Adds nothing public beyond a private expression of grief.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "5b383c47",
+     "5d0a8bdc"
+    ]
+   },
+   {
+    "id": "efb4183b",
+    "title": "Japan agrees to 57% spending hike for hosting U.S. troops",
+    "section": "international",
+    "total": 9.57,
+    "why": "Shifts more alliance cost to Japan and shows what Washington can extract from partners.",
+    "lasts": "longer",
+    "reach": 6,
+    "keys": [
+     "8f2ce7f3",
+     "aa417032",
+     "b91d3215",
+     "ba2dcceb",
+     "de24a953",
+     "e9999714",
+     "efb4183b"
+    ]
+   },
+   {
+    "id": "e5afeba4",
+    "title": "Sudan's military and rival RSF battle near Ethiopian border",
+    "section": "international",
+    "total": 8.68,
+    "why": "Fighting near a border, with accusations of Ethiopian help, risks spreading Sudan's war.",
+    "lasts": "week",
+    "reach": 4,
+    "keys": [
+     "abb6898e",
+     "d1b3f2b0",
+     "d6bb0eba",
+     "dc1c6a79",
+     "e5afeba4"
+    ]
+   },
+   {
+    "id": "735e8cce",
+    "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
+    "section": "domestic",
+    "total": 9.97,
+    "why": "A court finds immigration officers broke the law, setting a limit on how arrests are carried out.",
+    "lasts": "week",
+    "reach": 4,
+    "keys": [
+     "1bd27736",
+     "735e8cce",
+     "981e020c",
+     "c5732aa4"
+    ]
+   },
+   {
+    "id": "900e9dad",
+    "title": "Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
+    "section": "domestic",
+    "total": 9.12,
+    "why": "Changes how much credit farmers can take on as their debt is already heavy.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "281af7b1",
+     "900e9dad",
+     "bed6dba5",
+     "fef05476"
+    ]
+   },
+   {
+    "id": "931b582c",
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "section": "international",
+    "total": 7.45,
+    "why": "Mass killing at a gathering points to continuing danger for civilians in Pakistan.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "503b25bf",
+     "931b582c",
+     "9bbf5390"
+    ]
+   },
+   {
+    "id": "888883b2",
+    "title": "Singapore set to charge Megaspeed over chip diversion",
+    "section": "international",
+    "total": 8.03,
+    "why": "Shows partner governments beginning to prosecute the routes used to move restricted chips.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "04bcf2f8",
+     "888883b2"
+    ]
+   },
+   {
+    "id": "3cf6fcbc",
+    "title": "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says",
+    "section": "tech",
+    "total": 7.96,
+    "why": "Suggests export controls are failing to keep American technology out of weapons used against Americans.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "3cf6fcbc"
+    ]
+   },
+   {
+    "id": "035e42bb",
+    "title": "Al Jazeera condemns Pakistan ban as 'serious escalation'",
+    "section": "international",
+    "total": 10.17,
+    "why": "A government banning a major broadcaster narrows what people in a large country can learn.",
+    "lasts": "week",
+    "reach": 6,
+    "keys": [
+     "035e42bb",
+     "0428c3a2",
+     "494b80f4",
+     "8470ee36",
+     "853adcc9",
+     "cf31c8a4"
+    ]
+   },
+   {
+    "id": "1724ac19",
+    "title": "Ebola cases in rebel-held Congo exceed official figures, documents show",
+    "section": "international",
+    "total": 9.79,
+    "why": "Documents suggest the outbreak is worse than officially counted, which affects the response and neighbors.",
+    "lasts": "week",
+    "reach": 4,
+    "keys": [
+     "1724ac19",
+     "8f88ebed",
+     "cb201eb7",
+     "e8c92943"
+    ]
+   },
+   {
+    "id": "3b64ee79",
+    "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+    "section": "tech",
+    "total": 7.24,
+    "why": "Brings private companies into offensive cyber work, changing who carries out state attacks.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "3b64ee79"
+    ]
+   },
+   {
+    "id": "e8f4057f",
+    "title": "Two tankers hit mines east of Hormuz, Iranian navy says",
+    "section": "international",
+    "total": 8.31,
+    "why": "Mines near a major oil route threaten shipping and fuel prices beyond the region.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "e8f4057f"
+    ]
+   }
+  ]
  }
 ]
