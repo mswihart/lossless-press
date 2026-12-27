@@ -1,4 +1,4 @@
-# Front page trial, December 26, 02:12 UTC
+# Front page trial, December 27, 14:11 UTC
 
 **Live** is the site as published. The trial ranks by what each story tells you, not by how many outlets carry it.
 
@@ -6,135 +6,135 @@
 
 | Live | Claude |
 |---|---|
-| [Finland reports new suspected Russian plane violation after protest over downed missile](<https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece>) · The Hindu, 21 outlets | [Finland downed suspected Russian cruise missile, Stubb says](<https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf>) · DW, 21 outlets |
+| [Israeli Shelling Damages Water Pumping Station in Southern Syria](<https://news.google.com/rss/articles/CBMiekFVX3lxTE91NEQyNlRrbVV5N2VFS2xRUklvLWpMa01MNjhwcV9QZ3Q1VEhhZ3VBeE1JQ05IeV9DVExkcjBJNmJGZTd1U2V3WlZVR1JQZUVEd2lVZXNRMzRwbS1veUZtUzdCT09YNjJHTjR0LUpMQy1CWGQ5SGx0UGVn?oc=5>) · Newsmax, 25 outlets | [Trump says he is weighing military action against Cuba](<https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba>) · Semafor, 20 outlets |
 
-Claude's reason: A NATO country says it shot down a likely Russian missile and has now reported another violation, which brings the war closer to the alliance.
+Claude's reason: The president says he is weighing an attack on a neighbor, forces are moving, and lawmakers of both parties say Congress has not approved it.
 
 ## U.S. News
 
 | Live | Claude |
 |---|---|
-| [ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons](<https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 3 outlets | [Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention](<https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507>) · ABC News, 7 outlets |
-| [Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest](<https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest>) · Fox News, 4 outlets | [Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest](<https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest>) · Fox News, 4 outlets |
-| [Winter storm leaves damage, floods and a "bumpy ride" for travelers](<https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/>) · CBS News, 8 outlets | [DOJ Rejects Rep. Garcia's Request for More Epstein Records](<https://news.google.com/rss/articles/CBMikwFBVV95cUxPVno5VW1mSXlPOHZYcjIzdlpJVTB4TzljQ3hNUEdUdm1oSVd6ZEZ4Y2hBNVJJNFVfTGtabGtZZko1VXVncFEzLWU5ZHlSLTZEWGJDNkVRS01FdmtFLXFyS3ppSDJpeWlxNTFkV3haa284ZFd3VGhSYV9CVmMzd1ZoUk1FX0dRS29vcThIRnczOHNIMXM?oc=5>) · Newsmax, 6 outlets |
-| [Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion](<https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/>) · Fortune, 3 outlets | [Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion](<https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/>) · Fortune, 3 outlets |
-| [Trinidad and Tobago withdraws diplomatic ties with Cuba amid US military action](<https://nypost.com/2026/12/25/world-news/trinidad-and-tobago-withdraws-diplomatic-ties-with-cuba-amid-us-military-action/>) · New York Post, 7 outlets | [Cuba braces for possible US military strike with air-raid drills, school exercises](<https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises>) · Fox News, 2 outlets |
-| [Trump questions Serbia explosions: ‘Why would it be Russia?’](<https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/>) · The Hill, 3 outlets | [Winter storms disrupt Christmas travel](<https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/>) · The Hill, 8 outlets |
+| [U.S. warship sighted off Cuba as Trump mulls invasion, regime change](<https://news.google.com/rss/articles/CBMirAFBVV95cUxNNVJIOTA0NVEyNWV0a0diMkxoMEc5MkYxMmR6d2VVLUF6Q3Z1dFJVRXl4NzJIbjFnaGxxcG1SVzFYSVh6cm1xelo2Y2NYckhmeDA2a2NFeEc3VlR2V3Jfc0J2SnpsdVd0dmVZMUxyM0F1WFZDY1dUMWtBRi1QX19OWFo0UGpEVmdYNEVfajlDN1hRTFBFR1FCYXViQWZHWnVUVGxkbmNtUHRjWEQ2?oc=5>) · Washington Times, 20 outlets | [Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared](<https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana>) · NPR, 2 outlets |
+| [Wave of US military aircraft positioning near Cuba: analysis](<https://www.dawn.com/news/2054149/wave-of-us-military-aircraft-positioning-near-cuba-analysis>) · Dawn, 3 outlets | [Trump’s reshaping of the judiciary is winding down. The impact will last.](<https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/>) · Washington Post, 2 outlets |
+| [A Hoosier in Full](<https://hotair.com/headlines/2026/12/27/a-hoosier-in-full-n3822224>) · Hot Air, 2 outlets | [Vance held closed-door meeting with young GOPers after being jeered onstage](<https://www.politico.com/news/2026/12/21/vance-private-meeting-young-gop-activists-01223270>) · Politico, 3 outlets |
+| [For Dems, a Fresh Opening and Early Dilemma on Immigration](<https://www.realclearpolitics.com/immigration/links/for-dems-a-fresh-opening---early-dilemma---on-immigration-2026-12-27>) · RealClearPolitics, 2 outlets | [Nor’easter threatens post-Christmas travel as 62 million face flood alerts](<https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486>) · NBC News, 2 outlets |
+| [J. D. Vance Is in a Political Bind of His Own Making](<https://www.newyorker.com/j-d-vance-is-in-a-political-bind-of-his-own-making>) · New Yorker, 3 outlets | [For Dems, a Fresh Opening and Early Dilemma on Immigration](<https://www.realclearpolitics.com/immigration/links/for-dems-a-fresh-opening---early-dilemma---on-immigration-2026-12-27>) · RealClearPolitics, 2 outlets |
+| [The Truth About Derek Chauvin](<https://www.realclearpolitics.com/crime/links/the-truth-about-derek-chauvin-2026-12-27>) · RealClearPolitics, 2 outlets | [The Truth About Derek Chauvin](<https://www.realclearpolitics.com/crime/links/the-truth-about-derek-chauvin-2026-12-27>) · RealClearPolitics, 2 outlets |
 
 ## International News
 
 | Live | Claude |
 |---|---|
-| [China warns of "chaos" if Trump signs chip exports bill](<https://www.axios.com/2026/12/25/china-us-chips-rare-earths>) · Axios, 21 outlets | [Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait](<https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece>) · The Hindu, 6 outlets |
-| [Japan agrees to 57% spending hike for hosting U.S. troops](<https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/>) · Japan Times, 6 outlets | [Al Jazeera condemns Pakistan ban as 'serious escalation'](<https://www.middleeasteye.net/live-blog/live-blog-update/al-jazeera-condemns-pakistan-ban-serious-escalation>) · Middle East Eye, 6 outlets |
-| [DR Congo’s capital Kinshasa floods leave at least 115 dead](<https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece>) · The Hindu, 7 outlets | [Ebola cases in rebel-held Congo exceed official figures, documents show](<https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece>) · The Hindu, 4 outlets |
-| [Sudan's military and rival RSF battle near Ethiopian border](<https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border>) · Al-Monitor, 4 outlets | [China vows to retaliate against US chip export controls](<https://www.dawn.com/news/2053733/china-vows-to-retaliate-against-us-chip-export-controls>) · Dawn, 21 outlets |
-| [Singapore set to charge Megaspeed over chip diversion](<https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion>) · Semafor, 2 outlets | [Japan agrees to 57% spending hike for hosting U.S. troops](<https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/>) · Japan Times, 6 outlets |
-| [Iran-backed Iraq militia says it attacked US base in Kuwait](<https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5>) · Reuters, 6 outlets | [DR Congo floods kill at least 115 in Kinshasa](<https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss>) · BBC World, 7 outlets |
+| [Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions](<https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/>) · The Hill, 20 outlets | [Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response](<https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5>) · AP News, 7 outlets |
+| [Serbia votes in presidential election as students remove parts of Vucic’s power structure](<https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5>) · AP News, 11 outlets | [Scores injured as pro-Netanyahu protesters clash with Israeli police](<https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss>) · BBC World, 18 outlets |
+| [Hundred arrested in Israeli riots against Eisenkot's government](<https://www.lemonde.fr/en/international/article/2026/12/27/hundred-arrested-in-israeli-anti-government-riots-against-eisenkot-s-government_6814084_4.html>) · Le Monde, 18 outlets | [Serbs vote for president to succeed Vučić in new political era](<https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1>) · Financial Times, 11 outlets |
+| [Houthi attack kills two, injures dozens in Riyadh](<https://www.japantimes.co.jp/news/2026/12/27/world/houthi-riyadh-attack-kills-two/>) · Japan Times, 7 outlets | [Hezbollah commander killed near Beirut](<https://www.france24.com/en/hezbollah-commander-killed-near-beirut>) · France 24, 25 outlets |
+| [Nurse survives DR Congo clinic attack as Ebola cases soar](<https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss>) · Al Jazeera, 7 outlets | [Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions](<https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/>) · The Hill, 20 outlets |
+| [UPDATE 2-Polish Army Says Airspace Breached by Russian Drone](<https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXEzZVYyRGxaZGk0cXF4eGFRc0ViLTl1dTE3R01oUzA5NktIMXZaZmRRWjE3elBIS29mNHdmYVYyNXIxdnBxUmJSUkhZWHpVVFBjeEwxX3g3cTdlS3dZTTZycUliNnM3OFEtZmxkVUI4NGI0ekdIdTdiTmhGcmphNDN0SVpGYTMxay1N?oc=5>) · Newsmax, 4 outlets | [Russian drone violates Polish airspace before crashing, officials say](<https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/>) · Kyiv Independent, 4 outlets |
 
 ## Tech & Business
 
 | Live | Claude |
 |---|---|
-| [SpaceX admits to restricting Starlink, hindering Kyiv's offensive and defensive capabilities](<https://www.lemonde.fr/en/international/article/2026/12/25/spacex-admits-to-restricting-starlink-hindering-kyiv-s-offensive-and-defensive-capabilities_6812797_4.html>) · Le Monde, 4 outlets | [ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons](<https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 3 outlets |
-| [Dutch court bans Meta 'pervert glasses'](<https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437>) · The Register, 7 outlets | [SpaceX admits to throttling Ukraine's Starlink, hampering its defenses](<https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink>) · Axios, 4 outlets |
-| [STAT+: AI chatbots can give safe medical advice — until they get pushback](<https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss>) · STAT, 2 outlets | [California takes aim at Waymo after hundreds of minors rode alone — now it faces massive fine](<https://nypost.com/2026/12/25/us-news/waymo-slapped-with-2-5m-fine-over-nearly-400-alleged-violations-involving-unaccompanied-minors/>) · New York Post, 1 outlet |
-| [Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says](<https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 1 outlet | [Sale of Meta smart glasses banned in Netherlands](<https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss>) · BBC World, 7 outlets |
-| [Roblox to pay $75M to settle Texas child safety lawsuit](<https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/>) · TechCrunch, 2 outlets | [AI medical advice can turn dangerous when patients push back](<https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back>) · Science, 2 outlets |
-| [Pentagon will hire firms to help execute cyber operations, new strategy says](<https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/>) · Defense One, 1 outlet | [New mouse brain map offers a clearer picture of how mammalian brains are wired](<https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html>) · Phys.org, 2 outlets |
+| [Hackers use AI tools to breach over 50 payment firms in China, steal millions of yuan](<https://timesofindia.indiatimes.com/technology/tech-news/in-first-ever-case-in-china-hackers-use-ai-tools-to-break-into-payment-companies-internal-management-systems-change-codes-and-sent-transfer-orders-to-banks-stealing-hundreds-of-thousands-of-dollars/articleshow/137080858.cms>) · Times of India, 4 outlets | [AI-powered hack hits over 50 Chinese payment firms, Caixin reports](<https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5>) · Reuters, 4 outlets |
+| [ISS Astronauts Undertake Second Spacewalk to Replace Cooling Pump](<https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUdON3JhOGhLaml2UXVSdm9DYUthNm1ONE5FZGJRR29Ka1pqcGNaZ3RISG1GVDE1VnBkblJEQUdqS0xnZFlHMmFqNkI4WFBTbE9GcDUxSk1VSEFEMFVqODl3dzV0OGVqVTNIRzY2bVVGNUV4UG9zUGZ0aGZ4cnNDZndKWHNhd2UwTExKRU1IT1A4UQ?oc=5>) · Newsmax, 3 outlets | [Study finds AI chatbots abandon safe medical advice when users push back](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>) · TechCrunch, 4 outlets |
+| [Musk Says SpaceX Will Transfer Two Shares to Claimed US Child Accounts](<https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3NZM3FzUm1fVXQwUjVKZzlHdEl0alhrZTd4RTlpaGpZR0FYR3FheTltR1puVVd6bFpZX214dTVCTDg2UkduTEpRMG45MjJGZXJkbVg5WG9uUUloSkxQTDhValJzSExMQzlBQ2pLbFhaMlNQWUlTWmgyMi1FWU5ObTNYN1JIa045SlE?oc=5>) · Newsmax, 3 outlets | [Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions](<https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share>) · New York Times, 2 outlets |
+| [Publishing Git repos with a static site generator](<https://simonwillison.net/2026/Dec/27/git-repos-static/>) · Simon Willison, 2 outlets | [The last cheap new car in America is about to be sold](<https://www.washingtonpost.com/transportation/2026/12/27/last-cheap-new-car-america-is-about-be-sold/>) · Washington Post, 2 outlets |
+| [SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies](<https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry>) · Bloomberg, 2 outlets | [Astronauts to take second spacewalk to replace ISS cooling pump](<https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html>) · Phys.org, 3 outlets |
+| [A satellite CEO says Starlink's success has exposed a problem that his startup is trying to solve](<https://www.businessinsider.com/starlink-success-exposed-a-problem-this-startup-wants-to-solve-2026-12>) · Business Insider, 3 outlets | [SK Hynix starts HBM4E chip production as Samsung rivalry intensifies](<https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5>) · Reuters, 2 outlets |
 
 ## Arts & Culture
 
 | Live | Claude |
 |---|---|
-| [Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great](<https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/>) · Smithsonian, 3 outlets | [The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in Greece](<https://www.openculture.com/2026/12/the-ancient-school-where-aristotle-taught-alexander-the-great-has-been-unearthed-in-greece.html>) · Open Culture, 3 outlets |
-| [Brighter Christmas Festivities Come to Bethlehem](<https://www.ncregister.com/news/brighter-christmas-festivities-come-to-bethlehem>) · National Catholic Register, 4 outlets | [Thousands gather to mark Christmas Eve in Bethlehem](<https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306>) · Sky News World, 4 outlets |
-| [HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views](<https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/>) · IndieWire, 5 outlets | [Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed](<https://www.foxnews.com/outkick-sports/bills-comeback-beat-broncos-christmas-thriller-josh-allen-shines-take-control-afc-top-seed>) · Fox News, 2 outlets |
-| [‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews](<https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/>) · The Hollywood Reporter, 3 outlets | [Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews](<https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/>) · Variety, 3 outlets |
-| [The euthanasia of the West](<https://unherd.com/2026/12/the-euthanasia-of-the-west/?edition=us>) · UnHerd, 1 outlet | ['Harry Potter' returns to its roots in new HBO Max series](<https://www.lemonde.fr/en/culture/article/2026/12/25/harry-potter-returns-to-its-roots-in-new-hbo-max-series_6812929_30.html>) · Le Monde, 5 outlets |
-| [Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed](<https://www.foxnews.com/outkick-sports/bills-comeback-beat-broncos-christmas-thriller-josh-allen-shines-take-control-afc-top-seed>) · Fox News, 2 outlets | [How the beauty of Bach’s music evangelized Japan](<https://www.ewtnnews.com/world/asia-pacific/how-the-beauty-of-bachs-music-evangelized-japan>) · Catholic News Agency, 2 outlets |
+| [Pope Leo XIV: Martyrs Shine As a Light of Hope and Conversion](<https://www.ncregister.com/cna/ewtn-news-pope-martyrs-shine-xxvi>) · National Catholic Register, 5 outlets | [Mosaic Where Aristotle Taught Alexander the Great Unearthed in Greece](<https://hyperallergic.com/mosaic-where-aristotle-taught-alexander-the-great-unearthed-in-greece/>) · Hyperallergic, 3 outlets |
+| [Frank Ocean Debuts New Song](<https://pitchfork.com/story/frank-ocean-debuts-new-song/>) · Pitchfork, 2 outlets | [Catholic Bioethicists Critical of New Organ Donation Procedure](<https://www.ncregister.com/cna/ewtn-news-catholic-bioethics-nrp-xxvi>) · National Catholic Register, 2 outlets |
+| [Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great](<https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/>) · Smithsonian, 3 outlets | [Urbi Et Orbi: Pope Leo XIV Condemns ‘Grave Violations of International Humanitarian Law’](<https://www.ncregister.com/cna/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law>) · National Catholic Register, 3 outlets |
+| [The Year in Review](<https://www.realclearpolitics.com/cultural-issues/links/the-year-in-review-2026-12-27>) · RealClearPolitics, 2 outlets | [Tomb Shaft and Sarcophagus of Ramses II’s Son Found in Egypt](<https://hotair.com/headlines/2026/12/26/tomb-shaft-and-sarcophagus-of-ramses-iis-son-found-in-egypt-n3822217>) · Hot Air, 1 outlet |
+| [Why Secular Japan Loves the Sacred Music of J.S. Bach](<https://www.ncregister.com/cna/farrow-bach-japan>) · National Catholic Register, 2 outlets | [Cardinal Rigali, who led Philadelphia and St. Louis archdioceses, dies at 91](<https://www.americamagazine.org/news/2026/12/26/cardinal-rigali-who-led-philadelphia-and-st-louis-archdioceses-dies-at-91/>) · America Magazine, 3 outlets |
+| [Carmelites in Singapore close double jubilee for St. John of the Cross](<https://www.ewtnnews.com/world/asia-pacific/carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross>) · Catholic News Agency, 1 outlet | [Why Secular Japan Loves the Sacred Music of J.S. Bach](<https://www.ncregister.com/cna/farrow-bach-japan>) · National Catholic Register, 2 outlets |
 
 ## Brought in by Claude
 
-- DOJ Rejects Rep. Garcia's Request for More Epstein Records: Tests whether a law forcing disclosure can be enforced against the department holding the records.
-- Cuba braces for possible US military strike with air-raid drills, school exercises: Civilian drills show how seriously Cuba treats possible American strikes, which would open another front close to home.
-- Al Jazeera condemns Pakistan ban as 'serious escalation': A government banning a major broadcaster narrows what people in a large country can learn.
-- Ebola cases in rebel-held Congo exceed official figures, documents show: Documents suggest the outbreak is worse than officially counted, which affects the response and neighbors.
-- California takes aim at Waymo after hundreds of minors rode alone — now it faces massive fine: Tests how regulators police driverless services when children ride alone against the rules.
-- New mouse brain map offers a clearer picture of how mammalian brains are wired: Basic brain research that could later help explain behavior and bodily functions.
-- Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed: A game result of interest to football followers.
-- How the beauty of Bach’s music evangelized Japan: Explores how sacred art reaches people outside the faith that produced it.
+- Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared: Describes a gap in care that many aging families will face, and why hospitals struggle to fill it.
+- Trump’s reshaping of the judiciary is winding down. The impact will last.: Explains how appointments will shape American law for decades, even with the opposing party controlling the Senate.
+- Nor’easter threatens post-Christmas travel as 62 million face flood alerts: Tens of millions face flood warnings and disrupted trips during a heavy travel weekend.
+- Russian drone violates Polish airspace before crashing, officials say: Another breach of a NATO member's territory, with evidence of a possible explosion, keeps the alliance exposed.
+- Study finds AI chatbots abandon safe medical advice when users push back: Millions seek health advice from these tools, and the test suggests pressure can undo their caution.
+- Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions: War damage and American export limits together threaten Gulf states' plans to become computing powers.
+- The last cheap new car in America is about to be sold: Signals how car ownership is moving out of reach for buyers with little money.
+- Catholic Bioethicists Critical of New Organ Donation Procedure: Raises a hard question about when death occurs in organ donation, voiced so far by religious ethicists.
+- Urbi Et Orbi: Pope Leo XIV Condemns ‘Grave Violations of International Humanitarian Law’: The pope used his biggest annual platform to press warring parties on treatment of civilians.
+- Tomb Shaft and Sarcophagus of Ramses II’s Son Found in Egypt: Adds direct evidence about the family of one of Egypt's best-known rulers.
+- Cardinal Rigali, who led Philadelphia and St. Louis archdioceses, dies at 91: A retired church leader's death, mostly of note to Catholics in two cities.
 
 ## Dropped by Claude
 
-- Sudan's military and rival RSF battle near Ethiopian border: Fighting near a border, with accusations of Ethiopian help, risks spreading Sudan's war.
-- Singapore set to charge Megaspeed over chip diversion: Shows partner governments beginning to prosecute the routes used to move restricted chips.
-- Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says: Suggests export controls are failing to keep American technology out of weapons used against Americans.
-- Roblox to pay $75M to settle Texas child safety lawsuit: Requires changes to protect children on a popular platform and shows states can force them.
-- The euthanasia of the West: An opinion essay with no summary given, so its argument cannot be weighed.
+- US military repositions key aircraft near Cuba: AFP analysis: Flight data suggests preparations go beyond rhetoric, though positioning alone does not prove an attack is coming.
+- A Hoosier in Full: A memoir appreciation with limited bearing beyond admirers of one public servant.
+- Two women killed by intercepted Houthi missile debris in Riyadh, officials say: Civilians dying in the Saudi capital signal a conflict that could pull the oil power deeper into war.
+- Musk says SpaceX to give two shares to newly claimed child accounts: A company pledge that would tie some children's savings to one firm, with details still thin.
+- Publishing Git repos with a static site generator: A niche technique for developers hosting their own code.
+- SpaceX admits to throttling Ukraine's Starlink, hampering its defenses: The dispute over a private firm's wartime control is important, but nothing new has happened since earlier coverage.
+- In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice: A religious leader's holiday appeal for peace, heard widely but changing little.
+- Frank Ocean Debuts New Song: A music release of interest mainly to fans.
+- A Year in Review: A look backward that adds no new fact for readers.
 
 <details><summary>All of Claude's scores</summary>
 
 | Story | Consequence | Substance | Insight | New | Clarity | Outlets | Total |
 |---|---|---|---|---|---|---|---|
-| Finland reports new suspected Russian plane violation after protest over downed missile | 3 | 3 | 2 | 2 | 3 | 21 | 11.17 |
-| ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons | 3 | 3 | 3 | 1 | 3 | 3 | 10.88 |
-| Trinidad and Tobago withdraws diplomatic ties with Cuba amid US military action | 2 | 3 | 2 | 3 | 3 | 7 | 10.67 |
-| Iran-backed Iraq militia says it attacked US base in Kuwait | 3 | 2 | 2 | 2 | 3 | 6 | 10.31 |
-| SpaceX admits to restricting Starlink, hindering Kyiv's offensive and defensive capabilities | 3 | 3 | 2 | 1 | 3 | 4 | 10.23 |
-| Al Jazeera condemns Pakistan ban as 'serious escalation' | 2 | 3 | 2 | 2 | 3 | 6 | 10.17 |
-| Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest | 2 | 3 | 2 | 2 | 3 | 4 | 9.97 |
-| Ebola cases in rebel-held Congo exceed official figures, documents show | 2 | 3 | 2 | 2 | 3 | 4 | 9.79 |
-| China warns of "chaos" if Trump signs chip exports bill | 3 | 2 | 2 | 1 | 3 | 21 | 9.77 |
-| Japan agrees to 57% spending hike for hosting U.S. troops | 2 | 3 | 2 | 1 | 3 | 6 | 9.57 |
-| Top House Democrat clashes with Justice Department over Epstein files | 2 | 2 | 2 | 2 | 3 | 6 | 9.21 |
-| Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion | 2 | 3 | 2 | 1 | 3 | 3 | 9.12 |
-| Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills | 2 | 2 | 2 | 2 | 3 | 2 | 9.08 |
-| DR Congo’s capital Kinshasa floods leave at least 115 dead | 2 | 3 | 1 | 2 | 3 | 7 | 9.02 |
-| California takes aim at Waymo after hundreds of minors rode alone — now it faces massive fine | 2 | 3 | 2 | 2 | 2 | 1 | 8.98 |
-| Dutch court bans Meta 'pervert glasses' | 2 | 3 | 2 | 1 | 3 | 7 | 8.88 |
-| Russia launches missile attack on Kyiv after Christmas ceasefire expires | 2 | 3 | 1 | 1 | 3 | 21 | 8.79 |
-| Sudan's military and rival RSF battle near Ethiopian border | 2 | 2 | 2 | 1 | 3 | 4 | 8.68 |
-| Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great | 1 | 3 | 3 | 1 | 3 | 3 | 8.65 |
-| STAT+: AI chatbots can give safe medical advice — until they get pushback | 2 | 3 | 2 | 1 | 3 | 2 | 8.58 |
-| US warship spotted off Cuba, aerial tanker movements detected: Report | 2 | 2 | 1 | 2 | 3 | 5 | 8.48 |
-| Milei acknowledges recession and softens tone ahead of 2027 campaign | 2 | 2 | 1 | 2 | 3 | 3 | 8.47 |
-| New mouse brain map offers a clearer picture of how mammalian brains are wired | 1 | 3 | 2 | 2 | 3 | 2 | 8.47 |
-| Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port | 2 | 2 | 1 | 2 | 3 | 4 | 8.38 |
-| Two tankers hit mines east of Hormuz, Iranian navy says | 2 | 3 | 1 | 2 | 3 | 1 | 8.31 |
-| Singapore set to charge Megaspeed over chip diversion | 2 | 2 | 2 | 1 | 3 | 2 | 8.03 |
-| Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message | 1 | 2 | 2 | 2 | 3 | 15 | 8.0 |
-| Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says | 2 | 3 | 2 | 1 | 3 | 1 | 7.96 |
-| Winter storm leaves damage, floods and a "bumpy ride" for travelers | 2 | 3 | 0 | 1 | 3 | 8 | 7.82 |
-| Roblox to pay $75M to settle Texas child safety lawsuit | 2 | 3 | 1 | 1 | 3 | 2 | 7.65 |
-| Astronauts conduct 6-hour spacewalk in bid to repair critical space station cooling system | 1 | 3 | 1 | 2 | 3 | 6 | 7.64 |
-| The Curiosity Rover Becomes Longest Operating Mars Surface Mission | 0 | 3 | 2 | 2 | 3 | 2 | 7.53 |
-| Over 130 former Israeli lawmakers condemn anti-Arab pogroms | 1 | 2 | 2 | 1 | 3 | 2 | 7.5 |
-| At least 19 people killed in suicide bombing at Pakistan funeral | 2 | 3 | 1 | 0 | 3 | 3 | 7.45 |
-| Trump questions Serbia explosions: ‘Why would it be Russia?’ | 2 | 1 | 2 | 1 | 2 | 3 | 7.37 |
-| Pentagon will hire firms to help execute cyber operations, new strategy says | 2 | 2 | 2 | 1 | 3 | 1 | 7.24 |
-| Pope Leo XIV Again Warns of AI in Christmas Day Message | 1 | 1 | 2 | 1 | 3 | 11 | 6.86 |
-| UK Judge Overwhelmed By AI-Generated Complaints Suggests Better Prompting | 1 | 2 | 2 | 1 | 3 | 2 | 6.73 |
-| Brighter Christmas Festivities Come to Bethlehem | 1 | 2 | 1 | 1 | 3 | 4 | 6.2 |
-| Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations | 0 | 3 | 2 | 1 | 2 | 2 | 6.16 |
-| Gen Z's love affair with AI is hitting a wall | 1 | 2 | 1 | 1 | 2 | 2 | 6.12 |
-| King Charles warns of technology’s potential for harm in Christmas message | 1 | 1 | 1 | 1 | 3 | 11 | 6.1 |
-| Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed | 0 | 3 | 0 | 2 | 3 | 2 | 6.06 |
-| Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee | 0 | 3 | 0 | 2 | 3 | 2 | 6.03 |
-| America's Christmas table is changing as families grow smaller, older and estranged | 1 | 1 | 2 | 0 | 3 | 2 | 5.96 |
-| Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates | 1 | 1 | 2 | 0 | 3 | 1 | 5.75 |
-| Democrats Eye Student Debt Relief in New Congress | 1 | 1 | 1 | 1 | 3 | 2 | 5.67 |
-| ‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews | 0 | 3 | 0 | 1 | 3 | 3 | 5.62 |
-| Urbi Et Orbi: Pope Leo XIV Condemns ‘Grave Violations of International Humanitarian Law’ | 1 | 1 | 1 | 1 | 2 | 3 | 5.3 |
-| Hilary Swank gives birth to her third child at age 52 | 0 | 2 | 0 | 2 | 3 | 2 | 5.11 |
-| HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views | 0 | 1 | 1 | 1 | 2 | 5 | 4.76 |
-| Why Secular Japan Loves the Sacred Music of J.S. Bach | 0 | 0 | 3 | 0 | 2 | 2 | 4.58 |
-| Trump marks Christmas with holiday greetings and political grievances | 0 | 1 | 0 | 1 | 3 | 8 | 4.22 |
-| Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support” | 0 | 1 | 0 | 1 | 3 | 2 | 3.59 |
-| HBO and Skydance want to recapture the magic of Harry Potter. Did fans tune in? | 0 | 1 | 0 | 1 | 1 | 3 | 3.45 |
-| The euthanasia of the West | 1 | 0 | 1 | 0 | 1 | 1 | 3.18 |
-| Mentorella: The Historic Italian Mountaintop Refuge Where Popes Go to Encounter Mary | 0 | 0 | 1 | 0 | 2 | 2 | 2.34 |
-| NORAD Santa Tracker Celebrates 71 Years, Shares 'The Mission Behind The Magic' of Christmas | 0 | 0 | 0 | 0 | 2 | 2 | 2.07 |
-| Young Peruvian Recalls Pope Leo XIV’s Now-Viral Rendition of ‘Feliz Navidad’ in 2014 | 0 | 0 | 0 | 0 | 2 | 2 | 1.44 |
+| U.S. warship sighted off Cuba as Trump mulls invasion, regime change | 3 | 2 | 2 | 3 | 3 | 20 | 10.88 |
+| Nurse survives DR Congo clinic attack as Ebola cases soar | 3 | 3 | 2 | 2 | 2 | 7 | 10.67 |
+| Hackers use AI tools to breach over 50 payment firms in China, steal millions of yuan | 2 | 3 | 2 | 3 | 3 | 4 | 10.56 |
+| Study finds AI chatbots abandon safe medical advice when users push back | 2 | 3 | 3 | 2 | 3 | 4 | 10.43 |
+| Hundred arrested in Israeli riots against Eisenkot's government | 2 | 3 | 2 | 2 | 3 | 18 | 10.16 |
+| Serbia votes in presidential election as students remove parts of Vucic’s power structure | 2 | 2 | 2 | 2 | 3 | 11 | 9.34 |
+| Israeli Shelling Damages Water Pumping Station in Southern Syria | 2 | 3 | 1 | 2 | 3 | 25 | 9.29 |
+| Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions | 2 | 3 | 1 | 2 | 3 | 20 | 9.25 |
+| UPDATE 2-Polish Army Says Airspace Breached by Russian Drone | 2 | 3 | 1 | 2 | 3 | 4 | 9.23 |
+| Houthi attack kills two, injures dozens in Riyadh | 2 | 3 | 1 | 2 | 3 | 7 | 9.21 |
+| Iran prioritises military spending as war squeezes finances | 2 | 2 | 2 | 2 | 3 | 2 | 9.03 |
+| Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions | 2 | 2 | 2 | 2 | 2 | 2 | 8.64 |
+| Maldives Says Christmas Ban Was Issued Without Required Approval | 2 | 2 | 2 | 2 | 2 | 3 | 8.48 |
+| Mobs Attack Christians Celebrating Christmas in India’s West Bengal | 2 | 3 | 1 | 2 | 3 | 2 | 8.47 |
+| Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared | 2 | 1 | 3 | 1 | 2 | 2 | 8.18 |
+| Sudan's war reaches Ethiopian border as nearly 5,000 flee Gallabat | 2 | 2 | 1 | 2 | 3 | 2 | 8.14 |
+| Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great | 0 | 3 | 3 | 2 | 3 | 3 | 8.11 |
+| Wave of US military aircraft positioning near Cuba: analysis | 2 | 2 | 1 | 2 | 2 | 3 | 7.96 |
+| Iran says nuclear work will continue 'stronger than before' | 2 | 1 | 1 | 2 | 3 | 3 | 7.67 |
+| Trump’s reshaping of the judiciary is winding down. The impact will last. | 2 | 1 | 3 | 0 | 2 | 2 | 7.64 |
+| J. D. Vance Is in a Political Bind of His Own Making | 2 | 1 | 2 | 1 | 2 | 3 | 7.57 |
+| Two tankers catch fire after hitting naval mines, Iran says | 2 | 1 | 1 | 2 | 3 | 2 | 7.09 |
+| China completes US trade barrier probes, holds back findings | 1 | 2 | 1 | 2 | 2 | 3 | 7.07 |
+| The last cheap new car in America is about to be sold | 1 | 2 | 2 | 1 | 2 | 2 | 7.04 |
+| ISS Astronauts Undertake Second Spacewalk to Replace Cooling Pump | 1 | 2 | 1 | 1 | 3 | 3 | 6.97 |
+| Nor’easter could disrupt travel as millions head home after Christmas | 2 | 2 | 0 | 2 | 3 | 2 | 6.74 |
+| Catholic Bioethicists Critical of New Organ Donation Procedure | 2 | 1 | 2 | 1 | 2 | 2 | 6.7 |
+| SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies | 1 | 2 | 1 | 2 | 2 | 2 | 6.43 |
+| For Dems, a Fresh Opening and Early Dilemma on Immigration | 1 | 1 | 2 | 1 | 2 | 2 | 6.31 |
+| Urbi Et Orbi: Pope Leo XIV Condemns ‘Grave Violations of International Humanitarian Law’ | 1 | 2 | 1 | 1 | 3 | 3 | 6.07 |
+| Computer simulations challenge the idea that the womb is completely dark | 0 | 2 | 2 | 2 | 2 | 2 | 5.98 |
+| Tomb Shaft and Sarcophagus of Ramses II’s Son Found in Egypt | 0 | 2 | 2 | 2 | 3 | 1 | 5.98 |
+| Musk Says SpaceX Will Transfer Two Shares to Claimed US Child Accounts | 1 | 1 | 1 | 1 | 2 | 3 | 5.64 |
+| Cardinal Rigali, who led Philadelphia and St. Louis archdioceses, dies at 91 | 0 | 2 | 1 | 1 | 3 | 3 | 5.3 |
+| Is SpaceX’s Starship Finally “Operational”? Yes, With a Few Caveats. | 1 | 1 | 2 | 0 | 1 | 3 | 5.25 |
+| Pope Leo XIV: Martyrs Shine As a Light of Hope and Conversion | 1 | 1 | 1 | 1 | 2 | 5 | 5.09 |
+| NASA's Curiosity Mars Rover Sets Record For Longest-operating Surface Mission | 0 | 2 | 1 | 1 | 3 | 2 | 4.98 |
+| Why Secular Japan Loves the Sacred Music of J.S. Bach | 0 | 1 | 3 | 0 | 2 | 2 | 4.88 |
+| A satellite CEO says Starlink's success has exposed a problem that his startup is trying to solve | 1 | 0 | 1 | 1 | 1 | 3 | 4.41 |
+| Publishing Git repos with a static site generator | 0 | 1 | 1 | 1 | 2 | 2 | 4.4 |
+| Frank Ocean Debuts New Song | 0 | 1 | 0 | 1 | 3 | 2 | 3.98 |
+| Asahi Linux Progress Report: Linux 7.4 | 0 | 1 | 1 | 1 | 1 | 2 | 3.87 |
+| Carmelites in Singapore close double jubilee for St. John of the Cross | 0 | 1 | 1 | 1 | 2 | 1 | 3.84 |
+| The Truth About Derek Chauvin | 0 | 1 | 1 | 0 | 1 | 2 | 3.51 |
+| "Goodbye, World\!" A funeral for coding | 0 | 0 | 1 | 0 | 1 | 2 | 2.78 |
+| The Year in Review | 0 | 0 | 1 | 0 | 1 | 2 | 2.77 |
+| Today in Supreme Court History: December 27, 1771 | 0 | 0 | 1 | 0 | 1 | 2 | 2.68 |
+| A Hoosier in Full | 0 | 0 | 1 | 0 | 0 | 2 | 2.39 |
+| Panthers vs. Steelers best bets, picks: Bryce Young ruins Will Howard’s NFL debut in Week 16 | 0 | 0 | 0 | 1 | 1 | 2 | 2.39 |
+| The spiritual life calls out to me. But is it self-indulgent? | 0 | 0 | 1 | 0 | 1 | 1 | 2.26 |
+| 15 of Our Most-Read Stories of 2026 | 0 | 0 | 0 | 0 | 1 | 2 | 1.78 |
+| When Does Christmas Actually End? Here Are the Different Views | 0 | 0 | 1 | 0 | 0 | 2 | 1.7 |
 
 </details>
