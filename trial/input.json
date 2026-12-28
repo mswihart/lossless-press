@@ -1,43 +1,43 @@
 {
- "at": "2026-12-28T0611Z",
+ "at": "2026-12-28T0810Z",
  "live": {
-  "lead": "16fb0d87",
+  "lead": "663a1f52",
   "page": {
    "domestic": [
     "8f5e6276",
     "336726e0",
-    "aacb0fc3",
-    "ba2a2124",
+    "68d350fe",
+    "9c02dea1",
     "229195b0",
     "dca0b188",
     "48e0b875",
     "57f84b0d",
-    "bd83f691",
-    "a9ac1bdd"
+    "601f4944",
+    "bd83f691"
    ],
    "international": [
-    "124a6aa0",
-    "189ca6b1",
-    "589c92d8",
-    "8ddd371c",
-    "07639802",
+    "7e54c5f2",
+    "a0e11766",
+    "4d640d79",
+    "700e0b17",
+    "1521a4d8",
     "09125444",
-    "24e25b04",
-    "af4915e9",
+    "07639802",
+    "b206d73f",
     "530e3c75",
-    "f86de9e0"
+    "9ac0ea1d"
    ],
    "tech": [
     "2c3c8002",
     "eed9f489",
-    "9fbdc6ce",
-    "13d97235",
     "bc6bfb93",
+    "379d76f3",
     "74e41a70",
     "09c518c8",
+    "e7e76f37",
     "b04ce91f",
-    "12aced52",
-    "5abde78c"
+    "7ad86f28",
+    "21c4d14e"
    ],
    "culture": [
     "a9a122ea",
@@ -49,24 +49,24 @@
     "51843dd2",
     "72345ee0",
     "1cb9858d",
-    "4c110acf"
+    "a766104a"
    ]
   }
  },
  "small": null,
  "stories": [
   {
-   "id": "16fb0d87",
-   "title": "Trump will not sign China AI chip bill but will let it become law",
-   "credit": "Dawn",
-   "reach": 36,
+   "id": "663a1f52",
+   "title": "Trump refuses to sign Bill to toughen controls on AI chip exports",
+   "credit": "Irish Times",
+   "reach": 33,
    "section": "international",
-   "age": 0.3,
+   "age": 0.1,
    "coverage": [
     {
-     "outlet": "Dawn",
-     "headline": "Trump will not sign China AI chip bill but will let it become law",
-     "summary": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a post on his Truth Soc"
+     "outlet": "Irish Times",
+     "headline": "Trump refuses to sign Bill to toughen controls on AI chip exports",
+     "summary": "US president also says he will not veto the ‘misguided legislation’, allowing the measure to become law"
     },
     {
      "outlet": "New York Times",
@@ -79,9 +79,14 @@
      "summary": "President Donald Trump's reservations about the Export Controls Modernization Act of 2026 extend well beyond the prospect of another trade war with China."
     },
     {
-     "outlet": "PBS NewsHour",
-     "headline": "Trump says he won't sign AI chips export control bill but it will become law without him",
-     "summary": "The measure had passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China."
+     "outlet": "DW",
+     "headline": "US: Trump rejects export controls bill on AI chips, but allows passage",
+     "summary": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security."
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Trump says he will not sign chip export bill because it’s ‘not necessary’",
+     "summary": "President Trump announced he would not be signing an export control package that was passed by Congress to combat computer chip smuggling, but he would let it become law, arguing that “it is not necessary.” “I am not going to sign the Export Controls Modernization Act of 2026 because it is not neces"
     },
     {
      "outlet": "TechCrunch",
@@ -89,25 +94,21 @@
      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
     },
     {
-     "outlet": "Washington Examiner",
-     "headline": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law",
-     "summary": "President Donald Trump released a lengthy statement on Sunday about legislation aimed at restricting exports of advanced artificial intelligence chips, hours after it was reported he privately warned federal lawmakers the bill could “lead to World War III.” The Export Controls Modernization Act, pas"
+     "outlet": "Bloomberg Politics",
+     "headline": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
+     "summary": "President Donald Trump signaled he’ll allow new restrictions on China’s ability to access artificial intelligence chips to become law, raising the prospect of a new round of trade hostilities between the world’s largest economies."
     },
     {
-     "outlet": "Zero Hedge",
-     "headline": "Trump Won't Sign Or Veto The Chip Bill, Pre-Blames Congress For Everything That Happens Next",
-     "summary": "Trump Won't Sign Or Veto The Chip Bill, Pre-Blames Congress For Everything That Happens Next Update (5:00pm ET): Well, that didn't take long. Just as we were publishing the post below on the White House getting ready to blame Congress, Trump went ahead and did it himself. In a Truth Social post at 4"
-    },
-    {
-     "outlet": "The Hill",
-     "headline": "Trump says he will not sign chip export bill because it’s ‘not necessary’",
-     "summary": "President Trump announced he would not be signing an export control package that was passed by Congress to combat computer chip smuggling, but he would let it become law, arguing that “it is not necessary.” “I am not going to sign the Export Controls Modernization Act of 2026 because it is not neces"
+     "outlet": "CNN",
+     "headline": "Trump says he won't sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward",
+     "summary": "Kevin Liptak / CNN : Trump says he won't sign the chip export bill, which passed unanimously, because it does “serious damage” to US-China ties, but will let it move forward — President Donald Trump is backtracking on his previous pledge to sign a bill limiting the export of advanced chips to China "
     }
    ],
    "headlines": [
     {
-     "title": "Trump will not sign China AI chip bill but will let it become law",
-     "credit": "Dawn"
+     "title": "Trump refuses to sign Bill to toughen controls on AI chip exports",
+     "credit": "Irish Times",
+     "hard_to_open": true
     },
     {
      "title": "Trump Says He Will Not Sign A.I. Chip Bill",
@@ -115,8 +116,14 @@
      "hard_to_open": true
     },
     {
-     "title": "Trump says he won't sign chip export control bill but will let it become law",
-     "credit": "ABC News"
+     "title": "Trump will not sign China AI chip bill but will let it become law",
+     "credit": "Japan Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump won’t sign China export controls bill but says it will become law",
+     "credit": "Financial Times",
+     "hard_to_open": true
     },
     {
      "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
@@ -137,17 +144,12 @@
      "hard_to_open": true
     },
     {
-     "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
-     "credit": "Le Monde",
-     "hard_to_open": true
-    },
-    {
      "title": "Trump says chips export control bill can become law, but he won't sign it",
      "credit": "CBC World"
     },
     {
-     "title": "Trump Reverses Course, Says He Won't Sign Chip Export Bill",
-     "credit": "Newsmax",
+     "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
+     "credit": "Le Monde",
      "hard_to_open": true
     },
     {
@@ -156,17 +158,17 @@
      "hard_to_open": true
     },
     {
-     "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Trump says he won't sign chips export control bill but it can become law without him",
-     "credit": "Washington Times",
+     "title": "Trump Reverses Course, Says He Won't Sign Chip Export Bill",
+     "credit": "Newsmax",
      "hard_to_open": true
     },
     {
      "title": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
      "credit": "NBC News"
+    },
+    {
+     "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+     "credit": "PBS NewsHour"
     }
    ]
   },
@@ -174,19 +176,19 @@
    "id": "336726e0",
    "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
    "credit": "New York Times",
-   "reach": 7,
+   "reach": 5,
    "section": "domestic",
-   "age": 1.3,
+   "age": 0.8,
    "coverage": [
     {
      "outlet": "New York Times",
      "headline": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
-     "summary": "New York City is expecting more heavy rains and powerful winds starting on Monday as part of a storm system that will affect the Northeast."
+     "summary": "New York City is expecting more heavy rain and powerful winds Monday as part of a storm system that will affect the Northeast."
     },
     {
-     "outlet": "AP News",
-     "headline": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
-     "summary": "Powerful nor’easter poised to strike 14-state region to start year’s final week AP News State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms FOX Weather Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds The New York Times Ea"
+     "outlet": "Washington Sun",
+     "headline": "Powerful Nor’easter Poised to Strike D.C., East Coast This Week",
+     "summary": ""
     },
     {
      "outlet": "NBC News",
@@ -194,24 +196,14 @@
      "summary": "Major storms were posing a double-threat to both coasts on Sunday as millions were already on the move during the holiday travel rush. NBC News’ Sam Brock reports."
     },
     {
-     "outlet": "NPR",
-     "headline": "Nor'easter could disrupt travel as millions head home after Christmas",
-     "summary": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service."
-    },
-    {
-     "outlet": "CBS News",
-     "headline": "Potential nor'easter could cause another holiday travel headache",
-     "summary": "The West Coast is also looking at more rain and snow at the beginning of the week."
-    },
-    {
      "outlet": "PBS NewsHour",
      "headline": "Powerful nor'easter poised to strike 14-state region to start year's final week",
      "summary": "The nor'easter, named for its powerful winds that blow from the northeast, was projected Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington D.C., stretching from North Carolina to Maine."
     },
     {
-     "outlet": "Washington Sun",
-     "headline": "Powerful Nor’easter Poised to Strike D.C., East Coast This Week",
-     "summary": ""
+     "outlet": "CBS News",
+     "headline": "Potential nor'easter could cause another holiday travel headache",
+     "summary": "The West Coast is also looking at more rain and snow at the beginning of the week."
     }
    ],
    "headlines": [
@@ -221,8 +213,8 @@
      "hard_to_open": true
     },
     {
-     "title": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
-     "credit": "AP News",
+     "title": "Powerful Nor’easter Poised to Strike D.C., East Coast This Week",
+     "credit": "Washington Sun",
      "hard_to_open": true
     },
     {
@@ -230,17 +222,8 @@
      "credit": "PBS NewsHour"
     },
     {
-     "title": "Powerful Nor’easter Poised to Strike D.C., East Coast This Week",
-     "credit": "Washington Sun",
-     "hard_to_open": true
-    },
-    {
      "title": "Potential nor'easter could cause another holiday travel headache",
      "credit": "CBS News"
-    },
-    {
-     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-     "credit": "NPR"
     },
     {
      "title": "Major storm threats on both coasts disrupt holiday travel",
@@ -252,9 +235,9 @@
    "id": "8f5e6276",
    "title": "Trump Says He'll Ban Money Transfers From the U.S. to Somalia",
    "credit": "The Washington ...",
-   "reach": 12,
+   "reach": 10,
    "section": "domestic",
-   "age": 4.4,
+   "age": 6.3,
    "coverage": [
     {
      "outlet": "The Washington ...",
@@ -308,15 +291,6 @@
      "hard_to_open": true
     },
     {
-     "title": "Trump to Ban Remittances from U.S. to Somalia",
-     "credit": "Breitbart"
-    },
-    {
-     "title": "Trump seeks to ban remittances from US to Somalia",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
-    {
      "title": "Trump moves to ban US money transfers to Somalia via executive order",
      "credit": "Washington Examiner"
     },
@@ -352,17 +326,67 @@
    ]
   },
   {
-   "id": "aacb0fc3",
-   "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
-   "credit": "ABC News",
-   "reach": 9,
+   "id": "601f4944",
+   "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+   "credit": "Associated Press",
+   "reach": 4,
    "section": "domestic",
-   "age": 0.3,
+   "age": 3.8,
    "coverage": [
     {
-     "outlet": "ABC News",
-     "headline": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
-     "summary": "The San Joaquin County Sheriff's Office said one suspect was arrested."
+     "outlet": "Associated Press",
+     "headline": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+     "summary": "Bert Wilkinson / Associated Press : A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate — A group of Caribbean nations offered on Sunday to mediate between Cuba and the United States as the Trump administration steps up a pressure campaign on the island's lead"
+    },
+    {
+     "outlet": "Arab News",
+     "headline": "Caribbean bloc offers to mediate between Cuba and the US: statement",
+     "summary": ""
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "headline": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+     "summary": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions."
+    },
+    {
+     "outlet": "Washington Times",
+     "headline": "What to know about rising tensions between the U.S. and Cuba",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+     "credit": "Associated Press"
+    },
+    {
+     "title": "Caribbean bloc offers to mediate between Cuba and the US: statement",
+     "credit": "Arab News",
+     "hard_to_open": true
+    },
+    {
+     "title": "What to know about rising tensions between the U.S. and Cuba",
+     "credit": "Washington Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+     "credit": "PBS NewsHour"
+    }
+   ]
+  },
+  {
+   "id": "68d350fe",
+   "title": "Six people injured in targeted shooting at California Sikh temple, authorities say",
+   "credit": "CNN",
+   "reach": 8,
+   "section": "domestic",
+   "age": 1.3,
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "headline": "Six people injured in targeted shooting at California Sikh temple, authorities say",
+     "summary": "Six people injured in targeted shooting at California Sikh temple, authorities say CNN 6 shot in targeted attack at California Sikh temple, authorities say NBC News 6 hospitalized, 1 detained after Sikh Temple shooting in San Joaquin County FOX40 Multiple injured in California Sikh temple shooting, "
     },
     {
      "outlet": "Fox News",
@@ -375,14 +399,9 @@
      "summary": "Six people were hospitalized Sunday after a shooting at Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple on Manthey Road, according to the San Joaquin County Sheriff's Office."
     },
     {
-     "outlet": "New York Post",
-     "headline": "Mass shooting at California Sikh temple leaves multiple hospitalized, suspect arrested",
-     "summary": "A shooting at a Sikh temple in San Joaquin County sent seven people to the hospital Sunday evening, with authorities taking one suspect into custody. Deputies responded to reports of gunfire at the Gurdwara Sri Guru Hargobind Sahib ji temple on Manthey Road in French Camp shortly after 5 p.m., accor"
-    },
-    {
-     "outlet": "NBC News",
-     "headline": "6 shot in targeted attack at California Sikh temple, authorities say",
-     "summary": "Six people were shot in what is believed to be a targeted attack at a Sikh temple in California’s San Joaquin Valley on Sunday, authorities said."
+     "outlet": "New York Times",
+     "headline": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+     "summary": "An image taken from video showing police outside of a Sikh temple after a shooting on Sunday night."
     },
     {
      "outlet": "NewsNation",
@@ -390,24 +409,39 @@
      "summary": "Hundreds of people were at the temple near Stockton when the shooting happened."
     },
     {
-     "outlet": "KCRA",
-     "headline": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 suspect detained",
-     "summary": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 suspect detained KCRA 7 hospitalized, 1 arrested after Sikh Temple shooting in San Joaquin County FOX40 3 injured in shooting at Sikh temple in San Joaquin County, suspect arrested KTVU 7 injured in shooting at California S"
-    },
-    {
      "outlet": "The Hindu",
      "headline": "Six injured in shooting at gurdwara in California; one arrested",
      "summary": "The San Joaquin County Sheriff's Office said it was investigating a shooting at the Sikh temple on Manthey Road in French Camp"
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "6 shot in targeted attack at California Sikh temple, authorities say",
+     "summary": "Six people were shot in what is believed to be a targeted attack at a Sikh temple in California’s San Joaquin Valley on Sunday, authorities said."
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+     "summary": "The San Joaquin County Sheriff's Office said one suspect was arrested."
     }
    ],
    "headlines": [
+    {
+     "title": "Six people injured in targeted shooting at California Sikh temple, authorities say",
+     "credit": "CNN",
+     "hard_to_open": true
+    },
+    {
+     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
+     "credit": "Fox News"
+    },
     {
      "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
      "credit": "ABC News"
     },
     {
-     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
-     "credit": "Fox News"
+     "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+     "credit": "New York Times",
+     "hard_to_open": true
     },
     {
      "title": "Six injured in shooting at gurdwara in California; one arrested",
@@ -419,25 +453,12 @@
      "credit": "NewsNation"
     },
     {
-     "title": "Mass shooting at California Sikh temple leaves multiple hospitalized, suspect arrested",
-     "credit": "New York Post"
+     "title": "6 shot in targeted attack at California Sikh temple, authorities say",
+     "credit": "NBC News"
     },
     {
      "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
      "credit": "CBS News"
-    },
-    {
-     "title": "Shooting at US gurdwara: At least 7 people injured; suspect arrested",
-     "credit": "Times of India"
-    },
-    {
-     "title": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 suspect detained",
-     "credit": "KCRA",
-     "hard_to_open": true
-    },
-    {
-     "title": "6 shot in targeted attack at California Sikh temple, authorities say",
-     "credit": "NBC News"
     }
    ]
   },
@@ -447,7 +468,7 @@
    "credit": "The Hill",
    "reach": 2,
    "section": "domestic",
-   "age": 2.2,
+   "age": 4.2,
    "coverage": [
     {
      "outlet": "The Hill",
@@ -478,7 +499,7 @@
    "credit": "New York Post",
    "reach": 4,
    "section": "domestic",
-   "age": 0.3,
+   "age": 2.3,
    "coverage": [
     {
      "outlet": "New York Post",
@@ -487,7 +508,7 @@
     },
     {
      "outlet": "ESPN",
-     "headline": "Jaguars 30-24 Cowboys (Dec 27, 2026) Game Recap",
+     "headline": "Jaguars hold off Cowboys, stay in hunt for No. 2 seed in AFC playoffs",
      "summary": ""
     },
     {
@@ -507,7 +528,7 @@
      "credit": "New York Post"
     },
     {
-     "title": "Jaguars 30-24 Cowboys (Dec 27, 2026) Game Recap",
+     "title": "Jaguars hold off Cowboys, stay in hunt for No. 2 seed in AFC playoffs",
      "credit": "ESPN",
      "hard_to_open": true
     },
@@ -528,7 +549,7 @@
    "credit": "The American Conservative",
    "reach": 2,
    "section": "domestic",
-   "age": 1.1,
+   "age": 3.1,
    "coverage": [
     {
      "outlet": "The American Conservative",
@@ -553,37 +574,117 @@
    ]
   },
   {
-   "id": "18fe3e23",
-   "title": "Police car hit and killed magistrate's teenage son just yards from family home as he returned for Christmas",
-   "credit": "Daily Mail",
-   "reach": 3,
-   "section": "domestic",
-   "age": 5.0,
+   "id": "a0e11766",
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "credit": "CNBC",
+   "reach": 37,
+   "section": "international",
+   "age": 0.1,
    "coverage": [
     {
-     "outlet": "Daily Mail",
-     "headline": "Police car hit and killed magistrate's teenage son just yards from family home as he returned for Christmas",
-     "summary": ""
+     "outlet": "CNBC",
+     "headline": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+     "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves."
     },
     {
-     "outlet": "Washington Times",
-     "headline": "New York family killed in crash while driving son home from jail after his charges were dropped",
-     "summary": ""
+     "outlet": "The Hindu",
+     "headline": "U.S. hit military targets in Cuba, says Trump",
+     "summary": "Trump ‌said that the strike destroyed ​a ‌military facility and naval shipyard in ‌the capital Havana, ​was completely successful, and ⁠eliminated all offensive weapons"
     },
     {
-     "outlet": "AP News",
-     "headline": "New York family killed in crash while driving son home from jail after his charges were dropped",
-     "summary": ""
+     "outlet": "BBC World",
+     "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+    },
+    {
+     "outlet": "NPR",
+     "headline": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports."
+    },
+    {
+     "outlet": "Dawn",
+     "headline": "Trump says US military launched 'precision strike' against Cuba targeting drone, missile programme",
+     "summary": "United States President Donald Trump said on Monday that the US had struck military facilities in Cuba’s capital Havana after long threatening its communist leadership. An AFP reporter in the city heard six explosions. “Our strike on Cuba was completely successful, and all offensive weapons, of whic"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+     "summary": "President Donald Trump ordered a U.S. military operation against Cuba as opposition figures described a population desperate for change amid blackouts."
+    },
+    {
+     "outlet": "Zero Hedge",
+     "headline": "Trump Sees \"Chance To Free Cuba\" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests",
+     "summary": "Trump Sees \"Chance To Free Cuba\" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests Summary: Trump Tells Fox News \"We Have A Chance To Free Cuba\" FAA 'Constrains' Florida Airspace US Military Buildup Accelerates In South Florida/Cuba 22 'Tanker' Refueling P"
+    },
+    {
+     "outlet": "Mediaite",
+     "headline": "‘I’m Not Happy!’ Trump Grouses About Cuba in Call With Fox’s Yingst — Says They’re ‘Building Missiles and Drones’",
+     "summary": "The president seemed to position Cuba as a military threat to the U.S. in comments to Fox's Trey Yingst — stating that \"Cuba is building missiles and drones.\" The post ‘I’m Not Happy!’ Trump Grouses About Cuba in Call With Fox’s Yingst — Says They’re ‘Building Missiles and Drones’ first appeared on "
     }
    ],
    "headlines": [
     {
-     "title": "Police car hit and killed magistrate's teenage son just yards from family home as he returned for Christmas",
-     "credit": "Daily Mail"
+     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+     "credit": "CNBC"
     },
     {
-     "title": "New York family killed in crash while driving son home from jail after his charges were dropped",
-     "credit": "Washington Times",
+     "title": "U.S. hit military targets in Cuba, says Trump",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "US hit military targets in Cuba, says Trump",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump says US military launched strike on Cuba",
+     "credit": "DW"
+    },
+    {
+     "title": "Trump says US has launched ‘precision strike’ on Cuba",
+     "credit": "Financial Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump says U.S. military launched precision strike against Cuba",
+     "credit": "Japan Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "US launches ‘precision strike’ against Cuba, Trump says",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "U.S. launches military strike on Cuba",
+     "credit": "NBC News"
+    },
+    {
+     "title": "US launched 'precision strike against Cuba,' Trump says",
+     "credit": "ABC News"
+    },
+    {
+     "title": "Trump says US launched 'precision' strike against Cuba",
+     "credit": "Le Monde",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump says he is weighing military action against Cuba",
+     "credit": "Semafor"
+    },
+    {
+     "title": "U.S. launches strikes against Cuba, Trump announces",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Trump Says US Launched ‘Precision Strike’ on Sites in Cuba",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+     "credit": "New York Times",
      "hard_to_open": true
     }
    ]
@@ -594,7 +695,7 @@
    "credit": "The Hindu",
    "reach": 17,
    "section": "international",
-   "age": 0.6,
+   "age": 1.4,
    "coverage": [
     {
      "outlet": "The Hindu",
@@ -604,7 +705,7 @@
     {
      "outlet": "Al Jazeera",
      "headline": "Russian attacks kill at least 13 across Ukraine",
-     "summary": "Russian attacks kill at least 13 across Ukraine Al Jazeera Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere Reuters Russia Hammers Kyiv After Christmas Cease-Fire Ends The New York Times Zelensky warns of more Russian attacks after strikes on Kyiv leave large swaths without water,"
+     "summary": "Russian attacks kill at least 13 across Ukraine Al Jazeera Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere Reuters Russia Hammers Kyiv After Christmas Cease-Fire Ends The New York Times Zelensky warns of more Russian attacks after strikes on Kyiv leave swaths without water and po"
     },
     {
      "outlet": "BBC World",
@@ -617,24 +718,24 @@
      "summary": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day."
     },
     {
-     "outlet": "Brussels Signal",
-     "headline": "Trump hails Russia-Ukraine Christmas truce as ‘important step’ towards peace",
-     "summary": "The first of three US-brokered holiday pauses has taken effect hours after Russian strikes killed at least 20 people, with Moscow and Kyiv both warning they would answer any breach. Source"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "headline": "Ukrainian forces strike Russian military post in Sochi, reports say",
-     "summary": "Ukrainian forces targeted the city for around two hours, according to monitoring channel Exilenova Plus."
-    },
-    {
-     "outlet": "Japan Times",
-     "headline": "Russia resumes Ukraine attacks after two-day Christmas truce",
-     "summary": "The main target was Ukraine's energy infrastructure, including thermal power plants and high-voltage substations."
+     "outlet": "Notes from Poland",
+     "headline": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
+     "summary": "Four Polish men have been detained and charged, two of whom are also accused of an arson attack in Latvia."
     },
     {
      "outlet": "PBS NewsHour",
      "headline": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
      "summary": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front line has stagnated."
+    },
+    {
+     "outlet": "Moscow Times",
+     "headline": "Ukraine Strikes Russian Arms Plant Using Domestic Missile, Zelensky Says",
+     "summary": "“For the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine’s own missile and ballistic capabilities,” Zelensky said."
+    },
+    {
+     "outlet": "Meduza",
+     "headline": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+     "summary": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — covering December 24–25, December 31–January 1, and January 6–7. Kyiv "
     }
    ],
    "headlines": [
@@ -654,13 +755,13 @@
      "hard_to_open": true
     },
     {
-     "title": "Russia resumes Ukraine attacks after two-day Christmas truce",
-     "credit": "Japan Times",
-     "hard_to_open": true
-    },
-    {
      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
      "credit": "PBS NewsHour"
+    },
+    {
+     "title": "Russian Attack Kills 12 in Ukraine as European Nations Report Incursions",
+     "credit": "Washington Sun",
+     "hard_to_open": true
     },
     {
      "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
@@ -671,17 +772,8 @@
      "credit": "Washington Examiner"
     },
     {
-     "title": "Russian Attack Kills 12 in Ukraine as European Nations Report Incursions",
-     "credit": "Washington Sun",
-     "hard_to_open": true
-    },
-    {
      "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
      "credit": "France 24"
-    },
-    {
-     "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-     "credit": "DW"
     },
     {
      "title": "Ukraine Strikes Russian Arms Plant Using Domestic Missile, Zelensky Says",
@@ -689,379 +781,154 @@
      "hard_to_open": true
     },
     {
+     "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+     "credit": "DW"
+    },
+    {
      "title": "Zelensky Warns Of \"Massive Attack\" Before New Year's As Ukraine Fires Its Own Ballistic Missiles Into Russia",
      "credit": "Zero Hedge"
     },
     {
-     "title": "Trump hails Russia-Ukraine Christmas truce as ‘important step’ towards peace",
-     "credit": "Brussels Signal"
+     "title": "Russian drones attack Kyiv, setting fires during waves of air raid alerts",
+     "credit": "Kyiv Independent"
     },
     {
-     "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
-     "credit": "Meduza"
-    }
-   ]
-  },
-  {
-   "id": "189ca6b1",
-   "title": "US builds up military presence near Cuba as Trump speaks of 'liberating' the island",
-   "credit": "MercoPress",
-   "reach": 25,
-   "section": "international",
-   "age": 1.7,
-   "coverage": [
-    {
-     "outlet": "MercoPress",
-     "headline": "US builds up military presence near Cuba as Trump speaks of 'liberating' the island",
-     "summary": "The United States has stepped up its military presence in Florida and the Caribbean near Cuba, as President Donald Trump said his country has \"the opportunity to liberate Cuba\". US Southern Command confirmed it is carrying out amphibious exercises in the region, including near the Guantánamo Bay nav"
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Lawmakers Warn Trump Against Military Action in Cuba",
-     "summary": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat."
-    },
-    {
-     "outlet": "Daily Signal",
-     "headline": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime as US Ratchets Up Military Exercises Near Communist Island",
-     "summary": "Summary THE DAILY CALLER NEWS FOUNDATION—As American military forces reportedly conduct exercises near the neighboring island nation, U.S. Ambassador to the United Nations Mike Waltz called out Cuba’s communist regime as “shaky” in a video message posted Saturday. “Folks, the regime is losing its fo"
-    },
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
-     "summary": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions."
-    },
-    {
-     "outlet": "Irish Times",
-     "headline": "Backlash from US politicians after Trump hints at imminent attack on Cuba",
-     "summary": "‘There has been zero effort to make the case that Cuba represents a significant national security risk to the US,’ Republican senator says"
-    },
-    {
-     "outlet": "CNBC",
-     "headline": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-     "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts."
-    },
-    {
-     "outlet": "BBC World",
-     "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
-    },
-    {
-     "outlet": "Sky News World",
-     "headline": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
-     "summary": "Demonstrators marched in solidarity with Cuba in Mexico City on Sunday. Pic: Reuters"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "US builds up military presence near Cuba as Trump speaks of 'liberating' the island",
-     "credit": "MercoPress"
-    },
-    {
-     "title": "Lawmakers Warn Trump Against Military Action in Cuba",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "US lawmakers oppose Cuba action",
-     "credit": "Dawn"
-    },
-    {
-     "title": "Trump’s Cryptic Cuba Threats",
-     "credit": "Foreign Policy",
-     "hard_to_open": true
-    },
-    {
-     "title": "US lawmakers warn against launching Cuba military action",
-     "credit": "Le Monde",
-     "hard_to_open": true
-    },
-    {
-     "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-     "credit": "NBC News"
-    },
-    {
-     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-     "credit": "NPR"
-    },
-    {
-     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-     "credit": "The Guardian World"
-    },
-    {
-     "title": "The Questions Trump Needs to Ask Before Invading Cuba",
-     "credit": "The Atlantic",
-     "hard_to_open": true
-    },
-    {
-     "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
-     "credit": "France 24"
-    },
-    {
-     "title": "What to know about rising tensions between the U.S. and Cuba",
+     "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
      "credit": "Washington Times",
      "hard_to_open": true
     },
     {
-     "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-     "credit": "CNBC"
-    },
-    {
-     "title": "Backlash from US politicians after Trump hints at imminent attack on Cuba",
-     "credit": "Irish Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Caribbean bloc offers to mediate between Cuba and the US: statement",
-     "credit": "Arab News",
-     "hard_to_open": true
+     "title": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
+     "credit": "Notes from Poland"
     }
    ]
   },
   {
-   "id": "8ddd371c",
-   "title": "Israeli forces kill four in Gaza including 11-year-old girl: civil defence",
-   "credit": "The Hindu",
-   "reach": 20,
-   "section": "international",
-   "age": 2.6,
-   "coverage": [
-    {
-     "outlet": "The Hindu",
-     "headline": "Israeli forces kill four in Gaza including 11-year-old girl: civil defence",
-     "summary": "At least 84 Palestinians have been killed since Gadi Eisenkot's new government took office on December 10, according to an AFP tally based on figures from Gaza's Health Ministry"
-    },
-    {
-     "outlet": "The American Conservative",
-     "headline": "Iran War Day 303: IDF Kills Top Hezbollah Commander",
-     "summary": "State of the Union: In Israel, pro-Netanyahu demonstrations turned violent Saturday night. The post Iran War Day 303: IDF Kills Top Hezbollah Commander appeared first on The American Conservative ."
-    },
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-     "summary": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government."
-    },
-    {
-     "outlet": "France 24",
-     "headline": "Live: Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-     "summary": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes. Initial media reports citing unnamed sources suggested Israel had conducted new air strikes, which both an Israeli mi"
-    },
-    {
-     "outlet": "Le Monde",
-     "headline": "Hezbollah warns commander's slaying will have 'dangerous consequences'",
-     "summary": "Iran called Saturday's deadly strike on commander Mohammad Ali Sharaf a 'terrorist act,' while Lebanon's president condemned the latest Israeli attacks as a 'dangerous escalation.'"
-    },
-    {
-     "outlet": "DW",
-     "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
-     "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut."
-    },
-    {
-     "outlet": "Irish Times",
-     "headline": "Israel launches wave of strikes on Lebanon after killing Hizbullah military commander",
-     "summary": "Strikes mark an escalation in Israeli military action in Lebanon since Gadi Eisenkot took office earlier this month"
-    },
-    {
-     "outlet": "Bloomberg Politics",
-     "headline": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
-     "summary": "Tensions erupted across the Middle East over the weekend, with Israel escalating its fight against Hezbollah in Lebanon and Iran-backed proxy groups involved in confrontations in Saudi Arabia and Iraq."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Israeli forces kill four in Gaza including 11-year-old girl: civil defence",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "Iran War Day 303: IDF Kills Top Hezbollah Commander",
-     "credit": "The American Conservative"
-    },
-    {
-     "title": "Israel kills senior Hezbollah leader",
-     "credit": "Semafor"
-    },
-    {
-     "title": "Hezbollah confirms its top military commander was assassinated by Israel",
-     "credit": "Axios"
-    },
-    {
-     "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
-     "credit": "Bloomberg Politics",
-     "hard_to_open": true
-    },
-    {
-     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "credit": "NPR"
-    },
-    {
-     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-     "credit": "DW"
-    },
-    {
-     "title": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-     "credit": "Al-Monitor"
-    },
-    {
-     "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
-     "credit": "Sky News World"
-    },
-    {
-     "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
-     "credit": "CBC World"
-    },
-    {
-     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Live: Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-     "credit": "France 24"
-    },
-    {
-     "title": "Hezbollah says explosions in south Beirut caused by a fire inside shoe factory",
-     "credit": "Times of Israel",
-     "hard_to_open": true
-    },
-    {
-     "title": "Israel military denies strikes that caused large fire near Beirut",
-     "credit": "Reuters",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "24e25b04",
-   "title": "Sheikh Hasina addresses the media at India-Bangladesh border | LIVE",
-   "credit": "The Hindu",
-   "reach": 14,
+   "id": "4d640d79",
+   "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+   "credit": "Japan Times",
+   "reach": 13,
    "section": "international",
    "age": 0.3,
+   "marks": {
+    "signal": 1,
+    "noise": 0
+   },
    "coverage": [
     {
+     "outlet": "Japan Times",
+     "headline": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+     "summary": "The ​case has drawn scrutiny in Washington, where Nvidia CEO Jensen Huang has faced questions over Megaspeed's links to ‌the chipmaker."
+    },
+    {
+     "outlet": "Financial Times",
+     "headline": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China"
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime."
+    },
+    {
+     "outlet": "Semafor",
+     "headline": "Singapore set to charge Megaspeed over chip diversion",
+     "summary": "Megaspeed is set to be charged on Monday, court documents in the city-state showed; it was separately added to a US trade blacklist last month."
+    },
+    {
      "outlet": "The Hindu",
-     "headline": "Sheikh Hasina addresses the media at India-Bangladesh border | LIVE",
-     "summary": "Notwithstanding a death sentence she faces in her country, Hasina vowed to cross into Bangladesh via the Petrapole-Benapole frontier from West Bengal"
+     "headline": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+     "summary": "U.S. authorities have been probing Megaspeed since 2024 over potential violations of export controls"
     },
     {
-     "outlet": "Bloomberg Politics",
-     "headline": "Ousted Bangladesh PM Hasina Presses Ahead With Bid to Return",
-     "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina is heading toward the country’s border with India to return home, according to her spokesperson, defying warnings from authorities that she faces immediate arrest upon arrival."
-    },
-    {
-     "outlet": "Dawn",
-     "headline": "Ousted Bangladesh PM Sheikh Hasina reaches Indian border for risky return as deadly violence erupts",
-     "summary": "B angladesh’s ousted Prime Minister Sheikh Hasina made her first public appearance since 2024 at the Indian border on Monday, ahead of a planned return home from self-imposed exile, as violence flared in her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in Augu"
-    },
-    {
-     "outlet": "The Diplomat",
-     "headline": "Bangladesh Wanted Hasina Back. Why Is It Now Resisting Her Return?",
-     "summary": "Hasina says she will return home on December 28. A heavy deployment of Bangladeshi security forces awaits her on the Bangladesh side of the border."
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-     "summary": "A paramilitary force on patrol at a rally against the planned return of ousted Prime Minister Sheikh Hasina, in Benapole, Bangladesh, on Monday."
+     "outlet": "NPR",
+     "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips."
     },
     {
      "outlet": "Al Jazeera",
-     "headline": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
-     "summary": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns."
+     "headline": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+     "summary": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal."
     },
     {
-     "outlet": "Times of India",
-     "headline": "Bangladesh deploys troops, prison van at border crossing ahead of Hasina's return",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "headline": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20",
-     "summary": "Bangladesh’s ousted Prime Minister Sheikh Hasina made her first public appearance since 2024 at the Indian border on Monday, ahead of a planned return home from self-imposed exile, as violence flared in her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in Augus"
+     "outlet": "NBC News",
+     "headline": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+     "summary": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia."
     }
    ],
    "headlines": [
     {
-     "title": "Sheikh Hasina addresses the media at India-Bangladesh border | LIVE",
-     "credit": "The Hindu",
+     "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+     "credit": "Japan Times",
      "hard_to_open": true
     },
     {
-     "title": "Ousted Bangladesh PM Hasina Presses Ahead With Bid to Return",
-     "credit": "Bloomberg Politics",
+     "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "credit": "Financial Times",
      "hard_to_open": true
     },
     {
-     "title": "Sheikh Hasina arrives at Bangladesh border ahead of planned return",
-     "credit": "DW"
-    },
-    {
-     "title": "Bangladesh Wanted Hasina Back. Why Is It Now Resisting Her Return?",
-     "credit": "The Diplomat"
-    },
-    {
-     "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
-     "credit": "France 24"
-    },
-    {
-     "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
-     "credit": "Al Jazeera"
-    },
-    {
-     "title": "Ousted Bangladesh PM Hasina nears border for risky return as deadly violence erupts",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
-    {
-     "title": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+     "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
      "credit": "New York Times",
      "hard_to_open": true
     },
     {
-     "title": "Ousted Bangladesh PM Sheikh Hasina reaches Indian border for risky return as deadly violence erupts",
-     "credit": "Dawn"
+     "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+     "credit": "Al Jazeera"
     },
     {
-     "title": "Bangladesh ex-leader Hasina pushes ahead with homecoming plan",
-     "credit": "Arab News",
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "credit": "NPR"
+    },
+    {
+     "title": "Singapore charges Megaspeed with financial crimes",
+     "credit": "Yahoo Finance",
      "hard_to_open": true
     },
     {
-     "title": "Bangladesh's Ousted PM Hasina Vows Return Despite Death Sentence",
-     "credit": "Newsmax",
+     "title": "Singapore set to charge Megaspeed over chip diversion",
+     "credit": "Semafor"
+    },
+    {
+     "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+     "credit": "NBC News"
+    },
+    {
+     "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+     "credit": "The Hindu",
      "hard_to_open": true
     },
     {
-     "title": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20",
-     "credit": "South China Morning Post",
-     "hard_to_open": true
+     "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+     "credit": "CBS News"
     },
     {
-     "title": "Bangladesh deploys troops, prison van at border crossing ahead of Hasina's return",
-     "credit": "Times of India"
+     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "credit": "CNBC"
+    },
+    {
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "credit": "BBC World"
     }
    ]
   },
   {
-   "id": "124a6aa0",
-   "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-   "credit": "Euronews",
-   "reach": 14,
+   "id": "7e54c5f2",
+   "title": "Political earthquake: Serbia elects student-backed professor as president",
+   "credit": "Al Jazeera",
+   "reach": 16,
    "section": "international",
-   "age": 1.3,
+   "age": 0.3,
    "coverage": [
     {
-     "outlet": "Euronews",
-     "headline": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-     "summary": "Official preliminary results give the chemistry professor almost 85 percent of the vote"
+     "outlet": "Al Jazeera",
+     "headline": "Political earthquake: Serbia elects student-backed professor as president",
+     "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power."
     },
     {
-     "outlet": "ABC News",
-     "headline": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-     "summary": ""
+     "outlet": "BBC World",
+     "headline": "Serbia's student-led movement declares victory in presidential election",
+     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
     },
     {
      "outlet": "Kyiv Independent",
@@ -1074,14 +941,14 @@
      "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
     },
     {
+     "outlet": "PBS NewsHour",
+     "headline": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+     "summary": "Official results are yet to be released, but an early official tally of votes counted at fewer than half of the polling stations also gave Saicic an unsurmountable lead of around 82%."
+    },
+    {
      "outlet": "Japan Times",
      "headline": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
      "summary": "Radomir Saicic's victory cemented the student-led movement's historic October triumph over the long-ruling nationalists."
-    },
-    {
-     "outlet": "Le Monde",
-     "headline": "In Serbia, chemistry professor Radomir Saicic wins presidential election, preliminary results show",
-     "summary": "Saicic, who has pledged to 'change the values of his country,' won 86.6% of the vote, according to the student movement, avoiding the need for a runoff. EU chief Ursula von der Leyen congratulated the political newcomer on Monday, saying Serbian voters had confirmed the Student List's 'strong mandat"
     },
     {
      "outlet": "Bloomberg Politics",
@@ -1089,19 +956,15 @@
      "summary": "A chemistry professor won Serbia’s presidential election as a student-led protest movement caps a power shift after more than a decade of Aleksandar Vucic’s rule."
     },
     {
-     "outlet": "PBS NewsHour",
-     "headline": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-     "summary": "Official results are yet to be released, but an early official tally of votes counted at fewer than half of the polling stations also gave Saicic an unsurmountable lead of around 82%."
+     "outlet": "Le Monde",
+     "headline": "Serbian chemistry professor Radomir Saicic wins presidential election, preliminary results show",
+     "summary": "Saicic, the Student List candidate who pledged to 'change the values of his country,' won 84.75% of the vote in results from nearly 98% of polling stations, according to the electoral commission, avoiding the need for a runoff."
     }
    ],
    "headlines": [
     {
-     "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-     "credit": "Euronews"
-    },
-    {
-     "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-     "credit": "ABC News"
+     "title": "Political earthquake: Serbia elects student-backed professor as president",
+     "credit": "Al Jazeera"
     },
     {
      "title": "Serbia's student-led movement declares victory in presidential election",
@@ -1112,9 +975,12 @@
      "credit": "DW"
     },
     {
-     "title": "Serbia’s student movement declares Radomir Saicic winner of presidential election",
-     "credit": "Irish Times",
-     "hard_to_open": true
+     "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+     "credit": "ABC News"
+    },
+    {
+     "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+     "credit": "France 24"
     },
     {
      "title": "Serbia's Student Movement Claims Its Candidate Radomir Saicic Won Presidential Election",
@@ -1122,12 +988,13 @@
      "hard_to_open": true
     },
     {
-     "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-     "credit": "France 24"
+     "title": "Serbia’s student movement declares Radomir Saicic winner of presidential election",
+     "credit": "Irish Times",
+     "hard_to_open": true
     },
     {
-     "title": "Serbia’s Saicic set to win presidential vote",
-     "credit": "Al Jazeera"
+     "title": "Political newcomer Saičić declares victory in Serbia's presidential election",
+     "credit": "The Guardian"
     },
     {
      "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
@@ -1139,7 +1006,11 @@
      "credit": "Kyiv Independent"
     },
     {
-     "title": "In Serbia, chemistry professor Radomir Saicic wins presidential election, preliminary results show",
+     "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+     "credit": "Euronews"
+    },
+    {
+     "title": "Serbian chemistry professor Radomir Saicic wins presidential election, preliminary results show",
      "credit": "Le Monde",
      "hard_to_open": true
     },
@@ -1151,162 +1022,188 @@
    ]
   },
   {
-   "id": "589c92d8",
-   "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
-   "credit": "The Hindu",
-   "reach": 8,
+   "id": "1521a4d8",
+   "title": "Ousted prime minister Sheikh Hasina says denied entry into Bangladesh",
+   "credit": "Dawn",
+   "reach": 18,
    "section": "international",
-   "age": 0.2,
-   "marks": {
-    "signal": 1,
-    "noise": 0
-   },
+   "age": 0.1,
    "coverage": [
     {
-     "outlet": "The Hindu",
-     "headline": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
-     "summary": "U.S. authorities have been probing Megaspeed since 2024 over potential violations of export controls"
+     "outlet": "Dawn",
+     "headline": "Ousted prime minister Sheikh Hasina says denied entry into Bangladesh",
+     "summary": "Ousted Bangladesh prime minister Sheikh Hasina said on Monday she had been denied entry to her homeland by Dhaka authorities as she attempted to return from exile in India. “This is my country. My father liberated the country. Now, the authority, the illegal authority actually, they didn’t allow me "
     },
     {
-     "outlet": "Financial Times",
-     "headline": "Singapore charges Megaspeed over Nvidia chip transfers",
-     "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China"
-    },
-    {
-     "outlet": "Semafor",
-     "headline": "Singapore set to charge Megaspeed over chip diversion",
-     "summary": "Megaspeed is set to be charged on Monday, court documents in the city-state showed; it was separately added to a US trade blacklist last month."
-    },
-    {
-     "outlet": "CNBC",
-     "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-     "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime."
+     "outlet": "Bloomberg Politics",
+     "headline": "Bangladesh Blocks Ousted Leader Hasina’s Return From India",
+     "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina’s bid to return home was thwarted on Monday, with authorities blocking her entry after she arrived at a border crossing in India, according to her Awami League party."
     },
     {
      "outlet": "Japan Times",
-     "headline": "Singapore charges Megaspeed with financial crimes",
-     "summary": "Singapore police and customs authorities have been investigating Megaspeed since February 2025 over possible violations of domestic laws."
+     "headline": "Ousted Bangladesh PM Hasina arrives on Indian side of border seeking return",
+     "summary": "The 79-year-old, who fled in August 2024 after a deadly student-led uprising toppled her government, plans to return despite facing a death sentence."
     },
     {
-     "outlet": "BBC World",
-     "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+     "outlet": "The Hindu",
+     "headline": "Sheikh Hasina denied entry to Bangladesh, to return to New Delhi | LIVE",
+     "summary": "“They (Bangladesh side) did not tell us anything. They put everything under lock and key and started throwing bombs. We cannot risk lives of so many people,” says Ms. Hasina after an unsuccessful attempt to reach her homeland."
     },
     {
-     "outlet": "NBC News",
-     "headline": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
-     "summary": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia."
+     "outlet": "Sky News World",
+     "headline": "Ousted Bangladeshi leader will be executed if she returns home, prosecutor says",
+     "summary": "Sheikh Hasina waves at her supporters as she arrives at the Petrapole-Benapole land port in North 24 Parganas district in India. Pic: AP"
     },
     {
-     "outlet": "Al Jazeera",
-     "headline": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-     "summary": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal."
+     "outlet": "South China Morning Post",
+     "headline": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20",
+     "summary": "Bangladesh’s ousted Prime Minister Sheikh Hasina made her first public appearance since 2024 at the Indian border on Monday, ahead of a planned return home from self-imposed exile, as violence flared in her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in Augus"
+    },
+    {
+     "outlet": "Times of India",
+     "headline": "'They're killing people': Hasina slams Rahman govt in fiery speech near B'desh border",
+     "summary": ""
+    },
+    {
+     "outlet": "The Diplomat",
+     "headline": "Bangladesh Wanted Hasina Back. Why Is It Now Resisting Her Return?",
+     "summary": "Hasina says she will return home on December 28. A heavy deployment of Bangladeshi security forces awaits her on the Bangladesh side of the border."
     }
    ],
    "headlines": [
     {
-     "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
-     "credit": "The Hindu",
+     "title": "Ousted prime minister Sheikh Hasina says denied entry into Bangladesh",
+     "credit": "Dawn"
+    },
+    {
+     "title": "Bangladesh Blocks Ousted Leader Hasina’s Return From India",
+     "credit": "Bloomberg Politics",
      "hard_to_open": true
     },
     {
-     "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+     "credit": "DW"
+    },
+    {
+     "title": "Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return",
      "credit": "Financial Times",
      "hard_to_open": true
     },
     {
-     "title": "Singapore charges Megaspeed with financial crimes",
+     "title": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country",
+     "credit": "Nikkei Asia",
+     "hard_to_open": true
+    },
+    {
+     "title": "Bangladesh Wanted Hasina Back. Why Is It Now Resisting Her Return?",
+     "credit": "The Diplomat"
+    },
+    {
+     "title": "Ousted Bangladesh PM Hasina arrives on Indian side of border seeking return",
      "credit": "Japan Times",
      "hard_to_open": true
     },
     {
-     "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-     "credit": "Al Jazeera"
+     "title": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise",
+     "credit": "AP News",
+     "hard_to_open": true
     },
     {
-     "title": "Singapore set to charge Megaspeed over chip diversion",
-     "credit": "Semafor"
-    },
-    {
-     "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
-     "credit": "NBC News"
-    },
-    {
-     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-     "credit": "CNBC"
-    }
-   ]
-  },
-  {
-   "id": "2c3c8002",
-   "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
-   "credit": "Slashdot",
-   "reach": 6,
-   "section": "tech",
-   "age": 5.2,
-   "coverage": [
-    {
-     "outlet": "Slashdot",
-     "headline": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
-     "summary": "Today Google announced it's adding new guardrails to Gemini as a result of \"extensive discussions with defenders and engagement with the U.S. government,\" reports TechCrunch: Google said it's taking steps to prevent its latest Gemini AI models from being used to \"break widely used cryptographic sche"
-    },
-    {
-     "outlet": "Reuters",
-     "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Insider",
-     "headline": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
-     "summary": "In placing the restrictions on Gemini, Google joins Anthropic and OpenAI, who implemented similar blocks earlier this month."
-    },
-    {
-     "outlet": "Google DeepMind",
-     "headline": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy",
-     "summary": "Google DeepMind : Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy — Preventing the use of Gemini for breaking widely used cryptographic schemes — Modern cryptography underpins the securit"
-    },
-    {
-     "outlet": "TechCrunch",
-     "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "headline": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
-     "credit": "Slashdot"
-    },
-    {
-     "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+     "title": "Ousted Bangladesh PM Hasina reaches Indian side of border for risky return home",
      "credit": "Reuters",
      "hard_to_open": true
     },
     {
-     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-     "credit": "TechCrunch"
+     "title": "Ousted Bangladesh PM Hasina 'turned back from border crossing' ahead of planned return",
+     "credit": "France 24"
     },
     {
-     "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
-     "credit": "Business Insider",
+     "title": "Sheikh Hasina denied entry to Bangladesh, to return to New Delhi | LIVE",
+     "credit": "The Hindu",
      "hard_to_open": true
     },
     {
-     "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-     "credit": "Yahoo Finance",
+     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+     "credit": "New York Times",
      "hard_to_open": true
     },
     {
-     "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy",
-     "credit": "Google DeepMind"
+     "title": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20",
+     "credit": "South China Morning Post",
+     "hard_to_open": true
+    },
+    {
+     "title": "Bangladesh ex-leader Hasina pushes ahead with homecoming plan",
+     "credit": "Arab News",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "9ac0ea1d",
+   "title": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
+   "credit": "Africanews",
+   "reach": 6,
+   "section": "international",
+   "age": 0.6,
+   "coverage": [
+    {
+     "outlet": "Africanews",
+     "headline": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
+     "summary": "UN humanitarian coordinator Denise Brown warned that the fighting threatens more than 55,000 refugees and 150,000 displaced people already living in Gedaref state."
+    },
+    {
+     "outlet": "South China Morning Post",
+     "headline": "Sudan declares neighbouring Ethiopia an ‘aggressor state’",
+     "summary": "Sudan declared neighbouring Ethiopia an “aggressor state” on Sunday, accusing it of allowing cross-border attacks as thousands flee fighting that has raised fears of a new front in the country’s nearly four-year war. Clashes erupted Friday near the eastern Sudanese border town of Gallabat in Gedaref"
+    },
+    {
+     "outlet": "Dawn",
+     "headline": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
+     "summary": "Pakistan, along with Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye, on Sunday expressed concern at the renewed escalation in Sudan amid a civil war in the country, the Foreign Office (FO) said late on Sunday. Last week, the rival armies in the war clashed ‌near the border with Ethiopia after the Su"
+    },
+    {
+     "outlet": "Bloomberg Politics",
+     "headline": "Sudan Recalls Its Ambassador to Ethiopia After Border Airstrike",
+     "summary": "Sudan recalled its ambassador to Ethiopia for consultations following an assault on its eastern border, which the North African nation claimed originated from Ethiopian territories."
+    },
+    {
+     "outlet": "UN News",
+     "headline": "Escalating violence forces thousands to flee in Sudan",
+     "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday."
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+     "summary": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
+     "credit": "Africanews"
+    },
+    {
+     "title": "Sudan declares neighbouring Ethiopia an ‘aggressor state’",
+     "credit": "South China Morning Post",
+     "hard_to_open": true
+    },
+    {
+     "title": "Sudan Recalls Its Ambassador to Ethiopia After Border Airstrike",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+     "credit": "Euronews"
+    },
+    {
+     "title": "Escalating violence forces thousands to flee in Sudan",
+     "credit": "UN News"
+    },
+    {
+     "title": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
+     "credit": "Dawn"
     }
    ]
   },
@@ -1316,7 +1213,7 @@
    "credit": "CBC World",
    "reach": 5,
    "section": "tech",
-   "age": 3.9,
+   "age": 5.9,
    "coverage": [
     {
      "outlet": "CBC World",
@@ -1368,113 +1265,67 @@
    ]
   },
   {
-   "id": "ba2a2124",
-   "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-   "credit": "Al Jazeera",
-   "reach": 3,
+   "id": "2c3c8002",
+   "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+   "credit": "Slashdot",
+   "reach": 4,
    "section": "tech",
-   "age": 2.3,
-   "marks": {
-    "signal": 1,
-    "noise": 0
-   },
+   "age": 7.2,
    "coverage": [
     {
-     "outlet": "Al Jazeera",
-     "headline": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-     "summary": "The US president resumes attacks on the central bank, demanding lower interest rates."
-    },
-    {
-     "outlet": "Newsmax",
-     "headline": "Trump: Fed Is America's 'Most Dangerous Enemy'",
-     "summary": ""
-    },
-    {
-     "outlet": "CNBC",
-     "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-     "credit": "Al Jazeera"
-    },
-    {
-     "title": "Trump: Fed Is America's 'Most Dangerous Enemy'",
-     "credit": "Newsmax",
-     "hard_to_open": true
-    },
-    {
-     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-     "credit": "CNBC"
-    }
-   ]
-  },
-  {
-   "id": "12aced52",
-   "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
-   "credit": "Business Insider",
-   "reach": 2,
-   "section": "tech",
-   "age": 0.4,
-   "coverage": [
-    {
-     "outlet": "Business Insider",
-     "headline": "Elizabeth Holmes has new lawyers, including one who represented Trump",
-     "summary": "Longtime attorneys of the embattled Theranos founder have withdrawn from her case, handing it over to former Trump lawyer Marc Kasowitz."
+     "outlet": "Slashdot",
+     "headline": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+     "summary": "Today Google announced it's adding new guardrails to Gemini as a result of \"extensive discussions with defenders and engagement with the U.S. government,\" reports TechCrunch: Google said it's taking steps to prevent its latest Gemini AI models from being used to \"break widely used cryptographic sche"
     },
     {
      "outlet": "TechCrunch",
-     "headline": "Elizabeth Holmes has a new legal team",
-     "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel."
+     "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+     "outlet": "Business Insider",
+     "headline": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+     "summary": "In placing the restrictions on Gemini, Google joins Anthropic and OpenAI, who implemented similar blocks earlier this month."
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "headline": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+     "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+     "credit": "Slashdot"
+    },
+    {
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "credit": "TechCrunch"
+    },
+    {
+     "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
      "credit": "Business Insider",
      "hard_to_open": true
     },
     {
-     "title": "Elizabeth Holmes has a new legal team",
-     "credit": "TechCrunch"
+     "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
     }
    ]
   },
   {
-   "id": "5abde78c",
-   "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-   "credit": "CNBC",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.2,
-   "coverage": [
-    {
-     "outlet": "CNBC",
-     "headline": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-     "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-     "credit": "CNBC"
-    }
-   ]
-  },
-  {
-   "id": "13d97235",
-   "title": "How China’s EVs became an existential threat to the US",
-   "credit": "The Verge",
+   "id": "e7e76f37",
+   "title": "China racing ahead on EV sales as U.S. tries to pump BYD's brakes",
+   "credit": "CBS News",
    "reach": 3,
    "section": "tech",
-   "age": 18.2,
+   "age": 7.7,
    "coverage": [
     {
-     "outlet": "The Verge",
-     "headline": "How China’s EVs became an existential threat to the US",
-     "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in c"
+     "outlet": "CBS News",
+     "headline": "China racing ahead on EV sales as U.S. tries to pump BYD's brakes",
+     "summary": "China's BYD is the world's top EV producer. But drivers can't purchase one in the U.S., and that's not likely to change anytime soon as lawmakers work to protect the American auto industry."
     },
     {
      "outlet": "CNBC",
@@ -1482,46 +1333,155 @@
      "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts."
     },
     {
-     "outlet": "Foreign Affairs",
-     "headline": "The Real Threat of Chinese Car Dominance",
-     "summary": "Few Americans have noticed, but China now exports more cars than any other country by a wide margin. Over the last six years, Chinese companies have expanded their exports of electric and internal combustion vehicles more than tenfold, claiming market share from Latin America to Southeast Asia. Chin"
+     "outlet": "The Verge",
+     "headline": "Volkswagen is the canary in China’s automotive coal mine",
+     "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed t"
     }
    ],
    "headlines": [
     {
-     "title": "How China’s EVs became an existential threat to the US",
-     "credit": "The Verge"
+     "title": "China racing ahead on EV sales as U.S. tries to pump BYD's brakes",
+     "credit": "CBS News"
     },
     {
      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
      "credit": "CNBC"
     },
     {
-     "title": "The Real Threat of Chinese Car Dominance",
-     "credit": "Foreign Affairs",
+     "title": "Volkswagen is the canary in China’s automotive coal mine",
+     "credit": "The Verge"
+    }
+   ]
+  },
+  {
+   "id": "7ad86f28",
+   "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+   "credit": "Yahoo Finance",
+   "reach": 3,
+   "section": "tech",
+   "age": 7.1,
+   "coverage": [
+    {
+     "outlet": "Yahoo Finance",
+     "headline": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+     "summary": ""
+    },
+    {
+     "outlet": "The Guardian World",
+     "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is "
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "headline": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
+    },
+    {
+     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "credit": "The Guardian World"
+    },
+    {
+     "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+     "credit": "Nikkei Asia",
      "hard_to_open": true
     }
    ]
   },
   {
-   "id": "0d4f76d6",
-   "title": "America the unexceptional",
-   "credit": "Financial Times",
-   "reach": 1,
+   "id": "21c4d14e",
+   "title": "FM Radio Cartridge for Game Boy",
+   "credit": "Lobsters",
+   "reach": 2,
    "section": "tech",
-   "age": 1.2,
+   "age": 1.8,
    "coverage": [
     {
-     "outlet": "Financial Times",
-     "headline": "America the unexceptional",
-     "summary": "The things that made the country unique are slowly but surely changing"
+     "outlet": "Lobsters",
+     "headline": "FM Radio Cartridge for Game Boy",
+     "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 63 # Comments: 2"
     }
    ],
    "headlines": [
     {
-     "title": "America the unexceptional",
-     "credit": "Financial Times",
+     "title": "FM Radio Cartridge for Game Boy",
+     "credit": "Lobsters"
+    }
+   ]
+  },
+  {
+   "id": "7d18db19",
+   "title": "Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.6,
+   "coverage": [
+    {
+     "outlet": "Times of India",
+     "headline": "Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart",
+     "summary": "Zerodha co-founder Nikhil Kamath predicted that trust and emotional connection may shape the next phase of online commerce. He said shoppers could increasingly buy directly from independent brands they relate to, rather than large online marketplaces. Kamath compared this shift with consumer prefere"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart",
+     "credit": "Times of India"
+    }
+   ]
+  },
+  {
+   "id": "99da9019",
+   "title": "Vodafone hit by cyber attack days before Christmas: Telecoms giant says 'unauthorised third party' accessed data of up to 25,000 customers",
+   "credit": "Daily Mail",
+   "reach": 4,
+   "section": "tech",
+   "age": 4.4,
+   "coverage": [
+    {
+     "outlet": "Daily Mail",
+     "headline": "Vodafone hit by cyber attack days before Christmas: Telecoms giant says 'unauthorised third party' accessed data of up to 25,000 customers",
+     "summary": ""
+    },
+    {
+     "outlet": "AP News",
+     "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+     "summary": ""
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Britain's Biggest Cellphone Company Vodafone Hit by Cyberattack",
+     "summary": "Britain's biggest cellphone company, Vodafone, said Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected. The post Britain’s Biggest Cellphone Company Vodafone Hit by Cyberattack appeared first on Breitbart ."
+    },
+    {
+     "outlet": "TechCrunch",
+     "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Vodafone hit by cyber attack days before Christmas: Telecoms giant says 'unauthorised third party' accessed data of up to 25,000 customers",
+     "credit": "Daily Mail"
+    },
+    {
+     "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+     "credit": "AP News",
      "hard_to_open": true
+    },
+    {
+     "title": "Britain's Biggest Cellphone Company Vodafone Hit by Cyberattack",
+     "credit": "Breitbart"
+    },
+    {
+     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "credit": "TechCrunch"
     }
    ]
   },
@@ -1531,7 +1491,7 @@
    "credit": "National Catholic Register",
    "reach": 3,
    "section": "culture",
-   "age": 4.3,
+   "age": 6.3,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1566,7 +1526,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 4.3,
+   "age": 6.3,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1592,7 +1552,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 4.3,
+   "age": 6.3,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1618,7 +1578,7 @@
    "credit": "Smithsonian",
    "reach": 3,
    "section": "culture",
-   "age": 104.8,
+   "age": 106.8,
    "marks": {
     "signal": 2,
     "noise": 0
@@ -1661,7 +1621,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 15.8,
+   "age": 17.7,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1687,7 +1647,7 @@
    "credit": "RedState",
    "reach": 2,
    "section": "culture",
-   "age": 2.4,
+   "age": 4.4,
    "coverage": [
     {
      "outlet": "RedState",
@@ -1717,7 +1677,7 @@
    "credit": "Variety",
    "reach": 4,
    "section": "culture",
-   "age": 2.9,
+   "age": 4.8,
    "coverage": [
     {
      "outlet": "Variety",
@@ -1761,78 +1721,12 @@
    ]
   },
   {
-   "id": "57f84b0d",
-   "title": "Texas GOP State Rep. Wins Reelection by 5 Votes After Hand Recount",
-   "credit": "Newsmax",
-   "reach": 2,
-   "section": "domestic",
-   "age": 6.5,
-   "marks": {
-    "signal": 1,
-    "noise": 0
-   },
-   "coverage": [
-    {
-     "outlet": "Newsmax",
-     "headline": "Texas GOP State Rep. Wins Reelection by 5 Votes After Hand Recount",
-     "summary": ""
-    },
-    {
-     "outlet": "Breitbart",
-     "headline": "Recount: Conservative Texas State Representative Beats Democrat by Five Votes",
-     "summary": "A Republican state representative in Texas has won reelection by five votes after a hand recount process determined she will head back to Austin. The post Recount: Conservative Texas State Representative Beats Democrat by Five Votes appeared first on Breitbart ."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Texas GOP State Rep. Wins Reelection by 5 Votes After Hand Recount",
-     "credit": "Newsmax",
-     "hard_to_open": true
-    },
-    {
-     "title": "Recount: Conservative Texas State Representative Beats Democrat by Five Votes",
-     "credit": "Breitbart"
-    }
-   ]
-  },
-  {
-   "id": "343846ae",
-   "title": "Jets defense pitches rare shutout in dominance of Patriots",
-   "credit": "New York Post",
-   "reach": 2,
-   "section": "domestic",
-   "age": 0.5,
-   "coverage": [
-    {
-     "outlet": "New York Post",
-     "headline": "Jets defense pitches rare shutout in dominance of Patriots",
-     "summary": ""
-    },
-    {
-     "outlet": "AP News",
-     "headline": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Jets defense pitches rare shutout in dominance of Patriots",
-     "credit": "New York Post"
-    },
-    {
-     "title": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
-     "credit": "AP News",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
    "id": "4578e73f",
    "title": "The Year in Review",
    "credit": "RealClearPolitics",
    "reach": 2,
    "section": "domestic",
-   "age": 15.9,
+   "age": 17.9,
    "coverage": [
     {
      "outlet": "RealClearPolitics",
@@ -1858,12 +1752,114 @@
    ]
   },
   {
+   "id": "7bb14aa6",
+   "title": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+   "credit": "New York Post",
+   "reach": 3,
+   "section": "domestic",
+   "age": 1.2,
+   "coverage": [
+    {
+     "outlet": "New York Post",
+     "headline": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+     "summary": "Austin Reaves was so sick over the last 48 hours that he hardly got out of bed. He woke up soaked in sweat as though he had just played an NBA game. He didn’t know if he was going to play Sunday until he went through warmups. But he felt compelled to try. The Lakers..."
+    },
+    {
+     "outlet": "ESPN",
+     "headline": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
+     "summary": ""
+    },
+    {
+     "outlet": "Deseret News",
+     "headline": "Jazz withstand late rally by the NBA-worst Kings and beat Sacramento",
+     "summary": "SACRAMENTO, Calif. (AP) — Keyonte George had 21 points and 14 assists as the Utah Jazz beat the Sacramento Kings 122-117 on Sunday night. Laurie Markkanen had 25 points, four rebounds, and three assists, and Ace Bailey added 19 points and six rebounds for the Jazz, who won their second straight on t"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+     "credit": "New York Post"
+    },
+    {
+     "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
+     "credit": "ESPN",
+     "hard_to_open": true
+    },
+    {
+     "title": "Jazz withstand late rally by the NBA-worst Kings and beat Sacramento",
+     "credit": "Deseret News"
+    }
+   ]
+  },
+  {
+   "id": "cafd5c03",
+   "title": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database.",
+   "credit": "WSJ",
+   "reach": 2,
+   "section": "domestic",
+   "age": 6.4,
+   "coverage": [
+    {
+     "outlet": "WSJ",
+     "headline": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database.",
+     "summary": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database. WSJ DHS Agents Failed to Aid Many People They Shot—and Left Some to Die WSJ Chilling Pattern Behind ICE’s Deadly Shootings Exposed Yahoo How traffic stops are turning deadly during Trump’s deportation campaign The Detroit "
+    },
+    {
+     "outlet": "ProPublica",
+     "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database.",
+     "credit": "WSJ",
+     "hard_to_open": true
+    },
+    {
+     "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+     "credit": "ProPublica"
+    }
+   ]
+  },
+  {
+   "id": "343846ae",
+   "title": "Jets defense pitches rare shutout in dominance of Patriots",
+   "credit": "New York Post",
+   "reach": 2,
+   "section": "domestic",
+   "age": 2.5,
+   "coverage": [
+    {
+     "outlet": "New York Post",
+     "headline": "Jets defense pitches rare shutout in dominance of Patriots",
+     "summary": ""
+    },
+    {
+     "outlet": "AP News",
+     "headline": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Jets defense pitches rare shutout in dominance of Patriots",
+     "credit": "New York Post"
+    },
+    {
+     "title": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
+     "credit": "AP News",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
    "id": "2141e346",
    "title": "Jason Garrett stumps for Mike Tomlin to coach Cowboys as they’re live on NBC — and got priceless response",
    "credit": "New York Post",
    "reach": 2,
    "section": "domestic",
-   "age": 1.1,
+   "age": 3.0,
    "coverage": [
     {
      "outlet": "New York Post",
@@ -1888,33 +1884,82 @@
    ]
   },
   {
-   "id": "1c51c0f4",
-   "title": "Lakers 110-98 Grizzlies (Dec 27, 2026) Game Recap",
-   "credit": "ESPN",
+   "id": "303e1f8f",
+   "title": "Sumitomo Mitsui set to acquire controlling stake in Yes Bank",
+   "credit": "Japan Times",
    "reach": 2,
-   "section": "domestic",
-   "age": 1.5,
+   "section": "international",
+   "age": 2.8,
    "coverage": [
     {
-     "outlet": "ESPN",
-     "headline": "Lakers 110-98 Grizzlies (Dec 27, 2026) Game Recap",
-     "summary": ""
+     "outlet": "Japan Times",
+     "headline": "Sumitomo Mitsui set to acquire controlling stake in Yes Bank",
+     "summary": "Sumitomo Mitsui is considering an additional investment in Yes Bank, the lender said Monday in a stock exchange filing."
     },
     {
-     "outlet": "Deseret News",
-     "headline": "Jazz withstand late rally by the NBA-worst Kings and beat Sacramento",
-     "summary": "SACRAMENTO, Calif. (AP) — Keyonte George had 21 points and 14 assists as the Utah Jazz beat the Sacramento Kings 122-117 on Sunday night. Laurie Markkanen had 25 points, four rebounds, and three assists, and Ace Bailey added 19 points and six rebounds for the Jazz, who won their second straight on t"
+     "outlet": "Nikkei Asia",
+     "headline": "Japan's SMFG set to acquire India's Yes Bank",
+     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Lakers 110-98 Grizzlies (Dec 27, 2026) Game Recap",
-     "credit": "ESPN",
+     "title": "Sumitomo Mitsui set to acquire controlling stake in Yes Bank",
+     "credit": "Japan Times",
      "hard_to_open": true
     },
     {
-     "title": "Jazz withstand late rally by the NBA-worst Kings and beat Sacramento",
-     "credit": "Deseret News"
+     "title": "Japan's SMFG set to acquire India's Yes Bank",
+     "credit": "Nikkei Asia",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "6e18ef0e",
+   "title": "Iran suspends nuclear inspections, demands security guarantees",
+   "credit": "Africanews",
+   "reach": 4,
+   "section": "international",
+   "age": 2.1,
+   "coverage": [
+    {
+     "outlet": "Africanews",
+     "headline": "Iran suspends nuclear inspections, demands security guarantees",
+     "summary": "Iran maintains that its nuclear programme is peaceful and intended for civilian applications, including energy production, agriculture and healthcare."
+    },
+    {
+     "outlet": "NewsNation",
+     "headline": "Iran says nuclear work will continue 'stronger than before'",
+     "summary": "Tehran has not reduced the pace or scale of its nuclear activities, according to Iran's head of the Atomic Energy Organization."
+    },
+    {
+     "outlet": "Dawn",
+     "headline": "Iran says clear protocol must for bombed nuclear sites inspection",
+     "summary": "TEHRAN: The Iranian Atomic Energy Organisation chief affirmed on Sunday that any inspection of nuclear facilities, which were jointly bombed by US and Israel, must be based on a clear and specific protocol. “Current security and wartime conditions do not permit inspections to take place without mutu"
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+     "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Iran suspends nuclear inspections, demands security guarantees",
+     "credit": "Africanews"
+    },
+    {
+     "title": "Iran says nuclear work will continue 'stronger than before'",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+     "credit": "CNBC"
+    },
+    {
+     "title": "Iran says clear protocol must for bombed nuclear sites inspection",
+     "credit": "Dawn"
     }
    ]
   },
@@ -1924,7 +1969,7 @@
    "credit": "CNN",
    "reach": 2,
    "section": "international",
-   "age": 1.7,
+   "age": 3.7,
    "coverage": [
     {
      "outlet": "CNN",
@@ -1954,7 +1999,7 @@
    "credit": "MercoPress",
    "reach": 2,
    "section": "international",
-   "age": 1.4,
+   "age": 3.3,
    "coverage": [
     {
      "outlet": "MercoPress",
@@ -1980,104 +2025,174 @@
    ]
   },
   {
-   "id": "9a83a156",
-   "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
-   "credit": "The Hindu",
-   "reach": 2,
+   "id": "f82ae4c4",
+   "title": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
+   "credit": "Middle East Eye",
+   "reach": 7,
    "section": "international",
-   "age": 1.1,
+   "age": 9.0,
    "coverage": [
     {
-     "outlet": "The Hindu",
-     "headline": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
-     "summary": "Saturday's demonstration was the third consecutive weekly protest called by Netanyahu since Eisenkot's government took office on December 10"
+     "outlet": "Middle East Eye",
+     "headline": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
+     "summary": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia Saudi-led coalition forces have “intercepted and destroyed” three Houthi drones launched towards the kingdom, according to spokesperson Colonel Turki Al-Maliki. Al-Maliki said two were launched at Saudi Arabia’s wes"
+    },
+    {
+     "outlet": "Washington Times",
+     "headline": "Fate of Saudi-backed Yemen government hangs in balance of Houthis siege of Taiz",
+     "summary": ""
+    },
+    {
+     "outlet": "BBC World",
+     "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+     "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
+    },
+    {
+     "outlet": "Al-Monitor",
+     "headline": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+     "summary": "Dec 27 (Reuters) - At least 18 people were killed in Yemen in what Houthi-run Al Masirah TV said on Sunday was a Saudi strike on a market in the country's Taiz governorate but which Saudi-backed Yemeni government forces said was a result of a missile that was launched by the Iran-aligned group. Saud"
+    },
+    {
+     "outlet": "Bloomberg Politics",
+     "headline": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
+     "summary": "A Houthi attack on the Saudi capital of Riyadh killed two women and injured two dozen other people on Saturday as tit-for-tat strikes between the militant group and the kingdom showed little sign of abating."
     },
     {
      "outlet": "Times of Israel",
-     "headline": "At National Security Council meeting, Eisenkot orders team of ministers to tackle violence and incitement",
+     "headline": "Houthis say they attacked Saudi power stations and ‘sensitive target’",
+     "summary": ""
+    },
+    {
+     "outlet": "Arab News",
+     "headline": "Coalition destroys drones targeting Saudi west, capital",
      "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
-     "credit": "The Hindu",
+     "title": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
+     "credit": "Middle East Eye"
+    },
+    {
+     "title": "Fate of Saudi-backed Yemen government hangs in balance of Houthis siege of Taiz",
+     "credit": "Washington Times",
      "hard_to_open": true
     },
     {
-     "title": "At National Security Council meeting, Eisenkot orders team of ministers to tackle violence and incitement",
+     "title": "Houthis say they attacked Saudi power stations and ‘sensitive target’",
      "credit": "Times of Israel",
      "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "c7bffc64",
-   "title": "Iran says clear protocol must for bombed nuclear sites inspection",
-   "credit": "Dawn",
-   "reach": 3,
-   "section": "international",
-   "age": 2.8,
-   "coverage": [
-    {
-     "outlet": "Dawn",
-     "headline": "Iran says clear protocol must for bombed nuclear sites inspection",
-     "summary": "TEHRAN: The Iranian Atomic Energy Organisation chief affirmed on Sunday that any inspection of nuclear facilities, which were jointly bombed by US and Israel, must be based on a clear and specific protocol. “Current security and wartime conditions do not permit inspections to take place without mutu"
     },
     {
-     "outlet": "NewsNation",
-     "headline": "Iran says nuclear work will continue 'stronger than before'",
-     "summary": "Tehran has not reduced the pace or scale of its nuclear activities, according to Iran's head of the Atomic Energy Organization."
+     "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+     "credit": "Al-Monitor"
     },
     {
-     "outlet": "CNBC",
-     "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-     "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Iran says clear protocol must for bombed nuclear sites inspection",
-     "credit": "Dawn"
-    },
-    {
-     "title": "Iran says nuclear work will continue 'stronger than before'",
-     "credit": "NewsNation"
-    },
-    {
-     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-     "credit": "CNBC"
-    }
-   ]
-  },
-  {
-   "id": "645c1c50",
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "credit": "CNBC",
-   "reach": 2,
-   "section": "international",
-   "age": 4.2,
-   "coverage": [
-    {
-     "outlet": "CNBC",
-     "headline": "Japan’s megabanks are betting billions on India’s credit boom",
-     "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "headline": "Japan's SMFG set to acquire India's Yes Bank",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Japan’s megabanks are betting billions on India’s credit boom",
-     "credit": "CNBC"
-    },
-    {
-     "title": "Japan's SMFG set to acquire India's Yes Bank",
-     "credit": "Nikkei Asia",
+     "title": "Coalition destroys drones targeting Saudi west, capital",
+     "credit": "Arab News",
      "hard_to_open": true
+    },
+    {
+     "title": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+     "credit": "BBC World"
+    }
+   ]
+  },
+  {
+   "id": "12aced52",
+   "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+   "credit": "Business Insider",
+   "reach": 2,
+   "section": "tech",
+   "age": 2.4,
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "headline": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+     "summary": "Longtime attorneys of the embattled Theranos founder have withdrawn from her case, handing it over to former Trump lawyer Marc Kasowitz."
+    },
+    {
+     "outlet": "TechCrunch",
+     "headline": "Elizabeth Holmes has a new legal team",
+     "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+     "credit": "Business Insider",
+     "hard_to_open": true
+    },
+    {
+     "title": "Elizabeth Holmes has a new legal team",
+     "credit": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "id": "ea9d5b82",
+   "title": "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency",
+   "credit": "Yahoo Finance",
+   "reach": 2,
+   "section": "tech",
+   "age": 4.3,
+   "coverage": [
+    {
+     "outlet": "Yahoo Finance",
+     "headline": "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency",
+     "summary": ""
+    },
+    {
+     "outlet": "Business Insider",
+     "headline": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
+     "summary": "Microsoft CEO Satya Nadella says tech companies should focus on improving people's lives."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
+    },
+    {
+     "title": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
+     "credit": "Business Insider",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "74e41a70",
+   "title": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
+   "credit": "Slashdot",
+   "reach": 2,
+   "section": "tech",
+   "age": 10.6,
+   "coverage": [
+    {
+     "outlet": "Slashdot",
+     "headline": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
+     "summary": "The Pacific Island nation of Tonga is considering an underwater power plant to harness heat from an undersea volcano. IEEE Spectrum reports: The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator [where it will heat pressurized CO2 that spins a turbine, g"
+    },
+    {
+     "outlet": "IEEE Spectrum",
+     "headline": "Why Tonga Is Betting on Underwater Volcano Power",
+     "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to someth"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
+     "credit": "Slashdot"
+    },
+    {
+     "title": "Why Tonga Is Betting on Underwater Volcano Power",
+     "credit": "IEEE Spectrum"
     }
    ]
   },
@@ -2087,7 +2202,7 @@
    "credit": "MarketWatch",
    "reach": 2,
    "section": "tech",
-   "age": 7.3,
+   "age": 9.2,
    "coverage": [
     {
      "outlet": "MarketWatch",
@@ -2114,42 +2229,12 @@
    ]
   },
   {
-   "id": "74e41a70",
-   "title": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
-   "credit": "Slashdot",
-   "reach": 2,
-   "section": "tech",
-   "age": 8.6,
-   "coverage": [
-    {
-     "outlet": "Slashdot",
-     "headline": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
-     "summary": "The Pacific Island nation of Tonga is considering an underwater power plant to harness heat from an undersea volcano. IEEE Spectrum reports: The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator [where it will heat pressurized CO2 that spins a turbine, g"
-    },
-    {
-     "outlet": "IEEE Spectrum",
-     "headline": "Why Tonga Is Betting on Underwater Volcano Power",
-     "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to someth"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
-     "credit": "Slashdot"
-    },
-    {
-     "title": "Why Tonga Is Betting on Underwater Volcano Power",
-     "credit": "IEEE Spectrum"
-    }
-   ]
-  },
-  {
    "id": "09c518c8",
    "title": "Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s",
    "credit": "Slashdot",
    "reach": 2,
    "section": "tech",
-   "age": 9.6,
+   "age": 11.6,
    "coverage": [
     {
      "outlet": "Slashdot",
@@ -2174,69 +2259,12 @@
    ]
   },
   {
-   "id": "f3df2abb",
-   "title": "Publishing Git repos with a static site generator",
-   "credit": "Simon Willison",
-   "reach": 2,
-   "section": "tech",
-   "age": 17.8,
-   "coverage": [
-    {
-     "outlet": "Simon Willison",
-     "headline": "Publishing Git repos with a static site generator",
-     "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. "
-    },
-    {
-     "outlet": "Lobsters",
-     "headline": "Publishing Git repos with a static site generator",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Publishing Git repos with a static site generator",
-     "credit": "Simon Willison"
-    }
-   ]
-  },
-  {
-   "id": "75186a84",
-   "title": "Computer simulations challenge the idea that the womb is completely dark",
-   "credit": "Phys.org",
-   "reach": 2,
-   "section": "tech",
-   "age": 39.2,
-   "coverage": [
-    {
-     "outlet": "Phys.org",
-     "headline": "Computer simulations challenge the idea that the womb is completely dark",
-     "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far."
-    },
-    {
-     "outlet": "New Scientist",
-     "headline": "The inside of the human womb may be as bright as moonlight",
-     "summary": "The human womb isn't a place of pitch-black darkness, new modelling suggests. Instead, the amount of light that travels through the skin to reach the fetus is equivalent to the brightness of moonlight"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Computer simulations challenge the idea that the womb is completely dark",
-     "credit": "Phys.org"
-    },
-    {
-     "title": "The inside of the human womb may be as bright as moonlight",
-     "credit": "New Scientist",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
    "id": "6cba97bf",
    "title": "Faces of Mary and Jesus Torn Off Statue Outside Church in France",
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 4.3,
+   "age": 6.3,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -2257,38 +2285,12 @@
    ]
   },
   {
-   "id": "f7813347",
-   "title": "Maldives Says Christmas Ban Was Issued Without Required Approval",
-   "credit": "National Catholic Register",
-   "reach": 2,
-   "section": "culture",
-   "age": 29.3,
-   "coverage": [
-    {
-     "outlet": "National Catholic Register",
-     "headline": "Maldives Says Christmas Ban Was Issued Without Required Approval",
-     "summary": "The ministry of Islamic affairs blamed ministerial transition, but the statement does not say the Dec. 21 circular calling for a crackdown on Christmas was withdrawn."
-    },
-    {
-     "outlet": "Catholic News Agency",
-     "headline": "Maldives says Christmas ban was issued without required approval",
-     "summary": "The ministry of Islamic affairs blamed ministerial transition, but the statement does not say the Dec. 21 circular calling for a crackdown on Christmas was withdrawn."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Maldives Says Christmas Ban Was Issued Without Required Approval",
-     "credit": "National Catholic Register"
-    }
-   ]
-  },
-  {
    "id": "d6be48d5",
    "title": "Catholic Bioethicists Critical of New Organ Donation Procedure",
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 37.8,
+   "age": 39.8,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -2313,12 +2315,38 @@
    ]
   },
   {
+   "id": "f7813347",
+   "title": "Maldives Says Christmas Ban Was Issued Without Required Approval",
+   "credit": "National Catholic Register",
+   "reach": 2,
+   "section": "culture",
+   "age": 31.2,
+   "coverage": [
+    {
+     "outlet": "National Catholic Register",
+     "headline": "Maldives Says Christmas Ban Was Issued Without Required Approval",
+     "summary": "The ministry of Islamic affairs blamed ministerial transition, but the statement does not say the Dec. 21 circular calling for a crackdown on Christmas was withdrawn."
+    },
+    {
+     "outlet": "Catholic News Agency",
+     "headline": "Maldives says Christmas ban was issued without required approval",
+     "summary": "The ministry of Islamic affairs blamed ministerial transition, but the statement does not say the Dec. 21 circular calling for a crackdown on Christmas was withdrawn."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Maldives Says Christmas Ban Was Issued Without Required Approval",
+     "credit": "National Catholic Register"
+    }
+   ]
+  },
+  {
    "id": "5b4a90b4",
    "title": "When Does Christmas Actually End? Here Are the Different Views",
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 37.9,
+   "age": 39.9,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -2342,9 +2370,9 @@
    "id": "123dc88f",
    "title": "Billie Lourd Marks Carrie Fisher’s 10-Year Death Anniversary With Emotional Note on Grief: ‘There Is No Time Limit’",
    "credit": "Rolling Stone",
-   "reach": 3,
+   "reach": 2,
    "section": "culture",
-   "age": 6.2,
+   "age": 8.1,
    "coverage": [
     {
      "outlet": "Rolling Stone",
@@ -2355,11 +2383,6 @@
      "outlet": "The Hollywood Reporter",
      "headline": "Billie Lourd Reflects on Complicated Relationship With Grief on 10-Year Anniversary of Mom Carrie Fisher’s Death",
      "summary": "\"You would think that after 10 years I would be an expert in this thing called grief. But you can’t really become an expert in something that is forever changing,\" Lourd wrote."
-    },
-    {
-     "outlet": "Variety",
-     "headline": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
-     "summary": "Billie Lourd took to social media Sunday morning to remember her late mother, Carrie Fisher, on the 10-year anniversary of her death. The “Star Wars” actress died on Dec. 27, 2016, after suffering what was described at the time as a massive heart attack while on a flight from London to Los Angeles. "
     }
    ],
    "headlines": [
@@ -2371,46 +2394,54 @@
     {
      "title": "Billie Lourd Reflects on Complicated Relationship With Grief on 10-Year Anniversary of Mom Carrie Fisher’s Death",
      "credit": "The Hollywood Reporter"
-    },
-    {
-     "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
-     "credit": "Variety"
     }
    ]
   }
  ],
  "more": [
   {
-   "id": "af4915e9",
-   "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
-   "credit": "AP News",
-   "reach": 13,
+   "id": "700e0b17",
+   "title": "Flames and thick smoke after three blasts rock Beirut's southern suburbs",
+   "credit": "Euronews",
+   "reach": 20,
    "section": "international",
-   "age": 4.4
+   "age": 0.3
   },
   {
-   "id": "f86de9e0",
-   "title": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
-   "credit": "Dawn",
-   "reach": 7,
+   "id": "b206d73f",
+   "title": "Israel’s Eisenkot pledges ‘firm hand’ after third weekend of anti-government protests",
+   "credit": "Washington Examiner",
+   "reach": 11,
    "section": "international",
-   "age": 0.2
+   "age": 10.0
   },
   {
    "id": "09125444",
    "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
    "credit": "PBS NewsHour",
-   "reach": 7,
+   "reach": 6,
    "section": "international",
-   "age": 9.1
+   "age": 11.1
   },
   {
    "id": "07639802",
    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
    "credit": "PBS NewsHour",
-   "reach": 6,
+   "reach": 5,
    "section": "international",
-   "age": 11.1
+   "age": 13.0
+  },
+  {
+   "id": "9c02dea1",
+   "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+   "credit": "The Hindu",
+   "reach": 4,
+   "section": "international",
+   "age": 1.9,
+   "marks": {
+    "signal": 1,
+    "noise": 0
+   }
   },
   {
    "id": "530e3c75",
@@ -2418,7 +2449,7 @@
    "credit": "The Hill",
    "reach": 3,
    "section": "international",
-   "age": 10.1
+   "age": 12.1
   },
   {
    "id": "51843dd2",
@@ -2426,15 +2457,7 @@
    "credit": "Vulture",
    "reach": 3,
    "section": "culture",
-   "age": 11.3
-  },
-  {
-   "id": "4c110acf",
-   "title": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
-   "credit": "Dezeen",
-   "reach": 1,
-   "section": "culture",
-   "age": 0.2
+   "age": 13.3
   },
   {
    "id": "857df841",
@@ -2442,7 +2465,19 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 29.4
+   "age": 31.4
+  },
+  {
+   "id": "57f84b0d",
+   "title": "Texas GOP State Rep. Wins Reelection by 5 Votes After Hand Recount",
+   "credit": "Newsmax",
+   "reach": 1,
+   "section": "domestic",
+   "age": 8.4,
+   "marks": {
+    "signal": 1,
+    "noise": 0
+   }
   },
   {
    "id": "b04ce91f",
@@ -2450,15 +2485,7 @@
    "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
-   "age": 13.3
-  },
-  {
-   "id": "9fbdc6ce",
-   "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions",
-   "credit": "New York Times",
-   "reach": 1,
-   "section": "international",
-   "age": 17.2
+   "age": 15.3
   },
   {
    "id": "229195b0",
@@ -2466,7 +2493,7 @@
    "credit": "NPR",
    "reach": 1,
    "section": "domestic",
-   "age": 18.2
+   "age": 20.2
   },
   {
    "id": "48e0b875",
@@ -2474,7 +2501,15 @@
    "credit": "Washington Post",
    "reach": 1,
    "section": "domestic",
-   "age": 19.2
+   "age": 21.2
+  },
+  {
+   "id": "379d76f3",
+   "title": "The Real Threat of Chinese Car Dominance",
+   "credit": "Foreign Affairs",
+   "reach": 1,
+   "section": "tech",
+   "age": 95.2
   },
   {
    "id": "bc6bfb93",
@@ -2482,7 +2517,15 @@
    "credit": "Ars Technica",
    "reach": 1,
    "section": "tech",
-   "age": 110.6
+   "age": 112.6
+  },
+  {
+   "id": "d12e9bea",
+   "title": "The Czars Were Very Lenient, Actually | Interview: Charles C. W. Cooke",
+   "credit": "The Dispatch",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
   },
   {
    "id": "573437ee",
@@ -2490,15 +2533,7 @@
    "credit": "Washington Examiner",
    "reach": 1,
    "section": "domestic",
-   "age": 5.2
-  },
-  {
-   "id": "9822c8d9",
-   "title": "‘Groypers’ Driving New Wave of Antisemitism Sweeping the GOP",
-   "credit": "Townhall",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
+   "age": 7.2
   },
   {
    "id": "31f3aada",
@@ -2506,7 +2541,23 @@
    "credit": "Hot Air",
    "reach": 1,
    "section": "domestic",
-   "age": 12.2
+   "age": 14.2
+  },
+  {
+   "id": "eebea874",
+   "title": "Common medications could quietly trigger a stroke-causing heart condition, experts warn",
+   "credit": "New York Post",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.4
+  },
+  {
+   "id": "9822c8d9",
+   "title": "‘Groypers’ Driving New Wave of Antisemitism Sweeping the GOP",
+   "credit": "Townhall",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.2
   },
   {
    "id": "be1c4958",
@@ -2514,7 +2565,7 @@
    "credit": "The Atlantic",
    "reach": 1,
    "section": "domestic",
-   "age": 16.2
+   "age": 18.2
   },
   {
    "id": "a9fd932f",
@@ -2522,7 +2573,7 @@
    "credit": "NewsNation",
    "reach": 1,
    "section": "domestic",
-   "age": 5.0
+   "age": 6.9
   },
   {
    "id": "053a55fb",
@@ -2530,7 +2581,7 @@
    "credit": "NewsNation",
    "reach": 1,
    "section": "domestic",
-   "age": 10.3
+   "age": 12.3
   },
   {
    "id": "cf42de74",
@@ -2538,23 +2589,23 @@
    "credit": "CBS News",
    "reach": 1,
    "section": "domestic",
-   "age": 5.9
+   "age": 7.9
   },
   {
-   "id": "e48ec721",
-   "title": "The New Right wants Americans to make shoes by hand",
-   "credit": "Washington Examiner",
+   "id": "f860dee1",
+   "title": "Update: Strong winds, heavy rain from nor'easter in Maryland",
+   "credit": "WBAL-TV",
    "reach": 1,
    "section": "domestic",
-   "age": 11.2
+   "age": 4.4
   },
   {
-   "id": "10dd0181",
-   "title": "Can Gen Z Fall in Love?",
-   "credit": "The Dispatch",
+   "id": "6200ac52",
+   "title": "U.S. Destroys Cuba's Offensive Missile and Drone Program in Precision Strike",
+   "credit": "RedState",
    "reach": 1,
    "section": "domestic",
-   "age": 0.2
+   "age": 0.6
   },
   {
    "id": "06695a9e",
@@ -2562,15 +2613,7 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "domestic",
-   "age": 1.9
-  },
-  {
-   "id": "41d1f7e0",
-   "title": "ICE Keeps Arresting Murderers and Pedophiles While Sanctuary Cities Pretend It’s Not Their Problem",
-   "credit": "Townhall",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
+   "age": 3.8
   },
   {
    "id": "61badd11",
@@ -2578,7 +2621,7 @@
    "credit": "Washington Times",
    "reach": 1,
    "section": "domestic",
-   "age": 11.0
+   "age": 12.9
   },
   {
    "id": "5efb0b37",
@@ -2586,7 +2629,23 @@
    "credit": "Vox",
    "reach": 1,
    "section": "domestic",
-   "age": 16.7
+   "age": 18.7
+  },
+  {
+   "id": "10dd0181",
+   "title": "Can Gen Z Fall in Love?",
+   "credit": "The Dispatch",
+   "reach": 1,
+   "section": "domestic",
+   "age": 2.2
+  },
+  {
+   "id": "41d1f7e0",
+   "title": "ICE Keeps Arresting Murderers and Pedophiles While Sanctuary Cities Pretend It’s Not Their Problem",
+   "credit": "Townhall",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.2
   },
   {
    "id": "24acc251",
@@ -2594,7 +2653,7 @@
    "credit": "The Hill",
    "reach": 1,
    "section": "domestic",
-   "age": 3.5
+   "age": 5.5
   },
   {
    "id": "cbef9818",
@@ -2602,151 +2661,7 @@
    "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 4.8
-  },
-  {
-   "id": "f7c335c5",
-   "title": "Schumer and AOC join Democrats warning against Cuba action",
-   "credit": "Washington Examiner",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.0
-  },
-  {
-   "id": "36aeab93",
-   "title": "Donations pour in to help Ukraine's stolen children after 60 Minutes report | 60 Minutes",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 5.7
-  },
-  {
-   "id": "4a52bba5",
-   "title": "Reports of religion’s demise are greatly exaggerated",
-   "credit": "Deseret News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 19.2
-  },
-  {
-   "id": "3769bd13",
-   "title": "The $1,915 Hair Appointment",
-   "credit": "The Atlantic",
-   "reach": 1,
-   "section": "domestic",
-   "age": 17.2
-  },
-  {
-   "id": "3c3e36c5",
-   "title": "California Finds Billions for Illegal Immigrants' Healthcare While Its Own Budget Bleeds Red Ink",
-   "credit": "RedState",
-   "reach": 1,
-   "section": "domestic",
-   "age": 10.9
-  },
-  {
-   "id": "c0671e6f",
-   "title": "The Family is Everything",
-   "credit": "Daily Signal",
-   "reach": 1,
-   "section": "domestic",
-   "age": 15.2
-  },
-  {
-   "id": "979403bb",
-   "title": "Canada Has Declared War on Life",
-   "credit": "Townhall",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "e91cf100",
-   "title": "Federal Court Panel — Including Trump-Appointed Judge — Orders Military to Reinstate Status of Transgender Service Members",
-   "credit": "Mediaite",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "f45244b6",
-   "title": "Does Trump Have a Plan for Cuba?",
-   "credit": "Wall Street Journal",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.4
-  },
-  {
-   "id": "7a91f1dc",
-   "title": "Was 2026 the Year A.I. Paid Off, or Just the Year We Paid for It?",
-   "credit": "Slate",
-   "reach": 1,
-   "section": "domestic",
-   "age": 11.5
-  },
-  {
-   "id": "ff814845",
-   "title": "Who Was 2026’s Biggest Loser? Hottest Newcomer? A Politics Yearbook.",
-   "credit": "New York Times",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.2
-  },
-  {
-   "id": "b9056eb2",
-   "title": "Make the White House Ballroom work for a living",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 12.2
-  },
-  {
-   "id": "6f70a723",
-   "title": "Spread faith's light to dispel darkness of a godless society",
-   "credit": "Washington Times",
-   "reach": 1,
-   "section": "domestic",
-   "age": 10.9
-  },
-  {
-   "id": "eb7271fd",
-   "title": "The Wave Christmas Party",
-   "credit": "Hot Air",
-   "reach": 1,
-   "section": "domestic",
-   "age": 4.9
-  },
-  {
-   "id": "5584aa87",
-   "title": "Ossoff Draws Wealthy Donors' Interest for 2028",
-   "credit": "Newsmax",
-   "reach": 1,
-   "section": "domestic",
-   "age": 4.2
-  },
-  {
-   "id": "f0343e1a",
-   "title": "I Tried to Figure Out Why Soy Milk Is So Expensive. It Nearly Broke Me.",
-   "credit": "Mother Jones",
-   "reach": 1,
-   "section": "domestic",
-   "age": 17.7
-  },
-  {
-   "id": "7e69963b",
-   "title": "Kohberger's sister said family debated whether he did it, documentary says",
-   "credit": "NewsNation",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.7
-  },
-  {
-   "id": "39f90420",
-   "title": "GOP Rep Beth Van Duyne Calls Out ‘Abusive’ Visa Program For Undercutting American Workers",
-   "credit": "Daily Caller",
-   "reach": 1,
-   "section": "domestic",
-   "age": 10.2
+   "age": 6.8
   },
   {
    "id": "8c775af5",
@@ -2754,23 +2669,135 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 11.2
+   "age": 13.2
   },
   {
-   "id": "d606ab6e",
-   "title": "Christmas Reminds Us that Family Is the Most Fundamental Human Experience",
-   "credit": "National Review",
+   "id": "36aeab93",
+   "title": "Donations pour in to help Ukraine's stolen children after 60 Minutes report | 60 Minutes",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 7.7
+  },
+  {
+   "id": "4a52bba5",
+   "title": "Reports of religion’s demise are greatly exaggerated",
+   "credit": "Deseret News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 21.2
+  },
+  {
+   "id": "3769bd13",
+   "title": "The $1,915 Hair Appointment",
+   "credit": "The Atlantic",
    "reach": 1,
    "section": "domestic",
    "age": 19.2
   },
   {
-   "id": "8cb727cc",
-   "title": "John Milton’s Answer to Helen Andrews: Don’t Blame Women",
-   "credit": "The Dispatch",
+   "id": "c0671e6f",
+   "title": "The Family is Everything",
+   "credit": "Daily Signal",
    "reach": 1,
    "section": "domestic",
-   "age": 24.2
+   "age": 17.2
+  },
+  {
+   "id": "f7c335c5",
+   "title": "Schumer and AOC join Democrats warning against Cuba action",
+   "credit": "Washington Examiner",
+   "reach": 1,
+   "section": "domestic",
+   "age": 4.0
+  },
+  {
+   "id": "3c3e36c5",
+   "title": "California Finds Billions for Illegal Immigrants' Healthcare While Its Own Budget Bleeds Red Ink",
+   "credit": "RedState",
+   "reach": 1,
+   "section": "domestic",
+   "age": 12.8
+  },
+  {
+   "id": "208953f9",
+   "title": "Abdul El-Sayed warns against military action in Cuba, vows accountability for 'illegal, unjustifiable wars'",
+   "credit": "Fox News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 5.5
+  },
+  {
+   "id": "7a91f1dc",
+   "title": "Was 2026 the Year A.I. Paid Off, or Just the Year We Paid for It?",
+   "credit": "Slate",
+   "reach": 1,
+   "section": "domestic",
+   "age": 13.5
+  },
+  {
+   "id": "b9056eb2",
+   "title": "Make the White House Ballroom work for a living",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 14.2
+  },
+  {
+   "id": "ff814845",
+   "title": "Michelle Cottle’s Winners and Losers of 2026",
+   "credit": "New York Times",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.4
+  },
+  {
+   "id": "f0343e1a",
+   "title": "I Tried to Figure Out Why Soy Milk Is So Expensive. It Nearly Broke Me.",
+   "credit": "Mother Jones",
+   "reach": 1,
+   "section": "domestic",
+   "age": 19.7
+  },
+  {
+   "id": "6f70a723",
+   "title": "Spread faith's light to dispel darkness of a godless society",
+   "credit": "Washington Times",
+   "reach": 1,
+   "section": "domestic",
+   "age": 12.9
+  },
+  {
+   "id": "e91cf100",
+   "title": "Federal Court Panel — Including Trump-Appointed Judge — Orders Military to Reinstate Status of Transgender Service Members",
+   "credit": "Mediaite",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.2
+  },
+  {
+   "id": "979403bb",
+   "title": "Canada Has Declared War on Life",
+   "credit": "Townhall",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.2
+  },
+  {
+   "id": "f45244b6",
+   "title": "Does Trump Have a Plan for Cuba?",
+   "credit": "Wall Street Journal",
+   "reach": 1,
+   "section": "domestic",
+   "age": 4.3
+  },
+  {
+   "id": "39f90420",
+   "title": "GOP Rep Beth Van Duyne Calls Out ‘Abusive’ Visa Program For Undercutting American Workers",
+   "credit": "Daily Caller",
+   "reach": 1,
+   "section": "domestic",
+   "age": 12.2
   },
   {
    "id": "0cde0a48",
@@ -2778,15 +2805,31 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 20.2
+   "age": 22.2
   },
   {
-   "id": "54e7fa43",
-   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "credit": "New York Times",
+   "id": "d606ab6e",
+   "title": "Christmas Reminds Us that Family Is the Most Fundamental Human Experience",
+   "credit": "National Review",
    "reach": 1,
    "section": "domestic",
-   "age": 4.2
+   "age": 21.2
+  },
+  {
+   "id": "5584aa87",
+   "title": "Ossoff Draws Wealthy Donors' Interest for 2028",
+   "credit": "Newsmax",
+   "reach": 1,
+   "section": "domestic",
+   "age": 6.2
+  },
+  {
+   "id": "aa7be3b5",
+   "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
+   "credit": "Reuters",
+   "reach": 1,
+   "section": "international",
+   "age": 1.1
   },
   {
    "id": "d0eee6c4",
@@ -2794,20 +2837,28 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "international",
-   "age": 1.2
+   "age": 3.2
   },
   {
-   "id": "f0b1edbc",
-   "title": "Tejas Mk2: How this fighter differs from the current Tejas fleet",
-   "credit": "Times of India",
+   "id": "8eb3b9e6",
+   "title": "'Like a fishing game': How ground drones are changing Ukraine's war",
+   "credit": "Responsible Statecraft",
    "reach": 1,
    "section": "international",
-   "age": 0.4
+   "age": 3.1
   },
   {
    "id": "6c2d47ec",
    "title": "Oil falls as U.S. push for direct talks with Iran reduces West Asia tensions",
    "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 3.3
+  },
+  {
+   "id": "4a0aa9d3",
+   "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+   "credit": "Reuters",
    "reach": 1,
    "section": "international",
    "age": 1.4
@@ -2818,7 +2869,15 @@
    "credit": "Dawn",
    "reach": 1,
    "section": "international",
-   "age": 2.9
+   "age": 4.9
+  },
+  {
+   "id": "2244bbca",
+   "title": "FTC chief reiterates non-discriminatory approach to foreign firms",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "international",
+   "age": 0
   },
   {
    "id": "607a393c",
@@ -2826,95 +2885,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 1.2
-  },
-  {
-   "id": "96b8ff3b",
-   "title": "Indian shares edge lower as banks slip on cybersecurity incidents",
-   "credit": "Reuters",
-   "reach": 2,
-   "section": "international",
-   "age": 1.6
-  },
-  {
-   "id": "f82ae4c4",
-   "title": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
-   "credit": "Middle East Eye",
-   "reach": 7,
-   "section": "international",
-   "age": 7.0
-  },
-  {
-   "id": "17b46f4a",
-   "title": "Beijing expands talent endorsement scheme nationwide for Hong Kong, Macau visits",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "international",
-   "age": 2.0
-  },
-  {
-   "id": "ca9546a2",
-   "title": "From Kospi 10,000 dreams to 5,000 reality: Why brokerages still see room for a rally",
-   "credit": "Korea Herald",
-   "reach": 1,
-   "section": "international",
-   "age": 0
-  },
-  {
-   "id": "ee0b8f41",
-   "title": "Japan life insurers revamp products in battle for savings",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 3.6
-  },
-  {
-   "id": "204f40cf",
-   "title": "B'desh permits forces to use maximum force; Benapol border deserted: Report",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "international",
-   "age": 1.6
-  },
-  {
-   "id": "3c31450e",
-   "title": "High construction costs may raise rents in Sha Tin student hostel project: expert",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "international",
-   "age": 0.4
-  },
-  {
-   "id": "c818eefe",
-   "title": "Policy support and easing yields set to lift Japan stocks again in 2027",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 3.3
-  },
-  {
-   "id": "dc84607c",
-   "title": "Falklands forecasts £3.2m surplus as hospital staff pay concerns surface",
-   "credit": "MercoPress",
-   "reach": 1,
-   "section": "international",
-   "age": 1.0
-  },
-  {
-   "id": "28500ae8",
-   "title": "Samsung, Toss breaches expose cybersecurity risks of outsourcing",
-   "credit": "Korea Herald",
-   "reach": 1,
-   "section": "international",
-   "age": 0
-  },
-  {
-   "id": "4a0aa9d3",
-   "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
-   "credit": "Reuters",
-   "reach": 1,
-   "section": "international",
-   "age": 2.1
+   "age": 3.2
   },
   {
    "id": "5ae645d6",
@@ -2922,35 +2893,99 @@
    "credit": "The Hindu",
    "reach": 1,
    "section": "international",
-   "age": 1.5
+   "age": 1.9
   },
   {
-   "id": "1a17430c",
-   "title": "Why US investors are paying 40% more for SK hynix shares",
+   "id": "9a83a156",
+   "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
+   "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 3.0
+  },
+  {
+   "id": "a773bc02",
+   "title": "'StravaLeaks': Putin's private movements traceable via bodyguards' fitness app data",
+   "credit": "Le Monde",
+   "reach": 1,
+   "section": "international",
+   "age": 4.2
+  },
+  {
+   "id": "fc282cb8",
+   "title": "Wood-fired stoves return as gas loadshedding, rising LPG rate push Karachi households back in time",
+   "credit": "Dawn",
+   "reach": 1,
+   "section": "international",
+   "age": 0.3
+  },
+  {
+   "id": "17b46f4a",
+   "title": "Beijing expands talent endorsement scheme nationwide for Hong Kong, Macau visits",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 3.9
+  },
+  {
+   "id": "204f40cf",
+   "title": "B'desh permits forces to use maximum force; Benapol border deserted: Report",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "international",
+   "age": 3.5
+  },
+  {
+   "id": "3c31450e",
+   "title": "High construction costs may raise rents in Sha Tin student hostel project: expert",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 2.3
+  },
+  {
+   "id": "be69db2f",
+   "title": "Company gifts 1,700g gold on Diwali, faces tax on Rs 15.82 lakh expense; what ITAT said",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "international",
+   "age": 0.7
+  },
+  {
+   "id": "0c9ca067",
+   "title": "Financial sector to accelerate transition to PQC-based security regime amid rising hacking attacks",
    "credit": "Korea Herald",
    "reach": 1,
    "section": "international",
    "age": 0
   },
   {
-   "id": "ba078890",
-   "title": "Anand Mahindra praises 20-year-old founder's low-cost water treatment startup",
-   "credit": "Times of India",
+   "id": "3b56ec61",
+   "title": "Korea-Ecuador FTA comes with a catch for carmakers",
+   "credit": "Korea Herald",
    "reach": 1,
    "section": "international",
-   "age": 0.6
+   "age": 0
   },
   {
-   "id": "0462bf9a",
-   "title": "Five tests the 2027 budget must pass, By Posi Olatubosun",
-   "credit": "Premium Times Nigeria",
+   "id": "dc84607c",
+   "title": "Falklands forecasts £3.2m surplus as hospital staff pay concerns surface",
+   "credit": "MercoPress",
    "reach": 1,
    "section": "international",
-   "age": 0.8
+   "age": 3.0
   },
   {
-   "id": "8e792e0e",
-   "title": "Number of businesses in S. Korea up 5.8 pct in 2025 from 5 yrs earlier",
+   "id": "645c1c50",
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "credit": "CNBC",
+   "reach": 1,
+   "section": "international",
+   "age": 6.1
+  },
+  {
+   "id": "e27de6c1",
+   "title": "Quantum-proofing finance: Korea plans encryption overhaul",
    "credit": "Korea Herald",
    "reach": 1,
    "section": "international",
@@ -2962,15 +2997,15 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 2.5
+   "age": 4.5
   },
   {
-   "id": "56bcb54e",
-   "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-   "credit": "Al Jazeera",
+   "id": "8e6f827d",
+   "title": "Peru declares nationwide electricity emergency until May 2027 over El Niño risks",
+   "credit": "Euronews",
    "reach": 1,
    "section": "international",
-   "age": 4.1
+   "age": 1.1
   },
   {
    "id": "288d9161",
@@ -2978,7 +3013,39 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "international",
-   "age": 4.3
+   "age": 6.3
+  },
+  {
+   "id": "d2d4e0d6",
+   "title": "New international flight rules from Jan 1: What you can & cannot carry",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "international",
+   "age": 1.2
+  },
+  {
+   "id": "0462bf9a",
+   "title": "Five tests the 2027 budget must pass, By Posi Olatubosun",
+   "credit": "Premium Times Nigeria",
+   "reach": 1,
+   "section": "international",
+   "age": 2.8
+  },
+  {
+   "id": "2cfec539",
+   "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+   "credit": "The Hindu",
+   "reach": 2,
+   "section": "international",
+   "age": 0.8
+  },
+  {
+   "id": "f2196df8",
+   "title": "Germany news: Job market faces 'lackluster' 2027",
+   "credit": "DW",
+   "reach": 1,
+   "section": "international",
+   "age": 0.5
   },
   {
    "id": "2d380d94",
@@ -2986,7 +3053,15 @@
    "credit": "MercoPress",
    "reach": 1,
    "section": "international",
-   "age": 1.3
+   "age": 3.2
+  },
+  {
+   "id": "9e0afdd3",
+   "title": "General Staff: Russia has lost 1,709,386 troops in Ukraine since Feb. 24, 2022",
+   "credit": "Kyiv Independent",
+   "reach": 1,
+   "section": "international",
+   "age": 0.9
   },
   {
    "id": "98b2e3f7",
@@ -2994,95 +3069,7 @@
    "credit": "Times of India",
    "reach": 1,
    "section": "international",
-   "age": 1.6
-  },
-  {
-   "id": "9f1f5a1e",
-   "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
-   "credit": "Yahoo Finance",
-   "reach": 2,
-   "section": "international",
-   "age": 4.3
-  },
-  {
-   "id": "aa7be3b5",
-   "title": "Euro set for worst year since 2015; yen on intervention watch",
-   "credit": "Reuters",
-   "reach": 1,
-   "section": "international",
-   "age": 4.3
-  },
-  {
-   "id": "04588225",
-   "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
-   "credit": "Reuters",
-   "reach": 1,
-   "section": "international",
-   "age": 0.6
-  },
-  {
-   "id": "1bbfca9f",
-   "title": "Malaysian punk gig collects 1.2 tonnes of rice for poor",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "international",
-   "age": 3.0
-  },
-  {
-   "id": "1a1579e1",
-   "title": "Uruguay floods: more than 600 displaced as Uruguay river keeps rising in Paysandú",
-   "credit": "MercoPress",
-   "reach": 1,
-   "section": "international",
-   "age": 1.5
-  },
-  {
-   "id": "fc282cb8",
-   "title": "Wood-fired stoves return as gas loadshedding, rising LPG rate push Karachi households back in time",
-   "credit": "Dawn",
-   "reach": 1,
-   "section": "international",
-   "age": 1.4
-  },
-  {
-   "id": "d35ddd44",
-   "title": "After France, who will shape the Sahel?",
-   "credit": "Al Jazeera",
-   "reach": 1,
-   "section": "international",
-   "age": 5.6
-  },
-  {
-   "id": "e561bb58",
-   "title": "Anger in Laos over rare earth mine pollution: ‘why are the fish dying?’",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "international",
-   "age": 2.4
-  },
-  {
-   "id": "15526cd1",
-   "title": "US chip controls will prevent, not cause, war with China",
-   "credit": "Asia Times",
-   "reach": 1,
-   "section": "international",
-   "age": 2.8
-  },
-  {
-   "id": "07e0b4df",
-   "title": "Ex-army spokesman named head of communications for Israeli government",
-   "credit": "Middle East Eye",
-   "reach": 2,
-   "section": "international",
-   "age": 9.5
-  },
-  {
-   "id": "3e69f21c",
-   "title": "Hong Kong records more than 540,000 visitor arrivals over Christmas weekend, up 15 per cent",
-   "credit": "Hong Kong Free Press",
-   "reach": 1,
-   "section": "international",
-   "age": 1.5
+   "age": 3.6
   },
   {
    "id": "1daeadc4",
@@ -3090,7 +3077,95 @@
    "credit": "Jacobin",
    "reach": 1,
    "section": "international",
-   "age": 16.0
+   "age": 18.0
+  },
+  {
+   "id": "4278026a",
+   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "credit": "Reuters",
+   "reach": 1,
+   "section": "international",
+   "age": 6.0
+  },
+  {
+   "id": "3e69f21c",
+   "title": "Hong Kong records more than 540,000 visitor arrivals over Christmas weekend, up 15 per cent",
+   "credit": "Hong Kong Free Press",
+   "reach": 1,
+   "section": "international",
+   "age": 3.5
+  },
+  {
+   "id": "04588225",
+   "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+   "credit": "Reuters",
+   "reach": 1,
+   "section": "international",
+   "age": 2.6
+  },
+  {
+   "id": "42b78382",
+   "title": "Taking Turkey’s Russian S-400 missiles no sure fix for Indonesia",
+   "credit": "Asia Times",
+   "reach": 1,
+   "section": "international",
+   "age": 1.9
+  },
+  {
+   "id": "07e0b4df",
+   "title": "Ex-army spokesman named head of communications for Israeli government",
+   "credit": "Middle East Eye",
+   "reach": 2,
+   "section": "international",
+   "age": 11.5
+  },
+  {
+   "id": "e561bb58",
+   "title": "Anger in Laos over rare earth mine pollution: ‘why are the fish dying?’",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 4.4
+  },
+  {
+   "id": "5abde78c",
+   "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+   "credit": "CNBC",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.2
+  },
+  {
+   "id": "9efe90a7",
+   "title": "AppMagic estimates players have spent $1B+ on Chinese \"otome\" romance game Love and Deepspace, as some women turn such games' characters into custom AI chatbots",
+   "credit": "Bloomberg",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.0
+  },
+  {
+   "id": "ad4ab118",
+   "title": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: Minister",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.2
+  },
+  {
+   "id": "3db2a7cf",
+   "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
+   "credit": "Marginal Revolution",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.9
+  },
+  {
+   "id": "1a17430c",
+   "title": "Why US investors are paying 40% more for SK hynix shares",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "tech",
+   "age": 0
   },
   {
    "id": "916d9fa1",
@@ -3098,7 +3173,23 @@
    "credit": "Noahpinion",
    "reach": 1,
    "section": "tech",
-   "age": 6.9
+   "age": 8.9
+  },
+  {
+   "id": "6e44bf2a",
+   "title": "Teortaxes rant on AI",
+   "credit": "Marginal Revolution",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.3
+  },
+  {
+   "id": "0d4f76d6",
+   "title": "America the unexceptional",
+   "credit": "Financial Times",
+   "reach": 1,
+   "section": "tech",
+   "age": 3.2
   },
   {
    "id": "a8696ac6",
@@ -3106,7 +3197,7 @@
    "credit": "Bloomberg",
    "reach": 1,
    "section": "tech",
-   "age": 1.0
+   "age": 3.0
   },
   {
    "id": "1e189f53",
@@ -3114,23 +3205,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "tech",
-   "age": 3.1
-  },
-  {
-   "id": "e2ab29bf",
-   "title": "Amid opposition on land, tech firms look to build data centers at sea",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.3
-  },
-  {
-   "id": "0bfb0dcb",
-   "title": "Samsung Biologics to introduce future biz strategy at JP Morgan Healthcare Conference next month",
-   "credit": "Korea Herald",
-   "reach": 1,
-   "section": "tech",
-   "age": 0
+   "age": 5.1
   },
   {
    "id": "52c23e9e",
@@ -3138,7 +3213,7 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "tech",
-   "age": 1.2
+   "age": 3.2
   },
   {
    "id": "eddcc506",
@@ -3146,7 +3221,7 @@
    "credit": "Slashdot",
    "reach": 1,
    "section": "tech",
-   "age": 0.6
+   "age": 2.6
   },
   {
    "id": "e7f3fa3a",
@@ -3154,7 +3229,15 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "tech",
-   "age": 2.2
+   "age": 4.2
+  },
+  {
+   "id": "dd16b160",
+   "title": "From longevity mirrors to robotic surgeons: The new tech changing healthcare in 2026",
+   "credit": "Euronews",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.7
   },
   {
    "id": "9a843732",
@@ -3162,7 +3245,23 @@
    "credit": "Slashdot",
    "reach": 1,
    "section": "tech",
-   "age": 3.2
+   "age": 5.2
+  },
+  {
+   "id": "e53baa83",
+   "title": "Seoul shares fall over 2% on chip export curb woes",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "tech",
+   "age": 0
+  },
+  {
+   "id": "39f4726f",
+   "title": "Could holograms replace video calls? What is already possible and what is still in the lab",
+   "credit": "Euronews",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
   },
   {
    "id": "e3ae255b",
@@ -3170,23 +3269,39 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "tech",
-   "age": 1.2
+   "age": 3.2
   },
   {
-   "id": "1792a784",
-   "title": "SPY Dec 2026 751.000 put (SPY261228P00751000) Seasonal returns chart",
+   "id": "36428044",
+   "title": "Landmark approvals of psychedelic drugs expected in 2027",
+   "credit": "New Scientist",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.2
+  },
+  {
+   "id": "e5a29201",
+   "title": "BYD software update gives 3 million cars independent navigation on Chinese streets",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.8
+  },
+  {
+   "id": "47ac83fc",
+   "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 3.5
+   "age": 3.0
   },
   {
-   "id": "e7e76f37",
-   "title": "China racing ahead on EV sales as U.S. tries to pump BYD's brakes",
-   "credit": "CBS News",
+   "id": "aed02cad",
+   "title": "Floptini: USB Floppy Controller on a Pico 2",
+   "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 5.7
+   "age": 2.2
   },
   {
    "id": "dc4d9da3",
@@ -3194,31 +3309,7 @@
    "credit": "Daily Mail",
    "reach": 1,
    "section": "tech",
-   "age": 2.4
-  },
-  {
-   "id": "c40bfae7",
-   "title": "Two-litre-a-day water rule not for everyone as science reveals real body needs",
-   "credit": "Euronews",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.2
-  },
-  {
-   "id": "58dfb0da",
-   "title": "Former Facebook CTO Bret Taylor says Sheryl Sandberg's advice ‘practically slapped me in the face’ — and leveled up his career",
-   "credit": "Business Insider",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.2
-  },
-  {
-   "id": "552d8657",
-   "title": "Hackaday Links: December 27, 2026",
-   "credit": "Hackaday",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.2
+   "age": 4.4
   },
   {
    "id": "24dcc66d",
@@ -3226,7 +3317,7 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 6.2
+   "age": 8.2
   },
   {
    "id": "5a19e49e",
@@ -3234,39 +3325,39 @@
    "credit": "Fortune",
    "reach": 1,
    "section": "tech",
-   "age": 6.4
+   "age": 8.4
   },
   {
-   "id": "78f4a10f",
-   "title": "LS Electric ramps up US AI power business",
-   "credit": "Korea Herald",
+   "id": "c40bfae7",
+   "title": "Two-litre-a-day water rule not for everyone as science reveals real body needs",
+   "credit": "Euronews",
    "reach": 1,
    "section": "tech",
-   "age": 0
+   "age": 2.2
   },
   {
-   "id": "5e66b6f3",
-   "title": "Amazon AI health assistant duped into helping list own bugs and errors",
-   "credit": "Financial Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.2
-  },
-  {
-   "id": "754a507e",
-   "title": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers",
-   "credit": "Wall Street Journal",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.4
-  },
-  {
-   "id": "9afbc231",
-   "title": "How Computers Align 3D Scans With Iterative Closest Point",
+   "id": "552d8657",
+   "title": "Hackaday Links: December 27, 2026",
    "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 12.2
+   "age": 5.2
+  },
+  {
+   "id": "58dfb0da",
+   "title": "Former Facebook CTO Bret Taylor says Sheryl Sandberg's advice ‘practically slapped me in the face’ — and leveled up his career",
+   "credit": "Business Insider",
+   "reach": 1,
+   "section": "tech",
+   "age": 3.2
+  },
+  {
+   "id": "8406eddb",
+   "title": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
+   "credit": "Yahoo Finance",
+   "reach": 1,
+   "section": "tech",
+   "age": 9.6
   },
   {
    "id": "c131aa7e",
@@ -3274,15 +3365,47 @@
    "credit": "Simon Willison",
    "reach": 1,
    "section": "tech",
-   "age": 18.3
+   "age": 20.3
   },
   {
-   "id": "0c88adf6",
-   "title": "Pickle remains S. Korea's most used AI agent app with over 3 mln users: data",
-   "credit": "Korea Herald",
+   "id": "6350f378",
+   "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+   "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 0
+   "age": 4.5
+  },
+  {
+   "id": "faf603bb",
+   "title": "AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise",
+   "credit": "Business Insider",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.6
+  },
+  {
+   "id": "9afbc231",
+   "title": "How Computers Align 3D Scans With Iterative Closest Point",
+   "credit": "Hackaday",
+   "reach": 1,
+   "section": "tech",
+   "age": 14.2
+  },
+  {
+   "id": "754a507e",
+   "title": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers",
+   "credit": "Wall Street Journal",
+   "reach": 1,
+   "section": "tech",
+   "age": 7.4
+  },
+  {
+   "id": "9060b155",
+   "title": "Meet GAESA, the Cuban military’s secretive business empire that controls as much as 70% of the communist regime’s economy",
+   "credit": "Fortune",
+   "reach": 1,
+   "section": "tech",
+   "age": 14.7
   },
   {
    "id": "a4e54231",
@@ -3290,7 +3413,7 @@
    "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 1.1
+   "age": 3.1
   },
   {
    "id": "b1512234",
@@ -3298,7 +3421,7 @@
    "credit": "The Information",
    "reach": 1,
    "section": "tech",
-   "age": 2.3
+   "age": 4.3
   },
   {
    "id": "3e2fa8e0",
@@ -3306,95 +3429,7 @@
    "credit": "Fortune",
    "reach": 1,
    "section": "tech",
-   "age": 8.1
-  },
-  {
-   "id": "a1ca5d84",
-   "title": "NASA Reveals Stunning Cosmic Angel Powered by Star 20 Times More Massive Than Our Sun",
-   "credit": "Hot Air",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.5
-  },
-  {
-   "id": "c0f5fff6",
-   "title": "Evidence Against Dark Matter Challenged, as Debate Rages On",
-   "credit": "Slashdot",
-   "reach": 1,
-   "section": "tech",
-   "age": 6.4
-  },
-  {
-   "id": "8314ae03",
-   "title": "S. Korea's space, aerospace industry sales in 2025 up nearly 20% on-year: data",
-   "credit": "Korea Herald",
-   "reach": 1,
-   "section": "tech",
-   "age": 0
-  },
-  {
-   "id": "ef49ddc4",
-   "title": "ARMing Java: digging into an obscure hardware JVM",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 12.0
-  },
-  {
-   "id": "c468bf4a",
-   "title": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
-   "credit": "Business Insider",
-   "reach": 1,
-   "section": "tech",
-   "age": 8.5
-  },
-  {
-   "id": "56c0b575",
-   "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
-   "credit": "Wired",
-   "reach": 1,
-   "section": "tech",
-   "age": 20.2
-  },
-  {
-   "id": "8017b1d6",
-   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "credit": "MarketWatch",
-   "reach": 1,
-   "section": "tech",
-   "age": 11.7
-  },
-  {
-   "id": "1f09610c",
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 13.4
-  },
-  {
-   "id": "16d8b830",
-   "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories",
-   "credit": "Bloomberg",
-   "reach": 1,
-   "section": "tech",
-   "age": 7.1
-  },
-  {
-   "id": "151f0307",
-   "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-   "credit": "Engadget",
-   "reach": 1,
-   "section": "tech",
-   "age": 4.7
-  },
-  {
-   "id": "331df858",
-   "title": "AI is done waiting for your prompts, heralding a new era",
-   "credit": "Axios",
-   "reach": 1,
-   "section": "tech",
-   "age": 16.3
+   "age": 10.1
   },
   {
    "id": "effd413c",
@@ -3402,7 +3437,7 @@
    "credit": "Spiked",
    "reach": 1,
    "section": "culture",
-   "age": 6.2
+   "age": 8.2
   },
   {
    "id": "f6841814",
@@ -3410,7 +3445,15 @@
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 6.1
+   "age": 8.1
+  },
+  {
+   "id": "4c110acf",
+   "title": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
+   "credit": "Dezeen",
+   "reach": 1,
+   "section": "culture",
+   "age": 2.2
   },
   {
    "id": "22f5803a",
@@ -3418,7 +3461,7 @@
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 5.9
+   "age": 7.9
   },
   {
    "id": "14b56fec",
@@ -3426,15 +3469,7 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 4.2
-  },
-  {
-   "id": "642a884d",
-   "title": "Buried treasure at the Basilica of Saint Mary in Minneapolis",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "culture",
-   "age": 5.7
+   "age": 6.2
   },
   {
    "id": "a03d5394",
@@ -3442,7 +3477,15 @@
    "credit": "Quillette",
    "reach": 1,
    "section": "culture",
-   "age": 11.2
+   "age": 13.2
+  },
+  {
+   "id": "642a884d",
+   "title": "Buried treasure at the Basilica of Saint Mary in Minneapolis",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "culture",
+   "age": 7.7
   },
   {
    "id": "fb216482",
@@ -3450,7 +3493,15 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 11.5
+   "age": 13.5
+  },
+  {
+   "id": "b2a90f18",
+   "title": "Michigan cottage built in 1856 moved across the road in just 25 minutes",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.7
   },
   {
    "id": "be3f91bc",
@@ -3458,15 +3509,7 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "culture",
-   "age": 1.9
-  },
-  {
-   "id": "a76fb95a",
-   "title": "Habemus Canem! Pope Leo Got a New Puppy Named Max, And The Internet Is Delighted",
-   "credit": "Mediaite",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.1
+   "age": 3.9
   },
   {
    "id": "c19233ed",
@@ -3474,23 +3517,15 @@
    "credit": "Zero Hedge",
    "reach": 1,
    "section": "culture",
-   "age": 5.4
+   "age": 7.4
   },
   {
-   "id": "2f3daf72",
-   "title": "Temurah 7 and 8",
-   "credit": "Tablet",
+   "id": "a76fb95a",
+   "title": "Habemus Canem! Pope Leo Got a New Puppy Named Max, And The Internet Is Delighted",
+   "credit": "Mediaite",
    "reach": 1,
    "section": "culture",
-   "age": 0.6
-  },
-  {
-   "id": "e3a4500f",
-   "title": "LaVell Edwards: ‘Coaching’ in the Savior’s way",
-   "credit": "Deseret News",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.6
+   "age": 5.1
   },
   {
    "id": "276c4218",
@@ -3498,7 +3533,23 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 19.2
+   "age": 21.2
+  },
+  {
+   "id": "2f3daf72",
+   "title": "Temurah 7 and 8",
+   "credit": "Tablet",
+   "reach": 1,
+   "section": "culture",
+   "age": 2.6
+  },
+  {
+   "id": "e3a4500f",
+   "title": "LaVell Edwards: ‘Coaching’ in the Savior’s way",
+   "credit": "Deseret News",
+   "reach": 1,
+   "section": "culture",
+   "age": 4.6
   },
   {
    "id": "b5003658",
@@ -3506,7 +3557,7 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 15.9
+   "age": 17.9
   },
   {
    "id": "6ec62461",
@@ -3514,15 +3565,7 @@
    "credit": "CBS News",
    "reach": 1,
    "section": "culture",
-   "age": 5.8
-  },
-  {
-   "id": "47bc0353",
-   "title": "Kareena Kapoor shares Taimur and Jeh's Christmas letters to Amma and Abba",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "culture",
-   "age": 0.6
+   "age": 7.8
   },
   {
    "id": "1dd8cfc9",
@@ -3530,15 +3573,7 @@
    "credit": "Hot Air",
    "reach": 1,
    "section": "culture",
-   "age": 8.9
-  },
-  {
-   "id": "d51db0f9",
-   "title": "When will the Burnham bubble pop?",
-   "credit": "The Critic",
-   "reach": 1,
-   "section": "culture",
-   "age": 1.4
+   "age": 10.8
   },
   {
    "id": "a5c6b73c",
@@ -3546,7 +3581,31 @@
    "credit": "City Journal",
    "reach": 1,
    "section": "culture",
-   "age": 16.2
+   "age": 18.2
+  },
+  {
+   "id": "d51db0f9",
+   "title": "When will the Burnham bubble pop?",
+   "credit": "The Critic",
+   "reach": 1,
+   "section": "culture",
+   "age": 3.4
+  },
+  {
+   "id": "903dd554",
+   "title": "Korean cinema in 2026 was all kings and drama",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "culture",
+   "age": 0
+  },
+  {
+   "id": "8cb727cc",
+   "title": "John Milton’s Answer to Helen Andrews: Don’t Blame Women",
+   "credit": "The Dispatch",
+   "reach": 1,
+   "section": "culture",
+   "age": 26.2
   },
   {
    "id": "1718534d",
@@ -3554,15 +3613,7 @@
    "credit": "The New Yorker",
    "reach": 1,
    "section": "culture",
-   "age": 6.6
-  },
-  {
-   "id": "47306e34",
-   "title": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
-   "credit": "ESPN",
-   "reach": 1,
-   "section": "culture",
-   "age": 0.9
+   "age": 8.5
   },
   {
    "id": "54f6b83c",
@@ -3570,15 +3621,15 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 16.4
+   "age": 18.4
   },
   {
-   "id": "353f4765",
-   "title": "In Yemen, an Ancient Port City Girds for War",
-   "credit": "New York Times",
+   "id": "998c46e1",
+   "title": "Latest news bulletin | December 28th, 2026 – Morning",
+   "credit": "Euronews",
    "reach": 1,
    "section": "culture",
-   "age": 16.6
+   "age": 2.2
   },
   {
    "id": "5a31a90c",
@@ -3586,7 +3637,15 @@
    "credit": "The Spectator",
    "reach": 1,
    "section": "culture",
-   "age": 29.2
+   "age": 31.2
+  },
+  {
+   "id": "353f4765",
+   "title": "In Yemen, an Ancient Port City Girds for War",
+   "credit": "New York Times",
+   "reach": 1,
+   "section": "culture",
+   "age": 18.6
   },
   {
    "id": "bea562b5",
@@ -3594,15 +3653,15 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 28.2
+   "age": 30.2
   },
   {
-   "id": "58514521",
-   "title": "The dark truth about Readers’ Wives",
-   "credit": "The Spectator",
+   "id": "47306e34",
+   "title": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
+   "credit": "ESPN",
    "reach": 1,
    "section": "culture",
-   "age": 3.9
+   "age": 2.8
   },
   {
    "id": "d4879a87",
@@ -3610,31 +3669,7 @@
    "credit": "The New Yorker",
    "reach": 1,
    "section": "culture",
-   "age": 19.2
-  },
-  {
-   "id": "8eedaef3",
-   "title": "A Quick Bible Study Vol. 352: Messianic Prophecies About Jesus",
-   "credit": "Townhall",
-   "reach": 1,
-   "section": "culture",
-   "age": 25.2
-  },
-  {
-   "id": "b554ec4a",
-   "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
-   "credit": "The Hollywood Reporter",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.3
-  },
-  {
-   "id": "ab81721f",
-   "title": "What the Word of the Year Says About Us",
-   "credit": "The New Yorker",
-   "reach": 1,
-   "section": "culture",
-   "age": 19.2
+   "age": 21.2
   },
   {
    "id": "a97bc3a7",
@@ -3642,7 +3677,23 @@
    "credit": "Spiked",
    "reach": 1,
    "section": "culture",
-   "age": 30.2
+   "age": 32.2
+  },
+  {
+   "id": "ab81721f",
+   "title": "What the Word of the Year Says About Us",
+   "credit": "The New Yorker",
+   "reach": 1,
+   "section": "culture",
+   "age": 21.2
+  },
+  {
+   "id": "58514521",
+   "title": "The dark truth about Readers’ Wives",
+   "credit": "The Spectator",
+   "reach": 1,
+   "section": "culture",
+   "age": 5.8
   },
   {
    "id": "d9e1b96d",
@@ -3650,23 +3701,15 @@
    "credit": "Wired",
    "reach": 1,
    "section": "culture",
-   "age": 18.7
+   "age": 20.7
   },
   {
-   "id": "a0fb218a",
-   "title": "'Backrooms' 4K movie review: Internet urban legend turned into a claustrophobic nightmare",
-   "credit": "Washington Times",
+   "id": "8eedaef3",
+   "title": "A Quick Bible Study Vol. 352: Messianic Prophecies About Jesus",
+   "credit": "Townhall",
    "reach": 1,
    "section": "culture",
-   "age": 5.2
-  },
-  {
-   "id": "3f8615d5",
-   "title": "Savannah Guthrie’s Sister Opens Up About “Relentless” Harassment Since Mother Nancy Guthrie Went Missing",
-   "credit": "The Hollywood Reporter",
-   "reach": 1,
-   "section": "culture",
-   "age": 7.3
+   "age": 27.2
   },
   {
    "id": "15ed0d84",
@@ -3674,31 +3717,23 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 30.0
+   "age": 32.0
   },
   {
-   "id": "30f55cd9",
-   "title": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
-   "credit": "ESPN",
+   "id": "b554ec4a",
+   "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
+   "credit": "The Hollywood Reporter",
    "reach": 1,
    "section": "culture",
-   "age": 1.3
+   "age": 4.2
   },
   {
-   "id": "99651dd0",
-   "title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
-   "credit": "ESPN",
+   "id": "0fcf3198",
+   "title": "SM Entertainment’s new boy group XTNS to debut Jan. 11",
+   "credit": "Korea Herald",
    "reach": 1,
    "section": "culture",
-   "age": 1.0
-  },
-  {
-   "id": "8a56e23f",
-   "title": "Ducks 4-3 Avalanche (Dec 27, 2026) Game Recap",
-   "credit": "ESPN",
-   "reach": 1,
-   "section": "culture",
-   "age": 0.8
+   "age": 0
   }
  ]
 }
