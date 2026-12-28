@@ -11532,5 +11532,1106 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-28T1411Z",
+  "lead": "92ea83b5",
+  "lead_why": "The United States has attacked a neighboring country, which raises questions of war, retaliation and presidential power that outrank everything else today.",
+  "look_back": "The Cuba threat I led with on Dec. 27 became a real strike, and the chip bill is still headed into law, with China's answer so far only warnings. Watch for Cuban retaliation, Congress's response, and whether the Taiwan remark becomes policy.",
+  "brief": "69b21375",
+  "lessons": [
+   "L1"
+  ],
+  "model": "claude-sonnet-5-6",
+  "stories": [
+   {
+    "id": "5e34f29c",
+    "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+    "section": "international",
+    "total": 9.76,
+    "why": "Settles that limits on AI hardware sales to China take effect despite presidential opposition; he warns of war risk.",
+    "lasts": "longer",
+    "reach": 23,
+    "keys": [
+     "087a339d",
+     "10510f02",
+     "114561f9",
+     "16fb0d87",
+     "242e9540",
+     "34b94418",
+     "48256a49",
+     "5181bf07",
+     "524c385a",
+     "5e34f29c",
+     "5fb0a309",
+     "6295c6ba",
+     "663a1f52",
+     "77b98f9b",
+     "8bb804d0",
+     "97375473",
+     "9bd64ace",
+     "9c96e181",
+     "a769d4e6",
+     "c7c565a8",
+     "caea5336",
+     "db43838f",
+     "dbca56a2",
+     "e843ac42"
+    ]
+   },
+   {
+    "id": "71884429",
+    "title": "Stock futures sink after U.S. airstrikes against Cuba",
+    "section": "domestic",
+    "total": 7.49,
+    "why": "Investors' first reaction is muted, one analyst citing little energy risk; secondary to the attack itself.",
+    "lasts": "day",
+    "reach": 5,
+    "keys": [
+     "1b82df4c",
+     "48ac0046",
+     "607f8928",
+     "71884429",
+     "76bafd7b",
+     "99bb55a4",
+     "a93c57d0",
+     "c4e43840"
+    ]
+   },
+   {
+    "id": "6449c9e1",
+    "title": "Celebrations erupt in Miami after US launches Cuba strikes",
+    "section": "domestic",
+    "total": 5.28,
+    "why": "Shows how many Cuban exiles welcome the attack, but adds little about what it means next.",
+    "lasts": "day",
+    "reach": 6,
+    "keys": [
+     "239d87d8",
+     "413434b5",
+     "6449c9e1",
+     "a8977079",
+     "b34ff0a9",
+     "c43bb796",
+     "ce725014"
+    ]
+   },
+   {
+    "id": "eaf4be1d",
+    "title": "Emboldened Dems Eager To Reshape the Supreme Court",
+    "section": "domestic",
+    "total": 7.62,
+    "why": "Signals a coming fight over judicial power once the new majority is seated, though no bill has passed.",
+    "lasts": "longer",
+    "reach": 5,
+    "keys": [
+     "3525264c",
+     "8f486a48",
+     "907aec3f",
+     "b6b405f1",
+     "eaf4be1d"
+    ]
+   },
+   {
+    "id": "74414f45",
+    "title": "Trump says he will ban money transfers from US to Somalia",
+    "section": "domestic",
+    "total": 8.99,
+    "why": "Would cut families off from a financial lifeline; an executive order is promised but not yet issued.",
+    "lasts": "longer",
+    "reach": 7,
+    "keys": [
+     "0021e596",
+     "6094eeb8",
+     "74414f45",
+     "74aa43eb",
+     "7ae2cdbd",
+     "7b7c2c27",
+     "eae550ab"
+    ]
+   },
+   {
+    "id": "9abd95bf",
+    "title": "Six shot in targeted attack at California Sikh temple, authorities say",
+    "section": "domestic",
+    "total": 6.5,
+    "why": "A serious attack on a religious community, reportedly targeted; one person was arrested and the motive is not given.",
+    "lasts": "week",
+    "reach": 7,
+    "keys": [
+     "1859a27a",
+     "23a1993d",
+     "25a865b7",
+     "9abd95bf",
+     "aacb0fc3",
+     "b3dfce48",
+     "e269fb53"
+    ]
+   },
+   {
+    "id": "a0eabf88",
+    "title": "Bernie Sanders calls for urgent guardrails on AI",
+    "section": "domestic",
+    "total": 5.66,
+    "why": "Restates a known position; it matters mainly as a hint of next year's debate over technology rules.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "24acc251",
+     "a0eabf88",
+     "e6184d24"
+    ]
+   },
+   {
+    "id": "336726e0",
+    "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+    "section": "domestic",
+    "total": 6.83,
+    "why": "Travel and power trouble possible for tens of millions across many states this week.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "036f02b7",
+     "336726e0"
+    ]
+   },
+   {
+    "id": "92ea83b5",
+    "title": "US launches military strikes on Cuba",
+    "section": "international",
+    "total": 11.7,
+    "why": "Opens open hostilities with a neighbor after months of pressure; risks retaliation and tests who may order force without Congress.",
+    "lasts": "longer",
+    "reach": 67,
+    "keys": [
+     "00b3e1b2",
+     "01741472",
+     "028ce50e",
+     "0904204a",
+     "09510c7f",
+     "0afdb3ce",
+     "0ed1c31f",
+     "0f065605",
+     "0fbbbae2",
+     "10621f53",
+     "12fc616d",
+     "144545fe",
+     "1488c86c",
+     "15bc9925",
+     "17d4bedc",
+     "1810baf2",
+     "189ca6b1",
+     "19fadc20",
+     "1b4553dd",
+     "1b9acca6",
+     "1bf773db",
+     "1e07bb77",
+     "1f465f55",
+     "20e5e7fa",
+     "251bf19c",
+     "27eb712e",
+     "282b8409",
+     "2ab432f8",
+     "2bd3efff",
+     "2d082374",
+     "2dccba53",
+     "2e8a2f45",
+     "2f0357c2",
+     "2f12951f",
+     "2f1dec50",
+     "2fa7a4e8",
+     "2fcf7d0b",
+     "3022bd44",
+     "30a59bc0",
+     "31ff5067",
+     "33f8e270",
+     "359be2bd",
+     "3de2caaa",
+     "3e2aa693",
+     "3f914a56",
+     "4125bd2f",
+     "423e7871",
+     "426b60e6",
+     "42a6714e",
+     "440f7675",
+     "45c8f824",
+     "4792e241",
+     "4824baf9",
+     "4c98bcf4",
+     "4d1b7600",
+     "4f078d6d",
+     "506ef5d6",
+     "513ce633",
+     "5195d9b3",
+     "552057ac",
+     "584c8344",
+     "5bdd435f",
+     "5c489ec2",
+     "6200ac52",
+     "63cf3c8f",
+     "64f9853c",
+     "652088a8",
+     "659f6c32",
+     "66913bad",
+     "68fdf8b9",
+     "69983761",
+     "69d48ca9",
+     "6c9d5390",
+     "6eb7534a",
+     "6fe3ec96",
+     "704da69c",
+     "71a5337f",
+     "72ebc1aa",
+     "73d8711e",
+     "76ab74b7",
+     "77362be6",
+     "77c75b1b",
+     "79705045",
+     "7a968316",
+     "7bde874c",
+     "7ea1b046",
+     "7ff141f1",
+     "82e98191",
+     "8657e43b",
+     "86eddc06",
+     "87e7d8aa",
+     "891d1ab7",
+     "8a24f0f7",
+     "8a980f5b",
+     "8b78dc28",
+     "8d158713",
+     "8d4e7071",
+     "90acc3ee",
+     "923da9d9",
+     "92c2d6b3",
+     "92cf8bc4",
+     "92ea83b5",
+     "93d933f6",
+     "94ae7649",
+     "9881d416",
+     "9e8621ea",
+     "9fce2e33",
+     "a00e3474",
+     "a016afa8",
+     "a0e11766",
+     "a0e3fafc",
+     "a41bcaef",
+     "a46d9c26",
+     "a4c70d13",
+     "a60a064d",
+     "a6f00af1",
+     "aba0b18e",
+     "ad7814d0",
+     "aed927bc",
+     "afb95a70",
+     "b19761b6",
+     "b3822a4a",
+     "b7ce6223",
+     "ba44b1d2",
+     "ba88e3d1",
+     "bc344347",
+     "bd0e32d7",
+     "bdfc5988",
+     "c091000e",
+     "c1a08373",
+     "c321d259",
+     "c537a835",
+     "c7a5fe2c",
+     "cb629a4d",
+     "ce31b93c",
+     "cf137e2c",
+     "d358f9f5",
+     "d41ad542",
+     "d584f4eb",
+     "d61f870f",
+     "d6ca7907",
+     "d794681a",
+     "d8ef6eda",
+     "d9174d62",
+     "d9dd39ed",
+     "dcd969fb",
+     "deb01c15",
+     "dfa40c28",
+     "e35dc1e5",
+     "e3bdc335",
+     "e3dbf777",
+     "e4ff9537",
+     "e9d2a889",
+     "e9ec2371",
+     "eaebb347",
+     "ebc17d60",
+     "f0dac485",
+     "f3a0a2fb",
+     "f5836d38",
+     "f6b61eb7",
+     "fa95c356",
+     "fee85aad"
+    ]
+   },
+   {
+    "id": "c28ab704",
+    "title": "Hezbollah confirms its top military commander was assassinated by Israel",
+    "section": "international",
+    "total": 9.28,
+    "why": "Removes a key commander and raises the risk of wider fighting in Lebanon.",
+    "lasts": "week",
+    "reach": 12,
+    "keys": [
+     "0ed3292e",
+     "30acf844",
+     "4405396e",
+     "46df358b",
+     "6470abe8",
+     "6529f9af",
+     "7133afec",
+     "7572e7be",
+     "7e925627",
+     "9f92ca67",
+     "c28ab704",
+     "c73c9500",
+     "cbb41470",
+     "d48e9877",
+     "d738357c",
+     "d8f2b31c",
+     "dcf7734e",
+     "edb00574",
+     "f53a8305",
+     "f897592b",
+     "fe3e3a5d"
+    ]
+   },
+   {
+    "id": "fb64412a",
+    "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+    "section": "international",
+    "total": 9.29,
+    "why": "Civilian deaths and winter outages continue even as a pause in fighting approaches.",
+    "lasts": "week",
+    "reach": 12,
+    "keys": [
+     "09c4e228",
+     "2dbb6d76",
+     "301d5551",
+     "4228a7be",
+     "55072364",
+     "633f6c24",
+     "6c444404",
+     "70c983a2",
+     "73794e10",
+     "917a1d6d",
+     "a0b47539",
+     "a7a2ffdd",
+     "aaba2e2d",
+     "ad6d68ed",
+     "b09a885d",
+     "c9e11622",
+     "d03b56f1",
+     "e1f8a649",
+     "e6e3d92a",
+     "ec9af4c7",
+     "f82bbd2e",
+     "fb64412a"
+    ]
+   },
+   {
+    "id": "37d106e5",
+    "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+    "section": "tech",
+    "total": 10.1,
+    "why": "First criminal case against the firm tests whether chip controls on China can actually be enforced.",
+    "lasts": "longer",
+    "reach": 10,
+    "keys": [
+     "0ccea066",
+     "176ea3f7",
+     "22805bec",
+     "25449720",
+     "37d106e5",
+     "4d640d79",
+     "589c92d8",
+     "ac82627b",
+     "b4bbd43b",
+     "e25a8834",
+     "f1c3451b",
+     "f788c3ed"
+    ]
+   },
+   {
+    "id": "c401f408",
+    "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+    "section": "international",
+    "total": 11.15,
+    "why": "A protest movement takes the top office by a huge margin, ending an era of entrenched rule in a Balkan state.",
+    "lasts": "longer",
+    "reach": 11,
+    "keys": [
+     "1829b34c",
+     "3aeddcbe",
+     "7b490e99",
+     "84ea3654",
+     "8d67588e",
+     "92b5b4bb",
+     "a16d5bce",
+     "b015f6cf",
+     "c401f408",
+     "d264dece",
+     "d6900843",
+     "ed0c6139"
+    ]
+   },
+   {
+    "id": "5d50ce25",
+    "title": "Iran: No Talks With US Unless Sanctions Lifted, Naval Blockade Ended",
+    "section": "international",
+    "total": 8.4,
+    "why": "Shows diplomacy stalled, leaving renewed fighting possible; the account of outreach rests on one senior official.",
+    "lasts": "week",
+    "reach": 6,
+    "keys": [
+     "1784c56b",
+     "180fb6c0",
+     "3dc693db",
+     "498636b1",
+     "5d50ce25",
+     "6796ce12",
+     "8389e9c0"
+    ]
+   },
+   {
+    "id": "76c0fcda",
+    "title": "Astronauts successfully replace broken ISS cooling pump",
+    "section": "tech",
+    "total": 8.29,
+    "why": "Restores much of the station's cooling, which protects the crew; more work is still needed.",
+    "lasts": "week",
+    "reach": 4,
+    "keys": [
+     "215023a9",
+     "61114ea6",
+     "66f96bdd",
+     "76c0fcda",
+     "eed9f489"
+    ]
+   },
+   {
+    "id": "7e9be788",
+    "title": "Global Banks Bolster Cyber Defenses Against AI Hacks",
+    "section": "tech",
+    "total": 8.97,
+    "why": "Sources describe lenders tightening payments and spending, a sign automated hacking is now changing daily banking.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "185620b9",
+     "2711fd54",
+     "2f8c286b",
+     "7e9be788",
+     "a6036c80"
+    ]
+   },
+   {
+    "id": "e6f9e01b",
+    "title": "AI Just Destroyed Climate Change 'Hockey Stick' Graph",
+    "section": "tech",
+    "total": 3.28,
+    "why": "A sweeping claim from partisan commentary with no independent confirmation in the coverage.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "8ea33907",
+     "e6f9e01b"
+    ]
+   },
+   {
+    "id": "64b9ff34",
+    "title": "Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs",
+    "section": "tech",
+    "total": 8.53,
+    "why": "Explains a large fraud economy that preys on vulnerable people abroad and draws in young workers.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "64b9ff34",
+     "b5fd93fd",
+     "d28d1224"
+    ]
+   },
+   {
+    "id": "57dfde05",
+    "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+    "section": "tech",
+    "total": 9.35,
+    "why": "A researcher reports weak encryption in state identity documents, which could undermine trust in passports.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "57dfde05"
+    ]
+   },
+   {
+    "id": "810dfdc9",
+    "title": "The Best Cheap Phone Plans for Calling on a Budget",
+    "section": "tech",
+    "total": 2.11,
+    "why": "Shopping advice with no news.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "407a598d",
+     "4f52c163",
+     "810dfdc9"
+    ]
+   },
+   {
+    "id": "f21ff067",
+    "title": "Here Are 6 Ways To Avoid Sacrificing Your Humanity To AI",
+    "section": "culture",
+    "total": 2.72,
+    "why": "Personal advice and opinion about living with machines; nothing happened.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "b7c8ee3e",
+     "f21ff067"
+    ]
+   },
+   {
+    "id": "29e3d365",
+    "title": "Pope Leo XIV Puts Truth at the Heart of Christian Unity",
+    "section": "culture",
+    "total": 7.34,
+    "why": "Sets out the pope's approach to unity and family life, chiefly of interest to believers.",
+    "lasts": "week",
+    "reach": 4,
+    "keys": [
+     "15ed0d84",
+     "29e3d365",
+     "310992db",
+     "46b9ef0b",
+     "56f0f9aa",
+     "72345ee0",
+     "77bcf6ff",
+     "93b8f7d7",
+     "96dc9502"
+    ]
+   },
+   {
+    "id": "a9a122ea",
+    "title": "Vietnam Invites Pope Leo While Bringing Online Worship Under State Control",
+    "section": "culture",
+    "total": 9.0,
+    "why": "New rules from January put religious services online under government permission, while courting a papal visit.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "0abafc1f",
+     "a9a122ea"
+    ]
+   },
+   {
+    "id": "7c700046",
+    "title": "Mosaic Where Aristotle Taught Alexander the Great Unearthed in Greece",
+    "section": "culture",
+    "total": 6.3,
+    "why": "A rare physical link to ancient education and its most famous teacher and pupil.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "1f12ef86",
+     "3fbf2231",
+     "7c700046"
+    ]
+   },
+   {
+    "id": "96951ca3",
+    "title": "My top 10 Mormon news stories of 2026",
+    "section": "culture",
+    "total": 3.48,
+    "why": "Year-end lists that recap known events for particular church audiences.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "57444a00",
+     "96951ca3"
+    ]
+   },
+   {
+    "id": "93e63cf5",
+    "title": "Thousands of Catholics to Gather in San Antonio and Columbus, Ohio, for SEEK 2027",
+    "section": "culture",
+    "total": 4.49,
+    "why": "A student conference preview, noted amid reported growth in conversions.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "93e63cf5",
+     "f9d9a9ba"
+    ]
+   },
+   {
+    "id": "31f25e40",
+    "title": "Nashville Catholic School Spearheads Student Farm in the Spirit of Laudato Si’",
+    "section": "culture",
+    "total": 5.29,
+    "why": "A small local school project with little reach beyond its students.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "31f25e40",
+     "c7c555d2"
+    ]
+   },
+   {
+    "id": "721978e5",
+    "title": "Uzbekistan’s Islamic Civilisation Centre brings Central Asian heritage to a global audience",
+    "section": "culture",
+    "total": 3.49,
+    "why": "A profile of a new museum, closer to promotion than news.",
+    "lasts": "day",
+    "reach": 1,
+    "keys": [
+     "721978e5"
+    ]
+   },
+   {
+    "id": "93acc865",
+    "title": "Vance Is the Right’s Best Hope Against the Groypers",
+    "section": "domestic",
+    "total": 5.52,
+    "why": "An argument about the direction of the right after online extremism; opinion rather than events.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "93acc865",
+     "a9ac1bdd"
+    ]
+   },
+   {
+    "id": "e6c13cf9",
+    "title": "A Divided Texas Legislature Faces a Political Showdown in 2027",
+    "section": "domestic",
+    "total": 5.79,
+    "why": "Explains how divided control could reshape policy in a very large state next year.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "113ac1c5",
+     "e6c13cf9"
+    ]
+   },
+   {
+    "id": "85b8b799",
+    "title": "'I'll miss him every day': Clint Eastwood's daughter pays tribute after his death at 96",
+    "section": "culture",
+    "total": 4.48,
+    "why": "A family's remembrance of a major filmmaker, adding little beyond news of the death.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "85b8b799",
+     "9430088b"
+    ]
+   },
+   {
+    "id": "b97a3f9e",
+    "title": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
+    "section": "culture",
+    "total": 3.43,
+    "why": "Routine sports roundup with no effect beyond fans.",
+    "lasts": "day",
+    "reach": 3,
+    "keys": [
+     "3fac2c0f",
+     "47306e34",
+     "b97a3f9e"
+    ]
+   },
+   {
+    "id": "2039bf3c",
+    "title": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime as US Ratchets Up Military Exercises Near Communist Island",
+    "section": "domestic",
+    "total": 4.34,
+    "why": "Comments made before the attack, now overtaken by events.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "2039bf3c",
+     "c8319637"
+    ]
+   },
+   {
+    "id": "3c7ecbbe",
+    "title": "Trump calls Federal Reserve the ‘biggest and most dangerous enemy’ of the US",
+    "section": "domestic",
+    "total": 7.68,
+    "why": "Escalates pressure on the central bank's independence, which affects borrowing costs; no action accompanies it.",
+    "lasts": "week",
+    "reach": 5,
+    "keys": [
+     "38c57f87",
+     "3c7ecbbe",
+     "4b41ca9d",
+     "89447dfd",
+     "976d6ff0",
+     "af3a18ff"
+    ]
+   },
+   {
+    "id": "3f8415b3",
+    "title": "Finland confirms it shot down Russian Kh-101 cruise missile",
+    "section": "international",
+    "total": 7.96,
+    "why": "Confirmed intrusion into alliance airspace remains serious, though today mostly brings briefings and condemnation.",
+    "lasts": "longer",
+    "reach": 5,
+    "keys": [
+     "3c34d6c1",
+     "3d100f51",
+     "3f8415b3",
+     "9d956404",
+     "d1680df7",
+     "e93106d7"
+    ]
+   },
+   {
+    "id": "303e1f8f",
+    "title": "Sumitomo Mitsui set to acquire controlling stake in Yes Bank",
+    "section": "tech",
+    "total": 6.31,
+    "why": "A foreign bank taking control of a sizable Indian lender matters mainly to finance.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "303e1f8f",
+     "c7b9e4cf"
+    ]
+   },
+   {
+    "id": "a3c8aaea",
+    "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+    "section": "international",
+    "total": 7.29,
+    "why": "Disrupts travel and signals officials see a continuing hazard over the island.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "5a7f507d",
+     "a3c8aaea"
+    ]
+   },
+   {
+    "id": "5344325e",
+    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "section": "international",
+    "total": 7.75,
+    "why": "A reported option to cut off critical minerals would hit manufacturers far beyond the two governments.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "5344325e",
+     "cb8529f9"
+    ]
+   },
+   {
+    "id": "2c3c8002",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "section": "tech",
+    "total": 8.08,
+    "why": "A developer is limiting its own system over fears it could break widely used encryption.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "2c3c8002",
+     "8e170930"
+    ]
+   },
+   {
+    "id": "21c4d14e",
+    "title": "FM Radio Cartridge for Game Boy",
+    "section": "tech",
+    "total": 4.04,
+    "why": "A hobbyist gadget with no wider effect.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "21c4d14e"
+    ]
+   },
+   {
+    "id": "09c518c8",
+    "title": "Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s",
+    "section": "tech",
+    "total": 5.08,
+    "why": "A historical curiosity about decades-old software.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "09c518c8",
+     "c55cad8e"
+    ]
+   },
+   {
+    "id": "74045923",
+    "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+    "section": "tech",
+    "total": 5.51,
+    "why": "Some customers' data was reached; service was unaffected, the company says.",
+    "lasts": "day",
+    "reach": 3,
+    "keys": [
+     "18066366",
+     "74045923",
+     "a9cfda65"
+    ]
+   },
+   {
+    "id": "a2c63a55",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "section": "tech",
+    "total": 8.79,
+    "why": "A warning for millions who ask software about health: pushback can undo sound guidance.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "30305a46",
+     "a2c63a55",
+     "fc38b7f4"
+    ]
+   },
+   {
+    "id": "f5be5601",
+    "title": "The Christmas Day Baptism That Changed the Course of French History",
+    "section": "culture",
+    "total": 3.6,
+    "why": "History of a conversion that shaped a nation, offered on its anniversary.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "f5be5601",
+     "f76935d6"
+    ]
+   },
+   {
+    "id": "7f3b019a",
+    "title": "How Far Did the Holy Family Travel to Escape Herod? An Expert Traces Their Journey",
+    "section": "culture",
+    "total": 3.37,
+    "why": "Background on tradition about a biblical journey, with no news.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "7f3b019a",
+     "e49908a9"
+    ]
+   },
+   {
+    "id": "61a1adef",
+    "title": "‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through",
+    "section": "culture",
+    "total": 8.29,
+    "why": "Another sign that Chinese approval can block American culture, though the reason is not stated.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "61a1adef",
+     "8840adc8",
+     "ecf6b646"
+    ]
+   },
+   {
+    "id": "f7813347",
+    "title": "Maldives Says Christmas Ban Was Issued Without Required Approval",
+    "section": "culture",
+    "total": 5.43,
+    "why": "Leaves unclear whether a crackdown on a religious minority's holiday still stands.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "5804c7c8",
+     "f7813347"
+    ]
+   },
+   {
+    "id": "6cba97bf",
+    "title": "Faces of Mary and Jesus Torn Off Statue Outside Church in France",
+    "section": "culture",
+    "total": 6.2,
+    "why": "One act of vandalism amid a reported pattern of attacks on Christian sites.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "4a0eb480",
+     "6cba97bf"
+    ]
+   },
+   {
+    "id": "20fef762",
+    "title": "Trump calls Taiwan part of China in social media post",
+    "section": "international",
+    "total": 10.82,
+    "why": "If Reuters' account holds, it departs from decades of careful American wording and unsettles an island's security.",
+    "lasts": "longer",
+    "reach": 7,
+    "keys": [
+     "20fef762",
+     "2cfec539",
+     "3314d52e",
+     "444567db",
+     "891a7972",
+     "9259aeb5",
+     "946df42c"
+    ]
+   },
+   {
+    "id": "617584a0",
+    "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+    "section": "international",
+    "total": 7.98,
+    "why": "A deposed leader facing a death sentence tests both her country's new order and its neighbor.",
+    "lasts": "week",
+    "reach": 14,
+    "keys": [
+     "04a68fe5",
+     "05907079",
+     "07866525",
+     "08b96326",
+     "1521a4d8",
+     "1d7dcd31",
+     "214827c2",
+     "24e25b04",
+     "345ecb74",
+     "3c442ee9",
+     "4e1a51a2",
+     "617584a0",
+     "88dc4a7a",
+     "8d1c420b",
+     "92172ba0",
+     "95a6ddd8",
+     "9bf25c92",
+     "a0e6ff4f",
+     "ac62ef8d",
+     "f2fc20bc"
+    ]
+   },
+   {
+    "id": "6e18ef0e",
+    "title": "Iran suspends nuclear inspections, demands security guarantees",
+    "section": "international",
+    "total": 8.83,
+    "why": "Outsiders lose sight of a nuclear program in wartime, raising the stakes of any renewed fighting.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "58f47530",
+     "6e18ef0e"
+    ]
+   },
+   {
+    "id": "99f96044",
+    "title": "Two oil tankers explode near Oman on Strait of Hormuz: IRGC",
+    "section": "international",
+    "total": 6.44,
+    "why": "A claim from Iran's Guard only so far; if confirmed, it threatens a vital oil route.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "99f96044"
+    ]
+   },
+   {
+    "id": "00449e73",
+    "title": "Ebola resurfaces on DR Congo island as 30 deaths reported in a month",
+    "section": "international",
+    "total": 7.48,
+    "why": "A deadly disease returns to a new place while the wider outbreak strains health workers.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "00449e73",
+     "07639802",
+     "414e091a"
+    ]
+   },
+   {
+    "id": "bb3df559",
+    "title": "127 police officers injured over past three weeks of Tel Aviv protests — report",
+    "section": "international",
+    "total": 7.44,
+    "why": "Weeks of violent confrontation suggest deep strain over who governs Israel.",
+    "lasts": "week",
+    "reach": 4,
+    "keys": [
+     "07dc1033",
+     "1cd39f04",
+     "bb3df559",
+     "d9560e34",
+     "f163061b"
+    ]
+   },
+   {
+    "id": "f87c9674",
+    "title": "Israeli settler violence and settlement expansion reach record highs in 2026",
+    "section": "international",
+    "total": 8.65,
+    "why": "A year's record shows land control shifting on the ground, affecting many Palestinians.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "f87c9674"
+    ]
+   },
+   {
+    "id": "5a7b213d",
+    "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
+    "section": "international",
+    "total": 7.17,
+    "why": "Warns that two large neighbors may be sliding toward war in an already unstable region.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "26858120",
+     "5a7b213d",
+     "9ac0ea1d",
+     "f86de9e0"
+    ]
+   },
+   {
+    "id": "72d71b0c",
+    "title": "Hospitals race to reach patients who could lose Medicaid coverage",
+    "section": "domestic",
+    "total": 7.49,
+    "why": "New rules could strip coverage from many people who do not learn of them in time.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "72d71b0c"
+    ]
+   },
+   {
+    "id": "48e0b875",
+    "title": "Trump’s reshaping of the judiciary is winding down. The impact will last.",
+    "section": "domestic",
+    "total": 7.02,
+    "why": "Explains how one president's appointments will guide federal law for decades.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "48e0b875"
+    ]
+   },
+   {
+    "id": "857df841",
+    "title": "Mobs Attack Christians Celebrating Christmas in India’s West Bengal",
+    "section": "culture",
+    "total": 6.83,
+    "why": "Violence against a religious minority during its holiday tests protection by authorities.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "29838f71",
+     "857df841"
+    ]
+   }
+  ]
  }
 ]
