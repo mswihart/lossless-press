@@ -1,4 +1,4 @@
-# Front page trial, December 28, 14:11 UTC
+# Front page trial, December 29, 02:11 UTC
 
 **Live** is the site as published. The trial ranks by what each story tells you, not by how many outlets carry it.
 
@@ -6,135 +6,140 @@
 
 | Live | Claude |
 |---|---|
-| [Trump says he will not veto chip restrictions bill](<https://www.semafor.com/article/12/28/2026/trump-says-he-will-not-veto-chip-restrictions-bill>) · Semafor, 23 outlets | [US launches military strikes on Cuba](<https://www.semafor.com/article/12/28/2026/us-launches-strikes-on-cuba>) · Semafor, 67 outlets |
+| [How Trump Landed on a Warning Shot for Cuba After 12-Month Pressure Campaign](<https://www.wsj.com/politics/national-security/how-trump-landed-on-a-warning-shot-for-cuba-after-12-month-pressure-campaign-c1d1a95c>) · Wall Street Journal, 81 outlets | [US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba](<https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike>) · The Guardian World, 81 outlets |
 
-Claude's reason: The United States has attacked a neighboring country, which raises questions of war, retaliation and presidential power that outrank everything else today.
+Claude's reason: The strikes on Cuba remain the day's gravest event, with world condemnation, a threat of further force and a fight with Congress ahead.
 
 ## U.S. News
 
 | Live | Claude |
 |---|---|
-| [Trump Moves to Ban Money Transfers From U.S. to Somalia, Citing ‘Scammers’](<https://hotair.com/headlines/2026/12/28/trump-moves-to-ban-money-transfers-from-us-to-somalia-citing-scammers-n3822275>) · Hot Air, 7 outlets | [Trump says he will ban money transfers from US to Somalia](<http://www.africanews.com/2026/12/28/trump-says-he-will-ban-money-transfers-from-us-to-somalia/>) · Africanews, 7 outlets |
-| [The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates](<https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html>) · CNBC, 5 outlets | [Trump calls Federal Reserve the ‘biggest and most dangerous enemy’ of the US](<https://brusselssignal.eu/2026/12/trump-calls-federal-reserve-the-biggest-and-most-dangerous-enemy-of-the-us/>) · Brussels Signal, 5 outlets |
-| [Trump’s reshaping of the judiciary is winding down. The impact will last.](<https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/>) · Washington Post, 1 outlet | [Emboldened Dems Eager To Reshape the Supreme Court](<https://www.realclearpolitics.com/supreme-court/links/emboldened-dems-eager-to-reshape-the-supreme-court-2026-12-28>) · RealClearPolitics, 5 outlets |
-| [Celebrations erupt in Miami after US launches Cuba strikes](<https://thehill.com/homenews/state-watch/6303664-miami-celebrates-cuba-attacks/>) · The Hill, 6 outlets | [Hospitals race to reach patients who could lose Medicaid coverage](<https://www.cbsnews.com/news/medicaid-work-requirements-hospitals-health-coverage/>) · CBS News, 1 outlet |
-| [Emboldened Dems Eager To Reshape the Supreme Court](<https://www.realclearpolitics.com/supreme-court/links/emboldened-dems-eager-to-reshape-the-supreme-court-2026-12-28>) · RealClearPolitics, 5 outlets | [Trump’s reshaping of the judiciary is winding down. The impact will last.](<https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/>) · Washington Post, 1 outlet |
-| [Shooting at northern California Sikh temple leaves 6 hospitalized](<https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5>) · AP News, 7 outlets | [Powerful nor'easter poised to strike 14-state region to start year's final week](<https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week>) · PBS NewsHour, 2 outlets |
+| [Somalis fear impact of Trump's threat to block US money transfers to Somalia](<http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/>) · Africanews, 3 outlets | [Trump administration asks Supreme Court to allow overhaul of homeless policy](<https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/>) · Washington Post, 4 outlets |
+| [Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.](<https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories>) · MarketWatch, 3 outlets | [FDA approves first multi-cancer blood test Galleri: What to know](<https://www.washingtonexaminer.com/policy/healthcare/4846186/fda-approves-cancer-blood-test-galleri/>) · Washington Examiner, 1 outlet |
+| [Trump Administration Asks High Court to Allow Homelessness Program Revamp](<https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm5XRHVld2cyRFVUaEVWaXBSQTYyOGIteW5xME5qTW50V3YyN1FBbjBtOHgzWC1JVmltX1pWN1FwUWNOZzdTbHRadUM4WUVEeHlqMzhLNjFTRmJxYkxTQ01KYnAtV0RmYnVXM21kQ1ZIeEhfT0pKN2U2U1c3N1d1dGxvRTE?oc=5>) · Newsmax, 4 outlets | [Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects](<https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html>) · New York Times, 2 outlets |
+| [Democrats in Congress Are Planning to Wage War on the Supreme Court](<https://www.dailysignal.com/2026/12/28/democrats-planning-war-supreme-court/>) · Daily Signal, 4 outlets | [At least 3 dead as powerful nor’easter brings floods, high winds to the East Coast](<https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737>) · NBC News, 5 outlets |
+| [Nor’easter Batters the East Coast With Rain, Snow and High Winds](<https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html>) · New York Times, 5 outlets | [New telehealth prescription rules take effect Jan. 1: What to know](<https://www.newsnationnow.com/health/new-telehealth-prescription-rules-2027/>) · NewsNation, 1 outlet |
+| [Trump’s reshaping of the judiciary is winding down. The impact will last.](<https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/>) · Washington Post, 1 outlet | [Polymarket bets placed before US strikes on Cuba, report says](<https://news.google.com/rss/articles/CBMipAFBVV95cUxNRURxbTU1eWNtX3F0RFlZN3FDZDFzXzFxVTFxb2M1UWJKcmNTU0NoSmRaMUlmZmZxeXZwY2dVaDlTdC1faEhEYVlZRUZKUy1BQXI2SjNEdE9GZ21ETGtXR1VrX1VRcllPbC1lN3BsWEpBRWZjX3dSOU5laUswS3RPVWZWbUNZVFE2aGtsd1JVNEt0VV9zMEthYUI0WTJkcmRQbEJBdA?oc=5>) · Reuters, 2 outlets |
 
 ## International News
 
 | Live | Claude |
 |---|---|
-| [Student movement wins presidency in Serbia’s new era](<https://www.irishtimes.com/world/europe/2026/12/28/student-movement-wins-presidency-in-serbias-new-era/>) · Irish Times, 11 outlets | [Student-backed professor Radomir Saicic wins Serbia presidential vote](<https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote>) · France 24, 11 outlets |
-| [Trump announces US strike on Cuba, warns against retaliation](<https://www.koreaherald.com/article/10982157>) · Korea Herald, 67 outlets | [Trump calls Taiwan part of China in social media post](<https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5>) · Reuters, 7 outlets |
-| [Finland briefs Ukraine on Russian cruise missile incident](<https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5>) · Reuters, 5 outlets | [Trump says he won't sign AI chips export control bill but it will become law without him](<https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him>) · PBS NewsHour, 23 outlets |
-| [Ebola resurfaces on DR Congo island as 30 deaths reported in a month](<http://www.africanews.com/2026/12/28/ebola-resurfaces-on-dr-congo-island-as-30-deaths-reported-in-a-month/>) · Africanews, 3 outlets | [Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire](<https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5>) · AP News, 12 outlets |
-| [Israel military denies strikes that caused large fire near Beirut](<https://www.al-monitor.com/originals/2026/12/israel-military-denies-strikes-caused-large-fire-near-beirut>) · Al-Monitor, 12 outlets | [Hezbollah confirms its top military commander was assassinated by Israel](<https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander>) · Axios, 12 outlets |
-| [Trump calls Taiwan part of China in social media post](<https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5>) · Reuters, 7 outlets | [Iran suspends nuclear inspections, demands security guarantees](<http://www.africanews.com/2026/12/28/iran-suspends-nuclear-inspections-demands-security-guarantees/>) · Africanews, 2 outlets |
+| [Radomir Saicic wins Serbia's presidential election, early official tally confirms](<https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms>) · PBS NewsHour, 3 outlets | [Trump met with pushback after calling Taiwan part of China](<https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707>) · NBC News, 3 outlets |
+| [Trump's Remarks on Taiwan Hint at Major Policy Change](<https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html?unlocked_article_code=1.bVE.hy-P.uWTp7FxOc0kD>) · New York Times, 3 outlets | [Ousted Prime Minister Sheikh Hasina Turns Back at Border, Says Bangladesh Denied Her Entry](<https://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry/>) · The Diplomat, 10 outlets |
+| [Death toll in Gaza Strip reaches 75,000, health ministry says](<https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says>) · France 24, 8 outlets | [Radomir Saicic wins Serbia's presidential election, early official tally confirms](<https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms>) · PBS NewsHour, 3 outlets |
+| [Trump Will Not Sign China AI Chip Bill But Will Let It Become Law](<https://hardware.slashdot.org/story/26/12/28/1546259/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 12 outlets | [Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say](<https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss>) · CBC World, 8 outlets |
+| [3 killed after Russian drone strikes entrance to shelter in Shostka, officials say](<https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/>) · Kyiv Independent, 8 outlets | [US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz](<https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/>) · The Hill, 2 outlets |
+| [Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026](<https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026>) · South China Morning Post, 7 outlets | [Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs](<https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982>) · Financial Times, 1 outlet |
 
 ## Tech & Business
 
 | Live | Claude |
 |---|---|
-| [Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography](<https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 2 outlets | [Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips](<https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693>) · NBC News, 10 outlets |
-| [Astronauts successfully replace broken ISS cooling pump](<https://www.cbsnews.com/video/astronauts-successfully-replace-broken-iss-cooling-pump/>) · CBS News, 4 outlets | [Insecure RSA Keys in China's Passport-issuing certificates](<https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html>) · Lobsters, 2 outlets |
-| [Singapore Charges Megaspeed Over Nvidia Chip Fraud](<https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0NubDNiYUc0cW5HVTY2ZWlZMEVNTWRKTV9hcDdwbk9WU0VNN0c5dnJfUmIxSTRSdG1EM1FWVnVKZkZLQ0Q0aWRFMGNNbmw2VWlpMTk5V3lWeGFZWVdoVjlTTWJnYUoyTGNlVzk2ejBQd0ZaTDY5UXJaeXhiYU1UUGI2WU5seTFTWEd3?oc=5>) · Newsmax, 10 outlets | [Global Banks Bolster Cyber Defenses Against AI Hacks](<https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1FOZnZaUHkwWTZQdnhETGJ0SkcwN1Y5R0lKRklwdW16VEJYc2NzR01QazkzQmxKV0xXV1JYeXIxN1FaZEpYYzhETTVtMzdZYktDUVpPREdYZWp5WmlHUEpVbWYzR3VfZENpQ3dkTnl4UENkV3FJQURJT2luc2x6cG1pbzE?oc=5>) · Newsmax, 3 outlets |
-| [Global Banks Bolster Cyber Defenses Against AI Hacks](<https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1FOZnZaUHkwWTZQdnhETGJ0SkcwN1Y5R0lKRklwdW16VEJYc2NzR01QazkzQmxKV0xXV1JYeXIxN1FaZEpYYzhETTVtMzdZYktDUVpPREdYZWp5WmlHUEpVbWYzR3VfZENpQ3dkTnl4UENkV3FJQURJT2luc2x6cG1pbzE?oc=5>) · Newsmax, 3 outlets | [Study finds AI chatbots abandon safe medical advice when users push back](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>) · TechCrunch, 3 outlets |
-| [Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s](<https://tech.slashdot.org/story/26/12/27/2035204/windows-31-source-code-leaks---including-strange-comments-from-the-1990s?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 2 outlets | [Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs](<https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982>) · Financial Times, 2 outlets |
-| [Bernie Sanders calls for urgent guardrails on AI](<https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss>) · Al Jazeera, 3 outlets | [Astronauts successfully replace broken ISS cooling pump](<https://www.cbsnews.com/video/astronauts-successfully-replace-broken-iss-cooling-pump/>) · CBS News, 4 outlets |
+| [Megaspeed now faces criminal charges in Singapore](<https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/>) · TechCrunch, 7 outlets | [AI medical advice can turn dangerous when patients push back](<https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back>) · Science, 3 outlets |
+| [AI is so eager to please that chatbots will abandon life-saving medical advice when users push back, according to researchers](<https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/>) · Fortune, 3 outlets | [Singapore charges Megaspeed for alleged transfers of Nvidia AI chips](<https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips>) · NPR, 7 outlets |
+| [Insecure RSA Keys in China's Passport-issuing certificates](<https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html>) · Lobsters, 1 outlet | [Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show](<https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5>) · Reuters, 1 outlet |
+| [Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography](<https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 2 outlets | [Insecure RSA Keys in China's Passport-issuing certificates](<https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html>) · Lobsters, 1 outlet |
+| [Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs](<https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982>) · Financial Times, 1 outlet | [Trump calls Federal Reserve the ‘biggest and most dangerous enemy’ of the US](<https://brusselssignal.eu/2026/12/trump-calls-federal-reserve-the-biggest-and-most-dangerous-enemy-of-the-us/>) · Brussels Signal, 3 outlets |
+| [Springer Nature’s websites have been offline for days after a cyberattack](<https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack>) · The Verge, 4 outlets | [China reportedly considering rare earth export ban after US curbs on AI chips](<https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips>) · The Guardian World, 7 outlets |
 
 ## Arts & Culture
 
 | Live | Claude |
 |---|---|
 | [Vietnam Invites Pope Leo While Bringing Online Worship Under State Control](<https://www.ncregister.com/cna/ewtn-news-xxvii-vietnam-invites-pope>) · National Catholic Register, 2 outlets | [Vietnam Invites Pope Leo While Bringing Online Worship Under State Control](<https://www.ncregister.com/cna/ewtn-news-xxvii-vietnam-invites-pope>) · National Catholic Register, 2 outlets |
-| [Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great](<https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/>) · Smithsonian, 3 outlets | [‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through](<https://variety.com/2026/theater/news/hamilton-china-hong-kong-tour-dates-canceled-approvals-1236984948/>) · Variety, 3 outlets |
-| [Faces of Mary and Jesus Torn Off Statue Outside Church in France](<https://www.ncregister.com/cna/ewtn-news-xxvii-france-statue>) · National Catholic Register, 2 outlets | [Pope Leo XIV Puts Truth at the Heart of Christian Unity](<https://www.ncregister.com/commentaries/solzhenitsyn-pope-leo-catholic-orthodox-unity>) · National Catholic Register, 4 outlets |
-| [Mobs Attack Christians Celebrating Christmas in India’s West Bengal](<https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi>) · National Catholic Register, 2 outlets | [Mobs Attack Christians Celebrating Christmas in India’s West Bengal](<https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi>) · National Catholic Register, 2 outlets |
-| [Maldives Says Christmas Ban Was Issued Without Required Approval](<https://www.ncregister.com/cna/ewtn-news-maldives-christmas-ban-followup-xxvi>) · National Catholic Register, 2 outlets | [Mosaic Where Aristotle Taught Alexander the Great Unearthed in Greece](<https://hyperallergic.com/mosaic-where-aristotle-taught-alexander-the-great-unearthed-in-greece/>) · Hyperallergic, 3 outlets |
-| [Pope Leo XIV Puts Truth at the Heart of Christian Unity](<https://www.ncregister.com/commentaries/solzhenitsyn-pope-leo-catholic-orthodox-unity>) · National Catholic Register, 4 outlets | [Faces of Mary and Jesus Torn Off Statue Outside Church in France](<https://www.ncregister.com/cna/ewtn-news-xxvii-france-statue>) · National Catholic Register, 2 outlets |
+| [Hit Broadway musical Hamilton cancels Hong Kong and mainland China tour dates](<https://hongkongfp.com/2026/12/28/hit-broadway-musical-hamilton-cancels-hong-kong-and-mainland-china-tour-dates/>) · Hong Kong Free Press, 2 outlets | [Hit Broadway musical Hamilton cancels Hong Kong and mainland China tour dates](<https://hongkongfp.com/2026/12/28/hit-broadway-musical-hamilton-cancels-hong-kong-and-mainland-china-tour-dates/>) · Hong Kong Free Press, 2 outlets |
+| [Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great](<https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/>) · Smithsonian, 3 outlets | [Mosaic Where Aristotle Taught Alexander the Great Unearthed in Greece](<https://hyperallergic.com/mosaic-where-aristotle-taught-alexander-the-great-unearthed-in-greece/>) · Hyperallergic, 3 outlets |
+| [Catholic Bishops of Cuba, U.S. Call for Prioritizing the Well-Being of the Cuban People](<https://www.ncregister.com/cna/cuba-bishops-people-u-s>) · National Catholic Register, 2 outlets | [Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement](<https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/>) · Variety, 2 outlets |
+| [Bishop Barron Calls Irish President’s Christmas Speech ‘Grimly Woke’; Bishop Reacts](<https://www.ncregister.com/cna/bishop-barron-calls-irish-president-s-christmas-speech-grimly-woke>) · National Catholic Register, 2 outlets | [Exiled Nicaraguan Bishop, Priests Celebrate Christmas in Rome](<https://www.ncregister.com/cna/exiled-nicaraguan-clergy-celebrate-christmas>) · National Catholic Register, 2 outlets |
+| [Cuba’s Christian Liberation Movement Accuses Dictatorship of Using Island’s People ‘as a Shield’](<https://www.ncregister.com/cna/cuba-s-christian-liberation-movement-accuses-dictatorship>) · National Catholic Register, 2 outlets | [Neon’s Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development](<https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/>) · IndieWire, 2 outlets |
 
 ## Brought in by Claude
 
-- Hospitals race to reach patients who could lose Medicaid coverage: New rules could strip coverage from many people who do not learn of them in time.
-- Powerful nor'easter poised to strike 14-state region to start year's final week: Travel and power trouble possible for tens of millions across many states this week.
-- Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire: Civilian deaths and winter outages continue even as a pause in fighting approaches.
-- Iran suspends nuclear inspections, demands security guarantees: Outsiders lose sight of a nuclear program in wartime, raising the stakes of any renewed fighting.
-- Insecure RSA Keys in China's Passport-issuing certificates: A researcher reports weak encryption in state identity documents, which could undermine trust in passports.
-- Study finds AI chatbots abandon safe medical advice when users push back: A warning for millions who ask software about health: pushback can undo sound guidance.
-- Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs: Explains a large fraud economy that preys on vulnerable people abroad and draws in young workers.
-- ‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through: Another sign that Chinese approval can block American culture, though the reason is not stated.
+- FDA approves first multi-cancer blood test Galleri: What to know: A first approval for screening many cancers from blood could change how disease is caught, with accuracy limits to weigh.
+- Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects: Settlement money reportedly steered to the president's building projects raises questions about who controls public funds.
+- New telehealth prescription rules take effect Jan. 1: What to know: Patients relying on remote care need to know their prescriptions may be handled differently.
+- Polymarket bets placed before US strikes on Cuba, report says: Raises a warning sign that advance knowledge of military action may be traded on; not yet shown.
+- Ousted Prime Minister Sheikh Hasina Turns Back at Border, Says Bangladesh Denied Her Entry: Sets India against its neighbor's current government and shows how contested the post-uprising order remains.
+- US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz: Direct American force against Iranian equipment in a key oil route shows that confrontation remains live.
+- Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show: Sworn accounts alleging weaker safety standards bear on whether AI developers police themselves.
+- China reportedly considering rare earth export ban after US curbs on AI chips: Retaliation through critical minerals is reportedly only under consideration, but would reach manufacturers worldwide.
+- Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement: An early sign of how cheaply fans can now make long films and how owners respond.
+- Exiled Nicaraguan Bishop, Priests Celebrate Christmas in Rome: A reminder that religious persecution has kept clergy in exile, with little new.
+- Neon’s Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development: A studio personnel change of interest to the film trade.
 
 ## Dropped by Claude
 
-- Celebrations erupt in Miami after US launches Cuba strikes: Shows how many Cuban exiles welcome the attack, but adds little about what it means next.
-- Finland confirms it shot down Russian Kh-101 cruise missile: Confirmed intrusion into alliance airspace remains serious, though today mostly brings briefings and condemnation.
-- Ebola resurfaces on DR Congo island as 30 deaths reported in a month: A deadly disease returns to a new place while the wider outbreak strains health workers.
-- Google says it’s adding guardrails to prevent Gemini from weakening cryptography: A developer is limiting its own system over fears it could break widely used encryption.
-- Maldives Says Christmas Ban Was Issued Without Required Approval: Leaves unclear whether a crackdown on a religious minority's holiday still stands.
+- Somalis fear impact of Trump's threat to block US money transfers to Somalia: A threatened cutoff of money transfers would hit families who depend on them.
+- Top Democrats talk Supreme Court reform: Points to a coming fight over judicial power once the new majority sits; nothing has been filed or passed.
+- Trump’s reshaping of the judiciary is winding down. The impact will last.: Explains how lifetime appointments will shape American law long after this presidency.
+- Trump Will Not Sign China AI Chip Bill But Will Let It Become Law: Chip limits are set to take effect despite the president's objection, as already known.
+- Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire: Civilians killed and power cut again, a familiar pattern ahead of a planned pause in fighting.
+- Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography: Shows a developer restraining its model from damaging security code.
 
 <details><summary>All of Claude's scores</summary>
 
 | Story | Consequence | Substance | Insight | New | Clarity | Outlets | Total |
 |---|---|---|---|---|---|---|---|
-| Trump announces US strike on Cuba, warns against retaliation | 3 | 3 | 2 | 3 | 3 | 67 | 11.7 |
-| Student movement wins presidency in Serbia’s new era | 3 | 3 | 2 | 2 | 3 | 11 | 11.15 |
-| Trump calls Taiwan part of China in social media post | 3 | 2 | 2 | 3 | 3 | 7 | 10.82 |
-| Singapore Charges Megaspeed Over Nvidia Chip Fraud | 2 | 3 | 2 | 2 | 3 | 10 | 10.1 |
-| Trump says he will not veto chip restrictions bill | 3 | 2 | 2 | 1 | 3 | 23 | 9.76 |
-| Insecure RSA Keys in China's Passport-issuing certificates | 2 | 3 | 2 | 2 | 2 | 2 | 9.35 |
-| Russia kills 4, cuts power in Kyiv during latest Ukraine bombing — days before second temporary truce | 2 | 3 | 1 | 2 | 3 | 12 | 9.29 |
-| Israel military denies strikes that caused large fire near Beirut | 2 | 3 | 1 | 2 | 3 | 12 | 9.28 |
-| Vietnam Invites Pope Leo While Bringing Online Worship Under State Control | 2 | 3 | 2 | 2 | 2 | 2 | 9.0 |
-| Trump Moves to Ban Money Transfers From U.S. to Somalia, Citing ‘Scammers’ | 2 | 2 | 1 | 3 | 3 | 7 | 8.99 |
-| Global Banks Bolster Cyber Defenses Against AI Hacks | 2 | 2 | 2 | 2 | 2 | 3 | 8.97 |
-| Iran suspends nuclear inspections, demands security guarantees | 3 | 2 | 1 | 2 | 3 | 2 | 8.83 |
-| Study finds AI chatbots abandon safe medical advice when users push back | 2 | 3 | 2 | 1 | 3 | 3 | 8.79 |
-| Israeli settler violence and settlement expansion reach record highs in 2026 | 2 | 3 | 2 | 1 | 3 | 1 | 8.65 |
-| Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs | 2 | 2 | 2 | 1 | 3 | 2 | 8.53 |
-| Iran: No Talks With US Unless Sanctions Lifted, Naval Blockade Ended | 2 | 2 | 1 | 2 | 3 | 6 | 8.4 |
-| Astronauts successfully replace broken ISS cooling pump | 1 | 3 | 1 | 2 | 3 | 4 | 8.29 |
-| ‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through | 1 | 2 | 2 | 2 | 3 | 3 | 8.29 |
-| Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography | 2 | 2 | 2 | 1 | 3 | 2 | 8.08 |
-| Bangladesh’s Sheikh Hasina blocked after attempting return from India | 2 | 2 | 1 | 2 | 2 | 14 | 7.98 |
-| Finland briefs Ukraine on Russian cruise missile incident | 2 | 2 | 1 | 1 | 3 | 5 | 7.96 |
-| China warns of countermeasures over proposed US AI chip restrictions | 2 | 1 | 2 | 1 | 3 | 2 | 7.75 |
-| The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates | 2 | 1 | 1 | 2 | 3 | 5 | 7.68 |
-| Emboldened Dems Eager To Reshape the Supreme Court | 2 | 1 | 2 | 1 | 2 | 5 | 7.62 |
-| US launches 'precision strike' against Cuba, stock futures fall | 1 | 2 | 1 | 2 | 3 | 5 | 7.49 |
-| Hospitals race to reach patients who could lose Medicaid coverage | 2 | 2 | 2 | 1 | 2 | 1 | 7.49 |
-| Ebola resurfaces on DR Congo island as 30 deaths reported in a month | 2 | 2 | 1 | 1 | 2 | 3 | 7.48 |
-| 127 police officers injured over past three weeks of Tel Aviv protests — report | 2 | 2 | 1 | 1 | 3 | 4 | 7.44 |
-| Pope Leo XIV Puts Truth at the Heart of Christian Unity | 1 | 2 | 2 | 1 | 2 | 4 | 7.34 |
-| FAA bars U.S. commercial flights from Cuba airspace after attack | 2 | 2 | 0 | 2 | 3 | 2 | 7.29 |
-| African Union calls for end to hostilities between Sudan and Ethiopia | 2 | 1 | 1 | 2 | 2 | 3 | 7.17 |
-| Trump’s reshaping of the judiciary is winding down. The impact will last. | 2 | 1 | 3 | 1 | 2 | 1 | 7.02 |
-| Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds | 2 | 2 | 0 | 2 | 2 | 2 | 6.83 |
-| Mobs Attack Christians Celebrating Christmas in India’s West Bengal | 2 | 2 | 1 | 1 | 3 | 2 | 6.83 |
-| Shooting at northern California Sikh temple leaves 6 hospitalized | 1 | 2 | 0 | 2 | 3 | 7 | 6.5 |
-| Two oil tankers explode near Oman on Strait of Hormuz: IRGC | 2 | 1 | 1 | 2 | 2 | 1 | 6.44 |
-| Sumitomo Mitsui set to acquire controlling stake in Yes Bank | 1 | 2 | 1 | 1 | 3 | 2 | 6.31 |
-| Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great | 0 | 3 | 2 | 1 | 2 | 3 | 6.3 |
-| Faces of Mary and Jesus Torn Off Statue Outside Church in France | 1 | 2 | 1 | 1 | 3 | 2 | 6.2 |
-| Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade? | 1 | 1 | 2 | 1 | 1 | 2 | 5.79 |
-| Bernie Sanders calls for urgent guardrails on AI | 1 | 1 | 1 | 1 | 2 | 3 | 5.66 |
-| Vance Is Right’s Best Hope Against Groypers | 1 | 0 | 2 | 1 | 2 | 2 | 5.52 |
-| Vodafone says cyberattack affected ‘limited information about some customers’ | 1 | 2 | 0 | 2 | 2 | 3 | 5.51 |
-| Maldives Says Christmas Ban Was Issued Without Required Approval | 1 | 2 | 1 | 1 | 2 | 2 | 5.43 |
-| Nashville Catholic School Spearheads Student Farm in the Spirit of Laudato Si’ | 0 | 2 | 1 | 1 | 2 | 2 | 5.29 |
-| Celebrations erupt in Miami after US launches Cuba strikes | 1 | 1 | 0 | 1 | 3 | 6 | 5.28 |
-| Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s | 0 | 2 | 1 | 1 | 3 | 2 | 5.08 |
-| Thousands of Catholics to Gather in San Antonio and Columbus, Ohio, for SEEK 2027 | 0 | 1 | 1 | 1 | 2 | 2 | 4.49 |
-| 'I'll miss him every day': Clint Eastwood's daughter pays tribute after his death at 96 | 0 | 1 | 1 | 1 | 2 | 2 | 4.48 |
-| UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime as US Ratchets Up Military Exercises Near Communist Island | 1 | 1 | 1 | 0 | 2 | 2 | 4.34 |
-| FM Radio Cartridge for Game Boy | 0 | 2 | 0 | 1 | 2 | 2 | 4.04 |
-| The Christmas Day Baptism That Changed the Course of French History | 0 | 0 | 2 | 0 | 2 | 2 | 3.6 |
-| Uzbekistan’s Islamic Civilisation Centre brings Central Asian heritage to a global audience | 0 | 1 | 1 | 0 | 2 | 1 | 3.49 |
-| My top 10 Mormon news stories of 2026 | 0 | 1 | 1 | 0 | 1 | 2 | 3.48 |
-| Week 16 Recap: Playoff Heroes and Murderers | 0 | 1 | 0 | 1 | 1 | 3 | 3.43 |
-| How Far Did the Holy Family Travel to Escape Herod? An Expert Traces Their Journey | 0 | 0 | 2 | 0 | 2 | 2 | 3.37 |
-| AI Just Destroyed Climate Change 'Hockey Stick' Graph | 0 | 0 | 1 | 1 | 1 | 2 | 3.28 |
-| Here Are 6 Ways To Avoid Sacrificing Your Humanity To AI | 0 | 0 | 1 | 0 | 1 | 2 | 2.72 |
-| The Best Cheap Phone Plans for Calling on a Budget | 0 | 0 | 0 | 0 | 2 | 2 | 2.11 |
+| How Trump Landed on a Warning Shot for Cuba After 12-Month Pressure Campaign | 3 | 3 | 2 | 2 | 3 | 81 | 11.18 |
+| AI is so eager to please that chatbots will abandon life-saving medical advice when users push back, according to researchers | 2 | 3 | 3 | 2 | 3 | 3 | 10.89 |
+| Trump's Remarks on Taiwan Hint at Major Policy Change | 3 | 2 | 2 | 2 | 3 | 3 | 10.28 |
+| Trump Administration Asks High Court to Allow Homelessness Program Revamp | 2 | 3 | 2 | 2 | 3 | 4 | 9.99 |
+| Megaspeed now faces criminal charges in Singapore | 2 | 3 | 2 | 2 | 3 | 7 | 9.97 |
+| FDA approves first multi-cancer blood test Galleri: What to know | 2 | 3 | 2 | 3 | 3 | 1 | 9.73 |
+| Hasina's foiled homecoming tests India's gamble on Bangladesh | 2 | 3 | 2 | 2 | 2 | 10 | 9.68 |
+| Radomir Saicic wins Serbia's presidential election, early official tally confirms | 2 | 3 | 2 | 1 | 3 | 3 | 9.43 |
+| Death toll in Gaza Strip reaches 75,000, health ministry says | 2 | 3 | 1 | 2 | 3 | 8 | 9.23 |
+| Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show | 2 | 3 | 2 | 2 | 3 | 1 | 9.14 |
+| US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway | 2 | 3 | 1 | 2 | 3 | 2 | 8.95 |
+| Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs | 2 | 3 | 3 | 1 | 2 | 1 | 8.87 |
+| Putin issues 'rare' apology after Russian missile enters Finnish airspace | 2 | 2 | 2 | 1 | 3 | 15 | 8.86 |
+| Democratic senators press Lutnick over TikTok settlement funds | 2 | 2 | 2 | 2 | 3 | 2 | 8.8 |
+| 2 tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says | 2 | 3 | 1 | 2 | 3 | 2 | 8.79 |
+| Vietnam Invites Pope Leo While Bringing Online Worship Under State Control | 2 | 3 | 2 | 1 | 3 | 2 | 8.66 |
+| 3 killed after Russian drone strikes entrance to shelter in Shostka, officials say | 2 | 3 | 1 | 1 | 3 | 8 | 8.52 |
+| Nor’easter Batters the East Coast With Rain, Snow and High Winds | 2 | 3 | 0 | 2 | 3 | 5 | 8.37 |
+| Insecure RSA Keys in China's Passport-issuing certificates | 2 | 3 | 2 | 1 | 3 | 1 | 8.33 |
+| New telehealth prescription rules take effect Jan. 1: What to know | 2 | 2 | 2 | 1 | 3 | 1 | 7.98 |
+| Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis | 2 | 2 | 1 | 2 | 3 | 2 | 7.97 |
+| Trump Will Not Sign China AI Chip Bill But Will Let It Become Law | 2 | 2 | 2 | 0 | 3 | 12 | 7.97 |
+| Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. | 2 | 1 | 2 | 1 | 3 | 3 | 7.85 |
+| Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026 | 2 | 1 | 2 | 1 | 2 | 7 | 7.69 |
+| Trump’s reshaping of the judiciary is winding down. The impact will last. | 2 | 2 | 3 | 0 | 3 | 1 | 7.61 |
+| Springer Nature’s websites have been offline for days after a cyberattack | 2 | 2 | 1 | 1 | 3 | 4 | 7.56 |
+| Wyoming joins growing list of states declaring emergencies over cyberattacks | 2 | 2 | 1 | 2 | 3 | 1 | 7.52 |
+| Hit Broadway musical Hamilton cancels Hong Kong and mainland China tour dates | 1 | 2 | 2 | 2 | 3 | 2 | 7.49 |
+| Democrats in Congress Are Planning to Wage War on the Supreme Court | 2 | 1 | 2 | 1 | 2 | 4 | 7.37 |
+| Linux man-pages are no longer maintained due to lack of funding | 1 | 2 | 1 | 2 | 3 | 2 | 7.14 |
+| Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great | 0 | 3 | 3 | 0 | 3 | 3 | 7.1 |
+| American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA | 2 | 2 | 0 | 1 | 3 | 5 | 7.05 |
+| AI-Generated ‘Demon Slayer’ Fan Film Pulled from X in Copyright Claim | 1 | 2 | 1 | 2 | 3 | 2 | 6.95 |
+| Somalis fear impact of Trump's threat to block US money transfers to Somalia | 2 | 1 | 1 | 1 | 3 | 3 | 6.95 |
+| Catholic Bishops of Cuba, U.S. Call for Prioritizing the Well-Being of the Cuban People | 1 | 2 | 1 | 2 | 3 | 2 | 6.9 |
+| Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography | 1 | 2 | 2 | 1 | 3 | 2 | 6.85 |
+| Reversing Medicaid cuts is first priority, Jeffries says | 2 | 1 | 1 | 1 | 3 | 2 | 6.63 |
+| Microsoft CEO Admits He's Not Convinced AI Is Improving People's Lives | 1 | 1 | 2 | 1 | 3 | 2 | 6.59 |
+| Investor Risk Aversion Flares After US Attacks on Cuba | 1 | 2 | 1 | 1 | 3 | 2 | 6.48 |
+| Why did Trump strike Cuba now? | 1 | 1 | 2 | 1 | 2 | 2 | 6.22 |
+| Kashmir hit by heaviest snowfall in a decade, disrupting travel | 1 | 2 | 0 | 2 | 3 | 2 | 6.01 |
+| Priest in Cuba Near Site of U.S. Attack: ‘The First Bomb Sounded Like Thunder’ | 1 | 2 | 1 | 1 | 2 | 2 | 5.86 |
+| The Triceratops that could have given T. rex a run for his money: Scientists discover remains of enormous 13-tonne dinosaur dubbed 'Willard' | 0 | 2 | 2 | 1 | 2 | 2 | 5.84 |
+| Why did the US attack Cuba? | 1 | 1 | 2 | 0 | 2 | 2 | 5.79 |
+| Exiled Nicaraguan Bishop, Priests Celebrate Christmas in Rome | 1 | 1 | 1 | 1 | 3 | 2 | 5.7 |
+| Anthropic under fire for hoovering up metadata on Claude users | 1 | 1 | 1 | 1 | 2 | 2 | 5.3 |
+| History of U.S.-Cuba relations driven by fear of foreign influence | 1 | 0 | 2 | 0 | 2 | 2 | 5.0 |
+| Cuba’s Christian Liberation Movement Accuses Dictatorship of Using Island’s People ‘as a Shield’ | 1 | 0 | 1 | 1 | 3 | 2 | 4.92 |
+| AARP's John Hishta Reveals the Nearly $12,000 Hit Family Caregivers Take Every Year | 1 | 1 | 1 | 0 | 2 | 2 | 4.74 |
+| When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | 1 | 1 | 1 | 0 | 2 | 2 | 4.73 |
+| WATCH: Celebrations in Little Havana, Florida after U.S. strikes in Cuba | 1 | 1 | 0 | 1 | 3 | 2 | 4.66 |
+| Codex Cloud Lets You Preview iPhone Apps Without a Mac | 0 | 2 | 0 | 1 | 3 | 2 | 4.64 |
+| Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade | 0 | 2 | 0 | 1 | 2 | 2 | 4.35 |
+| Kansas City Chiefs reaffirmed that they're Super Bowl contenders in NFL's ugly Week 16 | 0 | 1 | 0 | 1 | 3 | 2 | 3.98 |
+| Wheels Are Coming Off the Burnham Bus | 1 | 0 | 1 | 1 | 1 | 2 | 3.97 |
+| A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space | 0 | 1 | 1 | 0 | 2 | 2 | 3.75 |
+| Seoul Cyber University reimagines online learning with AI | 0 | 1 | 0 | 1 | 1 | 2 | 3.2 |
+| Bishop Barron Calls Irish President’s Christmas Speech ‘Grimly Woke’; Bishop Reacts | 0 | 0 | 0 | 1 | 3 | 2 | 3.04 |
+| Pope Leo XIV ‘Closely Following’ Situation in Cuba After US Strike | 0 | 0 | 0 | 1 | 3 | 2 | 3.03 |
+| Does the Pope Have a Dog? Meet Max, the Chow Chow Living in the Apostolic Palace | 0 | 1 | 0 | 1 | 1 | 2 | 2.73 |
 
 </details>
