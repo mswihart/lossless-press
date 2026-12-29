@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-12-22T14:12:26+00:00",
-  "changes": [
-   {
-    "move": "At the Funeral of Jacky Liang",
-    "from": "domestic",
-    "to": "culture"
-   },
-   {
-    "move": "ShinyHunters Hacker Ordered — But Never Carried Out — Killing of Google Analyst, Prosecutors Say",
-    "from": "tech",
-    "to": "domestic"
-   },
-   {
-    "move": "The internet ultimately failed as a social technology",
-    "from": "tech",
-    "to": "culture"
-   }
-  ]
- },
- {
   "at": "2026-12-22T16:12:27+00:00",
   "changes": [
    {
@@ -3222,6 +3202,19 @@
     "move": "Why Did Trump Strike Cuba Now?",
     "from": "domestic",
     "to": "international"
+   }
+  ]
+ },
+ {
+  "at": "2026-12-29T16:11:53+00:00",
+  "changes": [
+   {
+    "merge": "My Favorite Story of the Year: The France I Saw With Pope Leo",
+    "into": "My Favorite Story of the Year: Where St. Joseph’s Cloak Is Venerated"
+   },
+   {
+    "merge": "PlayStation has been training AI on your personal data for months",
+    "into": "Anthropic ends Claude data collection test from desktops after privacy backlash"
    }
   ]
  }
