@@ -1,55 +1,55 @@
 {
- "at": "2026-12-31T0412Z",
+ "at": "2026-12-31T0611Z",
  "live": {
   "lead": "88b69ad4",
   "page": {
    "domestic": [
-    "bcb2dd2a",
-    "3bdd810b",
-    "01f0c3fb",
-    "3aad2f4b",
-    "f9a4cae4",
+    "92d2602d",
+    "48f3c7af",
+    "4cde75a1",
+    "4cbfcfa6",
+    "091b7a7e",
+    "a40d623b",
     "aae1ff8c",
-    "48f61811",
     "f6d00c55",
     "6d05d9f9",
     "2eae23c3"
    ],
    "international": [
-    "d98852b3",
+    "50c71074",
     "c6d7f30d",
-    "106ff6e3",
-    "18248c60",
-    "84dd989f",
-    "64b37e7d",
+    "465c3bcf",
+    "5b12de97",
+    "c9f87c26",
+    "e414d588",
     "18877b4e",
-    "dffe6115",
-    "28634755",
+    "1dd87d29",
+    "106ff6e3",
     "9cc97424"
    ],
    "tech": [
-    "ea558b14",
-    "65e37560",
-    "5223e5a5",
+    "1a81db23",
     "e03152c6",
-    "45fefad3",
+    "3dc5df32",
+    "65e37560",
+    "4548757f",
     "ce0e0d63",
     "a4891006",
     "8a8a674b",
     "36434ec4",
-    "c7bf3d2c"
+    "7e253dc0"
    ],
    "culture": [
     "ad0b7747",
-    "fb70678e",
-    "7fe85bdb",
+    "4dc751cf",
+    "92abd072",
     "b622c70d",
-    "a40d623b",
+    "af0e8e39",
     "7e367429",
     "d1763485",
+    "14a3b555",
     "06fd2c42",
-    "916fad10",
-    "9eb42485"
+    "916fad10"
    ]
   }
  },
@@ -61,7 +61,7 @@
    "credit": "The Hindu",
    "reach": 4,
    "section": "tech",
-   "age": 0.5,
+   "age": 2.4,
    "coverage": [
     {
      "outlet": "The Hindu",
@@ -69,9 +69,9 @@
      "summary": "Cryptographic algorithms make the digital economy possible by protecting users’ ‌data and authenticating servers and devices as they exchange information across the internet."
     },
     {
-     "outlet": "FCW",
-     "headline": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation",
-     "summary": "David DiMolfetta / Nextgov/FCW : US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation — Officials called for immediate safeguards on systems that use certain methods, including an older digital s"
+     "outlet": "Reuters",
+     "headline": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards",
+     "summary": "Raphael Satter / Reuters : The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards — The US National Security Agency on Wednesday publicly identified the set of cryptographic algorithms it saw as "
     },
     {
      "outlet": "New York Times",
@@ -79,15 +79,20 @@
      "summary": "The National Security Agency said elliptic curve cryptography, a suite of algorithms that help protect wide swaths of the internet, was at risk."
     },
     {
-     "outlet": "Reuters",
-     "headline": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-     "summary": ""
+     "outlet": "FCW",
+     "headline": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation",
+     "summary": "David DiMolfetta / Nextgov/FCW : US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation — Officials called for immediate safeguards on systems that use certain methods, including an older digital s"
     }
    ],
    "headlines": [
     {
      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
      "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards",
+     "credit": "Reuters",
      "hard_to_open": true
     },
     {
@@ -102,22 +107,27 @@
    ]
   },
   {
-   "id": "3aad2f4b",
-   "title": "Flood, avalanche warnings posted as California braces for year-end storms",
-   "credit": "The Hindu",
-   "reach": 10,
+   "id": "091b7a7e",
+   "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+   "credit": "NBC News",
+   "reach": 9,
    "section": "domestic",
-   "age": 0.2,
+   "age": 1.0,
    "coverage": [
     {
-     "outlet": "The Hindu",
-     "headline": "Flood, avalanche warnings posted as California braces for year-end storms",
-     "summary": "The Rose Parade, a spectacle of flower-bedecked floats, marching bands and equestrian teams, has only been cancelled four other times in its 136-year history, during the Second World War and the COVID-19 pandemic"
+     "outlet": "NBC News",
+     "headline": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+     "summary": "A powerful dayslong atmospheric river rain event in California caused flooding, rescues and the unprecedented postponement of the Rose Parade, with the most powerful effects in Los Angeles forecast for New Year’s Eve."
     },
     {
      "outlet": "New York Times",
      "headline": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
      "summary": "Workers remove a fallen tree after strong winds and heavy hit in San Francisco on Tuesday."
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Flood, avalanche warnings posted as California braces for year-end storms",
+     "summary": "The Rose Parade, a spectacle of flower-bedecked floats, marching bands and equestrian teams, has only been cancelled four other times in its 136-year history, during the Second World War and the COVID-19 pandemic"
     },
     {
      "outlet": "PBS NewsHour",
@@ -135,14 +145,9 @@
      "summary": "A powerful winter storm flooded northern California towns, stranding cars, damaging businesses and prompting warnings of more floods and mudslides."
     },
     {
-     "outlet": "NBC News",
-     "headline": "Massive storm brings heavy rain and snow to California",
-     "summary": "Southern California’s famous Rose Parade is one of several holiday events being postponed or cancelled as a severe storm brings heavy rain and snow to much of the state. NBC News’ Steve Patterson reports."
-    },
-    {
-     "outlet": "Al Jazeera",
-     "headline": "California hit with record breaking storm, impacting millions",
-     "summary": "A powerful winter storm is battering California, bringing blizzards and flash floods."
+     "outlet": "NPR",
+     "headline": "California will ring in the New Year with heavy rain and snow",
+     "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
     },
     {
      "outlet": "CBC World",
@@ -152,9 +157,8 @@
    ],
    "headlines": [
     {
-     "title": "Flood, avalanche warnings posted as California braces for year-end storms",
-     "credit": "The Hindu",
-     "hard_to_open": true
+     "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+     "credit": "NBC News"
     },
     {
      "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
@@ -162,8 +166,8 @@
      "hard_to_open": true
     },
     {
-     "title": "Massive storm brings heavy rain and snow to California",
-     "credit": "NBC News"
+     "title": "California will ring in the New Year with heavy rain and snow",
+     "credit": "NPR"
     },
     {
      "title": "Massive winter storm brings flood, blizzard conditions to California",
@@ -175,140 +179,41 @@
      "hard_to_open": true
     },
     {
-     "title": "California hit with record breaking storm, impacting millions",
-     "credit": "Al Jazeera"
+     "title": "Powerful winter storm unleashes floods across northern California",
+     "credit": "Euronews"
     },
     {
      "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
      "credit": "PBS NewsHour"
     },
     {
-     "title": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Powerful winter storm unleashes floods across northern California",
-     "credit": "Euronews"
-    },
-    {
      "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
      "credit": "France 24"
-    }
-   ]
-  },
-  {
-   "id": "bcb2dd2a",
-   "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-   "credit": "Al Jazeera",
-   "reach": 11,
-   "section": "domestic",
-   "age": 1.8,
-   "coverage": [
-    {
-     "outlet": "Al Jazeera",
-     "headline": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-     "summary": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny."
     },
     {
-     "outlet": "The Hindu",
-     "headline": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
-     "summary": "A panel of New Mexico lawmakers has released a final report on whether local authorities turned a blind eye to trafficking and sexual abuse at Jeffrey Epstein’s sprawling Zorro Ranch"
-    },
-    {
-     "outlet": "NPR",
-     "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-     "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why."
-    },
-    {
-     "outlet": "Japan Times",
-     "headline": "New Mexico Epstein report exposes missed chances to investigate abuse",
-     "summary": "Neither Jeffrey Epstein nor any of his accused co-conspirators has ever been prosecuted for alleged sexual abuse in New Mexico."
-    },
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-     "summary": "Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly yearlong study by state lawmakers released Wednesday."
-    },
-    {
-     "outlet": "Zero Hedge",
-     "headline": "Buried Girls, A Baby Farm, And A UFO: New Mexico's Final Report On Epstein Ranch Claims Just Dropped",
-     "summary": "Buried Girls, A Baby Farm, And A UFO: New Mexico's Final Report On Epstein Ranch Claims Just Dropped The FBI was warned about Jeffrey Epstein's Zorro Ranch in 2006, 2011 and 2019, yet no police agency searched the place until March of this year, according to New Mexico lawmakers who released their f"
-    },
-    {
-     "outlet": "The Hill",
-     "headline": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-     "summary": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” T"
-    },
-    {
-     "outlet": "CBC World",
-     "headline": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
-     "summary": "Workers at Jeffrey Epstein's ranch in New Mexico saw young women coming and going, but in depositions given as part of an investigation by the state's truth commission, they denied seeing any who appeared underage or in trouble. However, the findings outlined in a final report were clear that Epstei"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-     "credit": "Al Jazeera"
-    },
-    {
-     "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+     "title": "Flood, avalanche warnings posted as California braces for year-end storms",
      "credit": "The Hindu",
      "hard_to_open": true
-    },
-    {
-     "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
-     "credit": "CBC World"
-    },
-    {
-     "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-     "credit": "The Hill"
-    },
-    {
-     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-     "credit": "NPR"
-    },
-    {
-     "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
-    {
-     "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "New Mexico report finds state authorities failed to investigate Epstein",
-     "credit": "CBS News"
-    },
-    {
-     "title": "Buried Girls, A Baby Farm, And A UFO: New Mexico's Final Report On Epstein Ranch Claims Just Dropped",
-     "credit": "Zero Hedge"
     }
    ]
   },
   {
-   "id": "139fe858",
-   "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
-   "credit": "Washington Examiner",
+   "id": "f9a66d6e",
+   "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+   "credit": "New York Times",
    "reach": 14,
    "section": "domestic",
-   "age": 0.7,
+   "age": 1.2,
    "coverage": [
     {
-     "outlet": "Washington Examiner",
-     "headline": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
-     "summary": "Southern California’s annual Rose Parade on New Year’s Day is being postponed to Saturday for now, marking the first time the event has been pushed back due to severe weather. The Pasadena Tournament of Roses, which organizes the parade, made the decision after consulting with Pasadena officials and"
+     "outlet": "New York Times",
+     "headline": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+     "summary": ""
     },
     {
-     "outlet": "Vulture",
-     "headline": "Pasadena Rose Parade Postponed for First Time in 137 Years",
-     "summary": "And the jury’s still out on whether the Rose Bowl will also get rained out."
+     "outlet": "Breitbart",
+     "headline": "Rose Parade Postponed as Powerful Storm Descends on California",
+     "summary": "The 2027 Rose Parade Pasadena has been postponed as California faces yet another powerful storm that will bring record rainfall. The post Rose Parade Postponed as Powerful Storm Descends on California appeared first on Breitbart ."
     },
     {
      "outlet": "Fox News",
@@ -316,19 +221,19 @@
      "summary": "The Rose Parade faces its first postponement in its 137-year history as an atmospheric river brings heavy rain, a flood watch and gusty winds to Pasadena."
     },
     {
-     "outlet": "ABC News",
-     "headline": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
-     "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday."
-    },
-    {
      "outlet": "NewsNation",
      "headline": "Rose Bowl Parade date pushed back after expected heavy rain, flash floods",
      "summary": "The Pasadena Tournament of Roses added they hope to hold the Rose Parade on Colorado Boulevard on Jan. 2."
     },
     {
-     "outlet": "BBC World",
-     "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-     "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
+     "outlet": "ABC News",
+     "headline": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
+     "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday."
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "headline": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+     "summary": "The Pasadena Tournament of Roses, the organizing body, said its goal is to have the parade Saturday, Jan. 2, but is not yet able to confirm the date."
     },
     {
      "outlet": "Variety",
@@ -336,19 +241,15 @@
      "summary": "There’s always room for an exception in a “rain or shine” policy, and that exception has come up with the annual Rose Parade, which is expected to be postponed to Jan. 2 due to the unusual severity of rainstorms that are headed right toward Pasadena on New Year’s Eve and New Year’s Day. The Tourname"
     },
     {
-     "outlet": "Breitbart",
-     "headline": "Rose Parade Postponed as Powerful Storm Descends on California",
-     "summary": "The 2027 Rose Parade Pasadena has been postponed as California faces yet another powerful storm that will bring record rainfall. The post Rose Parade Postponed as Powerful Storm Descends on California appeared first on Breitbart ."
+     "outlet": "BBC World",
+     "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+     "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
     }
    ],
    "headlines": [
     {
-     "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
-     "credit": "Washington Examiner"
-    },
-    {
-     "title": "Pasadena Rose Parade Postponed for First Time in 137 Years",
-     "credit": "Vulture",
+     "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+     "credit": "New York Times",
      "hard_to_open": true
     },
     {
@@ -358,6 +259,11 @@
     {
      "title": "Rose Parade postponed amid storm, new date to be confirmed",
      "credit": "CBS News"
+    },
+    {
+     "title": "Pasadena Rose Parade Postponed for First Time in 137 Years",
+     "credit": "Vulture",
+     "hard_to_open": true
     },
     {
      "title": "Rose Parade is postponed as giant storm drenches California",
@@ -372,17 +278,16 @@
      "credit": "Variety"
     },
     {
-     "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
      "title": "California's Rose Parade postponed for first time ever over relentless storm",
      "credit": "BBC World"
     },
     {
      "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
      "credit": "PBS NewsHour"
+    },
+    {
+     "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
+     "credit": "Washington Examiner"
     },
     {
      "title": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
@@ -404,17 +309,17 @@
    ]
   },
   {
-   "id": "3bdd810b",
-   "title": "Trump signs bill banning prediction market bets on deaths and wars",
-   "credit": "Washington Examiner",
+   "id": "48f3c7af",
+   "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+   "credit": "Engadget",
    "reach": 7,
    "section": "domestic",
-   "age": 5.0,
+   "age": 1.1,
    "coverage": [
     {
-     "outlet": "Washington Examiner",
-     "headline": "Trump signs bill banning prediction market bets on deaths and wars",
-     "summary": "President Donald Trump signed a bipartisan bill into law this week to ban prediction markets from placing wagers related to war, terrorism, assassinations, U.S. military activities, or anyone’s death. The Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act"
+     "outlet": "Engadget",
+     "headline": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+     "summary": ""
     },
     {
      "outlet": "Business Insider",
@@ -425,6 +330,11 @@
      "outlet": "The Verge",
      "headline": "Trump signs ban on prediction market gambling involving war and death",
      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determine"
+    },
+    {
+     "outlet": "Washington Examiner",
+     "headline": "Trump signs bill banning prediction market bets on deaths and wars",
+     "summary": "President Donald Trump signed a bipartisan bill into law this week to ban prediction markets from placing wagers related to war, terrorism, assassinations, U.S. military activities, or anyone’s death. The Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act"
     },
     {
      "outlet": "Politico",
@@ -440,26 +350,16 @@
      "outlet": "Washington Times",
      "headline": "Trump signs ban on prediction market bets on deadly events",
      "summary": ""
-    },
-    {
-     "outlet": "Newsmax",
-     "headline": "Trump Signs Ban on Death-Related Prediction Market Bets",
-     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Trump signs bill banning prediction market bets on deaths and wars",
-     "credit": "Washington Examiner"
+     "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+     "credit": "Engadget"
     },
     {
      "title": "Trump signs ban on prediction market death bets",
      "credit": "Business Insider",
-     "hard_to_open": true
-    },
-    {
-     "title": "Trump Signs Ban on Death-Related Prediction Market Bets",
-     "credit": "Newsmax",
      "hard_to_open": true
     },
     {
@@ -476,8 +376,138 @@
      "credit": "The Verge"
     },
     {
+     "title": "Trump signs bill banning prediction market bets on deaths and wars",
+     "credit": "Washington Examiner"
+    },
+    {
      "title": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death",
      "credit": "Politico"
+    }
+   ]
+  },
+  {
+   "id": "92d2602d",
+   "title": "People ‘chose to look the other way’ at Epstein’s Zorro Ranch: New Mexico report",
+   "credit": "Washington Examiner",
+   "reach": 8,
+   "section": "domestic",
+   "age": 2.0,
+   "coverage": [
+    {
+     "outlet": "Washington Examiner",
+     "headline": "People ‘chose to look the other way’ at Epstein’s Zorro Ranch: New Mexico report",
+     "summary": "A report released by the New Mexico legislature on Wednesday found that Jeffrey Epstein’s sex crimes at Zorro Ranch continued for so long because people “chose to look the other way.” The New Mexico Survivors Truth Commission, established by the New Mexico House of Representatives, said in its 332-p"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+     "summary": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny."
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "headline": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+     "summary": "Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly yearlong study by state lawmakers released Wednesday."
+    },
+    {
+     "outlet": "NPR",
+     "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+     "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why."
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+     "summary": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” T"
+    },
+    {
+     "outlet": "CBS News",
+     "headline": "New Mexico report finds state authorities failed to investigate Epstein",
+     "summary": "Workers at Jeffrey Epstein's sprawling ranch in New Mexico saw young women coming and going, but in depositions, they said they did not see anyone who appeared underage or in trouble."
+    },
+    {
+     "outlet": "CBC World",
+     "headline": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
+     "summary": "Workers at Jeffrey Epstein's ranch in New Mexico saw young women coming and going, but in depositions given as part of an investigation by the state's truth commission, they denied seeing any who appeared underage or in trouble. However, the findings outlined in a final report were clear that Epstei"
+    },
+    {
+     "outlet": "AP News",
+     "headline": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "People ‘chose to look the other way’ at Epstein’s Zorro Ranch: New Mexico report",
+     "credit": "Washington Examiner"
+    },
+    {
+     "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+     "credit": "Al Jazeera"
+    },
+    {
+     "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
+     "credit": "CBC World"
+    },
+    {
+     "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+     "credit": "The Hill"
+    },
+    {
+     "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+     "credit": "PBS NewsHour"
+    },
+    {
+     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+     "credit": "NPR"
+    },
+    {
+     "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+     "credit": "AP News",
+     "hard_to_open": true
+    },
+    {
+     "title": "New Mexico report finds state authorities failed to investigate Epstein",
+     "credit": "CBS News"
+    }
+   ]
+  },
+  {
+   "id": "b026af0c",
+   "title": "Trump signs order to end money transfers to Somalia from US",
+   "credit": "Reuters",
+   "reach": 3,
+   "section": "domestic",
+   "age": 1.5,
+   "coverage": [
+    {
+     "outlet": "Reuters",
+     "headline": "Trump signs order to end money transfers to Somalia from US",
+     "summary": ""
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "Trump signs order banning money transfers to Somalia from the U.S.",
+     "summary": "The executive order follows President Donald Trump’s barrage of criticisms against Somalia dating back to his first term."
+    },
+    {
+     "outlet": "Bloomberg Politics",
+     "headline": "Trump Signs Order to Prohibit Money Transfers to Somalia",
+     "summary": "President Donald Trump on Wednesday signed an executive order prohibiting money transfers to Somalia, the latest step by the administration singling out migrants from that country."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Trump signs order to end money transfers to Somalia from US",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump signs order banning money transfers to Somalia from the U.S.",
+     "credit": "NBC News"
+    },
+    {
+     "title": "Trump Signs Order to Prohibit Money Transfers to Somalia",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
     }
    ]
   },
@@ -487,7 +517,7 @@
    "credit": "Mediaite",
    "reach": 9,
    "section": "domestic",
-   "age": 1.8,
+   "age": 3.8,
    "marks": {
     "signal": 1,
     "noise": 0
@@ -576,62 +606,17 @@
    ]
   },
   {
-   "id": "e03152c6",
-   "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-   "credit": "PBS NewsHour",
-   "reach": 4,
-   "section": "domestic",
-   "age": 5.7,
-   "coverage": [
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-     "summary": "Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children, becoming the latest social media company this year to face financial consequences over the safety of young users."
-    },
-    {
-     "outlet": "CNBC",
-     "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-     "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs."
-    },
-    {
-     "outlet": "Washington Sun",
-     "headline": "Snap Settles With Dozens of States as Social Media Faces Pushback From Parents and Lawmakers",
-     "summary": ""
-    },
-    {
-     "outlet": "AP News",
-     "headline": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-     "credit": "CNBC"
-    },
-    {
-     "title": "Snap Settles With Dozens of States as Social Media Faces Pushback From Parents and Lawmakers",
-     "credit": "Washington Sun",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
    "id": "aae1ff8c",
    "title": "Special meeting to speed up Trump’s construction projects can proceed, judge rules",
    "credit": "The Washington Post",
    "reach": 5,
    "section": "domestic",
-   "age": 1.2,
+   "age": 2.7,
    "coverage": [
     {
      "outlet": "The Washington Post",
      "headline": "Special meeting to speed up Trump’s construction projects can proceed, judge rules",
-     "summary": "Special meeting to speed up Trump’s construction projects can proceed, judge rules The Washington Post Judge lets Trump administration move forward with New Year's Eve vote on controversial golf course project CBS News A Trump-friendly planning panel wants to greenlight his projects on New Year's Ev"
+     "summary": "Special meeting to speed up Trump’s construction projects can proceed, judge rules The Washington Post A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve NPR Key panel set to approve Trump's Washington projects days before Democrats take over Congress Yahoo Federal ju"
     },
     {
      "outlet": "Washington Examiner",
@@ -680,17 +665,17 @@
    ]
   },
   {
-   "id": "d98852b3",
-   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "credit": "CBS News",
-   "reach": 68,
+   "id": "50c71074",
+   "title": "Trump mulling new attacks on Iran, US media reports",
+   "credit": "Dawn",
+   "reach": 61,
    "section": "international",
-   "age": 0.1,
+   "age": 0.8,
    "coverage": [
     {
-     "outlet": "CBS News",
-     "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
+     "outlet": "Dawn",
+     "headline": "Trump mulling new attacks on Iran, US media reports",
+     "summary": "US President Donald Trump is considering new military strikes against Iran, two US media outlets reported Wednesday, just days after he ordered the bombardment of a military facility in Cuba. Axios and The New York Times reported that Trump had convened a meeting on Iran with his national security t"
     },
     {
      "outlet": "Foreign Affairs",
@@ -703,9 +688,14 @@
      "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air condition"
     },
     {
-     "outlet": "PBS NewsHour",
-     "headline": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
-     "summary": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national se"
+     "outlet": "Le Monde",
+     "headline": "Cuba's centralized power structure leaves little room for a transitional figure to emerge",
+     "summary": "The Cuban regime, in power for 68 years, has remained organized around the Communist Party of Cuba and the military. While Miguel Diaz-Canel, appointed by Raul Castro, holds the presidency until 2028, the names of several members of the Castro family are circulating as possible successors."
+    },
+    {
+     "outlet": "The Intercept",
+     "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
+     "summary": "A U.S. defense official told The Intercept that War Secretary Pete Hegseth needs “to get his own house in order.” The post Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack appeared first on The Intercept ."
     },
     {
      "outlet": "Al-Monitor",
@@ -714,24 +704,19 @@
     },
     {
      "outlet": "CNBC",
-     "headline": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-     "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said."
+     "headline": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+     "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data."
     },
     {
-     "outlet": "Mediaite",
-     "headline": "Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S.",
-     "summary": "CNN reported, citing three sources familiar with a recent CIA assessment, that the drones Cuba had been producing lacked the range necessary to strike the continental United States. The post Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S. first appeared on Mediaite ."
-    },
-    {
-     "outlet": "Jacobin",
-     "headline": "On Cuba, EU Leaders Are Kowtowing to Trump Again",
-     "summary": "Donald Trump’s second term is often called the moment Europe finally found its voice on the global stage. On Monday, most EU leaders tried to find reasons not to criticize Trump’s warmongering in Cuba."
+     "outlet": "Buenos Aires Times",
+     "headline": "Cuba vows never to 'kneel' before United States in wake of airstrike",
+     "summary": "Cuban leader says his country will never \"kneel\" before the US \"empire\"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más"
     }
    ],
    "headlines": [
     {
-     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-     "credit": "CBS News"
+     "title": "Trump mulling new attacks on Iran, US media reports",
+     "credit": "Dawn"
     },
     {
      "title": "Trump Has No Plan for Cuba",
@@ -739,8 +724,8 @@
      "hard_to_open": true
     },
     {
-     "title": "What Trump’s Cuba Strikes Are Really About",
-     "credit": "RealClearPolitics"
+     "title": "What Trump’s Cuba strikes are really about",
+     "credit": "Vox"
     },
     {
      "title": "The Lawlessness of Trump’s Attack on Cuba",
@@ -752,8 +737,12 @@
      "credit": "Compact"
     },
     {
-     "title": "On Cuba, EU Leaders Are Kowtowing to Trump Again",
+     "title": "Trump Needed a Win, so He Bombed Cuba",
      "credit": "Jacobin"
+    },
+    {
+     "title": "Americans Oppose Trump’s Cuba Strikes 2 to 1",
+     "credit": "Mother Jones"
     },
     {
      "title": "Trump’s Justification for Cuba Strikes Is a Throwback to JFK",
@@ -761,27 +750,18 @@
      "hard_to_open": true
     },
     {
-     "title": "Americans Oppose Trump’s Cuba Strikes 2 to 1",
-     "credit": "Mother Jones"
-    },
-    {
      "title": "Trump Has Formally Notified Congress of Cuba Strikes",
      "credit": "Washington Sun",
      "hard_to_open": true
     },
     {
-     "title": "Trump is right to be concerned about Cuba and Iran",
-     "credit": "The Spectator",
+     "title": "Trump Is Considering New Strikes on Iran",
+     "credit": "Wall Street Journal",
      "hard_to_open": true
     },
     {
      "title": "Trump Can Still Strike a Deal With Cuba",
      "credit": "Foreign Policy",
-     "hard_to_open": true
-    },
-    {
-     "title": "Trump Is Considering New Strikes on Iran",
-     "credit": "Wall Street Journal",
      "hard_to_open": true
     },
     {
@@ -791,41 +771,50 @@
     {
      "title": "Trump Legally Required to Liberate Cuba",
      "credit": "Townhall"
+    },
+    {
+     "title": "Trump Submits to Congress War Powers Report on Cuba Strikes",
+     "credit": "Lawfare"
     }
    ]
   },
   {
-   "id": "84dd989f",
-   "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-   "credit": "Al Jazeera",
-   "reach": 22,
+   "id": "5b12de97",
+   "title": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
+   "credit": "Kyiv Independent",
+   "reach": 21,
    "section": "international",
-   "age": 1.8,
+   "age": 0.4,
    "coverage": [
     {
-     "outlet": "Al Jazeera",
-     "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-     "summary": ""
-    },
-    {
-     "outlet": "Meduza",
-     "headline": "New Year’s ceasefire between Russia and Ukraine takes effect",
-     "summary": ""
-    },
-    {
      "outlet": "Kyiv Independent",
-     "headline": "Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims",
-     "summary": "Khinshtein also reported damage to five apartment buildings and a private home. Emergency crews continued to clear the rubble, with regional authorities warning that more people could be trapped underneath."
+     "headline": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
+     "summary": "The New Year ceasefire — the second of three U.S.-brokered holiday truces — began at 11:01 p.m. Kyiv time, following a day of deadly strikes."
     },
     {
-     "outlet": "The Hindu",
-     "headline": "Russia-Ukraine New Year ceasefire begins after deadly strikes",
-     "summary": "Kremlin foreign policy aide Yuri Ushakov told reporters that a new round of U.S.-brokered talks on ending the conflict could be held \"as early as\" January"
+     "outlet": "Sky News World",
+     "headline": "New Year ceasefire between Russia and Ukraine takes effect",
+     "summary": "The aftermath of a Russian attack in Kyiv ahead of the ceasefire. Pic: AP"
     },
     {
      "outlet": "Moscow Times",
      "headline": "At Least 15 Killed in Ukrainian Strike on Kursk Region",
      "summary": "The local governor said two police officers were among the victims of the attack, which he claimed targeted a grocery store and police station."
+    },
+    {
+     "outlet": "Al-Monitor",
+     "headline": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+     "summary": "MOSCOW, Dec 30 (Reuters) - A new round of US-coordinated peace talks between Russia and Ukraine could take place next month, Kremlin aide Yuri Ushakov said on Wednesday, following a phone call between Russian President Vladimir Putin and US President Donald Trump. US envoys SteveWitkoff and Jared Ku"
+    },
+    {
+     "outlet": "France 24",
+     "headline": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+     "summary": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap. 700 prisoners from each side are due to return home, for a total of 3,404 prisoners exchanged in December."
+    },
+    {
+     "outlet": "Notes from Poland",
+     "headline": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
+     "summary": "Four Polish men have been detained and charged, two of whom are also accused of an arson attack in Latvia."
     },
     {
      "outlet": "ABC News",
@@ -836,35 +825,29 @@
      "outlet": "Euronews",
      "headline": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
      "summary": "The temporary truce will remain in place until 1 January and applies to all types of weapons across Ukrainian territory and the waters of the Black Sea, according to military officials."
-    },
-    {
-     "outlet": "Notes from Poland",
-     "headline": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
-     "summary": "Four Polish men have been detained and charged, two of whom are also accused of an arson attack in Latvia."
     }
    ],
    "headlines": [
     {
-     "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-     "credit": "Al Jazeera"
+     "title": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
+     "credit": "Kyiv Independent"
+    },
+    {
+     "title": "New Year ceasefire between Russia and Ukraine takes effect",
+     "credit": "Sky News World"
     },
     {
      "title": "New Year’s ceasefire between Russia and Ukraine takes effect",
      "credit": "Meduza"
     },
     {
-     "title": "Russia-Ukraine New Year ceasefire begins after deadly strikes",
-     "credit": "The Hindu",
-     "hard_to_open": true
+     "title": "Ukraine war: New Year ceasefire begins after POW swap",
+     "credit": "DW"
     },
     {
      "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
      "credit": "Japan Times",
      "hard_to_open": true
-    },
-    {
-     "title": "Ukraine war: New Year ceasefire begins after POW swap",
-     "credit": "DW"
     },
     {
      "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
@@ -879,6 +862,14 @@
      "credit": "Euronews"
     },
     {
+     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "credit": "BBC World"
+    },
+    {
+     "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+     "credit": "Al Jazeera"
+    },
+    {
      "title": "Russia launches 'massive' attack on Ukraine ahead of New Year ceasefire",
      "credit": "ABC News"
     },
@@ -886,14 +877,6 @@
      "title": "New Year ceasefire between Russia and Ukraine begins just hours after an exchange of deadly strikes",
      "credit": "Le Monde",
      "hard_to_open": true
-    },
-    {
-     "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
-     "credit": "Sky News World"
-    },
-    {
-     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-     "credit": "BBC World"
     },
     {
      "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
@@ -906,73 +889,28 @@
    ]
   },
   {
-   "id": "ce0e0d63",
-   "title": "China reliant on foreign chipmaking gear as US curbs loom, records show",
-   "credit": "Reuters",
-   "reach": 5,
+   "id": "c9f87c26",
+   "title": "Hezbollah supporters block Beirut roads with burning tyres",
+   "credit": "Euronews",
+   "reach": 8,
    "section": "international",
-   "age": 1.9,
+   "age": 0.9,
    "coverage": [
     {
-     "outlet": "Reuters",
-     "headline": "China reliant on foreign chipmaking gear as US curbs loom, records show",
-     "summary": ""
+     "outlet": "Euronews",
+     "headline": "Hezbollah supporters block Beirut roads with burning tyres",
+     "summary": "Hezbollah supporters block roads in Beirut, burning tyres as they protest government moves to disarm the group and prosecute alleged smugglers."
     },
     {
-     "outlet": "Semafor",
-     "headline": "China moves to reduce its chip reliance on the US",
-     "summary": "AI firm DeepSeek said this month it trained a new model in part with Huawei chips for the first time."
+     "outlet": "DW",
+     "headline": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
+     "summary": "Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a \"dangerous escalation.\""
     },
     {
-     "outlet": "South China Morning Post",
-     "headline": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
-     "summary": "China’s semiconductor self-sufficiency drive is entering a pivotal phase in 2027, as tightening US export controls force local tech firms to rely more heavily on domestic chips. While Beijing’s push is helping local suppliers capture a larger market share in sectors including artificial intelligence"
+     "outlet": "Africanews",
+     "headline": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
+     "summary": "Tensions are escalating in Lebanon as Hezbollah supporters take to the streets of Beirut, blocking major roads and setting fire to tyres and rubbish containers in protest against the government's latest move to prosecute group members accused of smuggling explosives into the country."
     },
-    {
-     "outlet": "IEEE Spectrum",
-     "headline": "China’s Memory-Chip Makers Will Take on the World in 2027",
-     "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory i"
-    },
-    {
-     "outlet": "Japan Times",
-     "headline": "China set to start with measured retaliation over U.S. chip curbs",
-     "summary": "Measures restricting China's access to advanced artificial intelligence semiconductors and chipmaking equipment are set to become law on Jan. 2."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "China reliant on foreign chipmaking gear as US curbs loom, records show",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
-    {
-     "title": "China moves to reduce its chip reliance on the US",
-     "credit": "Semafor"
-    },
-    {
-     "title": "China set to start with measured retaliation over U.S. chip curbs",
-     "credit": "Japan Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
-     "credit": "IEEE Spectrum"
-    },
-    {
-     "title": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
-     "credit": "South China Morning Post",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "dffe6115",
-   "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-   "credit": "Al Jazeera",
-   "reach": 5,
-   "section": "international",
-   "age": 3.4,
-   "coverage": [
     {
      "outlet": "Al Jazeera",
      "headline": "Israeli drone strikes Syrian passenger bus in north Lebanon",
@@ -984,9 +922,9 @@
      "summary": "Hezbollah denies weapons on bus hit by Israel Hezbollah denied its weapons were on a bus Israel hit in the country's northern city of Tripoli on Wednesday, as Lebanon's army said an initial inspection showed no arms were on board. In its statement, the group decried \"the enemy's false and baseless c"
     },
     {
-     "outlet": "DW",
-     "headline": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
-     "summary": "Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a \"dangerous escalation.\""
+     "outlet": "Arab News",
+     "headline": "Israel says bus hit in northern Lebanon carried Hezbollah arms; Lebanese army finds none",
+     "summary": ""
     },
     {
      "outlet": "Al-Monitor",
@@ -1001,16 +939,16 @@
    ],
    "headlines": [
     {
-     "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-     "credit": "Al Jazeera"
-    },
-    {
-     "title": "Hezbollah denies weapons on bus hit by Israel",
-     "credit": "Middle East Eye"
+     "title": "Hezbollah supporters block Beirut roads with burning tyres",
+     "credit": "Euronews"
     },
     {
      "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
      "credit": "DW"
+    },
+    {
+     "title": "Hezbollah denies weapons on bus hit by Israel",
+     "credit": "Middle East Eye"
     },
     {
      "title": "Israel strikes bus in northern Lebanon that it says contained Hezbollah arms shipment",
@@ -1020,118 +958,180 @@
     {
      "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
      "credit": "Al-Monitor"
+    },
+    {
+     "title": "Israel says bus hit in northern Lebanon carried Hezbollah arms; Lebanese army finds none",
+     "credit": "Arab News",
+     "hard_to_open": true
+    },
+    {
+     "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+     "credit": "Al Jazeera"
+    },
+    {
+     "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
+     "credit": "Africanews"
     }
    ]
   },
   {
-   "id": "9cc97424",
-   "title": "Explosion heard in Saudi capital after Houthis threaten to target skyscraper",
-   "credit": "Times of Israel",
-   "reach": 4,
+   "id": "465c3bcf",
+   "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+   "credit": "CBS News",
+   "reach": 6,
    "section": "international",
-   "age": 1.2,
+   "age": 2.6,
    "coverage": [
     {
-     "outlet": "Times of Israel",
-     "headline": "Explosion heard in Saudi capital after Houthis threaten to target skyscraper",
-     "summary": ""
+     "outlet": "CBS News",
+     "headline": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+     "summary": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday."
     },
     {
-     "outlet": "Middle East Eye",
-     "headline": "Explosion heard in Riyadh after Houthis threaten to target commercial tower",
-     "summary": "Explosion heard in Riyadh after Houthis threaten to target commercial tower An explosion was heard in Riyadh late on Wednesday, AFP reported, after Yemen's Houthis warned that a commercial skyscraper in the Saudi capital had become a target. In a statement, the group called for the immediate evacuat"
+     "outlet": "Mediaite",
+     "headline": "Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S.",
+     "summary": "CNN reported, citing three sources familiar with a recent CIA assessment, that the drones Cuba had been producing lacked the range necessary to strike the continental United States. The post Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S. first appeared on Mediaite ."
     },
     {
-     "outlet": "The Hindu",
-     "headline": "Explosion heard in Saudi capital after aerial threat alert",
-     "summary": "Yemen’s Houthis had earlier threatened to target the tower with a spokesperson for the Iran-backed group’s armed wing urging residents to evacuate the area"
+     "outlet": "France 24",
+     "headline": "Real threat or bluff? What images of alleged Cuban drones shared by Trump reveal",
+     "summary": "To justify the December 28 strikes on Cuba, US President Donald Trump posted a series of photos of what he said were Cuban drones, without sharing any context. While US Secretary of State Marco Rubio called Cuba’s drone program a “risk to national security”, analysis of the images identifies only ru"
     },
     {
-     "outlet": "Reuters",
-     "headline": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
-     "summary": ""
+     "outlet": "Deseret News",
+     "headline": "Ex-national security adviser says strikes on Cuban drones could cement Trump’s legacy",
+     "summary": "President Donald Trump’s former national security adviser, Robert O’Brien, said the Cuban drones destroyed by U.S. military strikes on Monday presented a clear and present danger to America. In an interview with the Deseret News, O’Brien, who served as Trump’s final foreign policy aide during the fi"
+    },
+    {
+     "outlet": "Defense One",
+     "headline": "Can Trump bomb away Cuba’s drone ambitions?",
+     "summary": "Or were Monday’s strikes the first step toward a long, difficult occupation?"
+    },
+    {
+     "outlet": "CNN",
+     "headline": "Recent CIA assessment about Cuban drone capability calls into question Trump's justification for strikes",
+     "summary": "CNN : Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump's justification for strikes — A recent CIA assessment found that Cuba's homemade drones could not reach the continental US and that some within the Cuban government were wary of trying …"
     }
    ],
    "headlines": [
     {
-     "title": "Explosion heard in Saudi capital after Houthis threaten to target skyscraper",
-     "credit": "Times of Israel",
-     "hard_to_open": true
+     "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+     "credit": "CBS News"
     },
     {
-     "title": "Explosion heard in Riyadh after Houthis threaten to target commercial tower",
-     "credit": "Middle East Eye"
+     "title": "Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S.",
+     "credit": "Mediaite"
     },
     {
-     "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+     "title": "Ex-national security adviser says strikes on Cuban drones could cement Trump’s legacy",
+     "credit": "Deseret News"
+    },
+    {
+     "title": "Real threat or bluff? What images of alleged Cuban drones shared by Trump reveal",
+     "credit": "France 24"
+    },
+    {
+     "title": "Can Trump bomb away Cuba’s drone ambitions?",
+     "credit": "Defense One"
+    },
+    {
+     "title": "Recent CIA assessment about Cuban drone capability calls into question Trump's justification for strikes",
+     "credit": "CNN"
+    }
+   ]
+  },
+  {
+   "id": "ce0e0d63",
+   "title": "China reliant on foreign chipmaking gear as US curbs loom, records show",
+   "credit": "Reuters",
+   "reach": 3,
+   "section": "international",
+   "age": 2.2,
+   "coverage": [
+    {
+     "outlet": "Reuters",
+     "headline": "China reliant on foreign chipmaking gear as US curbs loom, records show",
+     "summary": ""
+    },
+    {
+     "outlet": "Semafor",
+     "headline": "China moves to reduce its chip reliance on the US",
+     "summary": "AI firm DeepSeek said this month it trained a new model in part with Huawei chips for the first time."
+    },
+    {
+     "outlet": "IEEE Spectrum",
+     "headline": "China’s Memory-Chip Makers Will Take on the World in 2027",
+     "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory i"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "China reliant on foreign chipmaking gear as US curbs loom, records show",
      "credit": "Reuters",
      "hard_to_open": true
     },
     {
-     "title": "Explosion heard in Saudi capital after aerial threat alert",
-     "credit": "The Hindu",
-     "hard_to_open": true
+     "title": "China moves to reduce its chip reliance on the US",
+     "credit": "Semafor"
+    },
+    {
+     "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+     "credit": "IEEE Spectrum"
     }
    ]
   },
   {
-   "id": "28634755",
-   "title": "Taiwan’s Lai Urges Military to Better Prepare to Counter China",
-   "credit": "Bloomberg Politics",
+   "id": "4cde75a1",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "credit": "BBC World",
    "reach": 5,
    "section": "international",
-   "age": 1.9,
+   "age": 0.7,
    "coverage": [
     {
-     "outlet": "Bloomberg Politics",
-     "headline": "Taiwan’s Lai Urges Military to Better Prepare to Counter China",
-     "summary": "President Lai Ching-te urged Taiwan’s military to better prepare to counter mounting intimidation from China, underscoring his push to shore up the democracy’s defenses."
+     "outlet": "BBC World",
+     "headline": "Trump signs legislation to ban Chinese cars from US market",
+     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
     },
     {
-     "outlet": "Financial Times",
-     "headline": "China advanced options to assault Taiwan, says Pentagon",
-     "summary": "Report warns PLA made strides towards modernising its military and bolstering ability to take island by force"
-    },
-    {
-     "outlet": "Semafor",
-     "headline": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
-     "summary": "The Pentagon warned that China’s rapid military buildup was increasing the risk of a showdown with the US over Taiwan but said that recent high-level purges of military leadership could inhibit Beijing’s combat readiness."
-    },
-    {
-     "outlet": "Washington Times",
-     "headline": "Pentagon: China intensified military preparations for Taiwan takeover last year",
+     "outlet": "Times of India",
+     "headline": "Trump signs law to keep Chinese cars off US roads for at least 15 years",
      "summary": ""
     },
     {
-     "outlet": "AP News",
-     "headline": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+     "outlet": "Bloomberg Politics",
+     "headline": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
+     "summary": "President Donald Trump signed a bill banning Chinese cars from the US market, putting fresh pressure on economic ties with China even after the two economic superpowers agreed to a six-month extension of their trade truce."
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "summary": "Lawmakers argue Chinese automakers could win ⁠a significant share of the U.S. auto market, forcing plant closures and imperiling U.S. national security because the cars collect data from American drivers"
+    },
+    {
+     "outlet": "Reuters",
+     "headline": "Trump signs legislation to ban Chinese cars through at least 2042",
      "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Taiwan’s Lai Urges Military to Better Prepare to Counter China",
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "credit": "BBC World"
+    },
+    {
+     "title": "Trump signs law to keep Chinese cars off US roads for at least 15 years",
+     "credit": "Times of India"
+    },
+    {
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
      "credit": "Bloomberg Politics",
      "hard_to_open": true
-    },
-    {
-     "title": "China advanced options to assault Taiwan, says Pentagon",
-     "credit": "Financial Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Pentagon: China intensified military preparations for Taiwan takeover last year",
-     "credit": "Washington Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
-     "credit": "Semafor"
     }
    ]
   },
@@ -1139,9 +1139,9 @@
    "id": "e414d588",
    "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
    "credit": "Al Jazeera",
-   "reach": 3,
+   "reach": 5,
    "section": "international",
-   "age": 1.1,
+   "age": 3.1,
    "coverage": [
     {
      "outlet": "Al Jazeera",
@@ -1149,13 +1149,23 @@
      "summary": ""
     },
     {
+     "outlet": "Middle East Eye",
+     "headline": "Guterres urges Houthis to free arbitrarily detained UN staff",
+     "summary": "Guterres urges Houthis to free arbitrarily detained UN staff UN chief Antonio Guterres, who will step down as secretary-general this week, called on the Houthis on Wednesday to release all United Nations staff held in Yemen. \"As my term as secretary-general draws to a close, it continues to weigh he"
+    },
+    {
      "outlet": "UN News",
      "headline": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
      "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message."
     },
     {
+     "outlet": "Times of Israel",
+     "headline": "Guterres praises UN force in Lebanon as its withdrawal commences",
+     "summary": ""
+    },
+    {
      "outlet": "Arab News",
-     "headline": "Lebanon peacekeeping mission ends ‘without clear vision’ of what follows: UN official",
+     "headline": "Outgoing UN chief urges Houthis to free detained staff as his term ends",
      "summary": ""
     }
    ],
@@ -1165,90 +1175,99 @@
      "credit": "Al Jazeera"
     },
     {
-     "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-     "credit": "UN News"
+     "title": "Guterres urges Houthis to free arbitrarily detained UN staff",
+     "credit": "Middle East Eye"
     },
     {
-     "title": "Lebanon peacekeeping mission ends ‘without clear vision’ of what follows: UN official",
+     "title": "Outgoing UN chief urges Houthis to free detained staff as his term ends",
      "credit": "Arab News",
      "hard_to_open": true
+    },
+    {
+     "title": "Guterres praises UN force in Lebanon as its withdrawal commences",
+     "credit": "Times of Israel",
+     "hard_to_open": true
+    },
+    {
+     "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+     "credit": "UN News"
     }
    ]
   },
   {
-   "id": "ea558b14",
-   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-   "credit": "Reuters",
+   "id": "4548757f",
+   "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+   "credit": "The Hill",
    "reach": 7,
    "section": "tech",
-   "age": 0.9,
+   "age": 6.1,
    "coverage": [
     {
-     "outlet": "Reuters",
-     "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+     "outlet": "The Hill",
+     "headline": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+     "summary": "SpaceX and Tesla CEO Elon Musk slammed a report claiming his AI researchers used Anthropic’s models to train SpaceX’s Grok chatbot, saying he resolved the dispute and that the two companies maintain a “very positive” relationship. The New York Times reported Wednesday that SpaceX researchers had cov"
+    },
+    {
+     "outlet": "Engadget",
+     "headline": "SpaceX reportedly used Anthropic's AI models to train Grok",
      "summary": ""
     },
     {
-     "outlet": "NewsNation",
-     "headline": "Google says hacker stole code for its AI models",
-     "summary": "Gemini, Google’s artificial intelligence assistant, has reached 1 billion users, the company reported earlier."
+     "outlet": "Semafor",
+     "headline": "SpaceX accused of training AI model on Anthropic's Claude",
+     "summary": "Anthropic suspended access to its models at SpaceX last month after determining that Elon Musk’s engineers were training their AI on Claude in a practice known as distillation, The New York Times reported."
     },
     {
-     "outlet": "NPR",
-     "headline": "Hacker steals Google's powerful AI code, feds search for attacker",
-     "summary": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack"
+     "outlet": "Business Insider",
+     "headline": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
+     "summary": "Elon Musk said a \"dispute\" between his companies and Anthropic was quickly resolved and that his relationship with the rival AI company is positive."
     },
     {
-     "outlet": "The Verge",
-     "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
-     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent"
+     "outlet": "New York Times",
+     "headline": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's",
+     "summary": "New York Times : Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's — Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot."
     },
     {
-     "outlet": "CNBC",
-     "headline": "Google says the Gemini hack was material. It hasn’t said why",
-     "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route."
-    },
-    {
-     "outlet": "AP News",
-     "headline": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+     "outlet": "Yahoo Finance",
+     "headline": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
      "summary": ""
     },
     {
-     "outlet": "The Register",
-     "headline": "Google cries thief as attacker steals code from two AI models",
-     "summary": ""
+     "outlet": "Electrek",
+     "headline": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+     "summary": "Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train Grok. The report doesn’t accuse Tesla’s engineers of doing anything wrong. They "
     }
    ],
    "headlines": [
     {
-     "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-     "credit": "Reuters",
+     "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+     "credit": "The Hill"
+    },
+    {
+     "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+     "credit": "Engadget"
+    },
+    {
+     "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+     "credit": "Electrek"
+    },
+    {
+     "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+     "credit": "Yahoo Finance",
      "hard_to_open": true
     },
     {
-     "title": "Google says hacker stole code for its AI models",
-     "credit": "NewsNation"
+     "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's",
+     "credit": "New York Times"
     },
     {
-     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-     "credit": "The Verge"
+     "title": "SpaceX accused of training AI model on Anthropic's Claude",
+     "credit": "Semafor"
     },
     {
-     "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-     "credit": "AP News",
+     "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
+     "credit": "Business Insider",
      "hard_to_open": true
-    },
-    {
-     "title": "Google cries thief as attacker steals code from two AI models",
-     "credit": "The Register"
-    },
-    {
-     "title": "Google says the Gemini hack was material. It hasn’t said why",
-     "credit": "CNBC"
-    },
-    {
-     "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-     "credit": "NPR"
     }
    ]
   },
@@ -1256,9 +1275,9 @@
    "id": "7e253dc0",
    "title": "Backlash against Meta chief who called humans 'retards' and said they would be eclipsed by technology",
    "credit": "Daily Mail",
-   "reach": 10,
+   "reach": 8,
    "section": "tech",
-   "age": 1.0,
+   "age": 3.0,
    "coverage": [
     {
      "outlet": "Daily Mail",
@@ -1266,9 +1285,9 @@
      "summary": ""
     },
     {
-     "outlet": "Engadget",
-     "headline": "Meta AI chief says 'humans are so stupid' in leaked comments",
-     "summary": "He also described the company's previous AI work as a \"s**t show.\""
+     "outlet": "Asia Times",
+     "headline": "Meta AI boss Wang called humans ‘stupid’ in leaked chat: NY Times",
+     "summary": "Critics of the artificial intelligence industry expressed outrage after leaked audio revealed Alexandr Wang, chief AI officer at Meta, disparaged human intelligence and predicted mass worker displacement due to products he is developing. As The New York Times reported on Tuesday, Wang this past summ"
     },
     {
      "outlet": "Slashdot",
@@ -1276,14 +1295,9 @@
      "summary": "An anonymous reader quotes a report from The New York Times: In recent months, Mark Zuckerberg, the co-founder and chief executive of Meta, has repeatedly argued that the leading artificial intelligence labs should work to empower human workers rather than replace them (alternative source). But at a"
     },
     {
-     "outlet": "Euronews",
-     "headline": "Meta's AI chief apologises for offensive remarks at private event",
-     "summary": "Alexandr Wang has apologised for using a derogatory term during a discussion about artificial intelligence and its potential to outperform humans."
-    },
-    {
-     "outlet": "TechCrunch",
-     "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+     "outlet": "The Verge",
+     "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such"
     },
     {
      "outlet": "Business Insider",
@@ -1291,24 +1305,25 @@
      "summary": "Both critics and defenders have weighed in on Meta exec Alexandr Wang's comments, which included the R-word."
     },
     {
-     "outlet": "The Verge",
-     "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such"
+     "outlet": "TechCrunch",
+     "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
     },
     {
-     "outlet": "Asia Times",
-     "headline": "Meta AI boss Wang called humans ‘stupid’ in leaked chat: NY Times",
-     "summary": "Critics of the artificial intelligence industry expressed outrage after leaked audio revealed Alexandr Wang, chief AI officer at Meta, disparaged human intelligence and predicted mass worker displacement due to products he is developing. As The New York Times reported on Tuesday, Wang this past summ"
+     "outlet": "BBC World",
+     "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+     "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+    },
+    {
+     "outlet": "Fortune",
+     "headline": "Meta’s AI chief Alexandr Wang says he’s about ‘empowering individuals.’ The leaked tape where he says ‘humans are so stupid’ says otherwise",
+     "summary": ""
     }
    ],
    "headlines": [
     {
      "title": "Backlash against Meta chief who called humans 'retards' and said they would be eclipsed by technology",
      "credit": "Daily Mail"
-    },
-    {
-     "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-     "credit": "Engadget"
     },
     {
      "title": "Meta AI boss Wang called humans ‘stupid’ in leaked chat: NY Times",
@@ -1320,13 +1335,13 @@
      "hard_to_open": true
     },
     {
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "credit": "The Verge"
+    },
+    {
      "title": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
      "credit": "Business Insider",
      "hard_to_open": true
-    },
-    {
-     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-     "credit": "The Verge"
     },
     {
      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -1339,224 +1354,175 @@
     {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
      "credit": "TechCrunch"
-    },
-    {
-     "title": "Meta's AI chief apologises for offensive remarks at private event",
-     "credit": "Euronews"
     }
    ]
   },
   {
-   "id": "45fefad3",
-   "title": "SpaceX accused of training AI model on Anthropic's Claude",
-   "credit": "Semafor",
+   "id": "3dc5df32",
+   "title": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1",
+   "credit": "Reuters",
    "reach": 8,
    "section": "tech",
-   "age": 5.7,
+   "age": 6.4,
    "coverage": [
     {
-     "outlet": "Semafor",
-     "headline": "SpaceX accused of training AI model on Anthropic's Claude",
-     "summary": "Anthropic suspended access to its models at SpaceX last month after determining that Elon Musk’s engineers were training their AI on Claude in a practice known as distillation, The New York Times reported."
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-     "summary": "Using one A.I. model’s answers to train another, known as “distillation,” has become a widespread tech industry practice. But most companies’ terms of service prohibit it."
-    },
-    {
-     "outlet": "Mediaite",
-     "headline": "‘Worst Piece of Sh*t Rag’: Musk Unloads on NYT After Report Alleges His Engineers Got Caught Copying Rival AI",
-     "summary": "“NY Times is truly the worst piece of sh*t rag that has ever blighted the face of this Earth,” Musk wrote on X. “It deserves negative credibility.” The post ‘Worst Piece of Sh*t Rag’: Musk Unloads on NYT After Report Alleges His Engineers Got Caught Copying Rival AI first appeared on Mediaite ."
-    },
-    {
-     "outlet": "Business Insider",
-     "headline": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
-     "summary": "Elon Musk said a \"dispute\" between his companies and Anthropic was quickly resolved and that his relationship with the rival AI company is positive."
+     "outlet": "Reuters",
+     "headline": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1",
+     "summary": "Jonathan Stempel / Reuters : A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 — A federal judge on Wednesday rejected requests by Google (GOOGL.O), Meta Platforms (META.O) and TikTok to block"
     },
     {
      "outlet": "Yahoo Finance",
-     "headline": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+     "headline": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims",
      "summary": ""
     },
     {
-     "outlet": "Electrek",
-     "headline": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-     "summary": "Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train Grok. The report doesn’t accuse Tesla’s engineers of doing anything wrong. They "
+     "outlet": "Axios",
+     "headline": "Snap joins Meta in striking historic social media settlement over child safety",
+     "summary": "Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit . Why it matters : The historic agreement will force the tech platform to make notable changes to its products and features, which state officials argu"
     },
     {
      "outlet": "Engadget",
-     "headline": "SpaceX reportedly used Anthropic's AI models to train Grok",
-     "summary": ""
+     "headline": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+     "summary": "It's also making some changes to the platform, like a default seven-day chat retention period for teens."
+    },
+    {
+     "outlet": "DW",
+     "headline": "Snap faces multimillion-dollar payout over youth addiction claims",
+     "summary": "Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a teen social media addiction lawsuit. The agreement includes daily screen time limits and stronger parental controls."
+    },
+    {
+     "outlet": "The Verge",
+     "headline": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+     "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 s"
+    },
+    {
+     "outlet": "Daily Caller",
+     "headline": "Snapchat To Pay Up To $500 Million Over Claims It Endangered Kids, States Announce",
+     "summary": "Photo by Matt Cardy/Getty Images"
+    },
+    {
+     "outlet": "BBC World",
+     "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
     }
    ],
    "headlines": [
     {
-     "title": "SpaceX accused of training AI model on Anthropic's Claude",
-     "credit": "Semafor"
-    },
-    {
-     "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-     "credit": "Electrek"
-    },
-    {
-     "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-     "credit": "Yahoo Finance",
-     "hard_to_open": true
-    },
-    {
-     "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-     "credit": "Engadget"
-    },
-    {
-     "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
-     "credit": "Business Insider",
-     "hard_to_open": true
-    },
-    {
-     "title": "‘Worst Piece of Sh*t Rag’: Musk Unloads on NYT After Report Alleges His Engineers Got Caught Copying Rival AI",
-     "credit": "Mediaite"
-    }
-   ]
-  },
-  {
-   "id": "65e37560",
-   "title": "Federal Reserve meeting minutes point to more rate hikes",
-   "credit": "The Hill",
-   "reach": 5,
-   "section": "tech",
-   "age": 5.3,
-   "coverage": [
-    {
-     "outlet": "The Hill",
-     "headline": "Federal Reserve meeting minutes point to more rate hikes",
-     "summary": "{beacon} Business & Economy Business & Economy The Big Story Federal Reserve meeting minutes point to more rate hikes Federal Open Market Committee (FOMC) officials are broadly supportive of additional interest rate hikes to contain inflation, their latest meeting minutes show. © Mark Schiefelbein, "
-    },
-    {
-     "outlet": "Reuters",
-     "headline": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-     "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Reuters Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 Yahoo Finance Key questions facing the Federal Reserve in 2027, from inflation to interest rates CBS News Fed offic"
-    },
-    {
-     "outlet": "Financial Times",
-     "headline": "US stocks slip after Fed minutes hint at further rate rises",
-     "summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading"
-    },
-    {
-     "outlet": "MarketWatch",
-     "headline": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-     "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices."
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "headline": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Federal Reserve meeting minutes point to more rate hikes",
-     "credit": "The Hill"
-    },
-    {
-     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+     "title": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1",
      "credit": "Reuters",
      "hard_to_open": true
     },
     {
-     "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-     "credit": "MarketWatch",
+     "title": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims",
+     "credit": "Yahoo Finance",
      "hard_to_open": true
     },
     {
-     "title": "US stocks slip after Fed minutes hint at further rate rises",
+     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "credit": "BBC World"
+    },
+    {
+     "title": "Snap joins Meta in striking historic social media settlement over child safety",
+     "credit": "Axios"
+    },
+    {
+     "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+     "credit": "Engadget"
+    },
+    {
+     "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+     "credit": "The Verge"
+    },
+    {
+     "title": "Snap faces multimillion-dollar payout over youth addiction claims",
+     "credit": "DW"
+    },
+    {
+     "title": "Snapchat To Pay Up To $500 Million Over Claims It Endangered Kids, States Announce",
+     "credit": "Daily Caller"
+    }
+   ]
+  },
+  {
+   "id": "fd6badb6",
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "credit": "Reuters",
+   "reach": 2,
+   "section": "tech",
+   "age": 0.2,
+   "coverage": [
+    {
+     "outlet": "Reuters",
+     "headline": "Trump imposes 15% tariff on refined copper imports from January 1",
+     "summary": ""
+    },
+    {
+     "outlet": "Financial Times",
+     "headline": "Copper jumps after Trump imposes new tariff",
+     "summary": "15% levy on refined metal to take effect in January"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "Copper jumps after Trump imposes new tariff",
      "credit": "Financial Times",
      "hard_to_open": true
     }
    ]
   },
   {
-   "id": "1500e510",
-   "title": "Google closes in on Nvidia in AI chips as Microsoft seeks alternatives",
-   "credit": "Times of India",
-   "reach": 4,
+   "id": "60681a4a",
+   "title": "AI in 2027: What experts and investment banks predict",
+   "credit": "Al Jazeera",
+   "reach": 2,
    "section": "tech",
-   "age": 1.4,
+   "age": 0.3,
    "coverage": [
     {
-     "outlet": "Times of India",
-     "headline": "Google closes in on Nvidia in AI chips as Microsoft seeks alternatives",
-     "summary": "Nvidia faces competition from Google as major customers explore alternatives to its artificial intelligence chips. Google reportedly expects TPU production to match Nvidia's chip output next year, according to sources. Meta reportedly secured much of Google's 2027 chip capacity, while OpenAI and Ant"
+     "outlet": "Al Jazeera",
+     "headline": "AI in 2027: What experts and investment banks predict",
+     "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats."
     },
     {
-     "outlet": "Yahoo Finance",
-     "headline": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-     "summary": ""
-    },
-    {
-     "outlet": "TechCrunch",
-     "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-    },
-    {
-     "outlet": "The Verge",
-     "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-     "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc"
+     "outlet": "Marginal Revolution",
+     "headline": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
+     "summary": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There is a lot to think about. >For example, when I first used AI for research, I had ["
     }
    ],
    "headlines": [
     {
-     "title": "Google closes in on Nvidia in AI chips as Microsoft seeks alternatives",
-     "credit": "Times of India"
+     "title": "AI in 2027: What experts and investment banks predict",
+     "credit": "Al Jazeera"
     },
     {
-     "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-     "credit": "Yahoo Finance",
-     "hard_to_open": true
-    },
-    {
-     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-     "credit": "The Verge"
-    },
-    {
-     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-     "credit": "TechCrunch"
+     "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
+     "credit": "Marginal Revolution"
     }
    ]
   },
   {
-   "id": "a6770e44",
-   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-   "credit": "MarketWatch",
-   "reach": 2,
+   "id": "23b8f608",
+   "title": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025",
+   "credit": "Financial Times",
+   "reach": 1,
    "section": "tech",
-   "age": 5.5,
+   "age": 0.4,
    "coverage": [
     {
-     "outlet": "MarketWatch",
-     "headline": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-     "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected"
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "headline": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
-     "summary": ""
+     "outlet": "Financial Times",
+     "headline": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025",
+     "summary": "Kieran Smith / Financial Times : FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 — Rising memory chip prices hit manufacturers in low-cost handset market — Chinese smartphone makers are los"
     }
    ],
    "headlines": [
     {
-     "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-     "credit": "MarketWatch",
-     "hard_to_open": true
-    },
-    {
-     "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
-     "credit": "Yahoo Finance",
+     "title": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025",
+     "credit": "Financial Times",
      "hard_to_open": true
     }
    ]
@@ -1567,7 +1533,7 @@
    "credit": "BBC World",
    "reach": 6,
    "section": "culture",
-   "age": 2.9,
+   "age": 4.9,
    "coverage": [
     {
      "outlet": "BBC World",
@@ -1629,12 +1595,53 @@
    ]
   },
   {
+   "id": "14a3b555",
+   "title": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+   "credit": "ESPN",
+   "reach": 3,
+   "section": "culture",
+   "age": 1.3,
+   "coverage": [
+    {
+     "outlet": "ESPN",
+     "headline": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+     "summary": ""
+    },
+    {
+     "outlet": "New York Post",
+     "headline": "Anthony Davis spotted at Warriors-Rockets game after blockbuster trade",
+     "summary": "Anthony Davis isn’t officially a Warrior yet, but he has made his arrival in Golden State."
+    },
+    {
+     "outlet": "The Ringer",
+     "headline": "Emergency Pod! Anthony Davis Traded to Golden State, Draymond to the Wizards!",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+     "credit": "ESPN",
+     "hard_to_open": true
+    },
+    {
+     "title": "Anthony Davis spotted at Warriors-Rockets game after blockbuster trade",
+     "credit": "New York Post"
+    },
+    {
+     "title": "Emergency Pod! Anthony Davis Traded to Golden State, Draymond to the Wizards!",
+     "credit": "The Ringer",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
    "id": "87983054",
    "title": "Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More",
    "credit": "Variety",
    "reach": 4,
    "section": "culture",
-   "age": 6.0,
+   "age": 8.0,
    "coverage": [
     {
      "outlet": "Variety",
@@ -1678,118 +1685,51 @@
    ]
   },
   {
-   "id": "4229df5b",
-   "title": "Fragments of the Year Just Past",
-   "credit": "National Catholic Register",
-   "reach": 2,
-   "section": "culture",
-   "age": 16.1,
-   "coverage": [
-    {
-     "outlet": "National Catholic Register",
-     "headline": "Fragments of the Year Just Past",
-     "summary": "COMMENTARY: Just a few matters that require attention before ushering in the new year."
-    },
-    {
-     "outlet": "First Things",
-     "headline": "Fragments of the Year Just Past",
-     "summary": "This being my last weekly column of 2026, a few previously unremarked matters require attention. Mourning two great churchmen. Catholicism lost two of its noblest elders when Cardinal Camillo... The post Fragments of the Year Just Past appeared first on First Things ."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Fragments of the Year Just Past",
-     "credit": "National Catholic Register"
-    }
-   ]
-  },
-  {
-   "id": "ce83f696",
-   "title": "Trump vows to 'free Cuba' as Pope Leo calls for US restraint",
-   "credit": "Daily Mail",
+   "id": "92abd072",
+   "title": "3 takeaways from Utah’s CFP quarterfinal win over Miami in the Fiesta Bowl",
+   "credit": "Deseret News",
    "reach": 4,
    "section": "culture",
-   "age": 2.9,
+   "age": 0.3,
    "coverage": [
     {
-     "outlet": "Daily Mail",
-     "headline": "Trump vows to 'free Cuba' as Pope Leo calls for US restraint",
+     "outlet": "Deseret News",
+     "headline": "3 takeaways from Utah’s CFP quarterfinal win over Miami in the Fiesta Bowl",
+     "summary": "The undefeated streak lives on for Utah. The No. 2 Utes found their offense in the second half Wednesday at the Fiesta Bowl in Glendale, Arizona, and rolled their way to a 35-18 win over No. 7 Miami. With the win, the 14-0 Utes will head to the College Football Playoff semifinals at the Sugar Bowl o"
+    },
+    {
+     "outlet": "ESPN",
+     "headline": "Utah 35-18 Miami (Dec 30, 2026) Game Recap",
      "summary": ""
     },
     {
-     "outlet": "CBS News",
-     "headline": "Pope calls for talks between Cuba and U.S.",
-     "summary": "\"The welfare of the Cuban people must be at the center of all considerations and must guide every decision,\" Pope Leo XIV said."
+     "outlet": "Fox News",
+     "headline": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
+     "summary": "Wayshawn Parker's 85-yard touchdown run flipped the Vrbo Fiesta Bowl, as Utah scored four straight second-half touchdowns to stay undefeated at 14-0."
     },
     {
-     "outlet": "America Magazine",
-     "headline": "Pope Leo urges US, Cuba to put Cuban people’s well-being first following missile strike",
-     "summary": "Pope Leo XIV speaks to pilgrims and visitors gathered for his weekly general audience in the Paul VI Hall at the Vatican Dec. 30, 2026. \" data-large-file=\"https://i0.wp.com/www.americamagazine.org/wp-content/uploads/2026/12/20261230T1000-WEDNESDAY-AUDIENCE-FULL-TEXT-DEC-30-2026-1833084-scaled.jpg?fi"
-    },
-    {
-     "outlet": "CBC World",
-     "headline": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-     "summary": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation."
+     "outlet": "New York Post",
+     "headline": "Utah comes alive in second half to roll past Miami, advance to CFP semis",
+     "summary": "Devon Dampier accounted for three second-half touchdowns and Utah advanced to the College Football Playoff semifinals with a 35–18 win over Miami."
     }
    ],
    "headlines": [
     {
-     "title": "Trump vows to 'free Cuba' as Pope Leo calls for US restraint",
-     "credit": "Daily Mail"
+     "title": "3 takeaways from Utah’s CFP quarterfinal win over Miami in the Fiesta Bowl",
+     "credit": "Deseret News"
     },
     {
-     "title": "Pope calls for talks between Cuba and U.S.",
-     "credit": "CBS News"
+     "title": "Utah 35-18 Miami (Dec 30, 2026) Game Recap",
+     "credit": "ESPN",
+     "hard_to_open": true
     },
     {
-     "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-     "credit": "CBC World"
+     "title": "Utah comes alive in second half to roll past Miami, advance to CFP semis",
+     "credit": "New York Post"
     },
     {
-     "title": "Pope Leo urges US, Cuba to put Cuban people’s well-being first following missile strike",
-     "credit": "America Magazine"
-    }
-   ]
-  },
-  {
-   "id": "2a4de750",
-   "title": "2026: Stories of the Year",
-   "credit": "National Catholic Register",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.1,
-   "coverage": [
-    {
-     "outlet": "National Catholic Register",
-     "headline": "2026: Stories of the Year",
-     "summary": "From the apostolic journeys of Pope Leo XIV and the rise of Catholic hubs to the promises and perils of AI and the beatification of Blessed Fulton Sheen, it’s been quite a year in Catholic news. The Register has been there every day, covering it all. But is there one story that stays with you as 202"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "2026: Stories of the Year",
-     "credit": "National Catholic Register"
-    }
-   ]
-  },
-  {
-   "id": "b6ec65b4",
-   "title": "How psychotherapy lost its mind",
-   "credit": "UnHerd",
-   "reach": 1,
-   "section": "culture",
-   "age": 4.2,
-   "coverage": [
-    {
-     "outlet": "UnHerd",
-     "headline": "How psychotherapy lost its mind",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "How psychotherapy lost its mind",
-     "credit": "UnHerd"
+     "title": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
+     "credit": "Fox News"
     }
    ]
   },
@@ -1799,7 +1739,7 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 15.4,
+   "age": 17.4,
    "coverage": [
     {
      "outlet": "Catholic News Agency",
@@ -1815,12 +1755,125 @@
    ]
   },
   {
+   "id": "2a4de750",
+   "title": "2026: Stories of the Year",
+   "credit": "National Catholic Register",
+   "reach": 1,
+   "section": "culture",
+   "age": 5.1,
+   "coverage": [
+    {
+     "outlet": "National Catholic Register",
+     "headline": "2026: Stories of the Year",
+     "summary": "From the apostolic journeys of Pope Leo XIV and the rise of Catholic hubs to the promises and perils of AI and the beatification of Blessed Fulton Sheen, it’s been quite a year in Catholic news. The Register has been there every day, covering it all. But is there one story that stays with you as 202"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "2026: Stories of the Year",
+     "credit": "National Catholic Register"
+    }
+   ]
+  },
+  {
+   "id": "7e367429",
+   "title": "Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ",
+   "credit": "National Catholic Register",
+   "reach": 2,
+   "section": "culture",
+   "age": 8.8,
+   "coverage": [
+    {
+     "outlet": "National Catholic Register",
+     "headline": "Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ",
+     "summary": "The late cardinal ‘now shares fully into the incorporation of the Paschal mystery of Jesus,’ Cardinal Timothy Dolan said at his funeral Mass on Dec. 30."
+    },
+    {
+     "outlet": "Catholic News Agency",
+     "headline": "Laid to rest in Philadelphia, Cardinal Rigali hailed as ‘genuine Churchman’ fully devoted to Christ",
+     "summary": "The late cardinal “now shares fully into the incorporation of the paschal mystery of Jesus,” Cardinal Timothy Dolan said at his funeral Mass on Dec. 30."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ",
+     "credit": "National Catholic Register"
+    }
+   ]
+  },
+  {
+   "id": "4cbfcfa6",
+   "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+   "credit": "CBS News",
+   "reach": 2,
+   "section": "domestic",
+   "age": 1.4,
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "headline": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+     "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family."
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+     "summary": "Marco Rubio warned Raúl Castro's grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+     "credit": "Fox News"
+    }
+   ]
+  },
+  {
+   "id": "e03152c6",
+   "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+   "credit": "PBS NewsHour",
+   "reach": 3,
+   "section": "domestic",
+   "age": 7.7,
+   "coverage": [
+    {
+     "outlet": "PBS NewsHour",
+     "headline": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+     "summary": "Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children, becoming the latest social media company this year to face financial consequences over the safety of young users."
+    },
+    {
+     "outlet": "Washington Sun",
+     "headline": "Snap Settles With Dozens of States as Social Media Faces Pushback From Parents and Lawmakers",
+     "summary": ""
+    },
+    {
+     "outlet": "AP News",
+     "headline": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+     "credit": "PBS NewsHour"
+    },
+    {
+     "title": "Snap Settles With Dozens of States as Social Media Faces Pushback From Parents and Lawmakers",
+     "credit": "Washington Sun",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
    "id": "12fd598d",
    "title": "Democrat-Led Congress Will Push Medicare for All in New Year",
    "credit": "Breitbart",
    "reach": 2,
    "section": "domestic",
-   "age": 6.3,
+   "age": 8.2,
    "coverage": [
     {
      "outlet": "Breitbart",
@@ -1845,316 +1898,261 @@
    ]
   },
   {
-   "id": "2eae23c3",
-   "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-   "credit": "PBS NewsHour",
+   "id": "e2aaa997",
+   "title": "A Win for America's Veterans Heading Into 2027",
+   "credit": "Hot Air",
    "reach": 2,
    "section": "domestic",
-   "age": 6.6,
-   "coverage": [
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-     "summary": "Texas, the hottest data center market in the United States, is about to test whether the construction boom will continue after voters around the U.S. elected governors promising tougher regulations and artificial intelligence giants keep spending more."
-    },
-    {
-     "outlet": "Washington Monthly",
-     "headline": "Democratic Governors Face a Data Center Tightrope",
-     "summary": "Can they deliver restrictions tough enough to satisfy voters without tanking the economy? The post Democratic Governors Face a Data Center Tightrope appeared first on Washington Monthly ."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Democratic Governors Face a Data Center Tightrope",
-     "credit": "Washington Monthly"
-    }
-   ]
-  },
-  {
-   "id": "e6aff46f",
-   "title": "Wisconsin Supreme Court will pause decision in gerrymander case until Dems can propose a new map next year",
-   "credit": "Democracy Docket",
-   "reach": 2,
-   "section": "domestic",
-   "age": 0.3,
-   "coverage": [
-    {
-     "outlet": "Democracy Docket",
-     "headline": "Wisconsin Supreme Court will pause decision in gerrymander case until Dems can propose a new map next year",
-     "summary": "Brentin Mock / Democracy Docket : Wisconsin Supreme Court will pause decision in gerrymander case until Dems can propose a new map next year — Wisconsin Democrat lawmakers can draw a new congressional map next year to cancel out the current map rigged to help Republicans, the state's Supreme Court r"
-    },
-    {
-     "outlet": "Washington Sun",
-     "headline": "Wisconsin Court Gives Democrats a Chance to Redraw the State’s Congressional Map",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Wisconsin Supreme Court will pause decision in gerrymander case until Dems can propose a new map next year",
-     "credit": "Democracy Docket"
-    },
-    {
-     "title": "Wisconsin Court Gives Democrats a Chance to Redraw the State’s Congressional Map",
-     "credit": "Washington Sun",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "b8aba673",
-   "title": "NYC officials on high alert before New Year's Eve in Times Square",
-   "credit": "CBS News",
-   "reach": 2,
-   "section": "domestic",
-   "age": 3.7,
-   "coverage": [
-    {
-     "outlet": "CBS News",
-     "headline": "NYC officials on high alert before New Year's Eve in Times Square",
-     "summary": "One of the world's largest and most complex security operations is underway, underground, ahead of New Year's Eve in Times Square. Matt Gutman has the details on subway safety efforts."
-    },
-    {
-     "outlet": "Al-Monitor",
-     "headline": "New York increases Times Square New Year's Eve security amid overseas conflicts",
-     "summary": "By Maria Tsvetkova NEW YORK, Dec 30 (Reuters) - New York City officials announced heightened counter-terrorism measures for the iconic New Year's Eve celebrations in Times Square, citing the US military campaign in Iran as hundreds of thousands are expected to gather in Midtown Manhattan. The six-ho"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "NYC officials on high alert before New Year's Eve in Times Square",
-     "credit": "CBS News"
-    },
-    {
-     "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
-     "credit": "Al-Monitor"
-    }
-   ]
-  },
-  {
-   "id": "6d05d9f9",
-   "title": "Georgia gets first national park, thanks to redesignation",
-   "credit": "Washington Times",
-   "reach": 2,
-   "section": "domestic",
-   "age": 3.1,
-   "coverage": [
-    {
-     "outlet": "Washington Times",
-     "headline": "Georgia gets first national park, thanks to redesignation",
-     "summary": ""
-    },
-    {
-     "outlet": "Washington Post",
-     "headline": "Georgia gets its first national park",
-     "summary": "Ocmulgee Mounds National Park has been the site of human activity for some 12,000 years."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Georgia gets first national park, thanks to redesignation",
-     "credit": "Washington Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Georgia gets its first national park",
-     "credit": "Washington Post",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "1e6b3f29",
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "credit": "BBC World",
-   "reach": 3,
-   "section": "international",
-   "age": 0.1,
-   "coverage": [
-    {
-     "outlet": "BBC World",
-     "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-    },
-    {
-     "outlet": "The Hindu",
-     "headline": "Drone attack on Sudan near Ethiopia border kills cameraman",
-     "summary": "The RSF and Sudan's army have been at war since April 2023"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "headline": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
-     "summary": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
-     "credit": "Al Jazeera"
-    }
-   ]
-  },
-  {
-   "id": "8e34a9ec",
-   "title": "Millions of Brazilians swelter under suffocating heatwave",
-   "credit": "Le Monde",
-   "reach": 2,
-   "section": "international",
-   "age": 5.2,
-   "coverage": [
-    {
-     "outlet": "Le Monde",
-     "headline": "Millions of Brazilians swelter under suffocating heatwave",
-     "summary": "Temperatures between 5°C and 7°C above seasonal averages are expected to persist until January 7. The phenomenon, caused by an atmospheric blockage, is being amplified by climate change and the El Niño weather pattern."
-    },
-    {
-     "outlet": "Euronews",
-     "headline": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
-     "summary": "Several districts of the Brazilian city are facing power cuts lasting for hours - including Leme and Copacabana - as traders report heavy losses just as the city fills up for New Year."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Millions of Brazilians swelter under suffocating heatwave",
-     "credit": "Le Monde",
-     "hard_to_open": true
-    },
-    {
-     "title": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
-     "credit": "Euronews"
-    }
-   ]
-  },
-  {
-   "id": "d926da25",
-   "title": "Oil prices rise 2.4% as Houthis claim fresh attacks on Saudi targets",
-   "credit": "Times of India",
-   "reach": 3,
-   "section": "international",
    "age": 0.6,
    "coverage": [
     {
-     "outlet": "Times of India",
-     "headline": "Oil prices rise 2.4% as Houthis claim fresh attacks on Saudi targets",
-     "summary": "Oil prices rose after Houthi attacks on Saudi targets intensified concerns about energy infrastructure. Brent crude and US WTI futures both gained 2.4% in early Thursday trading. Riyadh issued a danger alert after Houthis urged evacuation from Al Majdoul Tower. The escalation, linked to the US-Israe"
+     "outlet": "Hot Air",
+     "headline": "A Win for America's Veterans Heading Into 2027",
+     "summary": "As the year comes to a close, Americans for Prosperity and its sister organization, Concerned Veterans for America, secured another legislative victory when President Trump signed the Take Care of America's Veterans Act into law on December 28. AFP's Katelyn Bledsoe recently joined Mike Gallagher to"
     },
     {
-     "outlet": "The Hindu",
-     "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-     "summary": "Saudi authorities on Thursday issued ‌an alert of potential danger, after a ‌Houthi ⁠warning urged people to immediately evacuate ⁠Al Majdoul Tower in Riyadh"
-    },
-    {
-     "outlet": "Reuters",
-     "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-     "summary": ""
+     "outlet": "RedState",
+     "headline": "A Win for America's Veterans Heading Into 2027",
+     "summary": "As the year comes to a close, Americans for Prosperity and its sister organization, Concerned Veterans for America, secured another legislative victory when President Trump signed the Take Care of America's Veterans Act into law on December 28. AFP's Katelyn Bledsoe recently joined Mike Gallagher to"
     }
    ],
    "headlines": [
     {
-     "title": "Oil prices rise 2.4% as Houthis claim fresh attacks on Saudi targets",
-     "credit": "Times of India"
-    },
-    {
-     "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-     "credit": "The Hindu",
-     "hard_to_open": true
+     "title": "A Win for America's Veterans Heading Into 2027",
+     "credit": "Hot Air"
     }
    ]
   },
   {
-   "id": "6baadaca",
-   "title": "Syria receives bodies of six men killed by Israel near Golan Heights",
-   "credit": "Middle East Eye",
+   "id": "24b18b3b",
+   "title": "No, China is not taking Cuba strikes as a cue to attack Taiwan",
+   "credit": "Responsible Statecraft",
    "reach": 2,
-   "section": "international",
-   "age": 5.6,
+   "section": "domestic",
+   "age": 11.6,
    "coverage": [
     {
-     "outlet": "Middle East Eye",
-     "headline": "Syria receives bodies of six men killed by Israel near Golan Heights",
-     "summary": "Syria receives bodies of six men killed by Israel near Golan Heights Syria received on Wednesday the bodies of six men killed by Israeli forces earlier this month, with the Israeli army confirming the handover. On 4 December, the Israeli military announced the operation in its self-declared “securit"
-    },
-    {
-     "outlet": "Times of Israel",
-     "headline": "2 reported killed in Israeli airstrike in central Gaza",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Syria receives bodies of six men killed by Israel near Golan Heights",
-     "credit": "Middle East Eye"
-    },
-    {
-     "title": "2 reported killed in Israeli airstrike in central Gaza",
-     "credit": "Times of Israel",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "8fd10500",
-   "title": "FlyDubai Co-Pilot to Stand Trial on Terrorism Charges",
-   "credit": "Newsmax",
-   "reach": 2,
-   "section": "international",
-   "age": 4.5,
-   "coverage": [
-    {
-     "outlet": "Newsmax",
-     "headline": "FlyDubai Co-Pilot to Stand Trial on Terrorism Charges",
-     "summary": ""
+     "outlet": "Responsible Statecraft",
+     "headline": "No, China is not taking Cuba strikes as a cue to attack Taiwan",
+     "summary": "Yesterday, the New York Times ran a story discussing the possible implications of the U.S. attack on Cuba for China’s willingness to employ force against Taiwan. Such a linkage seems logical to some, but is in reality pure speculation based on few if any facts. Taiwan's relation to China is entirely"
     },
     {
      "outlet": "NBC News",
-     "headline": "Flydubai co-pilot faces trial after attacking captain with axe in 9/11-style suicide plot",
-     "summary": "Flydubai co-pilot faces trial after attacking captain with axe in 9/11-style suicide plot NBC News FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv The New York Times Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges BBC UAE orders terror char"
+     "headline": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+     "summary": "BEIJING — China’s top diplomat on Tuesday hailed a “historic and landmark year” in U.S.-China relations, as President Donald Trump’s comments on Taiwan signal a possible shift in longtime U.S. policy on the Beijing-claimed island."
     }
    ],
    "headlines": [
     {
-     "title": "FlyDubai Co-Pilot to Stand Trial on Terrorism Charges",
-     "credit": "Newsmax",
-     "hard_to_open": true
+     "title": "No, China is not taking Cuba strikes as a cue to attack Taiwan",
+     "credit": "Responsible Statecraft"
     },
     {
-     "title": "Flydubai co-pilot faces trial after attacking captain with axe in 9/11-style suicide plot",
-     "credit": "NBC News",
-     "hard_to_open": true
+     "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+     "credit": "NBC News"
     }
    ]
   },
   {
-   "id": "ed135b8e",
-   "title": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
-   "credit": "Slashdot",
+   "id": "9b67ee5b",
+   "title": "China's factory slump persists in December as demand sags",
+   "credit": "Reuters",
    "reach": 2,
-   "section": "tech",
-   "age": 0.7,
+   "section": "international",
+   "age": 2.8,
    "coverage": [
     {
-     "outlet": "Slashdot",
-     "headline": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
-     "summary": "An anonymous reader quotes a report from Crypto Briefing: The National Institute of Standards and Technology (NIST) has issued guidance on how organizations should migrate to post-quantum cryptography. The Cybersecurity and Infrastructure Security Agency published the joint statement together with N"
+     "outlet": "Reuters",
+     "headline": "China's factory slump persists in December as demand sags",
+     "summary": ""
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "China's factory activity contracts for a third straight month",
+     "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction."
     }
    ],
    "headlines": [
     {
-     "title": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
-     "credit": "Slashdot"
+     "title": "China's factory slump persists in December as demand sags",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "China's factory activity contracts for a third straight month",
+     "credit": "CNBC"
+    }
+   ]
+  },
+  {
+   "id": "1dd87d29",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "credit": "CNBC",
+   "reach": 3,
+   "section": "international",
+   "age": 0.5,
+   "coverage": [
+    {
+     "outlet": "CNBC",
+     "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+     "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
+    },
+    {
+     "outlet": "AP News",
+     "headline": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+     "summary": ""
+    },
+    {
+     "outlet": "Semafor",
+     "headline": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
+     "summary": "The Pentagon warned that China’s rapid military buildup was increasing the risk of a showdown with the US over Taiwan but said that recent high-level purges of military leadership could inhibit Beijing’s combat readiness."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+     "credit": "CNBC"
+    },
+    {
+     "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+     "credit": "AP News",
+     "hard_to_open": true
+    },
+    {
+     "title": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
+     "credit": "Semafor"
+    }
+   ]
+  },
+  {
+   "id": "a517b619",
+   "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food",
+   "credit": "The Guardian",
+   "reach": 2,
+   "section": "international",
+   "age": 1.9,
+   "coverage": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food",
+     "summary": "Achol Arok / The Guardian : Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food — Embattled retailer David Jones pauses gift card and reward points redemption after ‘suspected fraudulent activi"
+    },
+    {
+     "outlet": "BBC World",
+     "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food",
+     "credit": "The Guardian"
+    },
+    {
+     "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "credit": "BBC World"
+    }
+   ]
+  },
+  {
+   "id": "c010f924",
+   "title": "Banks strengthen their defences amid wave of year-end cyber attacks",
+   "credit": "Dawn",
+   "reach": 2,
+   "section": "international",
+   "age": 1.8,
+   "coverage": [
+    {
+     "outlet": "Dawn",
+     "headline": "Banks strengthen their defences amid wave of year-end cyber attacks",
+     "summary": "LONDON: Banks in Asia and Europe are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays. The moves this week follow a rise in risks from hackers using advanced AI tools to exploit software vulnerabilities. In China, the country’s biggest banks "
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+     "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Banks strengthen their defences amid wave of year-end cyber attacks",
+     "credit": "Dawn"
+    },
+    {
+     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+     "credit": "CNBC"
+    }
+   ]
+  },
+  {
+   "id": "d3098463",
+   "title": "António Guterres wraps up his 10-year tenure as UN Secretary-General",
+   "credit": "The Hindu",
+   "reach": 3,
+   "section": "international",
+   "age": 0.3,
+   "coverage": [
+    {
+     "outlet": "The Hindu",
+     "headline": "António Guterres wraps up his 10-year tenure as UN Secretary-General",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Antonio Guterres bids farewell as the UN Secretary-General",
+     "summary": ""
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "headline": "António Guterres reflects on decade leading UN and global challenges that remain",
+     "summary": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "António Guterres wraps up his 10-year tenure as UN Secretary-General",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "Antonio Guterres bids farewell as the UN Secretary-General",
+     "credit": "Al Jazeera"
+    },
+    {
+     "title": "António Guterres reflects on decade leading UN and global challenges that remain",
+     "credit": "PBS NewsHour"
+    }
+   ]
+  },
+  {
+   "id": "a6770e44",
+   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "credit": "MarketWatch",
+   "reach": 2,
+   "section": "tech",
+   "age": 7.5,
+   "coverage": [
+    {
+     "outlet": "MarketWatch",
+     "headline": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+     "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "headline": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+     "credit": "MarketWatch",
+     "hard_to_open": true
+    },
+    {
+     "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
     }
    ]
   },
@@ -2164,7 +2162,7 @@
    "credit": "Deseret News",
    "reach": 2,
    "section": "tech",
-   "age": 6.4,
+   "age": 8.4,
    "coverage": [
     {
      "outlet": "Deseret News",
@@ -2189,12 +2187,64 @@
    ]
   },
   {
+   "id": "ed135b8e",
+   "title": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
+   "credit": "Slashdot",
+   "reach": 2,
+   "section": "tech",
+   "age": 2.7,
+   "coverage": [
+    {
+     "outlet": "Slashdot",
+     "headline": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
+     "summary": "An anonymous reader quotes a report from Crypto Briefing: The National Institute of Standards and Technology (NIST) has issued guidance on how organizations should migrate to post-quantum cryptography. The Cybersecurity and Infrastructure Security Agency published the joint statement together with N"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
+     "credit": "Slashdot"
+    }
+   ]
+  },
+  {
+   "id": "65e37560",
+   "title": "Federal Reserve meeting minutes point to more rate hikes",
+   "credit": "The Hill",
+   "reach": 2,
+   "section": "tech",
+   "age": 7.3,
+   "coverage": [
+    {
+     "outlet": "The Hill",
+     "headline": "Federal Reserve meeting minutes point to more rate hikes",
+     "summary": "{beacon} Business & Economy Business & Economy The Big Story Federal Reserve meeting minutes point to more rate hikes Federal Open Market Committee (FOMC) officials are broadly supportive of additional interest rate hikes to contain inflation, their latest meeting minutes show. © Mark Schiefelbein, "
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "headline": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Federal Reserve meeting minutes point to more rate hikes",
+     "credit": "The Hill"
+    },
+    {
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
    "id": "36434ec4",
    "title": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue",
    "credit": "Fortune",
    "reach": 2,
    "section": "tech",
-   "age": 11.5,
+   "age": 13.5,
    "coverage": [
     {
      "outlet": "Fortune",
@@ -2220,89 +2270,12 @@
    ]
   },
   {
-   "id": "2518023a",
-   "title": "How to install Anubis on SteamOS",
-   "credit": "Lobsters",
-   "reach": 2,
-   "section": "tech",
-   "age": 5.0,
-   "coverage": [
-    {
-     "outlet": "Lobsters",
-     "headline": "How to install Anubis on SteamOS",
-     "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 72 # Comments: 30"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "How to install Anubis on SteamOS",
-     "credit": "Lobsters"
-    }
-   ]
-  },
-  {
-   "id": "c7bf3d2c",
-   "title": "SpaceX unveils plans to sling satellites at the the Moon",
-   "credit": "The Register",
-   "reach": 2,
-   "section": "tech",
-   "age": 12.8,
-   "coverage": [
-    {
-     "outlet": "The Register",
-     "headline": "SpaceX unveils plans to sling satellites at the the Moon",
-     "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon"
-    },
-    {
-     "outlet": "Slashdot",
-     "headline": "SpaceX Plans 'Lunarlink' Satellite Network Around Moon",
-     "summary": "SpaceX is seeking U.S. approval for a constellation of 605 satellites called Lunarlink that would provide connectivity on the lunar surface and in the space between Earth and the moon. The company compared using Lunarlink on the moon to using its Starlink satellite internet service on Earth. Reuters"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "SpaceX unveils plans to sling satellites at the the Moon",
-     "credit": "The Register"
-    },
-    {
-     "title": "SpaceX Plans 'Lunarlink' Satellite Network Around Moon",
-     "credit": "Slashdot"
-    }
-   ]
-  },
-  {
-   "id": "7e367429",
-   "title": "Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ",
-   "credit": "National Catholic Register",
-   "reach": 2,
-   "section": "culture",
-   "age": 6.8,
-   "coverage": [
-    {
-     "outlet": "National Catholic Register",
-     "headline": "Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ",
-     "summary": "The late cardinal ‘now shares fully into the incorporation of the Paschal mystery of Jesus,’ Cardinal Timothy Dolan said at his funeral Mass on Dec. 30."
-    },
-    {
-     "outlet": "Catholic News Agency",
-     "headline": "Laid to rest in Philadelphia, Cardinal Rigali hailed as ‘genuine Churchman’ fully devoted to Christ",
-     "summary": "The late cardinal “now shares fully into the incorporation of the paschal mystery of Jesus,” Cardinal Timothy Dolan said at his funeral Mass on Dec. 30."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ",
-     "credit": "National Catholic Register"
-    }
-   ]
-  },
-  {
    "id": "72653fd4",
    "title": "49ers’ dominance of NFL this season reflected in Pro Bowl selections",
    "credit": "New York Post",
    "reach": 2,
    "section": "culture",
-   "age": 0.2,
+   "age": 2.1,
    "coverage": [
     {
      "outlet": "New York Post",
@@ -2311,7 +2284,7 @@
     },
     {
      "outlet": "ESPN",
-     "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
+     "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
      "summary": ""
     }
    ],
@@ -2321,70 +2294,100 @@
      "credit": "New York Post"
     },
     {
-     "title": "2027 Pro Bowl contract incentives: Who will cash in?",
+     "title": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
      "credit": "ESPN",
      "hard_to_open": true
     }
    ]
   },
   {
-   "id": "fb70678e",
-   "title": "Spanish Cardinal López Romero quits as Rabat Archbishop after sexual assault claims",
-   "credit": "Euronews",
+   "id": "818158b9",
+   "title": "The Sky Ferreira-Charli XCX Demo Accusations: A Complete Timeline",
+   "credit": "Rolling Stone",
    "reach": 2,
    "section": "culture",
-   "age": 12.1,
+   "age": 9.2,
    "coverage": [
     {
-     "outlet": "Euronews",
-     "headline": "Spanish Cardinal López Romero quits as Rabat Archbishop after sexual assault claims",
-     "summary": "At least five women accuse the now-former Archbishop of Rabat of sexual violence and inappropriate behaviour. The cleric denies the allegations."
+     "outlet": "Rolling Stone",
+     "headline": "The Sky Ferreira-Charli XCX Demo Accusations: A Complete Timeline",
+     "summary": "Here's everything that's been said during the back-and-forth between the singers over the Wuthering Heights soundtrack credits"
     },
     {
-     "outlet": "Catholic News Agency",
-     "headline": "Pope Leo XIV accepts Morocco cardinal’s resignation amid abuse investigation",
-     "summary": "Cardinal Cristóbal López Romero stepped away from public ministry in July following allegations of inappropriate behavior toward adult women."
+     "outlet": "Pitchfork",
+     "headline": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
+     "summary": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement"
     }
    ],
    "headlines": [
     {
-     "title": "Spanish Cardinal López Romero quits as Rabat Archbishop after sexual assault claims",
-     "credit": "Euronews"
+     "title": "The Sky Ferreira-Charli XCX Demo Accusations: A Complete Timeline",
+     "credit": "Rolling Stone",
+     "hard_to_open": true
     },
     {
-     "title": "Pope Leo XIV accepts Morocco cardinal’s resignation amid abuse investigation",
-     "credit": "Catholic News Agency"
+     "title": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
+     "credit": "Pitchfork"
     }
    ]
   },
   {
-   "id": "a78a8e6a",
-   "title": "Lions receiver explains surprise reason why he was ‘MNF’ scratch",
-   "credit": "New York Post",
+   "id": "b622c70d",
+   "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+   "credit": "Open Culture",
    "reach": 2,
    "section": "culture",
-   "age": 0.6,
+   "age": 21.2,
    "coverage": [
     {
-     "outlet": "New York Post",
-     "headline": "Lions receiver explains surprise reason why he was ‘MNF’ scratch",
-     "summary": "On Wednesday, Isaac TeSlaa revealed that he indeed violated team rules."
+     "outlet": "Open Culture",
+     "headline": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+     "summary": "Image by The Center for the Study of the Public Domain at Duke University Boundaries between high and low culture are collapsing. Around the world, high financial abstraction coexists with economic struggle on the ground. War impinges on our consciousness in ways we can sense, and ways we can’t. Wes"
     },
     {
-     "outlet": "ESPN",
-     "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-     "summary": ""
+     "outlet": "Smithsonian",
+     "headline": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
+     "summary": "On January 1, copyrights will expire for films, books, songs and artworks from 1931, as well as sound recordings from 1926"
     }
    ],
    "headlines": [
     {
-     "title": "Lions receiver explains surprise reason why he was ‘MNF’ scratch",
-     "credit": "New York Post"
+     "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+     "credit": "Open Culture"
     },
     {
-     "title": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-     "credit": "ESPN",
-     "hard_to_open": true
+     "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
+     "credit": "Smithsonian"
+    }
+   ]
+  },
+  {
+   "id": "b693e325",
+   "title": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
+   "credit": "The Hollywood Reporter",
+   "reach": 2,
+   "section": "culture",
+   "age": 6.2,
+   "coverage": [
+    {
+     "outlet": "The Hollywood Reporter",
+     "headline": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
+     "summary": "The game drew 36 million viewers, while the Bears-Packers game averaged 30.3 million, topping Fox's Seahawks-Rams game, which drew 25.6 million."
+    },
+    {
+     "outlet": "Variety",
+     "headline": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+     "summary": "The Netflix broadcast of the Buffalo Bills’ victory over the Denver Broncos on Christmas Day is officially the most-watched NFL game ever on streaming. According to Netflix, the Bills’ 24-20 comeback victory averaged 36 million US viewers, rising to 40 million viewers when factoring in worldwide str"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
+     "credit": "The Hollywood Reporter"
+    },
+    {
+     "title": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+     "credit": "Variety"
     }
    ]
   },
@@ -2392,9 +2395,9 @@
    "id": "7fe85bdb",
    "title": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
    "credit": "Variety",
-   "reach": 3,
+   "reach": 2,
    "section": "culture",
-   "age": 0.1,
+   "age": 2.1,
    "coverage": [
     {
      "outlet": "Variety",
@@ -2405,11 +2408,6 @@
      "outlet": "The Hollywood Reporter",
      "headline": "Margaret Cho Claims “Very Famous” Producer Offered Her $1 Million to Have Sex",
      "summary": "The comedian opened up about the encounter during season two of Netflix's 'The Later Daters.'"
-    },
-    {
-     "outlet": "New York Post",
-     "headline": "Margaret Cho shockingly claims she turned down $1M offer from ‘very famous’ producer to have sex with him",
-     "summary": ""
     }
    ],
    "headlines": [
@@ -2420,38 +2418,18 @@
     {
      "title": "Margaret Cho Claims “Very Famous” Producer Offered Her $1 Million to Have Sex",
      "credit": "The Hollywood Reporter"
-    },
-    {
-     "title": "Margaret Cho shockingly claims she turned down $1M offer from ‘very famous’ producer to have sex with him",
-     "credit": "New York Post"
     }
    ]
   }
  ],
  "more": [
   {
-   "id": "5223e5a5",
-   "title": "Snapchat To Pay Up To $500 Million Over Claims It Endangered Kids, States Announce",
-   "credit": "Daily Caller",
-   "reach": 7,
-   "section": "tech",
-   "age": 7.3
-  },
-  {
    "id": "f6d00c55",
    "title": "$100K/Month Truth Social Fees for Preferential Access to President's Posts Likely Unconstitutional",
    "credit": "Reason",
    "reach": 6,
    "section": "domestic",
-   "age": 9.8
-  },
-  {
-   "id": "64b37e7d",
-   "title": "Leverkusen building collapse: crews clear debris after eight killed",
-   "credit": "Euronews",
-   "reach": 5,
-   "section": "international",
-   "age": 5.0
+   "age": 11.8
   },
   {
    "id": "106ff6e3",
@@ -2459,7 +2437,23 @@
    "credit": "Semafor",
    "reach": 5,
    "section": "international",
-   "age": 5.8
+   "age": 7.8
+  },
+  {
+   "id": "1a81db23",
+   "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+   "credit": "AP News",
+   "reach": 5,
+   "section": "domestic",
+   "age": 10.9
+  },
+  {
+   "id": "af0e8e39",
+   "title": "Pope Leo urges US, Cuba to put Cuban people’s well-being first following missile strike",
+   "credit": "America Magazine",
+   "reach": 4,
+   "section": "international",
+   "age": 13.9
   },
   {
    "id": "d1763485",
@@ -2467,15 +2461,15 @@
    "credit": "DW",
    "reach": 3,
    "section": "international",
-   "age": 0.5
+   "age": 2.5
   },
   {
-   "id": "18248c60",
-   "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
-   "credit": "South China Morning Post",
+   "id": "9cc97424",
+   "title": "Explosion heard in Saudi capital after Houthis threaten to target skyscraper",
+   "credit": "Times of Israel",
    "reach": 3,
    "section": "international",
-   "age": 0.8
+   "age": 3.2
   },
   {
    "id": "a4891006",
@@ -2483,7 +2477,7 @@
    "credit": "CBC World",
    "reach": 3,
    "section": "international",
-   "age": 14.3
+   "age": 16.3
   },
   {
    "id": "c6d7f30d",
@@ -2491,31 +2485,23 @@
    "credit": "DW",
    "reach": 2,
    "section": "international",
-   "age": 2.7
+   "age": 4.7
   },
   {
-   "id": "f9a4cae4",
-   "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
-   "credit": "Fox News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.8
-  },
-  {
-   "id": "b622c70d",
-   "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
-   "credit": "Open Culture",
+   "id": "6d05d9f9",
+   "title": "Georgia gets first national park, thanks to redesignation",
+   "credit": "Washington Times",
    "reach": 2,
-   "section": "culture",
-   "age": 19.2
+   "section": "domestic",
+   "age": 5.1
   },
   {
-   "id": "9eb42485",
-   "title": "A Handmade Christmas",
-   "credit": "National Catholic Register",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.2
+   "id": "2eae23c3",
+   "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
+   "credit": "PBS NewsHour",
+   "reach": 2,
+   "section": "domestic",
+   "age": 8.6
   },
   {
    "id": "8a8a674b",
@@ -2523,7 +2509,7 @@
    "credit": "CoinDesk",
    "reach": 1,
    "section": "tech",
-   "age": 4.7
+   "age": 6.7
   },
   {
    "id": "ad0b7747",
@@ -2531,23 +2517,7 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 5.4
-  },
-  {
-   "id": "01f0c3fb",
-   "title": "Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate",
-   "credit": "The New York Times",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.1
-  },
-  {
-   "id": "48f61811",
-   "title": "Suspicious Polymarket Bets Hit Big Just Before the U.S. Strike on Cuba",
-   "credit": "Washington Sun",
-   "reach": 1,
-   "section": "domestic",
-   "age": 10.0
+   "age": 7.4
   },
   {
    "id": "916fad10",
@@ -2555,31 +2525,31 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 10.9
+   "age": 12.9
   },
   {
-   "id": "a7f30c03",
-   "title": "The Grinches Who Stole U.S. Manufacturing",
-   "credit": "RealClearPolitics",
+   "id": "4dc751cf",
+   "title": "Pope Leo XIV accepts Morocco cardinal’s resignation amid abuse investigation",
+   "credit": "Catholic News Agency",
    "reach": 1,
-   "section": "domestic",
-   "age": 0.5
+   "section": "culture",
+   "age": 14.9
   },
   {
-   "id": "2dce04c4",
-   "title": "Can Mamdani Deliver 700,000 New Homes?",
-   "credit": "RealClearPolitics",
+   "id": "cdd79eae",
+   "title": "With 2026 Ending, There Is Nowhere to Go but Up",
+   "credit": "Townhall",
    "reach": 1,
    "section": "domestic",
-   "age": 0.5
+   "age": 1.2
   },
   {
-   "id": "9e0c4031",
-   "title": "House GOP report says Democrats' ACA subsidy push will boost fraud",
-   "credit": "Politico",
+   "id": "a52cfbb5",
+   "title": "Getting Banks Back to Business, Not Politics",
+   "credit": "Townhall",
    "reach": 1,
    "section": "domestic",
-   "age": 1.5
+   "age": 1.2
   },
   {
    "id": "995e7267",
@@ -2587,23 +2557,15 @@
    "credit": "Reason",
    "reach": 1,
    "section": "domestic",
-   "age": 7.3
+   "age": 9.3
   },
   {
-   "id": "743a1fed",
-   "title": "Can We Just Not? Defeat AI Apocalypse With Laziness",
-   "credit": "RealClearPolitics",
+   "id": "9e0c4031",
+   "title": "House GOP report says Democrats' ACA subsidy push will boost fraud",
+   "credit": "Politico",
    "reach": 1,
    "section": "domestic",
-   "age": 0.5
-  },
-  {
-   "id": "027911f9",
-   "title": "Is Tesla's Cybercab the Future?",
-   "credit": "RealClearPolitics",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.4
+   "age": 3.5
   },
   {
    "id": "5c674177",
@@ -2611,39 +2573,7 @@
    "credit": "Washington Examiner",
    "reach": 1,
    "section": "domestic",
-   "age": 2.9
-  },
-  {
-   "id": "73de6900",
-   "title": "Trump's drug czar: Military action against Mexican cartels 'can come at any time'",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.7
-  },
-  {
-   "id": "c247c9e9",
-   "title": "Merz Hails German Economic Revival After Bruising Election Year",
-   "credit": "Bloomberg Politics",
-   "reach": 1,
-   "section": "domestic",
-   "age": 5.2
-  },
-  {
-   "id": "e029be6e",
-   "title": "Salt Lake Temple open house could top $800M boost to Utah economy",
-   "credit": "Deseret News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 6.3
-  },
-  {
-   "id": "49867ed2",
-   "title": "Snap settles with states over social media addiction claims",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 5.5
+   "age": 4.9
   },
   {
    "id": "5875eaef",
@@ -2654,12 +2584,52 @@
    "age": 0
   },
   {
+   "id": "73de6900",
+   "title": "Trump's drug czar: Military action against Mexican cartels 'can come at any time'",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.7
+  },
+  {
+   "id": "e029be6e",
+   "title": "Salt Lake Temple open house could top $800M boost to Utah economy",
+   "credit": "Deseret News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 8.3
+  },
+  {
+   "id": "49867ed2",
+   "title": "Snap settles with states over social media addiction claims",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 7.4
+  },
+  {
+   "id": "28634755",
+   "title": "Taiwan’s Lai Urges Military to Better Prepare to Counter China",
+   "credit": "Bloomberg Politics",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.9
+  },
+  {
    "id": "f55544cd",
    "title": "Victor Davis Hanson: How American Universities Lost the Public’s Trust",
    "credit": "Daily Signal",
    "reach": 1,
    "section": "domestic",
-   "age": 5.9
+   "age": 7.8
+  },
+  {
+   "id": "70a379d5",
+   "title": "Cuban Officials Say They Are Digging In for a Fight",
+   "credit": "New York Times",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
   },
   {
    "id": "2c9690c4",
@@ -2667,7 +2637,7 @@
    "credit": "Washington Times",
    "reach": 1,
    "section": "domestic",
-   "age": 7.0
+   "age": 8.9
   },
   {
    "id": "59abbe6e",
@@ -2675,15 +2645,7 @@
    "credit": "Daily Signal",
    "reach": 1,
    "section": "domestic",
-   "age": 7.2
-  },
-  {
-   "id": "f726efca",
-   "title": "Historic rain, treacherous snow hammers the West",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.4
+   "age": 9.2
   },
   {
    "id": "110f52b5",
@@ -2691,15 +2653,7 @@
    "credit": "Reason",
    "reach": 1,
    "section": "domestic",
-   "age": 8.3
-  },
-  {
-   "id": "e7004bf5",
-   "title": "SEC chairman touts Trump Accounts as antidote to a ‘consumption culture’ that spends ‘$300 on sneakers’",
-   "credit": "Washington Examiner",
-   "reach": 1,
-   "section": "domestic",
-   "age": 6.4
+   "age": 10.3
   },
   {
    "id": "6813b82a",
@@ -2707,7 +2661,7 @@
    "credit": "Bloomberg Politics",
    "reach": 1,
    "section": "domestic",
-   "age": 4.8
+   "age": 6.8
   },
   {
    "id": "0ff48287",
@@ -2715,7 +2669,7 @@
    "credit": "NewsNation",
    "reach": 1,
    "section": "domestic",
-   "age": 8.8
+   "age": 10.8
   },
   {
    "id": "da672773",
@@ -2723,7 +2677,63 @@
    "credit": "Washington Monthly",
    "reach": 1,
    "section": "domestic",
-   "age": 18.2
+   "age": 20.2
+  },
+  {
+   "id": "f726efca",
+   "title": "Historic rain, treacherous snow hammers the West",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 4.4
+  },
+  {
+   "id": "15c4fcc3",
+   "title": "How My Predictions for 2026 Went and Some Predictions for 2027",
+   "credit": "Townhall",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
+  },
+  {
+   "id": "4f6f89df",
+   "title": "26 Wuerker cartoons that defined 2026",
+   "credit": "Politico",
+   "reach": 1,
+   "section": "domestic",
+   "age": 4.1
+  },
+  {
+   "id": "0db74936",
+   "title": "State Dept. Spox: Cuba's a Terror Sponsor, Drones Could End Up with Cartels",
+   "credit": "Breitbart",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.5
+  },
+  {
+   "id": "b04ae062",
+   "title": "Border Czar Says Cuban Deportees Go to Africa, Not Havana",
+   "credit": "Breitbart",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.1
+  },
+  {
+   "id": "c54b3545",
+   "title": "What Mattered in Culture in 2026",
+   "credit": "The Dispatch",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.1
+  },
+  {
+   "id": "f52d3739",
+   "title": "American Auto Giants’ Big Lead Over Asian Rivals Vanishes",
+   "credit": "Daily Caller",
+   "reach": 1,
+   "section": "domestic",
+   "age": 8.3
   },
   {
    "id": "61e71530",
@@ -2731,15 +2741,23 @@
    "credit": "The Bulwark",
    "reach": 1,
    "section": "domestic",
-   "age": 4.4
+   "age": 6.4
   },
   {
-   "id": "aa5c6ae9",
-   "title": "Why the Constitution is so difficult to amend and how that shapes America",
-   "credit": "PBS NewsHour",
+   "id": "4082846d",
+   "title": "\"Why I Left the Left\" — I've been cancelled. It had to happen eventually.",
+   "credit": "Stancil Culture",
    "reach": 1,
    "section": "domestic",
-   "age": 4.8
+   "age": 0.2
+  },
+  {
+   "id": "eaff3d02",
+   "title": "Rein In AI Before It’s Too Late",
+   "credit": "RealClearPolitics",
+   "reach": 1,
+   "section": "domestic",
+   "age": 16.5
   },
   {
    "id": "a8a3799b",
@@ -2747,7 +2765,7 @@
    "credit": "NewsNation",
    "reach": 1,
    "section": "domestic",
-   "age": 10.2
+   "age": 12.2
   },
   {
    "id": "04ea6094",
@@ -2755,15 +2773,15 @@
    "credit": "Vox",
    "reach": 1,
    "section": "domestic",
-   "age": 10.9
+   "age": 12.9
   },
   {
-   "id": "6e6cc883",
-   "title": "Monica Lewinsky recalls ‘very dark moments’ from Bill Clinton affair",
-   "credit": "New York Post",
+   "id": "aa5c6ae9",
+   "title": "Why the Constitution is so difficult to amend and how that shapes America",
+   "credit": "PBS NewsHour",
    "reach": 1,
    "section": "domestic",
-   "age": 0.9
+   "age": 6.8
   },
   {
    "id": "404558c9",
@@ -2771,7 +2789,15 @@
    "credit": "The Hill",
    "reach": 1,
    "section": "domestic",
-   "age": 5.8
+   "age": 7.8
+  },
+  {
+   "id": "6ad0bac6",
+   "title": "FAA orders emergency inspections of Boeing jets over potentially catastrophic wing cracks",
+   "credit": "New York Post",
+   "reach": 2,
+   "section": "domestic",
+   "age": 1.7
   },
   {
    "id": "8ca447d6",
@@ -2779,39 +2805,15 @@
    "credit": "National Review",
    "reach": 1,
    "section": "domestic",
-   "age": 7.5
+   "age": 9.5
   },
   {
-   "id": "a3400b9a",
-   "title": "Trump reinstates Minnesota mining leases canceled by Biden",
-   "credit": "The Hill",
+   "id": "bca5ba7b",
+   "title": "No Kings, Except in Havana",
+   "credit": "Townhall",
    "reach": 1,
    "section": "domestic",
-   "age": 5.1
-  },
-  {
-   "id": "450282e3",
-   "title": "A Tavern Toast to the Free Exercise Clause",
-   "credit": "Law & Liberty",
-   "reach": 1,
-   "section": "domestic",
-   "age": 17.2
-  },
-  {
-   "id": "d5d4d735",
-   "title": "What makes this week's storms in California so powerful and dangerous",
-   "credit": "PBS NewsHour",
-   "reach": 1,
-   "section": "domestic",
-   "age": 4.3
-  },
-  {
-   "id": "5b386611",
-   "title": "Incoming Democrat Draws CNN On-Air Correction Over Trump Jr. Loan Claim",
-   "credit": "Breitbart",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.9
+   "age": 1.2
   },
   {
    "id": "3b97f97f",
@@ -2819,55 +2821,39 @@
    "credit": "Vox",
    "reach": 1,
    "section": "domestic",
-   "age": 16.2
+   "age": 18.2
   },
   {
-   "id": "0204d873",
-   "title": "In 2026, Socialists’ Keeping the Faith Paid Off",
-   "credit": "Jacobin",
+   "id": "4ec0a5ad",
+   "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
+   "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 8.4
+   "age": 1.2
   },
   {
-   "id": "c7c4d757",
-   "title": "Trump Signs Order to Prohibit Money Transfers to Somalia",
-   "credit": "Bloomberg Politics",
+   "id": "a3400b9a",
+   "title": "Trump reinstates Minnesota mining leases canceled by Biden",
+   "credit": "The Hill",
    "reach": 1,
    "section": "domestic",
-   "age": 0.3
+   "age": 7.1
   },
   {
-   "id": "1550e258",
-   "title": "Marc Polymeropoulos and Dan Le Batard: Cuba Is No Imminent Threat",
-   "credit": "The Bulwark",
-   "reach": 1,
-   "section": "domestic",
-   "age": 8.1
-  },
-  {
-   "id": "4417b101",
-   "title": "RSNInt-HopeWorld",
-   "credit": "Reason",
-   "reach": 1,
-   "section": "domestic",
-   "age": 12.2
-  },
-  {
-   "id": "2b7476db",
-   "title": "Parents help create a new kind of home for adults with profound autism",
-   "credit": "PBS NewsHour",
-   "reach": 1,
-   "section": "domestic",
-   "age": 4.7
-  },
-  {
-   "id": "b19b673f",
-   "title": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
-   "credit": "The Hindu",
+   "id": "2c8cdd21",
+   "title": "China's consumer subsidy boom fades, leaving demand problem unsolved",
+   "credit": "Reuters",
    "reach": 1,
    "section": "international",
-   "age": 1.1
+   "age": 2.5
+  },
+  {
+   "id": "ee3c821a",
+   "title": "Why the Strait of Hormuz Never Crashed the Global Economy",
+   "credit": "New York Times",
+   "reach": 1,
+   "section": "international",
+   "age": 0.2
   },
   {
    "id": "ada98009",
@@ -2875,7 +2861,23 @@
    "credit": "The Dispatch",
    "reach": 1,
    "section": "international",
-   "age": 4.6
+   "age": 6.6
+  },
+  {
+   "id": "b19b673f",
+   "title": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
+   "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 3.1
+  },
+  {
+   "id": "9d915cf1",
+   "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 1.2
   },
   {
    "id": "15c8b7eb",
@@ -2883,23 +2885,23 @@
    "credit": "Dawn",
    "reach": 1,
    "section": "international",
-   "age": 0.5
+   "age": 2.5
   },
   {
-   "id": "6cbc1761",
-   "title": "Shinhan taps two executives to steer inclusive finance",
-   "credit": "Korea Herald",
+   "id": "7ca44e75",
+   "title": "Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt \"normal pricing\"",
+   "credit": "Bloomberg",
    "reach": 1,
    "section": "international",
-   "age": 0
+   "age": 0.7
   },
   {
-   "id": "0cff8456",
-   "title": "China's factory activity contracts for a third straight month",
-   "credit": "CNBC",
+   "id": "3261b271",
+   "title": "Chinese engines are powering new wave of Russian drones, experts say",
+   "credit": "The Guardian World",
    "reach": 1,
    "section": "international",
-   "age": 1.5
+   "age": 1.2
   },
   {
    "id": "343a9d57",
@@ -2907,23 +2909,7 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "international",
-   "age": 5.0
-  },
-  {
-   "id": "7cd2796d",
-   "title": "For foreign residents, 2026 was marked by Japan’s sweeping immigration changes",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 0.3
-  },
-  {
-   "id": "5cff4208",
-   "title": "Judge Myanmar’s peace offer by what changes on the ground",
-   "credit": "Asia Times",
-   "reach": 1,
-   "section": "international",
-   "age": 0.3
+   "age": 7.0
   },
   {
    "id": "78b6f499",
@@ -2934,36 +2920,92 @@
    "age": 0
   },
   {
-   "id": "9103c2f3",
-   "title": "Can Hong Kong afford its 5-year plan without another property boom?",
-   "credit": "South China Morning Post",
+   "id": "9b2c6bcc",
+   "title": "Generative AI certification test gains popularity as Japan lags in AI adoption",
+   "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 2.7
+   "age": 0.4
   },
   {
-   "id": "7b1061d1",
-   "title": "Employers rethink AI job cuts, just 1% plan to replace entry-level roles in 2027: Report",
-   "credit": "Times of India",
+   "id": "84822e10",
+   "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+   "credit": "New York Times",
    "reach": 1,
    "section": "international",
-   "age": 0.6
+   "age": 9.0
   },
   {
-   "id": "ec74631e",
-   "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
-   "credit": "South China Morning Post",
+   "id": "570a053c",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "credit": "New York Times",
    "reach": 1,
    "section": "international",
    "age": 1.2
   },
   {
-   "id": "9ee2fe3d",
-   "title": "Why does Gadarif matter in Sudan’s war?",
-   "credit": "Al Jazeera",
+   "id": "7cd2796d",
+   "title": "For foreign residents, 2026 was marked by Japan’s sweeping immigration changes",
+   "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 4.1
+   "age": 2.2
+  },
+  {
+   "id": "0e80fec0",
+   "title": "Tanker at Saudi refinery hit by projectile: maritime agency",
+   "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 0.4
+  },
+  {
+   "id": "52df9ad0",
+   "title": "Iran media broadcasts video that depicts Trump's assassination",
+   "credit": "Sky News World",
+   "reach": 1,
+   "section": "international",
+   "age": 1.5
+  },
+  {
+   "id": "a93aef40",
+   "title": "Japanese trains face hurdle in India’s bullet train project",
+   "credit": "Japan Times",
+   "reach": 1,
+   "section": "international",
+   "age": 1.1
+  },
+  {
+   "id": "5cff4208",
+   "title": "Judge Myanmar’s peace offer by what changes on the ground",
+   "credit": "Asia Times",
+   "reach": 1,
+   "section": "international",
+   "age": 2.3
+  },
+  {
+   "id": "0fb72f68",
+   "title": "PLA showcases missile-bristled amphibious ‘tank killer’ in Taiwan landing force video",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 0.2
+  },
+  {
+   "id": "21629437",
+   "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+   "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 1.4
+  },
+  {
+   "id": "b7041d77",
+   "title": "Busan, Incheon are chosen as candidates for K-pop and sports domes",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "international",
+   "age": 0
   },
   {
    "id": "312f23a8",
@@ -2971,127 +3013,31 @@
    "credit": "CBC World",
    "reach": 1,
    "section": "international",
-   "age": 6.7
+   "age": 8.7
   },
   {
-   "id": "fd6badb6",
-   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-   "credit": "Reuters",
+   "id": "da9ac9d9",
+   "title": "Inflation rises to three-year high of 2.7%",
+   "credit": "Korea Herald",
    "reach": 1,
    "section": "international",
-   "age": 1.1
+   "age": 0
   },
   {
-   "id": "de26f903",
-   "title": "China’s next naval leap: Sixth-gen fighter jets for aircraft carriers, report reveals",
-   "credit": "Times of India",
+   "id": "63d23510",
+   "title": "India news: Severe cold wave disrupt northern India's New Year plans",
+   "credit": "DW",
    "reach": 1,
    "section": "international",
-   "age": 0.8
+   "age": 0.6
   },
   {
-   "id": "fa226343",
-   "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
-   "credit": "Bloomberg",
+   "id": "2f33415d",
+   "title": "Five trade battles that will define EU-US relations in 2027",
+   "credit": "Euronews",
    "reach": 1,
    "section": "international",
-   "age": 7.2
-  },
-  {
-   "id": "8fc60da0",
-   "title": "Bangladesh to open private visa application centre in Agartala from January 1",
-   "credit": "The Hindu",
-   "reach": 1,
-   "section": "international",
-   "age": 5.3
-  },
-  {
-   "id": "7ee96627",
-   "title": "Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
-   "credit": "Premium Times Nigeria",
-   "reach": 1,
-   "section": "international",
-   "age": 6.2
-  },
-  {
-   "id": "1291d684",
-   "title": "Giving without billionaires",
-   "credit": "Dawn",
-   "reach": 1,
-   "section": "international",
-   "age": 0.4
-  },
-  {
-   "id": "974a9619",
-   "title": "Free shipping isn’t free: Hong Kong reckons with the costs of cheap online shopping",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "international",
-   "age": 3.7
-  },
-  {
-   "id": "51950a23",
-   "title": "Takaichi’s military buildup casts shadow over thaw with China",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 1.4
-  },
-  {
-   "id": "9b2c6bcc",
-   "title": "Generative AI certification test gains popularity as Japan lags in AI adoption",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 2.5
-  },
-  {
-   "id": "0005d1e6",
-   "title": "Treasury Exposes Hundreds Of Millions In Iranian Gas Dressed Up As Omani Through Chinese Fronts",
-   "credit": "Zero Hedge",
-   "reach": 1,
-   "section": "international",
-   "age": 2.3
-  },
-  {
-   "id": "ede8985a",
-   "title": "Controversy over the legacy of the Qing, China's last imperial dynasty",
-   "credit": "Le Monde",
-   "reach": 1,
-   "section": "international",
-   "age": 2.2
-  },
-  {
-   "id": "4a762f9f",
-   "title": "Freedup-DSA-1",
-   "credit": "Reason",
-   "reach": 1,
-   "section": "international",
-   "age": 10.7
-  },
-  {
-   "id": "3312fe93",
-   "title": "'Predatory powers aren't the only ones weakening international law; climate change is also eroding it'",
-   "credit": "Le Monde",
-   "reach": 1,
-   "section": "international",
-   "age": 3.4
-  },
-  {
-   "id": "686b23e7",
-   "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-   "credit": "Al Jazeera",
-   "reach": 1,
-   "section": "international",
-   "age": 1.7
-  },
-  {
-   "id": "a6966ce0",
-   "title": "World bids farewell to year of war, AI fears and climate devastation",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 1.9
+   "age": 0.1
   },
   {
    "id": "343c1ded",
@@ -3102,28 +3048,60 @@
    "age": 0
   },
   {
-   "id": "c9c7408b",
-   "title": "PM orders complete eradication of polio",
-   "credit": "Dawn",
+   "id": "7ee96627",
+   "title": "Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
+   "credit": "Premium Times Nigeria",
    "reach": 1,
    "section": "international",
-   "age": 2.2
+   "age": 8.2
   },
   {
-   "id": "6ae1a996",
-   "title": "Why giving children phones during tantrums may affect emotional regulation",
-   "credit": "Times of India",
+   "id": "9f890fa7",
+   "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+   "credit": "The Hindu",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 3.0
   },
   {
-   "id": "37bc72e4",
-   "title": "Strong tremor strikes Indian Ocean, south of Indonesia's Java",
-   "credit": "Times of India",
+   "id": "4a762f9f",
+   "title": "Freedup-DSA-1",
+   "credit": "Reason",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 12.7
+  },
+  {
+   "id": "7501b21e",
+   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "credit": "Bloomberg.com",
+   "reach": 1,
+   "section": "international",
+   "age": 0.2
+  },
+  {
+   "id": "0005d1e6",
+   "title": "Treasury Exposes Hundreds Of Millions In Iranian Gas Dressed Up As Omani Through Chinese Fronts",
+   "credit": "Zero Hedge",
+   "reach": 1,
+   "section": "international",
+   "age": 4.3
+  },
+  {
+   "id": "51950a23",
+   "title": "Takaichi’s military buildup casts shadow over thaw with China",
+   "credit": "Japan Times",
+   "reach": 1,
+   "section": "international",
+   "age": 3.4
+  },
+  {
+   "id": "ede8985a",
+   "title": "Controversy over the legacy of the Qing, China's last imperial dynasty",
+   "credit": "Le Monde",
+   "reach": 1,
+   "section": "international",
+   "age": 4.2
   },
   {
    "id": "4b3a0a1b",
@@ -3131,39 +3109,71 @@
    "credit": "Jacobin",
    "reach": 1,
    "section": "international",
-   "age": 14.4
+   "age": 16.4
   },
   {
-   "id": "ceb98359",
-   "title": "Six-figure salaries, five months' extra pay: How much do Korean bankers earn?",
-   "credit": "Korea Herald",
+   "id": "3312fe93",
+   "title": "'Predatory powers aren't the only ones weakening international law; climate change is also eroding it'",
+   "credit": "Le Monde",
    "reach": 1,
    "section": "international",
-   "age": 0
+   "age": 5.3
   },
   {
-   "id": "a11f6c02",
-   "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
-   "credit": "White House",
+   "id": "9266eac6",
+   "title": "AI, rate hikes and France's presidential race: The big themes shaping markets in 2027",
+   "credit": "Euronews",
    "reach": 1,
    "section": "international",
-   "age": 1.6
+   "age": 0.9
   },
   {
-   "id": "88449e7b",
-   "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
-   "credit": "White House",
-   "reach": 1,
+   "id": "1e6b3f29",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "credit": "BBC World",
+   "reach": 4,
    "section": "international",
-   "age": 1.6
+   "age": 2.1
   },
   {
-   "id": "70c8cd9d",
-   "title": "China just rolled out a massive 25 MW offshore wind turbine",
-   "credit": "Electrek",
+   "id": "686b23e7",
+   "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+   "credit": "Al Jazeera",
    "reach": 1,
    "section": "international",
-   "age": 5.0
+   "age": 3.6
+  },
+  {
+   "id": "b9e70197",
+   "title": "Companies quiz of the year",
+   "credit": "Financial Times",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
+  },
+  {
+   "id": "44f470eb",
+   "title": "China takes step closer to clean hydrogen fuel with megawatt-power trial",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.0
+  },
+  {
+   "id": "5d1dc3cc",
+   "title": "Activist short sellers enjoy revival as AI trade unravels",
+   "credit": "Financial Times",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
+  },
+  {
+   "id": "660aa0ff",
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "credit": "CNBC",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.2
   },
   {
    "id": "17645780",
@@ -3171,7 +3181,31 @@
    "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 1.7
+   "age": 3.7
+  },
+  {
+   "id": "fa226343",
+   "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+   "credit": "Bloomberg",
+   "reach": 1,
+   "section": "tech",
+   "age": 9.2
+  },
+  {
+   "id": "f69aefcb",
+   "title": "Zoho hacked, company wants everyone to read its full security notice",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.8
+  },
+  {
+   "id": "b96226a1",
+   "title": "Takaichi touts stock gain benefits for wider economy",
+   "credit": "Japan Times",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.3
   },
   {
    "id": "668d999a",
@@ -3179,7 +3213,23 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 3.8
+   "age": 5.8
+  },
+  {
+   "id": "b3768e42",
+   "title": "Korea's ETF market tops W400tr with local stocks in lead",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "tech",
+   "age": 0
+  },
+  {
+   "id": "8a9e8367",
+   "title": "Offshore wind developers threaten to cancel or delay European projects",
+   "credit": "Financial Times",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
   },
   {
    "id": "83f21760",
@@ -3187,15 +3237,15 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 0.8
+   "age": 2.7
   },
   {
-   "id": "da9ac9d9",
-   "title": "Inflation rises to three-year high of 2.7%",
-   "credit": "Korea Herald",
+   "id": "e3d03498",
+   "title": "\"They Read Along\": AfD's Weidel Says She's Watched 24/7 As Germany Hands Spies Sweeping New Powers",
+   "credit": "Zero Hedge",
    "reach": 1,
    "section": "tech",
-   "age": 0
+   "age": 0.7
   },
   {
    "id": "b3d738b4",
@@ -3203,7 +3253,7 @@
    "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 3.4
+   "age": 5.4
   },
   {
    "id": "69bd0d6d",
@@ -3211,7 +3261,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "tech",
-   "age": 2.7
+   "age": 4.6
   },
   {
    "id": "ac64d208",
@@ -3219,15 +3269,15 @@
    "credit": "Electrek",
    "reach": 1,
    "section": "tech",
-   "age": 6.1
+   "age": 8.1
   },
   {
-   "id": "befe3e04",
-   "title": "Putin Criminalizes Off-The-Books Crypto Mining As Tens Of Thousands Dodge The Tax Man",
-   "credit": "Zero Hedge",
+   "id": "70c8cd9d",
+   "title": "China just rolled out a massive 25 MW offshore wind turbine",
+   "credit": "Electrek",
    "reach": 1,
    "section": "tech",
-   "age": 4.8
+   "age": 7.0
   },
   {
    "id": "99abb101",
@@ -3235,15 +3285,7 @@
    "credit": "CBS News",
    "reach": 1,
    "section": "tech",
-   "age": 3.5
-  },
-  {
-   "id": "214b8ef8",
-   "title": "Study identifies invasive plants that can intensify wildfires in Chile",
-   "credit": "Phys.org",
-   "reach": 1,
-   "section": "tech",
-   "age": 2.9
+   "age": 5.5
   },
   {
    "id": "7fd687de",
@@ -3251,15 +3293,23 @@
    "credit": "Marginal Revolution",
    "reach": 1,
    "section": "tech",
-   "age": 6.1
+   "age": 8.1
   },
   {
-   "id": "3c66f8b6",
-   "title": "Global insights shape future-ready construction industry leaders as participating professionals learn how AI can be leveraged for more humane builds",
-   "credit": "South China Morning Post",
+   "id": "214b8ef8",
+   "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+   "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 3.2
+   "age": 4.9
+  },
+  {
+   "id": "099f19d8",
+   "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+   "credit": "Yahoo Finance",
+   "reach": 1,
+   "section": "tech",
+   "age": 5.0
   },
   {
    "id": "9ff53376",
@@ -3267,31 +3317,15 @@
    "credit": "Zero Hedge",
    "reach": 1,
    "section": "tech",
-   "age": 2.6
+   "age": 4.6
   },
   {
-   "id": "b1baf5bb",
-   "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
-   "credit": "Yahoo Finance",
+   "id": "7c1179b5",
+   "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+   "credit": "Reuters",
    "reach": 1,
    "section": "tech",
-   "age": 6.6
-  },
-  {
-   "id": "bdf3a29c",
-   "title": "Most Fed Policymakers See Inflation Fight as 'Stalled'",
-   "credit": "Newsmax",
-   "reach": 1,
-   "section": "tech",
-   "age": 7.9
-  },
-  {
-   "id": "7499833c",
-   "title": "Why nuclear startups are supersizing their small modular reactors",
-   "credit": "TechCrunch",
-   "reach": 1,
-   "section": "tech",
-   "age": 35.9
+   "age": 2.9
   },
   {
    "id": "d4288323",
@@ -3299,39 +3333,31 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 13.2
+   "age": 15.2
   },
   {
-   "id": "4612e967",
-   "title": "Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?",
+   "id": "b1baf5bb",
+   "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 7.9
+   "age": 8.7
   },
   {
-   "id": "6b169c4b",
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "id": "bdf3a29c",
+   "title": "Most Fed Policymakers See Inflation Fight as 'Stalled'",
+   "credit": "Newsmax",
+   "reach": 1,
+   "section": "tech",
+   "age": 9.9
+  },
+  {
+   "id": "30a53bd1",
+   "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
    "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 2.0
-  },
-  {
-   "id": "981a1476",
-   "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-   "credit": "Financial Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 12.7
-  },
-  {
-   "id": "9f21ca73",
-   "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
-   "credit": "Smithsonian",
-   "reach": 1,
-   "section": "tech",
-   "age": 7.2
+   "age": 1.2
   },
   {
    "id": "6b2c6d83",
@@ -3339,15 +3365,23 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "tech",
-   "age": 8.2
+   "age": 10.2
   },
   {
-   "id": "91a58e89",
-   "title": "The TVs from CES 2027 that have been announced so far",
-   "credit": "Engadget",
+   "id": "9f21ca73",
+   "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+   "credit": "Smithsonian",
    "reach": 1,
    "section": "tech",
-   "age": 5.1
+   "age": 9.2
+  },
+  {
+   "id": "6b169c4b",
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "credit": "MarketWatch",
+   "reach": 1,
+   "section": "tech",
+   "age": 3.9
   },
   {
    "id": "d2c341ef",
@@ -3355,15 +3389,7 @@
    "credit": "Smithsonian",
    "reach": 1,
    "section": "tech",
-   "age": 11.2
-  },
-  {
-   "id": "96a1ad64",
-   "title": "US urges companies to accelerate efforts to upgrade encryption",
-   "credit": "Financial Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.7
+   "age": 13.2
   },
   {
    "id": "82e2880f",
@@ -3371,31 +3397,23 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 7.4
+   "age": 9.4
   },
   {
-   "id": "e22f6f9b",
-   "title": "Headline inflation projected to reach up to 10.5pc in December",
-   "credit": "Dawn",
+   "id": "91a58e89",
+   "title": "The TVs from CES 2027 that have been announced so far",
+   "credit": "Engadget",
    "reach": 1,
    "section": "tech",
-   "age": 9.9
+   "age": 7.1
   },
   {
-   "id": "a8968f0a",
-   "title": "Ep 176: Max Meyer on the Year in Review, Predictions for 2027 & Principles for a Superintelligent Future",
-   "credit": "Joe Lonsdale",
+   "id": "96a1ad64",
+   "title": "US urges companies to accelerate efforts to upgrade encryption",
+   "credit": "Financial Times",
    "reach": 1,
    "section": "tech",
-   "age": 5.8
-  },
-  {
-   "id": "a72addf8",
-   "title": "\"Monster Loans Will Get Everyone Paid\": Ex-TV Anchor Behind $65 Million COVID Fraud Loses Her Appeal",
-   "credit": "Zero Hedge",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.5
+   "age": 7.7
   },
   {
    "id": "95b67896",
@@ -3403,31 +3421,23 @@
    "credit": "404 Media",
    "reach": 1,
    "section": "tech",
-   "age": 14.2
+   "age": 16.2
   },
   {
-   "id": "e2e3404c",
-   "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
-   "credit": "Yahoo Finance",
+   "id": "a8968f0a",
+   "title": "Ep 176: Max Meyer on the Year in Review, Predictions for 2027 & Principles for a Superintelligent Future",
+   "credit": "Joe Lonsdale",
    "reach": 1,
    "section": "tech",
-   "age": 8.7
+   "age": 7.8
   },
   {
-   "id": "8e787d97",
-   "title": "World Gold Council Expects Gold Prices to Hold Steady in 2027. Here’s How Investors Can Own Gold in an IRA",
-   "credit": "Fortune",
+   "id": "86a6edb9",
+   "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+   "credit": "Electrek",
    "reach": 1,
    "section": "tech",
-   "age": 6.4
-  },
-  {
-   "id": "35ec2803",
-   "title": "Multistep Machines",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.2
+   "age": 7.6
   },
   {
    "id": "21cfaf93",
@@ -3435,39 +3445,31 @@
    "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 11.7
+   "age": 13.7
   },
   {
-   "id": "4548757f",
-   "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
-   "credit": "The Hill",
+   "id": "b6ec65b4",
+   "title": "How psychotherapy lost its mind",
+   "credit": "UnHerd",
    "reach": 1,
-   "section": "tech",
-   "age": 4.1
+   "section": "culture",
+   "age": 6.2
   },
   {
-   "id": "048d18dc",
-   "title": "Drawing 2D SDFs as if they were vector shapes",
-   "credit": "Lobsters",
+   "id": "18773a43",
+   "title": "My New Year tips? Spend, save – and laugh",
+   "credit": "The Spectator",
    "reach": 1,
-   "section": "tech",
-   "age": 5.3
+   "section": "culture",
+   "age": 1.5
   },
   {
-   "id": "66c2f89b",
-   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-   "credit": "MarketWatch",
+   "id": "9eb42485",
+   "title": "A Handmade Christmas",
+   "credit": "National Catholic Register",
    "reach": 1,
-   "section": "tech",
-   "age": 8.0
-  },
-  {
-   "id": "29c0592e",
-   "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
-   "credit": "Hackaday",
-   "reach": 1,
-   "section": "tech",
-   "age": 7.2
+   "section": "culture",
+   "age": 5.2
   },
   {
    "id": "66dfbf79",
@@ -3475,31 +3477,7 @@
    "credit": "The Atlantic",
    "reach": 1,
    "section": "culture",
-   "age": 9.7
-  },
-  {
-   "id": "ba896e56",
-   "title": "The waking terror of sleep paralysis",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.3
-  },
-  {
-   "id": "c10b357c",
-   "title": "Dear Mary: how can I avoid inviting visitors in?",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.8
-  },
-  {
-   "id": "b78e5134",
-   "title": "Practicing 'Culture Care' with Beethoven in 2027",
-   "credit": "Hot Air",
-   "reach": 1,
-   "section": "culture",
-   "age": 6.2
+   "age": 11.7
   },
   {
    "id": "5994973f",
@@ -3507,7 +3485,31 @@
    "credit": "America Magazine",
    "reach": 1,
    "section": "culture",
-   "age": 10.9
+   "age": 12.9
+  },
+  {
+   "id": "b78e5134",
+   "title": "Practicing 'Culture Care' with Beethoven in 2027",
+   "credit": "Hot Air",
+   "reach": 1,
+   "section": "culture",
+   "age": 8.2
+  },
+  {
+   "id": "450005c5",
+   "title": "Soul-wrenching chords: what Tristan and Isolde owes to Schopenhauer",
+   "credit": "The Spectator",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.5
+  },
+  {
+   "id": "4229df5b",
+   "title": "Fragments of the Year Just Past",
+   "credit": "National Catholic Register",
+   "reach": 1,
+   "section": "culture",
+   "age": 18.1
   },
   {
    "id": "05cf1420",
@@ -3515,15 +3517,23 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 11.4
+   "age": 13.4
   },
   {
-   "id": "92e9b0ac",
-   "title": "How the quest for immortality gave us fireworks",
-   "credit": "DW",
+   "id": "c3491ec5",
+   "title": "Berlin design student reinvents wine glass to curb excessive drinking",
+   "credit": "Dezeen",
    "reach": 1,
    "section": "culture",
-   "age": 7.8
+   "age": 0.2
+  },
+  {
+   "id": "45fc7f7d",
+   "title": "How ‘multicultural patriotism’ can save Britain",
+   "credit": "The Spectator",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.5
   },
   {
    "id": "04a3390a",
@@ -3531,31 +3541,7 @@
    "credit": "ARTnews",
    "reach": 1,
    "section": "culture",
-   "age": 6.8
-  },
-  {
-   "id": "2d2e423e",
-   "title": "Vampires, the Talamasca and Incest: ‘Mayfair Witches’ EPs on Diverging From ‘Taltos’ and What’s Ahead in Season 3",
-   "credit": "The Hollywood Reporter",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.2
-  },
-  {
-   "id": "4f6f89df",
-   "title": "26 Wuerker cartoons that defined 2026",
-   "credit": "Politico",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.1
-  },
-  {
-   "id": "058dc828",
-   "title": "The professor who gave me his office, By Babajide Fowowe",
-   "credit": "Premium Times Nigeria",
-   "reach": 1,
-   "section": "culture",
-   "age": 7.6
+   "age": 8.7
   },
   {
    "id": "0bd9c6dd",
@@ -3563,23 +3549,7 @@
    "credit": "Engelsberg Ideas",
    "reach": 1,
    "section": "culture",
-   "age": 18.5
-  },
-  {
-   "id": "46065a5b",
-   "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
-   "credit": "Smithsonian",
-   "reach": 1,
-   "section": "culture",
-   "age": 15.2
-  },
-  {
-   "id": "f0534c4b",
-   "title": "Texas Catholic schools must allow conscience objections to vaccines or lose state funds, law says",
-   "credit": "Catholic News Agency",
-   "reach": 1,
-   "section": "culture",
-   "age": 14.2
+   "age": 20.5
   },
   {
    "id": "14c84b81",
@@ -3587,15 +3557,39 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 27.6
+   "age": 29.5
   },
   {
-   "id": "b0bb2154",
-   "title": "Lucien Hervé, the photographer who fell in love with architecture",
-   "credit": "Le Monde",
+   "id": "46065a5b",
+   "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
+   "credit": "Smithsonian",
    "reach": 1,
    "section": "culture",
-   "age": 0.6
+   "age": 17.2
+  },
+  {
+   "id": "2d2e423e",
+   "title": "Vampires, the Talamasca and Incest: ‘Mayfair Witches’ EPs on Diverging From ‘Taltos’ and What’s Ahead in Season 3",
+   "credit": "The Hollywood Reporter",
+   "reach": 1,
+   "section": "culture",
+   "age": 4.2
+  },
+  {
+   "id": "92e9b0ac",
+   "title": "How the quest for immortality gave us fireworks",
+   "credit": "DW",
+   "reach": 1,
+   "section": "culture",
+   "age": 9.8
+  },
+  {
+   "id": "f0534c4b",
+   "title": "Texas Catholic schools must allow conscience objections to vaccines or lose state funds, law says",
+   "credit": "Catholic News Agency",
+   "reach": 1,
+   "section": "culture",
+   "age": 16.2
   },
   {
    "id": "02984d8e",
@@ -3603,7 +3597,15 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 11.5
+   "age": 13.5
+  },
+  {
+   "id": "08f52d0b",
+   "title": "How the small-boats crisis exposed the emptiness of feminism",
+   "credit": "Spiked",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.2
   },
   {
    "id": "ee8df3f6",
@@ -3611,7 +3613,7 @@
    "credit": "ARTnews",
    "reach": 1,
    "section": "culture",
-   "age": 7.2
+   "age": 9.1
   },
   {
    "id": "0747365d",
@@ -3619,7 +3621,15 @@
    "credit": "The Hollywood Reporter",
    "reach": 1,
    "section": "culture",
-   "age": 6.9
+   "age": 8.9
+  },
+  {
+   "id": "b0bb2154",
+   "title": "Lucien Hervé, the photographer who fell in love with architecture",
+   "credit": "Le Monde",
+   "reach": 1,
+   "section": "culture",
+   "age": 2.6
   },
   {
    "id": "edd0a0bf",
@@ -3627,31 +3637,7 @@
    "credit": "Atlas Obscura",
    "reach": 1,
    "section": "culture",
-   "age": 6.4
-  },
-  {
-   "id": "adb22614",
-   "title": "SCOTUS and Our Rights",
-   "credit": "National Catholic Register",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.2
-  },
-  {
-   "id": "7f7b6a72",
-   "title": "This year, Pope Leo XIV stepped into his own, but major tests await in 2027",
-   "credit": "Religion News Service",
-   "reach": 1,
-   "section": "culture",
-   "age": 7.8
-  },
-  {
-   "id": "42a5e4b3",
-   "title": "Celestial Ceiling Mural in Glasgow, Scotland",
-   "credit": "Atlas Obscura",
-   "reach": 1,
-   "section": "culture",
-   "age": 6.4
+   "age": 8.4
   },
   {
    "id": "a148a234",
@@ -3659,39 +3645,15 @@
    "credit": "America Magazine",
    "reach": 1,
    "section": "culture",
-   "age": 11.3
+   "age": 13.3
   },
   {
-   "id": "ce30ff1b",
-   "title": "Saatchi Gallery Reports More Than $4.6 M. in Losses in 2025 Amid Financial ‘Uncertainty’",
-   "credit": "ARTnews",
+   "id": "7f7b6a72",
+   "title": "This year, Pope Leo XIV stepped into his own, but major tests await in 2027",
+   "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 10.3
-  },
-  {
-   "id": "d80a9875",
-   "title": "Mornington Crescent Tube Station in London, England",
-   "credit": "Atlas Obscura",
-   "reach": 1,
-   "section": "culture",
-   "age": 6.4
-  },
-  {
-   "id": "0503e3d5",
-   "title": "The triumph of postcolonial America",
-   "credit": "UnHerd",
-   "reach": 1,
-   "section": "culture",
-   "age": 4.2
-  },
-  {
-   "id": "c90ff5b1",
-   "title": "Pope Leo XIV Urges U.S.-Cuba Dialogue Following Strikes",
-   "credit": "National Catholic Register",
-   "reach": 1,
-   "section": "culture",
-   "age": 16.3
+   "age": 9.8
   },
   {
    "id": "e0458d2c",
@@ -3699,15 +3661,15 @@
    "credit": "Spiked",
    "reach": 1,
    "section": "culture",
-   "age": 3.9
+   "age": 5.9
   },
   {
-   "id": "8cb12989",
-   "title": "In Defense of Plum Pudding",
-   "credit": "First Things",
+   "id": "d89e4f81",
+   "title": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+   "credit": "Variety",
    "reach": 1,
    "section": "culture",
-   "age": 13.1
+   "age": 1.2
   },
   {
    "id": "996bc429",
@@ -3715,31 +3677,23 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 20.3
+   "age": 22.2
   },
   {
-   "id": "38d8be84",
-   "title": "Epiphany’s two-fold manifestation",
-   "credit": "America Magazine",
+   "id": "42a5e4b3",
+   "title": "Celestial Ceiling Mural in Glasgow, Scotland",
+   "credit": "Atlas Obscura",
    "reach": 1,
    "section": "culture",
-   "age": 35.6
+   "age": 8.4
   },
   {
-   "id": "70cb933f",
-   "title": "Religion in 2026: Theobros, the Religious Left and a Ballpark Full of Popes",
-   "credit": "Religion News Service",
+   "id": "ce30ff1b",
+   "title": "Saatchi Gallery Reports More Than $4.6 M. in Losses in 2025 Amid Financial ‘Uncertainty’",
+   "credit": "ARTnews",
    "reach": 1,
    "section": "culture",
-   "age": 9.8
-  },
-  {
-   "id": "56aec932",
-   "title": "Pope Leo XIV praises Cardinal Herranz’s service ‘away from the limelight’",
-   "credit": "Catholic News Agency",
-   "reach": 1,
-   "section": "culture",
-   "age": 8.9
+   "age": 12.2
   },
   {
    "id": "a41631bb",
@@ -3747,31 +3701,55 @@
    "credit": "Quillette",
    "reach": 1,
    "section": "culture",
-   "age": 30.1
+   "age": 32.1
   },
   {
-   "id": "e15a10f8",
-   "title": "Kinder Downfall in High Peak, England",
+   "id": "abb1d228",
+   "title": "Why You're Suddenly Hearing So Much About Cuba's Spies",
+   "credit": "Zero Hedge",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.4
+  },
+  {
+   "id": "d80a9875",
+   "title": "Mornington Crescent Tube Station in London, England",
    "credit": "Atlas Obscura",
    "reach": 1,
    "section": "culture",
-   "age": 6.4
+   "age": 8.4
   },
   {
-   "id": "1e18573a",
-   "title": "Man of the Year: Doctor Doom",
+   "id": "70cb933f",
+   "title": "Religion in 2026: Theobros, the Religious Left and a Ballpark Full of Popes",
+   "credit": "Religion News Service",
+   "reach": 1,
+   "section": "culture",
+   "age": 11.8
+  },
+  {
+   "id": "9ce8bd29",
+   "title": "The hypocrisy of the Epstein panic",
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 4.2
+   "age": 30.2
   },
   {
-   "id": "028c9cdc",
-   "title": "Shows, movies, and podcasts: 8 faith-based favorites among Catholics in 2026",
+   "id": "0503e3d5",
+   "title": "The triumph of postcolonial America",
+   "credit": "UnHerd",
+   "reach": 1,
+   "section": "culture",
+   "age": 6.1
+  },
+  {
+   "id": "56aec932",
+   "title": "Pope Leo XIV praises Cardinal Herranz’s service ‘away from the limelight’",
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 15.0
+   "age": 10.9
   }
  ]
 }
