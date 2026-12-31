@@ -1,4 +1,4 @@
-# Front page trial, December 30, 14:11 UTC
+# Front page trial, December 31, 02:12 UTC
 
 **Live** is the site as published. The trial ranks by what each story tells you, not by how many outlets carry it.
 
@@ -6,137 +6,143 @@
 
 | Live | Claude |
 |---|---|
-| [Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce](<https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html>) · New York Times, 15 outlets | [Trump says US talking to Cuba 'on daily basis' after strikes](<https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss>) · BBC World, 62 outlets |
+| [Recent CIA assessment about Cuban drone capability calls into question Trump's justification for strikes](<https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump>) · CNN, 70 outlets | [N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More](<https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html>) · New York Times, 6 outlets |
 
-Claude's reason: The attack on Cuba remains the gravest event, and reported daily contact with Havana is the clearest sign of where it may go.
+Claude's reason: The NSA saying AI-assisted findings put widely used encryption at risk is a turning point for how secure private and government communications are.
 
 ## U.S. News
 
 | Live | Claude |
 |---|---|
-| [Trump's paid access to Truth Social posts could be unconstitutional, judge says](<https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/>) · Engadget, 5 outlets | [Paid early access to Trump posts likely unconstitutional, judge says](<https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/>) · CBS News, 5 outlets |
-| [Schumer places Fetterman on Senate Foreign Relations Committee](<https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTl2b2tmaHJlbjdkMl9WeFdvaHhtaVIzejE4akFSbjVqaU1oeldLTjFpdlk1VDk5MVRrR2QwM3h6WlkxUVF4dDRfWDFaZjZXQ2ZXYldoQmRwWXVvYWZHSndFR1g5aUo0aXozY3dFQUdRaFRaTV9XWTlXOExXSkNQZVBhUThCcXZtTk10Uld6dVh2eFROdlRtSXlnajNPZ0ZGUXcweWVyWl8yb2VTVXdr?oc=5>) · Washington Times, 3 outlets | [Storm expected to drench California; Yosemite to temporarily close](<https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888>) · ABC News, 6 outlets |
-| [Eye Opener: Winter storm bears down on West Coast](<https://www.cbsnews.com/video/eye-opener-winter-storm-bears-down-on-west-coast/>) · CBS News, 6 outlets | [Texas Catholic schools must allow conscience objections to vaccines or lose state funds, law says](<https://www.ewtnnews.com/world/us/texas-catholic-schools-must-allow-for-conscience-objections-to-vaccines-texas-law-says>) · Catholic News Agency, 1 outlet |
-| [Fighter Jets Engulfed In Flames At Tucson Airport After Taxiing Collision, Pilots Escape](<https://www.zerohedge.com/military/fighter-jets-engulfed-flames-tucson-airport-after-taxiing-collision-pilots-escape>) · Zero Hedge, 8 outlets | [2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport](<https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5>) · AP News, 8 outlets |
-| [Medicare for All's 2028 fate](<https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary>) · Axios, 3 outlets | [Schumer places Fetterman on Senate Foreign Relations Committee](<https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTl2b2tmaHJlbjdkMl9WeFdvaHhtaVIzejE4akFSbjVqaU1oeldLTjFpdlk1VDk5MVRrR2QwM3h6WlkxUVF4dDRfWDFaZjZXQ2ZXYldoQmRwWXVvYWZHSndFR1g5aUo0aXozY3dFQUdRaFRaTV9XWTlXOExXSkNQZVBhUThCcXZtTk10Uld6dVh2eFROdlRtSXlnajNPZ0ZGUXcweWVyWl8yb2VTVXdr?oc=5>) · Washington Times, 3 outlets |
-| [Does the Excessive Fines Clause Protect Corporations?](<https://reason.com/volokh/2026/12/30/does-the-excessive-fines-clause-protect-corporations/>) · Reason, 1 outlet | [Castor lays out Democrats’ healthcare agenda in new Congress](<https://thehill.com/policy/healthcare/6291654-castor-house-health-subcommittee-plans/>) · The Hill, 2 outlets |
+| [$100K/Month Truth Social Fees for Preferential Access to President's Posts Likely Unconstitutional](<https://reason.com/volokh/2026/12/30/100k-month-truth-social-fees-for-preferential-access-to-presidents-posts-likely-unconstitutional/>) · Reason, 6 outlets | [New Mexico report finds state authorities failed to investigate Epstein](<https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/>) · CBS News, 11 outlets |
+| [Watch: Massive storm batters California, cause flooding in several areas](<https://timesofindia.indiatimes.com/world/us/watch-massive-storm-batters-california-flooding-in-several-areas-rose-parade-postponed/articleshow/137185408.cms>) · Times of India, 7 outlets | [Trump signs ban on war and death bets on prediction markets](<https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban>) · Axios, 7 outlets |
+| [New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch](<https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/>) · The Hill, 11 outlets | [Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate](<https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3liUWQ4QUdpX1ZVYVlHeEhSbzkyS3dzaFdBOG85bkVQTXNXM2FpRTJrNi15Zk81YVFGQUJrRldhTE5FMVA5Y0ppQ0xhNmV0dFR4MGR6TldCUG5paENjeGxfLXFXcHliVXNlUElrTnJkM0l0SExXbzI5Y1MtVnRlWV9QaWo?oc=5>) · The New York Times, 1 outlet |
+| [California's Rose Parade postponed for first time ever over relentless storm](<https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss>) · BBC World, 13 outlets | [Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard](<https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard>) · Fox News, 1 outlet |
+| [Trump signs bill banning prediction market bets on deaths and wars](<https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/>) · Washington Examiner, 7 outlets | [Massive storm brings heavy rain and snow to California](<https://www.nbcnews.com/nightly-news/video/massive-storm-brings-heavy-rain-and-snow-to-california-276122693834>) · NBC News, 7 outlets |
+| [Lindsay Clancy lawyers score several key victories in court ahead of her retrial](<https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/>) · CBS News, 6 outlets | [US diesel prices hit yearly record high](<https://www.washingtonexaminer.com/policy/energy-and-environment/4848190/us-diesel-prices-hit-yearly-record-high/>) · Washington Examiner, 1 outlet |
 
 ## International News
 
 | Live | Claude |
 |---|---|
-| [Pentagon says China has advanced its military capabilities as concerns grow over Taiwan](<https://www.koreaherald.com/article/10984625>) · Korea Herald, 4 outlets | [Turkey's Russian S-400s out of country, clearing way for US F-35 deal](<https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf>) · DW, 6 outlets |
-| [Trump refuses to sign AI chip export bill - as he calls Taiwan part of China](<https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980>) · Sky News World, 2 outlets | [In Mozambique, Islamic militants behead, kidnap Christians before Christmas](<https://www.americamagazine.org/from-our-archives/2026/12/29/mozambique-islamic-militants-behead-kidnap-christians-christmas/>) · America Magazine, 5 outlets |
-| [Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'](<https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss>) · BBC World, 8 outlets | [Trump refuses to sign AI chip export bill - as he calls Taiwan part of China](<https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980>) · Sky News World, 2 outlets |
-| [Attack on Cuba divides US allies](<https://www.semafor.com/article/12/28/2026/attack-on-cuba-divides-us-allies>) · Semafor, 1 outlet | [Pentagon says China has advanced its military capabilities as concerns grow over Taiwan](<https://www.koreaherald.com/article/10984625>) · Korea Herald, 4 outlets |
-| [Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty](<https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty>) · PBS NewsHour, 15 outlets | [Moscow region bans filming and sharing footage of drone attacks and air defenses](<https://meduza.io/en/news/2026/12/30/moscow-region-bans-filming-and-sharing-footage-of-drone-attacks-and-air-defenses>) · Meduza, 1 outlet |
-| [At least 8 buildings damaged after U.S. strikes at Havana Port, images show](<https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/>) · Washington Post, 1 outlet | [Russian barrage hits Ukraine hours before New Year truce](<https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce>) · France 24, 15 outlets |
+| [Bishop says more than 30 Christians beheaded in Mozambique](<https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss>) · BBC World, 6 outlets | [Recent CIA assessment about Cuban drone capability calls into question Trump's justification for strikes](<https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump>) · CNN, 70 outlets |
+| [Israeli drone strikes Syrian passenger bus in north Lebanon](<https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss>) · Al Jazeera, 7 outlets | [France under 'unprecedented' wave of AI-powered cyberattacks — PM](<https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf>) · DW, 3 outlets |
+| [Turkey says offloaded Russian air defence systems, easing U.S. tensions](<https://www.thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece>) · The Hindu, 2 outlets | [New Year’s ceasefire between Russia and Ukraine takes effect](<https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect>) · Meduza, 21 outlets |
+| [New Year ceasefire between Russia and Ukraine begins after deadly strikes](<https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/>) · Japan Times, 21 outlets | [Bishop says more than 30 Christians beheaded in Mozambique](<https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss>) · BBC World, 6 outlets |
+| [Regime Change in Cuba Just Got Harder](<https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/?utm_source=feed>) · The Atlantic, 7 outlets | [Israeli drone strikes Syrian passenger bus in north Lebanon](<https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss>) · Al Jazeera, 7 outlets |
+| [Pentagon: China intensified military preparations for Taiwan takeover last year](<https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNkZuZWlhWjE2QW9iVU5XQmxuUEl5QjlCN1R6dzlHMVA5NHhvTkdGMXJDVjBvakMwZEhWekZBZGozaV81MUZMOGVJMXVZYW5CMmlaNzB1cjE4ZlprR2dkZ3p6MVo5RzhzbWlkYndGRmVVQ2pZTFpnQWhqM3FHOTRnOUc3RTJvY2hSOU85aWdKaU1WU3IydTlBOTNsRmlzMGk4NWpGZ0twY3R2ZGJkSVpvMXVVTFpwMF9NOFdF?oc=5>) · Washington Times, 6 outlets | [Pentagon warns Chinese military buildup increases risk of Taiwan conflict](<https://www.semafor.com/article/12/30/2026/pentagon-warns-chinese-military-buildup-increases-risk-of-taiwan-conflict>) · Semafor, 6 outlets |
 
 ## Tech & Business
 
 | Live | Claude |
 |---|---|
-| [Google says cutting-edge AI code stolen in Christmas hack](<https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss>) · BBC World, 8 outlets | [Google says attacker stole code of Gemini AI models in cyber breach](<https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html>) · CNBC, 8 outlets |
-| [Anthropic Ripped Out Claude's Secret Scanner... Then Users Found Another With A Remote Trigger](<https://www.zerohedge.com/ai/anthropic-pulled-one-secret-scanner-out-claude-users-just-found-two-more-device-trackers>) · Zero Hedge, 5 outlets | [Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety](<https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/>) · Engadget, 7 outlets |
-| [oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](<https://www.openwall.com/lists/oss-security/2026/12/29/9>) · Lobsters, 2 outlets | [Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors](<https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?st=q55kgo&reflink=desktopwebshare_permalink>) · Wall Street Journal, 1 outlet |
-| [Heads of AI companies to face U.S. Congress in February as Democrats seek regulation](<https://www.cbc.ca/news/world/artificial-intelligence-congress-company-leaders-9.7477021?cmp=rss>) · CBC World, 7 outlets | [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](<https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording>) · The Verge, 11 outlets |
-| [Astronauts successfully replace cooling pump on ISS: NASA](<https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html>) · Phys.org, 4 outlets | [oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](<https://www.openwall.com/lists/oss-security/2026/12/29/9>) · Lobsters, 2 outlets |
-| ["Such Retards": Leaked Tape Reveals What Meta's AI Boss Really Thinks Of You](<https://www.zerohedge.com/ai/such-retards-leaked-tape-reveals-what-metas-ai-boss-really-thinks-you>) · Zero Hedge, 11 outlets | [Anthropic Ripped Out Claude's Secret Scanner... Then Users Found Another With A Remote Trigger](<https://www.zerohedge.com/ai/anthropic-pulled-one-secret-scanner-out-claude-users-just-found-two-more-device-trackers>) · Zero Hedge, 5 outlets |
+| [Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says](<https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5>) · Reuters, 8 outlets | [Google says hacker stole code for its AI models](<https://www.newsnationnow.com/business/tech/ai/hacker-stole-google-code-ai-models/>) · NewsNation, 8 outlets |
+| [Heads of AI companies to face U.S. Congress in February as Democrats seek regulation](<https://www.cbc.ca/news/world/artificial-intelligence-congress-company-leaders-9.7477021?cmp=rss>) · CBC World, 3 outlets | [Federal Reserve meeting minutes point to more rate hikes](<https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/>) · The Hill, 3 outlets |
+| [Musk says SpaceX-Anthropic dispute resolved after cutoff](<https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/>) · The Hill, 9 outlets | [Snap agrees to pay up to $500 million in settlement with state AGs over child social media use](<https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html>) · CNBC, 4 outlets |
+| [Meta’s A.I. chief apologizes after alarming remarks](<https://www.nbcnews.com/nightly-news/video/meta-s-a-i-chief-apologizes-after-alarming-remarks-276116037938>) · NBC News, 11 outlets | [SpaceX accused of training AI model on Anthropic's Claude](<https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude>) · Semafor, 9 outlets |
+| [Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?](<https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027>) · South China Morning Post, 4 outlets | [China moves to reduce its chip reliance on the US](<https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us>) · Semafor, 4 outlets |
+| [After weeks of speculation, NSA identifies vulnerable cryptographic algorithms](<https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096>) · NBC News, 6 outlets | [Heads of AI companies to face U.S. Congress in February as Democrats seek regulation](<https://www.cbc.ca/news/world/artificial-intelligence-congress-company-leaders-9.7477021?cmp=rss>) · CBC World, 3 outlets |
 
 ## Arts & Culture
 
 | Live | Claude |
 |---|---|
-| [Mozambique government responds after beheadings of 34 Christians](<https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/>) · CBS News, 5 outlets | [At Least 118 Catholic Churches Deconsecrated in Germany in 2 Years](<https://www.ncregister.com/cna/german-churches-deconsecrated>) · National Catholic Register, 2 outlets |
-| [At Least 118 Catholic Churches Deconsecrated in Germany in 2 Years](<https://www.ncregister.com/cna/german-churches-deconsecrated>) · National Catholic Register, 2 outlets | [Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia](<https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/>) · Smithsonian, 1 outlet |
-| [Fragments of the Year Just Past](<https://www.ncregister.com/commentaries/weigel-fragments-of-year-just-past>) · National Catholic Register, 2 outlets | [What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin &amp; More](<https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html>) · Open Culture, 2 outlets |
-| [Pope recalls biblical basis for all-male priesthood](<https://www.ewtnnews.com/vatican/pope-recalls-biblical-basis-for-all-male-priesthood>) · Catholic News Agency, 1 outlet | [Pope recalls biblical basis for all-male priesthood](<https://www.ewtnnews.com/vatican/pope-recalls-biblical-basis-for-all-male-priesthood>) · Catholic News Agency, 1 outlet |
-| [Meet the blessed and venerable Catholics of 2026 from the Americas](<https://www.ewtnnews.com/world/us/meet-the-blessed-and-venerable-catholics-of-2026-from-the-americas>) · Catholic News Agency, 2 outlets | [When machines find the proof, who does the understanding?](<https://phys.org/news/2026-12-machines-proof.html>) · Phys.org, 1 outlet |
-|  | [Meet the blessed and venerable Catholics of 2026 from the Americas](<https://www.ewtnnews.com/world/us/meet-the-blessed-and-venerable-catholics-of-2026-from-the-americas>) · Catholic News Agency, 2 outlets |
+| [What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin &amp; More](<https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html>) · Open Culture, 2 outlets | [‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war](<https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war>) · Catholic News Agency, 1 outlet |
+| [2026: Stories of the Year](<https://www.ncregister.com/audio/register-radio-december-26-2026-in87h1mk>) · National Catholic Register, 1 outlet | [Pope Leo XIV accepts Morocco cardinal’s resignation amid abuse investigation](<https://www.ewtnnews.com/vatican/pope-leo-xiv-accepts-morocco-cardinal-s-resignation-amid-abuse-investigation>) · Catholic News Agency, 2 outlets |
+| [How psychotherapy lost its mind](<https://unherd.com/2026/12/how-psychotherapy-lost-its-mind/?edition=us>) · UnHerd, 1 outlet | [What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin &amp; More](<https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html>) · Open Culture, 2 outlets |
+| [Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ](<https://www.ncregister.com/cna/cardinal-rigali-laid-to-rest>) · National Catholic Register, 2 outlets | [Pope Leo urges US and Cuba to end conflict through dialogue](<https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-all-1573-rdf>) · DW, 4 outlets |
+| [‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war](<https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war>) · Catholic News Agency, 1 outlet | [Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ](<https://www.ncregister.com/cna/cardinal-rigali-laid-to-rest>) · National Catholic Register, 2 outlets |
+|  | [‘Wallace &amp; Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List](<https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/>) · Variety, 2 outlets |
 
 ## Brought in by Claude
 
-- Trump says US talking to Cuba 'on daily basis' after strikes: Whether the attack widens or turns into negotiation now matters most, with Washington claiming steady contact and others condemning force.
-- Texas Catholic schools must allow conscience objections to vaccines or lose state funds, law says: Pits state funding rules against church control of schools and children's vaccine requirements.
-- Castor lays out Democrats’ healthcare agenda in new Congress: Sketches what a new House majority may try, much of which faces resistance.
-- Turkey's Russian S-400s out of country, clearing way for US F-35 deal: Removes the main obstacle between two NATO allies, opening a path to advanced fighter sales.
-- Moscow region bans filming and sharing footage of drone attacks and air defenses: Tightening censorship around the capital suggests drone attacks are a growing sensitivity for Russia's leadership.
-- Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors: Reported advantages for big traders suggest ordinary bettors face a tilted market.
-- Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work: Private remarks suggest a gap between what a major AI firm promises the public and what its leader expects.
-- Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia: Corrects who is remembered for scientific collecting, a small change to the historical record.
-- What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin &amp; More: Well-known older works become free for anyone to reuse, widening the shared culture.
-- Pope recalls biblical basis for all-male priesthood: Restates a settled church teaching, of interest mainly to Catholics.
-- When machines find the proof, who does the understanding?: Asks what mathematicians are for when software produces proofs nobody has worked through.
-- Meet the blessed and venerable Catholics of 2026 from the Americas: A year-end recap of church honors.
+- Trump signs ban on war and death bets on prediction markets: Now law, it draws a line against profiting from war and death through betting markets.
+- Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate: New work rules could cost many low-income people coverage and leave hospitals unsure who is insured.
+- Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard: A reported private channel suggests diplomacy continued beneath public hostility, which bears on how the conflict ends.
+- US diesel prices hit yearly record high: Costlier fuel for trucking and farming tends to raise prices for everyone.
+- France under 'unprecedented' wave of AI-powered cyberattacks — PM: A government says AI is now driving attacks at a scale it has not seen, a warning for others.
+- Pentagon warns Chinese military buildup increases risk of Taiwan conflict: An official American assessment that the risk of war over Taiwan is rising, with consequences far beyond Asia.
+- Federal Reserve meeting minutes point to more rate hikes: Signals costlier borrowing ahead for households and businesses as officials judge inflation not yet beaten.
+- Snap agrees to pay up to $500 million in settlement with state AGs over child social media use: Another platform pays states over harm to children, adding pressure on how social apps are designed.
+- ‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war: A national church preparing for war shows how seriously people near Russia now take the risk.
+- Pope Leo XIV accepts Morocco cardinal’s resignation amid abuse investigation: A senior churchman leaves amid abuse allegations he denies, another test of accountability.
+- Pope Leo urges US and Cuba to end conflict through dialogue: An appeal from the Vatican, which has mediated here before, may matter if talks take shape.
+- Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ: A funeral honoring a church leader, meaningful mainly to Catholics.
+- ‘Wallace &amp; Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List: A welcome honor for a beloved animator, with no wider effect.
 
 ## Dropped by Claude
 
-- Kering shares tumble after Gucci owner's CEO compares clients to 'cows': A rare look at how luxury firms view their buyers, with real cost to investors.
-- Attack on Cuba divides US allies: Allies splitting over the attack affects how isolated Washington is.
-- Pope Leo urges US and Cuba to end conflict through dialogue: The first American pope weighs in against escalation, adding moral pressure for talks; the Vatican has mediated before.
-- Astronauts successfully replace cooling pump on ISS: NASA: Keeps the orbiting laboratory usable for its crews, with little effect on anyone below.
+- $100K/Month Truth Social Fees for Preferential Access to President's Posts Likely Unconstitutional: Questions whether a president may sell earlier access to official statements, a matter of equal access.
+- Rose Parade postponed amid storm, new date to be confirmed: A first for a famous holiday event, but the weather itself is the larger story.
+- Turkey says offloaded Russian air defence systems, easing U.S. tensions: Removes a long quarrel between NATO allies and may open advanced fighter sales to Turkey.
+- Cuba's centralized power structure leaves little room for a transitional figure to emerge: Background on why strikes alone are unlikely to replace Cuba's leadership.
+- Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work: Private views of a leading AI executive suggest a gap between public reassurance and internal thinking.
+- 2026: Stories of the Year: A retrospective for one readership, without a new development.
+- How psychotherapy lost its mind: An essay questioning how therapy understands the mind, useful beyond today.
 
 <details><summary>All of Claude's scores</summary>
 
 | Story | Consequence | Substance | Insight | New | Clarity | Outlets | Total |
 |---|---|---|---|---|---|---|---|
-| UN experts condemn US military strikes on Cuba | 3 | 3 | 2 | 2 | 3 | 62 | 11.2 |
-| Google says cutting-edge AI code stolen in Christmas hack | 3 | 3 | 2 | 2 | 3 | 8 | 11.03 |
-| Standoff Over: Russian S-400 Missile Systems Finally Shipped Out Of Turkey After Years Of US Pressure | 2 | 3 | 2 | 3 | 3 | 6 | 10.68 |
-| Mozambique government responds after beheadings of 34 Christians | 2 | 3 | 2 | 2 | 3 | 5 | 10.15 |
-| Trump's paid access to Truth Social posts could be unconstitutional, judge says | 2 | 3 | 2 | 2 | 3 | 5 | 10.03 |
-| Trump refuses to sign AI chip export bill - as he calls Taiwan part of China | 3 | 3 | 2 | 1 | 3 | 2 | 9.43 |
-| Pentagon says China has advanced its military capabilities as concerns grow over Taiwan | 2 | 2 | 2 | 2 | 3 | 4 | 9.4 |
-| Heads of AI companies to face U.S. Congress in February as Democrats seek regulation | 2 | 2 | 2 | 2 | 3 | 7 | 9.38 |
-| Moscow region bans filming and sharing footage of drone attacks and air defenses | 2 | 3 | 2 | 2 | 3 | 1 | 9.37 |
-| Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce | 2 | 3 | 1 | 2 | 3 | 15 | 9.29 |
-| Eye Opener: Winter storm bears down on West Coast | 2 | 3 | 1 | 2 | 3 | 6 | 9.29 |
-| Why Iran has warned South Korea over naval operations near Hormuz | 2 | 2 | 2 | 2 | 3 | 3 | 9.23 |
-| Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows' | 1 | 3 | 2 | 2 | 3 | 8 | 9.16 |
-| Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors | 2 | 3 | 2 | 2 | 3 | 1 | 9.08 |
-| A direct threat or pretext? What images of alleged Cuban drones shared by Trump reveal | 2 | 2 | 3 | 2 | 2 | 1 | 9.07 |
-| "Such Retards": Leaked Tape Reveals What Meta's AI Boss Really Thinks Of You | 2 | 2 | 2 | 1 | 3 | 11 | 8.83 |
-| At least 8 buildings damaged after U.S. strikes at Havana Port, images show | 2 | 3 | 2 | 2 | 3 | 1 | 8.78 |
-| At Least 118 Catholic Churches Deconsecrated in Germany in 2 Years | 2 | 3 | 2 | 1 | 3 | 2 | 8.73 |
-| oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 | 2 | 3 | 2 | 2 | 1 | 2 | 8.51 |
-| Texas Catholic schools must allow conscience objections to vaccines or lose state funds, law says | 2 | 3 | 1 | 2 | 3 | 1 | 8.49 |
-| Iran accuses Israel of assassinating scientist near Tehran | 2 | 2 | 1 | 2 | 3 | 3 | 8.47 |
-| Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37 | 2 | 3 | 1 | 2 | 3 | 2 | 8.43 |
-| Anthropic Ripped Out Claude's Secret Scanner... Then Users Found Another With A Remote Trigger | 2 | 2 | 2 | 1 | 2 | 5 | 8.4 |
-| Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&amp;P 500 companies combined | 2 | 2 | 2 | 2 | 3 | 1 | 8.28 |
-| Fighter Jets Engulfed In Flames At Tucson Airport After Taxiing Collision, Pilots Escape | 1 | 3 | 1 | 2 | 3 | 8 | 8.27 |
-| Astronauts successfully replace cooling pump on ISS: NASA | 1 | 3 | 1 | 2 | 3 | 4 | 8.17 |
-| Russia Hikes Tariffs on Coffee, Seafood and Sweets From ‘Unfriendly’ Countries | 1 | 3 | 1 | 2 | 3 | 2 | 7.99 |
-| China moves to reduce its chip reliance on the US | 2 | 1 | 2 | 1 | 3 | 3 | 7.95 |
-| Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia | 1 | 2 | 2 | 2 | 3 | 1 | 7.54 |
-| UAE orders trial of flydubai co-pilot over suicide crash plan in Israel | 1 | 2 | 1 | 2 | 3 | 5 | 7.46 |
-| What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin &amp; More | 1 | 2 | 2 | 1 | 3 | 2 | 7.35 |
-| Attack on Cuba divides US allies | 2 | 2 | 2 | 1 | 3 | 1 | 7.21 |
-| glibc local privilege escalation bug | 2 | 2 | 1 | 2 | 2 | 2 | 7.18 |
-| Pope accepts resignation of Spanish cardinal accused of sexual misconduct | 1 | 2 | 1 | 2 | 3 | 2 | 7.12 |
-| Schumer places Fetterman on Senate Foreign Relations Committee | 1 | 2 | 1 | 2 | 2 | 3 | 7.06 |
-| Scientists Discover Cosmic 'Giant Ring' That May Be Too Big To Exist | 1 | 2 | 2 | 2 | 2 | 2 | 6.88 |
-| Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty | 1 | 1 | 1 | 2 | 3 | 15 | 6.67 |
-| Castor lays out Democrats’ healthcare agenda in new Congress | 1 | 1 | 2 | 1 | 3 | 2 | 6.64 |
-| Medicare for All's 2028 fate | 1 | 1 | 2 | 1 | 1 | 3 | 6.14 |
-| Pope recalls biblical basis for all-male priesthood | 1 | 2 | 1 | 1 | 3 | 1 | 6.13 |
-| Fed Minutes to Detail Debate Over Inflation | 1 | 1 | 1 | 1 | 2 | 2 | 5.48 |
-| Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says | 1 | 1 | 1 | 1 | 2 | 2 | 5.47 |
-| When machines find the proof, who does the understanding? | 1 | 1 | 2 | 1 | 1 | 1 | 5.44 |
-| Arizona coyote pup rescued from thousands of cactus spines returns to the wild | 0 | 2 | 0 | 1 | 3 | 2 | 4.77 |
-| How potential 2028 presidential candidates responded to Trump's Cuba strikes | 1 | 0 | 1 | 1 | 2 | 2 | 4.63 |
-| End of Cuba’s Tyranny Would Bring Nicaragua Closer to Freedom, Exiled Nicaraguan Leaders Assert | 1 | 0 | 1 | 1 | 3 | 2 | 4.51 |
-| Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed | 0 | 1 | 2 | 0 | 2 | 1 | 4.39 |
-| Meet the blessed and venerable Catholics of 2026 from the Americas | 0 | 1 | 1 | 0 | 3 | 2 | 4.24 |
-| Does the Excessive Fines Clause Protect Corporations? | 0 | 1 | 2 | 0 | 1 | 1 | 3.99 |
-| British Museum leaders address donor ethics amid funding controversies | 0 | 1 | 1 | 1 | 1 | 2 | 3.91 |
-| Lakers must acquire Draymond Green | 0 | 1 | 0 | 1 | 2 | 3 | 3.84 |
-| Clint Eastwood’s secret daughter, Laurie Murray, breaks silence on late actor’s death | 0 | 1 | 0 | 1 | 2 | 2 | 3.57 |
-| The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality. | 0 | 1 | 1 | 0 | 1 | 2 | 3.48 |
-| Trump Follows in Biden’s Foreign-Policy Footsteps | 0 | 0 | 1 | 0 | 1 | 3 | 2.94 |
-| Political Winners and Losers of 2026 | 0 | 0 | 1 | 0 | 1 | 2 | 2.7 |
-| Fragments of the Year Just Past | 0 | 0 | 1 | 0 | 0 | 2 | 2.29 |
-| ‘Entertainingly unorthodox’: the best and worst films of 2026 | 0 | 0 | 0 | 0 | 2 | 2 | 1.9 |
-| Kratom | 0 | 0 | 1 | 0 | 0 | 1 | 1.84 |
+| After weeks of speculation, NSA identifies vulnerable cryptographic algorithms | 3 | 3 | 3 | 3 | 3 | 6 | 12.56 |
+| Recent CIA assessment about Cuban drone capability calls into question Trump's justification for strikes | 3 | 3 | 2 | 2 | 3 | 70 | 11.19 |
+| France under 'unprecedented' wave of AI-powered cyberattacks — PM | 3 | 2 | 2 | 3 | 3 | 3 | 10.86 |
+| Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says | 3 | 3 | 2 | 1 | 3 | 8 | 10.41 |
+| New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch | 2 | 3 | 2 | 2 | 3 | 11 | 10.14 |
+| Trump signs bill banning prediction market bets on deaths and wars | 2 | 3 | 2 | 1 | 3 | 7 | 9.55 |
+| New Year ceasefire between Russia and Ukraine begins after deadly strikes | 2 | 3 | 1 | 2 | 3 | 21 | 9.26 |
+| Bishop says more than 30 Christians beheaded in Mozambique | 2 | 3 | 1 | 2 | 3 | 6 | 9.25 |
+| Israeli drone strikes Syrian passenger bus in north Lebanon | 2 | 3 | 1 | 2 | 3 | 7 | 9.23 |
+| Federal Reserve meeting minutes point to more rate hikes | 2 | 2 | 2 | 2 | 3 | 3 | 9.23 |
+| Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers | 2 | 3 | 2 | 1 | 2 | 4 | 9.11 |
+| Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate | 3 | 2 | 2 | 2 | 2 | 1 | 8.95 |
+| Pentagon: China intensified military preparations for Taiwan takeover last year | 2 | 2 | 2 | 1 | 3 | 6 | 8.76 |
+| Sudan presents UN with evidence of drone attacks from Ethiopia | 2 | 2 | 2 | 1 | 3 | 4 | 8.68 |
+| Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard | 2 | 2 | 2 | 2 | 3 | 1 | 8.56 |
+| Watch: Massive storm batters California, cause flooding in several areas | 2 | 2 | 1 | 2 | 3 | 7 | 8.45 |
+| ‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war | 2 | 2 | 2 | 2 | 3 | 1 | 8.43 |
+| Panama sentences ex-president Martinelli to 10 years in prison for Odebrecht case | 2 | 3 | 1 | 2 | 3 | 1 | 8.39 |
+| Musk says SpaceX-Anthropic dispute resolved after cutoff | 1 | 2 | 2 | 2 | 3 | 9 | 8.29 |
+| US diesel prices hit yearly record high | 2 | 3 | 1 | 2 | 3 | 1 | 8.28 |
+| Federal Planning Commission Can Vote on Trump Projects, Judge Rules | 1 | 3 | 1 | 2 | 3 | 4 | 8.26 |
+| Suspicious Polymarket Bets Hit Big Just Before the U.S. Strike on Cuba | 2 | 2 | 2 | 2 | 3 | 1 | 8.24 |
+| $100K/Month Truth Social Fees for Preferential Access to President's Posts Likely Unconstitutional | 2 | 2 | 2 | 1 | 2 | 6 | 8.15 |
+| Millions of Brazilians swelter under suffocating heatwave | 2 | 2 | 1 | 2 | 3 | 2 | 8.04 |
+| Georgia gets first national park, thanks to redesignation | 1 | 3 | 1 | 2 | 3 | 2 | 7.94 |
+| Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat | 2 | 2 | 1 | 2 | 3 | 2 | 7.89 |
+| Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027? | 2 | 1 | 2 | 1 | 2 | 4 | 7.69 |
+| Explosion heard in Riyadh after Houthis threaten to target commercial tower | 2 | 2 | 1 | 2 | 2 | 2 | 7.67 |
+| Heads of AI companies to face U.S. Congress in February as Democrats seek regulation | 2 | 2 | 1 | 1 | 3 | 3 | 7.5 |
+| Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40 | 2 | 2 | 0 | 2 | 3 | 3 | 7.41 |
+| Coinbase says an attacker stole \~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months | 1 | 3 | 1 | 2 | 3 | 1 | 7.36 |
+| Turkey says offloaded Russian air defence systems, easing U.S. tensions | 2 | 2 | 1 | 1 | 3 | 2 | 7.25 |
+| Democrats' promises to get tough on data centers face a big test in booming Texas | 2 | 1 | 2 | 1 | 2 | 2 | 7.17 |
+| Spanish Cardinal López Romero quits as Rabat Archbishop after sexual assault claims | 1 | 3 | 1 | 1 | 3 | 2 | 7.07 |
+| Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue | 1 | 2 | 2 | 1 | 2 | 2 | 6.79 |
+| What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin &amp; More | 1 | 2 | 2 | 0 | 3 | 2 | 6.48 |
+| Pope calls for talks between Cuba and U.S. | 1 | 1 | 1 | 1 | 3 | 4 | 6.08 |
+| California's Rose Parade postponed for first time ever over relentless storm | 1 | 2 | 0 | 1 | 3 | 13 | 6.07 |
+| SpaceX unveils plans to sling satellites at the the Moon | 1 | 2 | 1 | 1 | 2 | 2 | 5.85 |
+| Meta’s A.I. chief apologizes after alarming remarks | 1 | 1 | 1 | 1 | 2 | 11 | 5.68 |
+| Lindsay Clancy lawyers score several key victories in court ahead of her retrial | 0 | 2 | 1 | 1 | 2 | 6 | 5.51 |
+| Laid to Rest in Philadelphia, Cardinal Rigali Hailed as ‘Genuine Churchman’ Fully Devoted to Christ | 0 | 2 | 1 | 1 | 3 | 2 | 5.47 |
+| Syria receives bodies of six men killed by Israel near Golan Heights | 1 | 2 | 0 | 1 | 2 | 2 | 5.22 |
+| "Deeply Shaken" Microsoft AI Boss Says "Alien Intelligence" Is Coming: His 15 Predictions For 2027 | 1 | 0 | 1 | 1 | 2 | 4 | 4.89 |
+| Regime Change in Cuba Just Got Harder | 1 | 0 | 2 | 0 | 1 | 7 | 4.81 |
+| Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way | 0 | 1 | 1 | 1 | 2 | 6 | 4.7 |
+| ‘Wallace &amp; Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List | 0 | 2 | 0 | 1 | 3 | 2 | 4.67 |
+| Democrat-Led Congress Will Push Medicare for All in New Year | 1 | 0 | 1 | 1 | 2 | 2 | 4.49 |
+| How psychotherapy lost its mind | 1 | 0 | 2 | 0 | 2 | 1 | 4.48 |
+| Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records | 0 | 2 | 0 | 1 | 2 | 2 | 4.28 |
+| NYC officials on high alert before New Year's Eve in Times Square | 0 | 1 | 0 | 1 | 2 | 2 | 3.51 |
+| Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ | 0 | 0 | 1 | 1 | 1 | 2 | 3.12 |
+| Geno Smith calls out Patriots for Week 16’s hard hit — and an older one: ‘No place in the game for that’ | 0 | 0 | 0 | 1 | 2 | 2 | 2.79 |
+| 5 science and tech innovations that defined 2026 | 0 | 0 | 1 | 0 | 1 | 2 | 2.58 |
+| The Sky Ferreira-Charli XCX Demo Accusations: A Complete Timeline | 0 | 1 | 0 | 0 | 1 | 2 | 2.44 |
+| Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More | 0 | 0 | 0 | 0 | 2 | 4 | 2.4 |
+| 2026: Stories of the Year | 0 | 0 | 1 | 0 | 1 | 1 | 2.24 |
+| How to install Anubis on SteamOS | 0 | 0 | 0 | 0 | 2 | 2 | 2.15 |
+| Fragments of the Year Just Past | 0 | 0 | 1 | 0 | 0 | 2 | 1.86 |
+| Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now | 0 | 0 | 0 | 0 | 0 | 3 | 1.57 |
 
 </details>
