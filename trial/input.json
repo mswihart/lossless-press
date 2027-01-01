@@ -1,73 +1,68 @@
 {
- "at": "2027-01-01T1210Z",
+ "at": "2027-01-01T1410Z",
  "live": {
-  "lead": "2a843478",
+  "lead": "d3d535ad",
   "page": {
    "domestic": [
+    "2c7c6f0f",
     "c9afdddb",
-    "2e6c663b",
-    "1ab1f153",
-    "e36b917d",
-    "b5399e1d",
-    "23c7367d",
+    "80b4e53f",
+    "276f2b6f",
+    "6dfb31aa",
     "82d67aa4",
-    "51ff0d7e",
-    "06e6e801",
-    "48f3c7af"
+    "48f3c7af",
+    "c3d31d14",
+    "14f4ded1",
+    "2b8eed78"
    ],
    "international": [
     "ed5b6d35",
-    "c146488e",
-    "ebbefe17",
-    "fc19854c",
+    "7c32fbeb",
+    "eba1a74e",
+    "8d45ea67",
     "1dd87d29",
-    "55ad50cd",
-    "e044c176",
+    "b21f36e5",
+    "02eb53c2",
     "c576557a",
-    "f00d0967",
-    "83372d72"
+    "af9185c8",
+    "63b02c3a"
    ],
    "tech": [
     "4387376e",
-    "b6f15af7",
-    "44e81651",
+    "ea1e9786",
+    "87350b33",
     "5985c73a",
-    "26a7628c",
+    "6181170e",
     "cdf2e25d",
-    "9b4f7b85",
     "955365d4",
     "2824b4ef",
-    "b100f1fe"
+    "1f9327cd",
+    "c52348e0"
    ],
    "culture": [
     "a2a22004",
     "439212fe",
-    "c69a1d53",
+    "b425947d",
     "af328af5",
     "b9d1b208",
+    "10ad4c11",
     "5c7d6b6a",
+    "bcefab0a",
     "ecfeb549",
-    "cce8b853",
-    "ecd9b2e5",
-    "dd3eb087"
+    "8ae0750b"
    ]
   }
  },
  "small": null,
  "stories": [
   {
-   "id": "2a843478",
-   "title": "US raises tariff on Canadian autos, intensifying trade war",
-   "credit": "Reuters",
-   "reach": 18,
+   "id": "d3d535ad",
+   "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+   "credit": "CBS News",
+   "reach": 16,
    "section": "international",
-   "age": 2.0,
+   "age": 0.2,
    "coverage": [
-    {
-     "outlet": "Reuters",
-     "headline": "US raises tariff on Canadian autos, intensifying trade war",
-     "summary": "US raises tariff on Canadian autos, intensifying trade war Reuters Trump raises US auto tariffs on Canada in trade war escalation BBC Trump raises tariffs on Canadian cars and auto parts to 35% 6abc Philadelphia Trump Orders Revenge on World Leader Who Called Him ‘Unhinged’ Yahoo Doug Ford Calls for"
-    },
     {
      "outlet": "CBS News",
      "headline": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
@@ -79,24 +74,29 @@
      "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
     },
     {
-     "outlet": "Le Monde",
-     "headline": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
-     "summary": "The trade war has taken a toll on the Canadian economy, acting as a drag on growth while also forcing job losses in key sectors, including automobiles. Earlier this month, however, the Canadian central bank said businesses were adapting to existing tariffs and the unpredictability of US trade policy"
-    },
-    {
-     "outlet": "The Hill",
-     "headline": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
-     "summary": "The White House announced a 35 percent tariff on Canadian cars and auto parts Thursday, stopping short of the originally threatened 50 percent tariffs that were to take effect in the new year. A White House fact sheet said the new tariff percentage would take effect “within one week of publication o"
-    },
-    {
      "outlet": "BBC World",
      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
     },
     {
-     "outlet": "The Hindu",
-     "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-     "summary": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet"
+     "outlet": "Le Monde",
+     "headline": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+     "summary": "The trade war has taken a toll on the Canadian economy, acting as a drag on growth while also forcing job losses in key sectors, including automobiles. Earlier this month, however, the Canadian central bank said businesses were adapting to existing tariffs and the unpredictability of US trade policy"
+    },
+    {
+     "outlet": "The Guardian World",
+     "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , bu"
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "Trump hikes Canada auto tariffs to 35%",
+     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
+    },
+    {
+     "outlet": "Sky News World",
+     "headline": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "summary": "Mr Trump at Mar-a-Lago in Palm Beach on Tuesday. Pic: Reuters"
     },
     {
      "outlet": "Financial Times",
@@ -105,11 +105,6 @@
     }
    ],
    "headlines": [
-    {
-     "title": "US raises tariff on Canadian autos, intensifying trade war",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
     {
      "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
      "credit": "CBS News"
@@ -123,11 +118,6 @@
      "credit": "The Guardian World"
     },
     {
-     "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
-     "credit": "Le Monde",
-     "hard_to_open": true
-    },
-    {
      "title": "Trump Raises Tariffs on Canadian Autos to 35 Percent",
      "credit": "Newsmax",
      "hard_to_open": true
@@ -137,8 +127,18 @@
      "credit": "NBC News"
     },
     {
-     "title": "Trump hikes Canada auto tariffs to 35%",
-     "credit": "CNBC"
+     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+     "credit": "Financial Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "credit": "BBC World"
+    },
+    {
+     "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+     "credit": "Le Monde",
+     "hard_to_open": true
     },
     {
      "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
@@ -149,12 +149,8 @@
      "credit": "NPR"
     },
     {
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-     "credit": "Financial Times",
+     "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+     "credit": "Bloomberg Politics",
      "hard_to_open": true
     },
     {
@@ -163,101 +159,67 @@
      "hard_to_open": true
     },
     {
-     "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
-     "credit": "Bloomberg Politics",
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "credit": "CNBC"
+    },
+    {
+     "title": "US raises tariff on Canadian autos, intensifying trade war",
+     "credit": "Reuters",
      "hard_to_open": true
     }
    ]
   },
   {
-   "id": "1ab1f153",
-   "title": "Millions under extreme flood and mudslide threats amid West Coast storm",
-   "credit": "ABC News",
-   "reach": 7,
+   "id": "2c7c6f0f",
+   "title": "Sick people face stress test from Medicaid work rules",
+   "credit": "Axios",
+   "reach": 3,
    "section": "domestic",
-   "age": 0.3,
+   "age": 0.4,
    "coverage": [
     {
-     "outlet": "ABC News",
-     "headline": "Millions under extreme flood and mudslide threats amid West Coast storm",
-     "summary": "Days of rain across southern California have left the ground saturated."
+     "outlet": "Axios",
+     "headline": "Sick people face stress test from Medicaid work rules",
+     "summary": "People with serious medical conditions could get tripped up by the new Medicaid work requirements that take effect on Friday and lose coverage, with state programs winging it through legal uncertainty and a lack of detailed federal guidance. Why it matters: The law is supposed to let sick people off"
     },
     {
-     "outlet": "Irish Times",
-     "headline": "Powerful storm hits California and disrupts New Year’s Eve for millions",
-     "summary": "Storm system brings heavy rains, mudslides and snow, and a tornado to one LA community"
+     "outlet": "Washington Monthly",
+     "headline": "Medicaid Work Requirements Don’t Have to Be a Paperwork Trap",
+     "summary": "Britain's Labour Party is borrowing an American idea. Its plan offers states a lesson on helping people into jobs, not just cutting the rolls. The post Medicaid Work Requirements Don’t Have to Be a Paperwork Trap appeared first on Washington Monthly ."
     },
     {
-     "outlet": "France 24",
-     "headline": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
-     "summary": "A barrage of El Nino-charged storms drenched southern California and even spun off a tornado Thursday, as forecasters warned the most severe weather would land overnight in the first hours of 2027."
-    },
-    {
-     "outlet": "CBC World",
-     "headline": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
-     "summary": "Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains."
-    },
-    {
-     "outlet": "BBC World",
-     "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
-     "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-    },
-    {
-     "outlet": "NBC News",
-     "headline": "Monster storm hits West Coast",
-     "summary": "A deluge of pounding rain is now slamming Southern California with treacherous travel conditions and flash flood concerns across the region. NBC News’ Steve Patterson reports."
-    },
-    {
-     "outlet": "AP News",
-     "headline": "Massive winter storm drenches Southern California, and blizzard conditions hit the mountains",
-     "summary": ""
+     "outlet": "CNBC",
+     "headline": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+     "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk."
     }
    ],
    "headlines": [
     {
-     "title": "Millions under extreme flood and mudslide threats amid West Coast storm",
-     "credit": "ABC News"
+     "title": "Sick people face stress test from Medicaid work rules",
+     "credit": "Axios"
     },
     {
-     "title": "Powerful storm hits California and disrupts New Year’s Eve for millions",
-     "credit": "Irish Times",
-     "hard_to_open": true
+     "title": "Medicaid Work Requirements Don’t Have to Be a Paperwork Trap",
+     "credit": "Washington Monthly"
     },
     {
-     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Massive winter storm drenches Southern California, and blizzard conditions hit the mountains",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
-     "credit": "CBC World"
-    },
-    {
-     "title": "Monster storm hits West Coast",
-     "credit": "NBC News"
-    },
-    {
-     "title": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
-     "credit": "France 24"
+     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+     "credit": "CNBC"
     }
    ]
   },
   {
-   "id": "06e6e801",
-   "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
-   "credit": "KCRA",
-   "reach": 9,
+   "id": "80b4e53f",
+   "title": "California top court rejects governor's bid to commute all death sentences",
+   "credit": "Le Monde",
+   "reach": 7,
    "section": "domestic",
-   "age": 6.4,
+   "age": 3.1,
    "coverage": [
     {
-     "outlet": "KCRA",
-     "headline": "California Supreme Court denies Gov. Newsom's request for death row commutations",
-     "summary": "California Supreme Court denies Gov. Newsom's request for death row commutations KCRA California Supreme Court rejects Newsom commutation push Politico California Supreme Court rejects Gov. Newsom’s request to commute hundreds of death sentences CNN California Supreme Court blocks Newsom’s bid to co"
+     "outlet": "Le Monde",
+     "headline": "California top court rejects governor's bid to commute all death sentences",
+     "summary": "Under the state's constitution, the high court must approve clemency for those with multiple convictions."
     },
     {
      "outlet": "New York Times",
@@ -265,14 +227,14 @@
      "summary": "The California Supreme Court courtroom this month in San Francisco during a hearing on Gov. Gavin Newsom’s plan to commute hundreds of death sentences in the state to life in prison without parole."
     },
     {
-     "outlet": "NPR",
-     "headline": "California high court rejects governor's request to commute hundreds of death row sentences",
-     "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
-    },
-    {
      "outlet": "RedState",
      "headline": "Newsom Files Hurt Feelings Report After CA Supreme Court Slaps Down Death Row Request for Final Time",
      "summary": "RedState reported earlier this month on how the California Supreme Court had thrown a big wrench into outgoing Gov. Gavin Newsom's bid to commute the sentences of the 547 inmates on the Golden State's death row, with only three justices on the court agreeing with his recommendation."
+    },
+    {
+     "outlet": "NPR",
+     "headline": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
     },
     {
      "outlet": "CBC World",
@@ -280,25 +242,20 @@
      "summary": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole."
     },
     {
-     "outlet": "NBC News",
-     "headline": "California Supreme Court rejects Newsom’s request to commute all death sentences",
-     "summary": "Gov. Gavin Newsom’s blanket proposal to grant clemency to all 548 convicted murderers on California’s death row failed Thursday after a key majority of justices in the state’s highest court did not back him."
+     "outlet": "KCRA",
+     "headline": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+     "summary": "California Supreme Court denies Gov. Newsom's request for death row commutations KCRA California Supreme Court rejects Newsom commutation push Politico California Supreme Court rejects Gov. Newsom’s request to commute state’s death row sentences KRON4 California Supreme Court blocks Newsom's death s"
     },
     {
-     "outlet": "Politico",
-     "headline": "California Supreme Court rejects Newsom commutation push",
-     "summary": "Jeremy B. White / Politico : California Supreme Court rejects Newsom commutation push — The California Supreme Court rejected Gavin Newsom's bid to commute hundreds of death sentences, dealing a blow to the outgoing governor. — In a letter and series of statements released Thursday evening, the cour"
-    },
-    {
-     "outlet": "CBS News",
-     "headline": "California high court rejects Newsom's request on death row commutations",
-     "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January."
+     "outlet": "NewsNation",
+     "headline": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
-     "credit": "KCRA",
+     "title": "California top court rejects governor's bid to commute all death sentences",
+     "credit": "Le Monde",
      "hard_to_open": true
     },
     {
@@ -307,16 +264,9 @@
      "hard_to_open": true
     },
     {
-     "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
-     "credit": "NBC News"
-    },
-    {
-     "title": "California high court rejects Newsom's request on death row commutations",
-     "credit": "CBS News"
-    },
-    {
-     "title": "California Supreme Court rejects Newsom commutation push",
-     "credit": "Politico"
+     "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+     "credit": "KCRA",
+     "hard_to_open": true
     },
     {
      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
@@ -333,70 +283,178 @@
    ]
   },
   {
-   "id": "b5399e1d",
-   "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
-   "credit": "New York Times",
-   "reach": 6,
+   "id": "276f2b6f",
+   "title": "Another US state has declared an AI-powered cyberattack emergency",
+   "credit": "Business Insider",
+   "reach": 5,
    "section": "domestic",
-   "age": 2.1,
+   "age": 0.3,
    "coverage": [
     {
-     "outlet": "New York Times",
-     "headline": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
-     "summary": "East Potomac Park, where President Trump plans to replace the historic public golf course with a new professional course."
+     "outlet": "Business Insider",
+     "headline": "Another US state has declared an AI-powered cyberattack emergency",
+     "summary": "Cyberattacks over Christmas affected Virginia's online platforms for applying for healthcare benefits and food assistance."
     },
     {
-     "outlet": "The Washington Post",
-     "headline": "Trump’s East Potomac golf course plan clears federal planning commission",
-     "summary": "Trump’s East Potomac golf course plan clears federal planning commission The Washington Post Planning Board Approves Trump Golf Course and Advances Other Prized Projects The New York Times How a Trump appointee is trying to keep power over DC projects The Hill Commission approves Trump’s controversi"
+     "outlet": "Axios",
+     "headline": "Virginia is the 5th state this month to declare a cyber emergency",
+     "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world. Why it matters : State and federal agencies have found themselves on the front lines o"
     },
     {
-     "outlet": "NPR",
-     "headline": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-     "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress."
+     "outlet": "Times of India",
+     "headline": "5 US states declare cyber emergency over AI hacking: Outage, disruptions explained",
+     "summary": "From emergency declarations to service shutdowns, December 2026 brought cyberattack disruptions to five states. Governors used emergency powers to respond, as Virginia reported attacks and Maryland suspended its unemployment insurance platform for investigation. Missouri streamlined hiring and purch"
     },
     {
-     "outlet": "Euronews",
-     "headline": "US planning commission approves Trump's DC golf course project despite public opposition",
-     "summary": "Trump's efforts to put his personal stamp on Washington have been met with multiple legal challenges, and groundbreaking for the 76-metre triumphal arch has been temporarily put on hold by two federal judges."
+     "outlet": "RedState",
+     "headline": "Virginia Gov. Calls for Sweeping Emergency Powers Over AI Hacks, Sends in National Guard",
+     "summary": ""
     },
     {
-     "outlet": "NBC News",
-     "headline": "Trump-aligned panel approves his D.C. golf course renovation plan",
-     "summary": "The National Capital Planning Commission meeting comes days before the new Congress begins and the political balance of the panel changes."
+     "outlet": "Daily Caller",
+     "headline": "Virginia Declares ‘State Of Emergency’ In Response To AI-Assisted Cyberattacks",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Another US state has declared an AI-powered cyberattack emergency",
+     "credit": "Business Insider",
+     "hard_to_open": true
+    },
+    {
+     "title": "Virginia is the 5th state this month to declare a cyber emergency",
+     "credit": "Axios"
+    },
+    {
+     "title": "Virginia Declares ‘State Of Emergency’ In Response To AI-Assisted Cyberattacks",
+     "credit": "Daily Caller"
+    },
+    {
+     "title": "5 US states declare cyber emergency over AI hacking: Outage, disruptions explained",
+     "credit": "Times of India"
+    },
+    {
+     "title": "Virginia Gov. Calls for Sweeping Emergency Powers Over AI Hacks, Sends in National Guard",
+     "credit": "RedState"
+    }
+   ]
+  },
+  {
+   "id": "6dfb31aa",
+   "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+   "credit": "AP News",
+   "reach": 5,
+   "section": "domestic",
+   "age": 1.9,
+   "coverage": [
+    {
+     "outlet": "AP News",
+     "headline": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+     "summary": ""
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Planning Panel Approves Trump's DC Golf Course Plan",
+     "summary": ""
     },
     {
      "outlet": "The Hill",
      "headline": "DC planning commission advances Trump’s plans for East Potomac Park golf course, Lincoln Memorial",
      "summary": "The National Capital Planning Commission (NCPC) advanced President Trump’s plans to remake the East Potomac Park’s golf course at a special meeting called before the panel’s membership changes. It later advanced the president’s vision for Lincoln Memorial by waiving its authority to govern the plan "
+    },
+    {
+     "outlet": "NPR",
+     "headline": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+     "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge."
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "Trump-aligned panel approves his D.C. golf course renovation plan",
+     "summary": "The National Capital Planning Commission meeting comes days before the new Congress begins and the political balance of the panel changes."
     }
    ],
    "headlines": [
     {
-     "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
-     "credit": "New York Times",
+     "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+     "credit": "AP News",
      "hard_to_open": true
     },
     {
-     "title": "Trump’s East Potomac golf course plan clears federal planning commission",
-     "credit": "The Washington Post",
+     "title": "Planning Panel Approves Trump's DC Golf Course Plan",
+     "credit": "Newsmax",
      "hard_to_open": true
-    },
-    {
-     "title": "DC planning commission advances Trump’s plans for East Potomac Park golf course, Lincoln Memorial",
-     "credit": "The Hill"
     },
     {
      "title": "Trump-aligned panel approves his D.C. golf course renovation plan",
      "credit": "NBC News"
     },
     {
-     "title": "US planning commission approves Trump's DC golf course project despite public opposition",
-     "credit": "Euronews"
+     "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+     "credit": "NPR"
     },
     {
-     "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-     "credit": "NPR"
+     "title": "DC planning commission advances Trump’s plans for East Potomac Park golf course, Lincoln Memorial",
+     "credit": "The Hill"
+    }
+   ]
+  },
+  {
+   "id": "6e3eb1eb",
+   "title": "Rose Parade Set for Saturday After Storms Force Postponement",
+   "credit": "NBC News",
+   "reach": 5,
+   "section": "domestic",
+   "age": 2.0,
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "headline": "Rose Parade Set for Saturday After Storms Force Postponement",
+     "summary": "A massive winter storm on the West Coast unleashed torrential rain, white-out blizzard conditions and life-threatening floods, forcing the organizers of the Tournament of Roses Parade to postpone the iconic event for the first time in its 137-year history. NBC’s Steve Patterson reports for TODAY fro"
+    },
+    {
+     "outlet": "The Verge",
+     "headline": "What made California storms bad enough to postpone the Rose Parade",
+     "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postp"
+    },
+    {
+     "outlet": "Phys.org",
+     "headline": "California storms force Rose Parade delay as worst yet to come",
+     "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade."
+    },
+    {
+     "outlet": "Vulture",
+     "headline": "Pasadena Rose Parade Postponed for First Time in 137 Years",
+     "summary": "And the jury’s still out on whether the Rose Bowl will also get rained out."
+    },
+    {
+     "outlet": "AP News",
+     "headline": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Rose Parade Set for Saturday After Storms Force Postponement",
+     "credit": "NBC News"
+    },
+    {
+     "title": "What made California storms bad enough to postpone the Rose Parade",
+     "credit": "The Verge"
+    },
+    {
+     "title": "California storms force Rose Parade delay as worst yet to come",
+     "credit": "Phys.org"
+    },
+    {
+     "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+     "credit": "AP News",
+     "hard_to_open": true
+    },
+    {
+     "title": "Pasadena Rose Parade Postponed for First Time in 137 Years",
+     "credit": "Vulture",
+     "hard_to_open": true
     }
    ]
   },
@@ -406,7 +464,7 @@
    "credit": "Financial Times",
    "reach": 2,
    "section": "domestic",
-   "age": 1.2,
+   "age": 3.2,
    "coverage": [
     {
      "outlet": "Financial Times",
@@ -433,121 +491,12 @@
    ]
   },
   {
-   "id": "15012ef0",
-   "title": "Postponed Rose Parade will take place Saturday, officials say",
-   "credit": "CBS News",
-   "reach": 6,
-   "section": "domestic",
-   "age": 10.8,
-   "coverage": [
-    {
-     "outlet": "CBS News",
-     "headline": "Postponed Rose Parade will take place Saturday, officials say",
-     "summary": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said."
-    },
-    {
-     "outlet": "The Verge",
-     "headline": "What made California storms bad enough to postpone the Rose Parade",
-     "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postp"
-    },
-    {
-     "outlet": "Phys.org",
-     "headline": "California storms force Rose Parade delay as worst yet to come",
-     "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade."
-    },
-    {
-     "outlet": "Vulture",
-     "headline": "Pasadena Rose Parade Postponed for First Time in 137 Years",
-     "summary": "And the jury’s still out on whether the Rose Bowl will also get rained out."
-    },
-    {
-     "outlet": "Washington Post",
-     "headline": "Rose Bowl Parade to take place on Jan. 2, one day late, organizers say",
-     "summary": "The Tournament of Roses parade in Pasadena, California, has been held on New Year’s Day for more than a century. Not this year."
-    },
-    {
-     "outlet": "AP News",
-     "headline": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Postponed Rose Parade will take place Saturday, officials say",
-     "credit": "CBS News"
-    },
-    {
-     "title": "What made California storms bad enough to postpone the Rose Parade",
-     "credit": "The Verge"
-    },
-    {
-     "title": "California storms force Rose Parade delay as worst yet to come",
-     "credit": "Phys.org"
-    },
-    {
-     "title": "Pasadena Rose Parade Postponed for First Time in 137 Years",
-     "credit": "Vulture",
-     "hard_to_open": true
-    },
-    {
-     "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Rose Bowl Parade to take place on Jan. 2, one day late, organizers say",
-     "credit": "Washington Post",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "51ff0d7e",
-   "title": "Trump’s Ban on Payments to Somalia May Backfire",
-   "credit": "New York Times",
-   "reach": 3,
-   "section": "domestic",
-   "age": 2.1,
-   "coverage": [
-    {
-     "outlet": "New York Times",
-     "headline": "Trump’s Ban on Payments to Somalia May Backfire",
-     "summary": "President Trump took his antipathy toward Somalia to a new level this week, prohibiting all transfers of money from the United States to the East African country with only narrow exceptions."
-    },
-    {
-     "outlet": "Africanews",
-     "headline": "Trump signs order blocking US money transfers to Somalia",
-     "summary": "Trump announced the proposed restriction on Sunday, alleging that money sent to Somalia was linked to welfare fraud and could end up in the hands of criminals and extremist groups."
-    },
-    {
-     "outlet": "Axios",
-     "headline": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
-     "summary": "President Trump signed an executive order Wednesday that would block Americans from sending money to Somalia, following through on a threat he made earlier this week. The big picture: The sweeping ban marks a sharp escalation in the administration's campaign against the Somali American community and"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Trump’s Ban on Payments to Somalia May Backfire",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Trump signs order blocking US money transfers to Somalia",
-     "credit": "Africanews"
-    },
-    {
-     "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
-     "credit": "Axios"
-    }
-   ]
-  },
-  {
    "id": "5d8211b9",
    "title": "AI's road to new medical cures",
    "credit": "Axios",
    "reach": 3,
    "section": "domestic",
-   "age": 25.8,
+   "age": 27.8,
    "coverage": [
     {
      "outlet": "Axios",
@@ -582,17 +531,17 @@
    ]
   },
   {
-   "id": "fc19854c",
-   "title": "Cuba signals potential for dialogue with US after ‘brutal act of aggression’",
-   "credit": "Irish Times",
-   "reach": 35,
+   "id": "8d45ea67",
+   "title": "Trump says he expects Castros to leave Cuba as Havana signals openness to 'responsible dialogue'",
+   "credit": "Washington Times",
+   "reach": 33,
    "section": "international",
-   "age": 1.2,
+   "age": 0.7,
    "coverage": [
     {
-     "outlet": "Irish Times",
-     "headline": "Cuba signals potential for dialogue with US after ‘brutal act of aggression’",
-     "summary": "Trump escalated his pressure campaign on Cuba on Monday, launching pre-dawn air strikes on a naval shipyard in Havana"
+     "outlet": "Washington Times",
+     "headline": "Trump says he expects Castros to leave Cuba as Havana signals openness to 'responsible dialogue'",
+     "summary": ""
     },
     {
      "outlet": "Compact",
@@ -610,14 +559,14 @@
      "summary": "At the height of the Cold War, it was then-President John F. Kennedy, a Democrat Party icon, who launched the Bay of Pigs invasion against Cuba's communist regime. After it failed, JFK steadied the U.S. through the Cuban Missile Crisis nuclear standoff."
     },
     {
-     "outlet": "Axios",
-     "headline": "Trump revives a Red Scare law that sought to outlaw an American political party",
-     "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign aga"
-    },
-    {
      "outlet": "Jacobin",
      "headline": "On Cuba, EU Leaders Are Kowtowing to Trump Again",
      "summary": "Donald Trump’s second term is often called the moment Europe finally found its voice on the global stage. On Monday, most EU leaders tried to find reasons not to criticize Trump’s warmongering in Cuba."
+    },
+    {
+     "outlet": "Mediaite",
+     "headline": "Trump Announces He’s Invoking Cold War-Era ‘Communist Control Act’ Law to Target Democratic Socialists",
+     "summary": "President Trump announced on Thursday he's invoking the Cold War-era Communist Control Act following a report he was mulling the action in response to the DSA. The post Trump Announces He’s Invoking Cold War-Era ‘Communist Control Act’ Law to Target Democratic Socialists first appeared on Mediaite ."
     },
     {
      "outlet": "Japan Times",
@@ -625,15 +574,15 @@
      "summary": "The Trump administration has asserted its desire for dominance in the Western Hemisphere, referencing what it calls the \"Donroe Doctrine.\""
     },
     {
-     "outlet": "The Guardian World",
-     "headline": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-     "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targ"
+     "outlet": "Slate",
+     "headline": "Trump Bombed Cuba on a Maybe. China and Russia Are Taking Notes.",
+     "summary": "With no evidence of imminent danger, the U.S. undercuts its case against other aggressors. Taiwan should worry."
     }
    ],
    "headlines": [
     {
-     "title": "Cuba signals potential for dialogue with US after ‘brutal act of aggression’",
-     "credit": "Irish Times",
+     "title": "Trump says he expects Castros to leave Cuba as Havana signals openness to 'responsible dialogue'",
+     "credit": "Washington Times",
      "hard_to_open": true
     },
     {
@@ -650,6 +599,10 @@
      "credit": "Jacobin"
     },
     {
+     "title": "Trump raises Castro family on Cuba",
+     "credit": "France 24"
+    },
+    {
      "title": "Americans Oppose Trump’s Cuba Strikes 2 to 1",
      "credit": "Mother Jones"
     },
@@ -659,21 +612,20 @@
      "hard_to_open": true
     },
     {
-     "title": "US-Cuba latest: Trump says he is working to get stranded Americans out",
-     "credit": "The Independent",
-     "hard_to_open": true
-    },
-    {
-     "title": "Trump revives anti-communist Cold War law",
-     "credit": "DW"
+     "title": "Trump bombed Cuba. What comes next?",
+     "credit": "Vox"
     },
     {
      "title": "Trump declines to rule out sending troops into Cuba",
      "credit": "CNN"
     },
     {
-     "title": "Cuba Is the Logical Endgame of Trump’s Mobster Presidency",
-     "credit": "The Nation",
+     "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
+     "credit": "CBC World"
+    },
+    {
+     "title": "Regime Change in Cuba Just Got Harder",
+     "credit": "The Atlantic",
      "hard_to_open": true
     },
     {
@@ -681,33 +633,28 @@
      "credit": "Breitbart"
     },
     {
-     "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
-     "credit": "CBC World"
-    },
-    {
-     "title": "Trump Directs Use of Cold War Law to Probe Cuba-Linked Groups",
-     "credit": "Bloomberg Politics",
-     "hard_to_open": true
-    },
-    {
      "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
      "credit": "USA Today",
      "hard_to_open": true
+    },
+    {
+     "title": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
+     "credit": "The Intercept"
     }
    ]
   },
   {
-   "id": "1a82df21",
-   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-   "credit": "New York Times",
-   "reach": 23,
+   "id": "f9752602",
+   "title": "Iran to host meeting with five regional countries: Why it matters",
+   "credit": "Al Jazeera",
+   "reach": 20,
    "section": "international",
-   "age": 0.7,
+   "age": 0.8,
    "coverage": [
     {
-     "outlet": "New York Times",
-     "headline": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-     "summary": "Bandar Abbas, Iran, near the Strait of Hormuz, on Thursday. Iran has escalated attacks on commercial shipping in the strait in recent weeks."
+     "outlet": "Al Jazeera",
+     "headline": "Iran to host meeting with five regional countries: Why it matters",
+     "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran."
     },
     {
      "outlet": "Financial Times",
@@ -715,19 +662,14 @@
      "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes"
     },
     {
-     "outlet": "Breitbart",
-     "headline": "U.S. Allies Send Foreign Ministers to Tehran as Trump Weighs Iran Strikes",
-     "summary": "The foreign ministers of Saudi Arabia, Egypt, Pakistan, Qatar, and Turkey plan to fly to Tehran on Sunday to meet senior Iranian officials, two Arab officials told Axios. The post U.S. Allies Send Foreign Ministers to Tehran as Trump Weighs Iran Strikes appeared first on Breitbart ."
-    },
-    {
      "outlet": "Asia Times",
      "headline": "Iran vows ‘prompt, decisive response’ as Trump weighs new attacks",
      "summary": "Fresh off his bombing of Cuba, US President Donald Trump is reportedly mulling a new round of airstrikes against Iran – prompting the Middle East country’s top diplomat on Thursday to warn of a “prompt and decisive response” to any further aggression from the United States. “Our powerful armed force"
     },
     {
-     "outlet": "Axios",
-     "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
-     "summary": "President Trump told Axios in a brief phone call Thursday that he hasn't decided yet whether to relaunch major strikes against Iran. Why it matters: Trump is considering a new military campaign against Iran in the coming days, U.S. officials say. A meeting he held Wednesday with his top national sec"
+     "outlet": "Breitbart",
+     "headline": "U.S. Allies Send Foreign Ministers to Tehran as Trump Weighs Iran Strikes",
+     "summary": "The foreign ministers of Saudi Arabia, Egypt, Pakistan, Qatar, and Turkey plan to fly to Tehran on Sunday to meet senior Iranian officials, two Arab officials told Axios. The post U.S. Allies Send Foreign Ministers to Tehran as Trump Weighs Iran Strikes appeared first on Breitbart ."
     },
     {
      "outlet": "CBC World",
@@ -735,21 +677,25 @@
      "summary": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic effort involving regional powers."
     },
     {
+     "outlet": "Axios",
+     "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+     "summary": "President Trump told Axios in a brief phone call Thursday that he hasn't decided yet whether to relaunch major strikes against Iran. Why it matters: Trump is considering a new military campaign against Iran in the coming days, U.S. officials say. A meeting he held Wednesday with his top national sec"
+    },
+    {
+     "outlet": "New York Times",
+     "headline": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "summary": "Bandar Abbas, Iran, near the Strait of Hormuz, on Thursday. Iran has escalated attacks on commercial shipping in the strait in recent weeks."
+    },
+    {
      "outlet": "The Hindu",
      "headline": "Iran to host regional summit as U.S. weighs new attacks",
      "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified"
-    },
-    {
-     "outlet": "Al-Monitor",
-     "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-     "summary": "By Steve Holland, Humeyra Pamuk and Nayera Abdallah WASHINGTON/DUBAI, Dec 31 (Reuters) - US President Donald Trump said on Thursday that there was \"nothing imminent\" planned against Iran as his top security officials weighed their next steps in a conflict that has engulfed the region, while Tehran s"
     }
    ],
    "headlines": [
     {
-     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-     "credit": "New York Times",
-     "hard_to_open": true
+     "title": "Iran to host meeting with five regional countries: Why it matters",
+     "credit": "Al Jazeera"
     },
     {
      "title": "Trump says ‘nothing imminent’ on Iran",
@@ -776,10 +722,6 @@
      "hard_to_open": true
     },
     {
-     "title": "Iran ready for war as Trump weighs fresh strikes",
-     "credit": "Dawn"
-    },
-    {
      "title": "Trump Weighs New Round of Major Strikes vs. Iran",
      "credit": "RealClearPolitics"
     },
@@ -793,12 +735,13 @@
      "hard_to_open": true
     },
     {
-     "title": "Trump weighs new Iran strikes and tougher economic pressure",
-     "credit": "NewsNation"
-    },
-    {
      "title": "Donald Trump says Iran strikes not imminent as Tehran seeks regional talks",
      "credit": "Arab News",
+     "hard_to_open": true
+    },
+    {
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "credit": "New York Times",
      "hard_to_open": true
     },
     {
@@ -808,21 +751,112 @@
     {
      "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
      "credit": "Axios"
+    },
+    {
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "credit": "BBC World"
     }
    ]
   },
   {
-   "id": "c146488e",
-   "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-   "credit": "Irish Times",
-   "reach": 17,
+   "id": "eba1a74e",
+   "title": "At New Year’s Angelus, Pope Leo urges Catholics to imitate Mary, hope in what ‘may seem impossible’",
+   "credit": "Catholic News Agency",
+   "reach": 10,
    "section": "international",
-   "age": 0.4,
+   "age": 0.2,
    "coverage": [
     {
+     "outlet": "Catholic News Agency",
+     "headline": "At New Year’s Angelus, Pope Leo urges Catholics to imitate Mary, hope in what ‘may seem impossible’",
+     "summary": "The pontiff also recalled that peace is a gift that comes from God."
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Pope Warns Against 'Worship of Power' in New Year Homily",
+     "summary": ""
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Pope urges salvation for world dominated by 'worship of power' in New Year's address",
+     "summary": "The pontiff praised initiatives that seek to forge peace, dialogue and reconciliation especially in the world's “forgotten wars.”"
+    },
+    {
      "outlet": "Irish Times",
-     "headline": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-     "summary": "At least six ⁠civilians killed in Russian attacks since New Year’s truce began, says Ukraine’s general staff"
+     "headline": "Pope Leo warns against ‘worship of power’ in New Year homily",
+     "summary": "First US pope urges people to reject superiority and instead work to heal divisions in a world scarred by conflict"
+    },
+    {
+     "outlet": "Dawn",
+     "headline": "Pope warns against 'worship of power' in New Year homily",
+     "summary": "Pope Leo warned against the “worship of power” in his New Year’s Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity’s longing for peace and freedom. Celebrating Mass in St Peter’s Basilica, the first US pope urged people to reject ar"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Pope Leo warns against ‘worship of power’ in New Year address",
+     "summary": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address."
+    },
+    {
+     "outlet": "NPR",
+     "headline": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
+    },
+    {
+     "outlet": "Newsweek",
+     "headline": "Pope Leo Issues Warning About Power in New Year Message",
+     "summary": "Pope Leo Issues Warning About Power in New Year Message Newsweek Pope urges peace and salvation for world dominated by 'worship of power' NPR Pope warns against 'worship of power' in New Year homily Reuters Pope: Let us renew our commitment to educating young people Vatican News As Conflicts Rage Gl"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "At New Year’s Angelus, Pope Leo urges Catholics to imitate Mary, hope in what ‘may seem impossible’",
+     "credit": "Catholic News Agency"
+    },
+    {
+     "title": "Pope Warns Against 'Worship of Power' in New Year Homily",
+     "credit": "Newsmax",
+     "hard_to_open": true
+    },
+    {
+     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "credit": "NPR"
+    },
+    {
+     "title": "Pope Leo warns against ‘worship of power’ in New Year address",
+     "credit": "Al Jazeera"
+    },
+    {
+     "title": "Pope Leo warns against ‘worship of power’ in New Year homily",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+     "credit": "ABC News"
+    },
+    {
+     "title": "Pope urges salvation for world dominated by 'worship of power' in New Year's address",
+     "credit": "Euronews"
+    },
+    {
+     "title": "Pope Leo Issues Warning About Power in New Year Message",
+     "credit": "Newsweek",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "7c32fbeb",
+   "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+   "credit": "Reuters",
+   "reach": 17,
+   "section": "international",
+   "age": 1.1,
+   "coverage": [
+    {
+     "outlet": "Reuters",
+     "headline": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+     "summary": ""
     },
     {
      "outlet": "Brussels Signal",
@@ -835,19 +869,14 @@
      "summary": "\"Despite the peace efforts, unfortunately, I do not see a quick end to the war,\" Finnish President Alexander Stubb said in his New Year's address. Even so, \"Finland's support for Ukraine continues steadfastly. It is morally right and in our own interest.\""
     },
     {
-     "outlet": "Japan Times",
-     "headline": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
-     "summary": "Both sides completed a large prisoner-of-war exchange, but many Ukrainians were celebrating amid widespread power cuts linked to Russian strikes."
-    },
-    {
      "outlet": "The Hindu",
      "headline": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
      "summary": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026"
     },
     {
-     "outlet": "France 24",
-     "headline": "15 injured since ceasefire began on December 30, Kyiv says",
-     "summary": "Russians and Ukrainians welcomed the New Year on Friday amid a fragile pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce, raising further questions over whether the tempo"
+     "outlet": "Japan Times",
+     "headline": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+     "summary": "Both sides completed a large prisoner-of-war exchange, but many Ukrainians were celebrating amid widespread power cuts linked to Russian strikes."
     },
     {
      "outlet": "PBS NewsHour",
@@ -855,15 +884,20 @@
      "summary": "The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite occasional compromises."
     },
     {
-     "outlet": "Axios",
-     "headline": "Trump and Putin discuss final steps of fragile holiday truce",
-     "summary": "President Trump had a 40-minute call with Russian President Vladimir Putin this morning about the final phase of the Russia-Ukraine prisoner exchange and the New Year's ceasefire. President Trump spoke with Russian President Vladimir Putin on Wednesday to discuss the final phase of the Russia-Ukrain"
+     "outlet": "Meduza",
+     "headline": "Moscow and Kyiv begin New Year’s truce a day after Ukrainian strike kills 23 in Russian city",
+     "summary": "A New Year’s truce between Russia and Ukraine began overnight. It will last two days, from December 31 through January 1."
+    },
+    {
+     "outlet": "France 24",
+     "headline": "Six civilians killed in Ukraine truce",
+     "summary": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce, casting doubt over the prospects for a more last"
     }
    ],
    "headlines": [
     {
-     "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-     "credit": "Irish Times",
+     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+     "credit": "Reuters",
      "hard_to_open": true
     },
     {
@@ -880,8 +914,26 @@
      "hard_to_open": true
     },
     {
+     "title": "Six civilians killed in Ukraine truce",
+     "credit": "France 24"
+    },
+    {
      "title": "Ukraine reports six civilians killed during new year truce with Russia",
      "credit": "Al Jazeera"
+    },
+    {
+     "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+     "credit": "Japan Times",
+     "hard_to_open": true
     },
     {
      "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
@@ -897,117 +949,221 @@
      "credit": "Sky News World"
     },
     {
-     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
-    {
-     "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
-     "credit": "Japan Times",
-     "hard_to_open": true
-    },
-    {
      "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
      "credit": "PBS NewsHour"
     },
     {
      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "credit": "BBC World"
-    },
-    {
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "European leaders call for end to Russia's 'nightmare' war in New Year's speeches, pledge continued support for Ukraine",
-     "credit": "Kyiv Independent"
     }
    ]
   },
   {
-   "id": "2f8838d7",
-   "title": "North America rings in 2027 with firework celebrations in Las Vegas - following huge displays around the rest of the world",
-   "credit": "Daily Mail",
-   "reach": 8,
+   "id": "02eb53c2",
+   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "credit": "BBC World",
+   "reach": 12,
    "section": "international",
-   "age": 0.1,
+   "age": 1.0,
    "coverage": [
     {
-     "outlet": "Daily Mail",
-     "headline": "North America rings in 2027 with firework celebrations in Las Vegas - following huge displays around the rest of the world",
-     "summary": ""
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "New Year’s 2027: Celebrations Around the World",
-     "summary": ""
-    },
-    {
-     "outlet": "Euronews",
-     "headline": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
-     "summary": "New York's Times Square welcomed 2027 with the famous ball drop, music from Train and Carly Rae Jepsen, and extra security amid Iran war concerns."
+     "outlet": "BBC World",
+     "headline": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+     "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
     },
     {
      "outlet": "Irish Times",
-     "headline": "Thousands celebrate new year in Times Square as 2027 dawns across world",
-     "summary": "Across Europe, there were large celebrations at Colosseum in Rome, along Champs-Elysees in Paris, and around Big Ben in London"
+     "headline": "At least 65 killed after avalanche buries Indian village",
+     "summary": "Settlement in Kashmir region had been completely cut off for a week following heaviest snowfall in decades"
     },
     {
-     "outlet": "CBS News",
-     "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
-     "summary": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security."
+     "outlet": "Euronews",
+     "headline": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+     "summary": "The avalanche struck the village of GG Sheikh in the Gurez Valley on Sunday, burying homes and severing all communication with the settlement, local residents said."
     },
     {
-     "outlet": "CBC World",
-     "headline": "World welcomes 2027 with fireworks and celebration",
-     "summary": "Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand."
+     "outlet": "Dawn",
+     "headline": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
+     "summary": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated. At least 65 people were killed by the massive avalanche tha"
     },
     {
-     "outlet": "New York Post",
-     "headline": "Happy New Year! See the wildest, brightest ways the world welcomed 2027",
-     "summary": "Cities from New York to Sydney welcomed 2027 with spectacular fireworks and celebrations. See photos of how the world rang in the new year."
+     "outlet": "The Diplomat",
+     "headline": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+     "summary": "Gund Gul Sheikh village in Gurez Valley, which was hit by a moving wall of snow early this week, lies along the Line of Control between Indian- and Pakistani-administered Kashmir."
     },
     {
-     "outlet": "France 24",
-     "headline": "The world ushers in 2027 with fireworks and festivities",
-     "summary": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027."
+     "outlet": "PBS NewsHour",
+     "headline": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+     "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Indian-administered Kashmir mourns avalanche victims",
+     "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at"
+    },
+    {
+     "outlet": "Brussels Signal",
+     "headline": "Avalanche buries village in Indian Kashmir as dozens remain missing",
+     "summary": "Rescuers are searching for some 60 people in the Gurez valley, close to the Line of Control with Pakistan, after a week of heavy snowfall cut off the area. Source"
     }
    ],
    "headlines": [
     {
-     "title": "North America rings in 2027 with firework celebrations in Las Vegas - following huge displays around the rest of the world",
-     "credit": "Daily Mail"
+     "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+     "credit": "BBC World"
     },
     {
-     "title": "New Year’s 2027: Celebrations Around the World",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "World welcomes 2027 with fireworks and celebration",
-     "credit": "CBC World"
-    },
-    {
-     "title": "The world ushers in 2027 with fireworks and festivities",
-     "credit": "France 24"
-    },
-    {
-     "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
-     "credit": "CBS News"
-    },
-    {
-     "title": "Thousands celebrate new year in Times Square as 2027 dawns across world",
+     "title": "At least 65 killed after avalanche buries Indian village",
      "credit": "Irish Times",
      "hard_to_open": true
     },
     {
-     "title": "Happy New Year! See the wildest, brightest ways the world welcomed 2027",
-     "credit": "New York Post"
+     "title": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+     "credit": "The Diplomat"
     },
     {
-     "title": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+     "title": "Avalanche buries village in Indian Kashmir as dozens remain missing",
+     "credit": "Brussels Signal"
+    },
+    {
+     "title": "Indian-administered Kashmir mourns avalanche victims",
+     "credit": "Al Jazeera"
+    },
+    {
+     "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+     "credit": "AP News",
+     "hard_to_open": true
+    },
+    {
+     "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
+     "credit": "CBC World"
+    },
+    {
+     "title": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
+     "credit": "Dawn"
+    },
+    {
+     "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+     "credit": "PBS NewsHour"
+    },
+    {
+     "title": "Another village hit by avalanche in J&K's Gurez; at least 13 bodies recovered",
+     "credit": "Times of India"
+    },
+    {
+     "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
      "credit": "Euronews"
+    }
+   ]
+  },
+  {
+   "id": "b21f36e5",
+   "title": "Israeli attacks kill at least 18 Palestinians in Gaza since dawn",
+   "credit": "Middle East Eye",
+   "reach": 14,
+   "section": "international",
+   "age": 0.4,
+   "coverage": [
+    {
+     "outlet": "Middle East Eye",
+     "headline": "Israeli attacks kill at least 18 Palestinians in Gaza since dawn",
+     "summary": "Israeli attacks kill at least 18 Palestinians in Gaza since dawn An Israeli strike has killed another Palestinian in the Mawasi area of al-Qarara, near Khan Younis in southern Gaza, according to initial reports. The latest killing brings the death toll from Israeli attacks across the enclave to at l"
+    },
+    {
+     "outlet": "Le Monde",
+     "headline": "Israeli strikes in Gaza kill 15, including two children",
+     "summary": "The Israeli military said it carried out two strikes against 'terrorists,' without providing details."
+    },
+    {
+     "outlet": "France 24",
+     "headline": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+     "summary": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
+    },
+    {
+     "outlet": "BBC World",
+     "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Israeli strikes in Gaza kill 13 including two children: rescue services",
+     "summary": "Seven more people including two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City, the civil defence reported"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+     "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili."
+    },
+    {
+     "outlet": "Al-Monitor",
+     "headline": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+     "summary": "By Ali Sawafta JERUSALEM, Jan 1 (Reuters) - Israeli strikes in Gaza killed at least 18 people on Friday, Palestinian officials said, the highest single-day death toll since Israeli Prime Minister Gadi Eisenkot took office on December 10. Artillery shelling struck a family home in the Tuffah neighbou"
+    },
+    {
+     "outlet": "CBC World",
+     "headline": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
+     "summary": "Israeli strikes killed at least 14 people across Gaza early Friday morning, including seven members of one family, health officials said."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Israeli attacks kill at least 18 Palestinians in Gaza since dawn",
+     "credit": "Middle East Eye"
+    },
+    {
+     "title": "Israeli strikes in Gaza kill 15, including two children",
+     "credit": "Le Monde",
+     "hard_to_open": true
+    },
+    {
+     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+     "credit": "BBC World"
+    },
+    {
+     "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+     "credit": "New York Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Israeli strikes kill 12 in Gaza, Palestinian health officials say",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Family killed as Israeli strikes on Gaza continue",
+     "credit": "DW"
+    },
+    {
+     "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "Israeli strikes, gunfire, reported to kill 10 people in Gaza Strip",
+     "credit": "Times of Israel",
+     "hard_to_open": true
+    },
+    {
+     "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+     "credit": "France 24"
+    },
+    {
+     "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+     "credit": "Arab News",
+     "hard_to_open": true
+    },
+    {
+     "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
+     "credit": "CBC World"
+    },
+    {
+     "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+     "credit": "Al Jazeera"
     }
    ]
   },
@@ -1015,9 +1171,9 @@
    "id": "4387376e",
    "title": "China vows countermeasures over US law banning Chinese cars",
    "credit": "Reuters",
-   "reach": 11,
+   "reach": 10,
    "section": "international",
-   "age": 3.5,
+   "age": 5.5,
    "coverage": [
     {
      "outlet": "Reuters",
@@ -1055,9 +1211,9 @@
      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
     },
     {
-     "outlet": "France 24",
-     "headline": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-     "summary": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US legislation was \"extremely vile in nature\" and violated the principles of the World Trade Organization."
+     "outlet": "Yahoo Finance",
+     "headline": "Trump signs 15-year US ban on Chinese cars as Beijing puts GM on notice",
+     "summary": ""
     }
    ],
    "headlines": [
@@ -1098,10 +1254,6 @@
      "hard_to_open": true
     },
     {
-     "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-     "credit": "France 24"
-    },
-    {
      "title": "China voices ‘strong dissatisfaction’ over US ban on Chinese cars",
      "credit": "Brussels Signal"
     },
@@ -1112,105 +1264,12 @@
    ]
   },
   {
-   "id": "ebbefe17",
-   "title": "Israeli strikes in Gaza kill 13, including two children",
-   "credit": "Le Monde",
-   "reach": 10,
-   "section": "international",
-   "age": 0.9,
-   "coverage": [
-    {
-     "outlet": "Le Monde",
-     "headline": "Israeli strikes in Gaza kill 13, including two children",
-     "summary": "The Israeli military said it carried out two strikes against 'terrorists,' without providing details."
-    },
-    {
-     "outlet": "Arab News",
-     "headline": "Israeli strikes in Gaza kill 10 including two children",
-     "summary": ""
-    },
-    {
-     "outlet": "BBC World",
-     "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
-    },
-    {
-     "outlet": "The Hindu",
-     "headline": "Israeli strikes in Gaza kill 13 including two children: rescue services",
-     "summary": "Seven more people including two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City, the civil defence reported"
-    },
-    {
-     "outlet": "CBC World",
-     "headline": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
-     "summary": "Israeli strikes killed at least 14 people across Gaza early Friday morning, including seven members of one family, health officials said."
-    },
-    {
-     "outlet": "Middle East Eye",
-     "headline": "As world welcomes New Year, Israel kills 15 in Gaza including children",
-     "summary": "As world welcomes New Year, Israel kills 15 in Gaza including children Submitted by MEE staff on Fri, 01/01/2027 - 08:10 Air strikes hit residential areas and displacement tents as Palestinians enter another year under bombardment and siege Mourners attend the funeral of members of the Khalili famil"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "headline": "Israeli attacks in Gaza kill 15, including two children",
-     "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent."
-    },
-    {
-     "outlet": "Irish Times",
-     "headline": "Israeli strikes kill 12 in Gaza, Palestinian health officials say",
-     "summary": "Near-daily ⁠ attacks have continued since Israeli prime minister ‌Gadi ‌Eisenkot ​took office on December 10th"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Israeli strikes in Gaza kill 13, including two children",
-     "credit": "Le Monde",
-     "hard_to_open": true
-    },
-    {
-     "title": "Israeli strikes in Gaza kill 10 including two children",
-     "credit": "Arab News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Israeli attacks in Gaza kill 15, including two children",
-     "credit": "Al Jazeera"
-    },
-    {
-     "title": "Israeli strikes kill 12 in Gaza, Palestinian health officials say",
-     "credit": "Irish Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
-    {
-     "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
-     "credit": "CBC World"
-    },
-    {
-     "title": "As world welcomes New Year, Israel kills 15 in Gaza including children",
-     "credit": "Middle East Eye"
-    }
-   ]
-  },
-  {
    "id": "cdf2e25d",
    "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
    "credit": "Business Insider",
    "reach": 6,
    "section": "tech",
-   "age": 1.0,
+   "age": 3.0,
    "coverage": [
     {
      "outlet": "Business Insider",
@@ -1220,7 +1279,7 @@
     {
      "outlet": "SpaceX Super Intelligence",
      "headline": "Grok 5",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1037 # Comments: 714"
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1087 # Comments: 751"
     },
     {
      "outlet": "Electrek",
@@ -1278,7 +1337,7 @@
    "credit": "Fortune",
    "reach": 4,
    "section": "tech",
-   "age": 4.2,
+   "age": 6.2,
    "coverage": [
     {
      "outlet": "Fortune",
@@ -1329,7 +1388,7 @@
    "credit": "Reuters",
    "reach": 2,
    "section": "tech",
-   "age": 1.4,
+   "age": 2.7,
    "coverage": [
     {
      "outlet": "Reuters",
@@ -1355,12 +1414,44 @@
    ]
   },
   {
+   "id": "fadf835e",
+   "title": "Eight Big Predictions for Tech in 2027",
+   "credit": "The Atlantic",
+   "reach": 2,
+   "section": "tech",
+   "age": 1.2,
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "headline": "Eight Big Predictions for Tech in 2027",
+     "summary": ""
+    },
+    {
+     "outlet": "MIT Technology Review",
+     "headline": "Four predictions for cybersecurity in 2027",
+     "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Eight Big Predictions for Tech in 2027",
+     "credit": "The Atlantic",
+     "hard_to_open": true
+    },
+    {
+     "title": "Four predictions for cybersecurity in 2027",
+     "credit": "MIT Technology Review",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
    "id": "955365d4",
    "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems",
    "credit": "New York Times",
    "reach": 3,
    "section": "tech",
-   "age": 4.7,
+   "age": 6.7,
    "coverage": [
     {
      "outlet": "New York Times",
@@ -1395,89 +1486,27 @@
    ]
   },
   {
-   "id": "b100f1fe",
-   "title": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
-   "credit": "Business Insider",
-   "reach": 3,
+   "id": "6181170e",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "credit": "Reuters",
+   "reach": 4,
    "section": "tech",
-   "age": 2.5,
+   "age": 2.4,
    "coverage": [
     {
-     "outlet": "Business Insider",
-     "headline": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
-     "summary": "Tesla's latest peek of the Optimus Gen 3 humanoid shows the robots picking up items, stepping inside a car, and playing soccer."
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "headline": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+     "outlet": "Reuters",
+     "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
      "summary": ""
     },
-    {
-     "outlet": "Forbes",
-     "headline": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
-     "summary": "John Koetsier / Forbes : Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation — Tesla finally showed the world Optimus Gen 3 today, and the first thing its new humanoid robot did was play socce"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
-     "credit": "Business Insider",
-     "hard_to_open": true
-    },
-    {
-     "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
-     "credit": "Yahoo Finance",
-     "hard_to_open": true
-    },
-    {
-     "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
-     "credit": "Forbes",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "e6293a48",
-   "title": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign",
-   "credit": "Zero Hedge",
-   "reach": 2,
-   "section": "tech",
-   "age": 2.2,
-   "coverage": [
-    {
-     "outlet": "Zero Hedge",
-     "headline": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign",
-     "summary": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign Authored by Milton Ezrati via The Epoch Times , Although Europeans would never admit it, they have increasingly agreed with U.S. President Donald Trump on China . In his first term, Trump began to complain about China's u"
-    },
-    {
-     "outlet": "Electrek",
-     "headline": "EV predictions for 2027: China nears 90%, US bets on Ford and Rivian",
-     "summary": "I think plug-in vehicles will make up close to 90% of new car sales in China by the end of 2027. In the US, the year comes down to a cheaper Rivian, a $28,350 Ford pickup, and whether Tesla can build Semis in real volume. Those are my calls for electrification next year, and I checked each one again"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign",
-     "credit": "Zero Hedge"
-    },
-    {
-     "title": "EV predictions for 2027: China nears 90%, US bets on Ford and Rivian",
-     "credit": "Electrek"
-    }
-   ]
-  },
-  {
-   "id": "9b4f7b85",
-   "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-   "credit": "Financial Times",
-   "reach": 2,
-   "section": "tech",
-   "age": 0.9,
-   "coverage": [
     {
      "outlet": "Financial Times",
      "headline": "AI giants must rapidly report safety breaches under US states’ new laws",
      "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry"
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+     "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements."
     },
     {
      "outlet": "Semafor",
@@ -1487,6 +1516,11 @@
    ],
    "headlines": [
     {
+     "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
      "credit": "Financial Times",
      "hard_to_open": true
@@ -1494,20 +1528,116 @@
     {
      "title": "AI labs hire outside safety auditors under White House accord",
      "credit": "Semafor"
+    },
+    {
+     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+     "credit": "CNBC"
     }
    ]
   },
   {
-   "id": "83372d72",
-   "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
+   "id": "639e9ff5",
+   "title": "FCC approves up to 88,000 satellites for second set of data centers in space",
+   "credit": "NewsNation",
+   "reach": 2,
+   "section": "tech",
+   "age": 0.2,
+   "coverage": [
+    {
+     "outlet": "NewsNation",
+     "headline": "FCC approves up to 88,000 satellites for second set of data centers in space",
+     "summary": "The Federal Communications Commission (FCC) has approved a second set of up to 88,000 data centers to operate in space in the low-Earth orbit. The commission’s Space Bureau approved the application by Starcloud, a U.S.-based space-tech company that designs and builds data centers for space, accordin"
+    },
+    {
+     "outlet": "Engadget",
+     "headline": "FCC grants second approval for an orbital AI data center",
+     "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "FCC approves up to 88,000 satellites for second set of data centers in space",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "FCC grants second approval for an orbital AI data center",
+     "credit": "Engadget"
+    }
+   ]
+  },
+  {
+   "id": "bcefab0a",
+   "title": "Pope Leo XIV: Salvation Calls Us to Fight Modern Forms of Slavery",
+   "credit": "National Catholic Register",
+   "reach": 2,
+   "section": "culture",
+   "age": 0.4,
+   "coverage": [
+    {
+     "outlet": "National Catholic Register",
+     "headline": "Pope Leo XIV: Salvation Calls Us to Fight Modern Forms of Slavery",
+     "summary": "At his first Mass of 2027, Pope Leo XIV said humanity has a profound need for salvation that neither the pursuit of power nor technological progress can satisfy."
+    },
+    {
+     "outlet": "Catholic News Agency",
+     "headline": "Pope Leo XIV: Salvation calls us to fight modern forms of slavery",
+     "summary": "At his first Mass of 2027, Pope Leo XIV said humanity has a profound need for salvation that neither the pursuit of power nor technological progress can satisfy."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Pope Leo XIV: Salvation Calls Us to Fight Modern Forms of Slavery",
+     "credit": "National Catholic Register"
+    }
+   ]
+  },
+  {
+   "id": "b425947d",
+   "title": "Pope Leo XIV Deplores Attacks on Christians in Mozambique",
+   "credit": "National Catholic Register",
+   "reach": 3,
+   "section": "culture",
+   "age": 1.2,
+   "coverage": [
+    {
+     "outlet": "National Catholic Register",
+     "headline": "Pope Leo XIV Deplores Attacks on Christians in Mozambique",
+     "summary": "The Pontiff appealed to authorities to protect religious freedom following deadly attacks on Christian communities in northern Mozambique."
+    },
+    {
+     "outlet": "Reuters",
+     "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
+     "summary": ""
+    },
+    {
+     "outlet": "Catholic News Agency",
+     "headline": "Pope Leo XIV deplores attacks on Christians in Mozambique",
+     "summary": "The pontiff appealed to authorities to protect religious freedom following deadly attacks on Christian communities in northern Mozambique."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Pope Leo XIV Deplores Attacks on Christians in Mozambique",
+     "credit": "National Catholic Register"
+    },
+    {
+     "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
+     "credit": "Reuters",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "63b02c3a",
+   "title": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded.",
    "credit": "Catholic News Agency",
    "reach": 3,
    "section": "culture",
-   "age": 13.9,
+   "age": 15.9,
    "coverage": [
     {
      "outlet": "Catholic News Agency",
-     "headline": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
+     "headline": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded.",
      "summary": "Mozambique, the U.S., and the U.N. have condemned the terrorist attack. Religious freedom advocates warn of the rising Islamist insurgency in the northern part of the country."
     },
     {
@@ -1523,7 +1653,7 @@
    ],
    "headlines": [
     {
-     "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
+     "title": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded.",
      "credit": "Catholic News Agency"
     },
     {
@@ -1542,7 +1672,7 @@
    "credit": "Catholic News Agency",
    "reach": 2,
    "section": "culture",
-   "age": 3.2,
+   "age": 5.2,
    "coverage": [
     {
      "outlet": "Catholic News Agency",
@@ -1567,83 +1697,32 @@
    ]
   },
   {
-   "id": "cce8b853",
-   "title": "Pope Leo XIV: Salvation calls us to fight modern forms of slavery",
-   "credit": "Catholic News Agency",
-   "reach": 1,
+   "id": "8ae0750b",
+   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "credit": "The Verge",
+   "reach": 2,
    "section": "culture",
-   "age": 0.5,
+   "age": 0.2,
    "coverage": [
     {
-     "outlet": "Catholic News Agency",
-     "headline": "Pope Leo XIV: Salvation calls us to fight modern forms of slavery",
-     "summary": "At his first Mass of 2027, Pope Leo XIV said humanity has a profound need for salvation that neither the pursuit of power nor technological progress can satisfy."
+     "outlet": "The Verge",
+     "headline": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+     "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is "
+    },
+    {
+     "outlet": "Open Culture",
+     "headline": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+     "summary": "Image by The Center for the Study of the Public Domain at Duke University Boundaries between high and low culture are collapsing. Around the world, high financial abstraction coexists with economic struggle on the ground. War impinges on our consciousness in ways we can sense, and ways we can’t. Wes"
     }
    ],
    "headlines": [
     {
-     "title": "Pope Leo XIV: Salvation calls us to fight modern forms of slavery",
-     "credit": "Catholic News Agency"
-    }
-   ]
-  },
-  {
-   "id": "076880cf",
-   "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
-   "credit": "Catholic News Agency",
-   "reach": 3,
-   "section": "culture",
-   "age": 22.2,
-   "coverage": [
-    {
-     "outlet": "Catholic News Agency",
-     "headline": "Rest in peace: A look back at notable Catholics who passed away in 2026",
-     "summary": "Many prominent Catholics died in 2026 — among them journalists, scholars, Church leaders, sports figures, and politicians."
+     "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+     "credit": "The Verge"
     },
     {
-     "outlet": "National Catholic Register",
-     "headline": "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence",
-     "summary": "Perhaps the most compelling AI-related piece I reported this year was about the emerging movement among Catholics to step back from AI entirely."
-    },
-    {
-     "outlet": "America Magazine",
-     "headline": "8 big Catholic moments that made us proud to be Catholic in 2026",
-     "summary": "Pilgrims process during the kickoff of the 2026 National Eucharistic Pilgrimage in St. Augustine, Fla., May 24. \" data-large-file=\"https://i0.wp.com/www.americamagazine.org/wp-content/uploads/2026/12/20261228T1530-YEAR-END-2026-BIG-CATHOLIC-MOMENTS-1832584-scaled.jpg?fit=780%2C520&ssl=1\" /> During t"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
-     "credit": "Catholic News Agency"
-    },
-    {
-     "title": "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence",
-     "credit": "National Catholic Register"
-    },
-    {
-     "title": "8 big Catholic moments that made us proud to be Catholic in 2026",
-     "credit": "America Magazine"
-    }
-   ]
-  },
-  {
-   "id": "2e390339",
-   "title": "Why We Honor Mary as Mother of God on Jan. 1",
-   "credit": "National Catholic Register",
-   "reach": 1,
-   "section": "culture",
-   "age": 1.2,
-   "coverage": [
-    {
-     "outlet": "National Catholic Register",
-     "headline": "Why We Honor Mary as Mother of God on Jan. 1",
-     "summary": "What the Church has long taught about the mystery celebrated on Jan. 1 — and how Blessed Fulton Sheen explained it."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Why We Honor Mary as Mother of God on Jan. 1",
-     "credit": "National Catholic Register"
+     "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+     "credit": "Open Culture"
     }
    ]
   },
@@ -1653,7 +1732,7 @@
    "credit": "Hyperallergic",
    "reach": 2,
    "section": "culture",
-   "age": 1.2,
+   "age": 3.2,
    "coverage": [
     {
      "outlet": "Hyperallergic",
@@ -1678,54 +1757,53 @@
    ]
   },
   {
-   "id": "dd3eb087",
-   "title": "Your guide to building the Sagrada Família Lego set",
-   "credit": "Catholic News Agency",
+   "id": "2e390339",
+   "title": "Why We Honor Mary as Mother of God on Jan. 1",
+   "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 1.2,
+   "age": 3.2,
    "coverage": [
     {
-     "outlet": "Catholic News Agency",
-     "headline": "Your guide to building the Sagrada Família Lego set",
-     "summary": "The largest-ever Lego set pays homage to the world’s largest church, the Sagrada Família, designed by devout Catholic Antoni Gaudí."
+     "outlet": "National Catholic Register",
+     "headline": "Why We Honor Mary as Mother of God on Jan. 1",
+     "summary": "What the Church has long taught about the mystery celebrated on Jan. 1 — and how Blessed Fulton Sheen explained it."
     }
    ],
    "headlines": [
     {
-     "title": "Your guide to building the Sagrada Família Lego set",
-     "credit": "Catholic News Agency"
+     "title": "Why We Honor Mary as Mother of God on Jan. 1",
+     "credit": "National Catholic Register"
     }
    ]
   },
   {
-   "id": "f836ea22",
-   "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
-   "credit": "Los Angeles Times",
+   "id": "9be8b53e",
+   "title": "2026 year in review: Looking back at the biggest stories and moments that defined OutKick",
+   "credit": "Fox News",
    "reach": 2,
    "section": "domestic",
-   "age": 5.0,
+   "age": 0.7,
    "coverage": [
     {
-     "outlet": "Los Angeles Times",
-     "headline": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
-     "summary": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado Los Angeles Times Southern California Braces for Peak of an Already Powerful Storm System The New York Times New Year starts in California with more drenching rains and blizzard conditions in mountains CBC Potentially catastrophic new "
+     "outlet": "Fox News",
+     "headline": "2026 year in review: Looking back at the biggest stories and moments that defined OutKick",
+     "summary": "Steve Kerr admitted he misspoke about ICE targeting kindergartners, apologizing for misinformation after OutKick pressed the facts in NBA press rooms."
     },
     {
-     "outlet": "Daily Caller",
-     "headline": "Forecasters Warned Of Superstorm For Months. Now State Officials Bracing For Strongest El Nino On Record, Feet Of Snow",
-     "summary": ""
+     "outlet": "France 24",
+     "headline": "2026 in Review: The year's best sports moments",
+     "summary": "Incredible feats, records and tears: a look back at the sporting moments that defined 2026"
     }
    ],
    "headlines": [
     {
-     "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
-     "credit": "Los Angeles Times",
-     "hard_to_open": true
+     "title": "2026 year in review: Looking back at the biggest stories and moments that defined OutKick",
+     "credit": "Fox News"
     },
     {
-     "title": "Forecasters Warned Of Superstorm For Months. Now State Officials Bracing For Strongest El Nino On Record, Feet Of Snow",
-     "credit": "Daily Caller"
+     "title": "2026 in Review: The year's best sports moments",
+     "credit": "France 24"
     }
    ]
   },
@@ -1735,7 +1813,7 @@
    "credit": "New York Times",
    "reach": 2,
    "section": "domestic",
-   "age": 2.2,
+   "age": 4.2,
    "coverage": [
     {
      "outlet": "New York Times",
@@ -1761,32 +1839,74 @@
    ]
   },
   {
-   "id": "e4bb4b3e",
-   "title": "AI Execs Are Trying to Destroy Capitalism",
-   "credit": "Compact",
+   "id": "679f0db2",
+   "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+   "credit": "New York Times",
+   "reach": 3,
+   "section": "domestic",
+   "age": 0.4,
+   "coverage": [
+    {
+     "outlet": "New York Times",
+     "headline": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+     "summary": "Neil Smith stands next to the wreckage of his trailer after it was struck by a tornado in Altadena, Calif. on Thursday."
+    },
+    {
+     "outlet": "NewsNation",
+     "headline": "California man survives tornado flipping trailer upside down",
+     "summary": "A California man lost his home to disaster for the second time, first in the Eaton Fire and again Thursday.."
+    },
+    {
+     "outlet": "ABC7 Los Angeles",
+     "headline": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena",
+     "summary": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena ABC7 Los Angeles Live updates: Most dangerous storm of weeklong threat moving into Southern California CNN California Tornado Sends a Man Tumbling in His Trailer The New York Times Tornado strikes Los"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+     "credit": "New York Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "California man survives tornado flipping trailer upside down",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena",
+     "credit": "ABC7 Los Angeles",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "5c3cd187",
+   "title": "Southern California Braces for Peak of an Already Powerful Storm System",
+   "credit": "New York Times",
    "reach": 2,
    "section": "domestic",
    "age": 0.2,
    "coverage": [
     {
-     "outlet": "Compact",
-     "headline": "AI Execs Are Trying to Destroy Capitalism",
-     "summary": "In July, I observed that the outlook of our AI titans is incompatible with capitalism."
+     "outlet": "New York Times",
+     "headline": "Southern California Braces for Peak of an Already Powerful Storm System",
+     "summary": "Water rushing through the Los Angeles River on Thursday."
     },
     {
-     "outlet": "Jacobin",
-     "headline": "AI Is an Object Lesson in Capitalist Domination",
-     "summary": "None of us got a vote on whether AI would remake our lives. That’s what makes it such a clear illustration of the lack of democracy at the heart of capitalism."
+     "outlet": "France 24",
+     "headline": "Powerful storm batters California",
+     "summary": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres"
     }
    ],
    "headlines": [
     {
-     "title": "AI Execs Are Trying to Destroy Capitalism",
-     "credit": "Compact"
+     "title": "Southern California Braces for Peak of an Already Powerful Storm System",
+     "credit": "New York Times",
+     "hard_to_open": true
     },
     {
-     "title": "AI Is an Object Lesson in Capitalist Domination",
-     "credit": "Jacobin"
+     "title": "Powerful storm batters California",
+     "credit": "France 24"
     }
    ]
   },
@@ -1796,7 +1916,7 @@
    "credit": "New York Times",
    "reach": 3,
    "section": "domestic",
-   "age": 5.3,
+   "age": 7.3,
    "coverage": [
     {
      "outlet": "New York Times",
@@ -1806,7 +1926,7 @@
     {
      "outlet": "Politico",
      "headline": "Newsom opts California into federal school tax credit",
-     "summary": "Newsom opts California into federal school tax credit Politico Newsom Opts California Into Trump’s Federal School Choice Program The New York Times Millions of kids left out of Trump's school choice tax credit as Dem governors opt out ABC News - Breaking News, Latest News and Videos Opinion | Democr"
+     "summary": "Newsom opts California into federal school tax credit Politico Newsom Opts California Into Trump’s Federal School Choice Program The New York Times Millions of kids left out of Trump's school choice tax credit as Dem governors opt out ABC News - Breaking News, Latest News and Videos How Democratic g"
     },
     {
      "outlet": "Newsmax",
@@ -1833,222 +1953,271 @@
    ]
   },
   {
-   "id": "7aeff146",
-   "title": "Rubio Owns the Cuba Intervention—And Its Political Consequences",
-   "credit": "The American Conservative",
-   "reach": 2,
-   "section": "domestic",
-   "age": 7.1,
-   "marks": {
-    "signal": 1,
-    "noise": 0
-   },
-   "coverage": [
-    {
-     "outlet": "The American Conservative",
-     "headline": "Rubio Owns the Cuba Intervention—And Its Political Consequences",
-     "summary": "The secretary of state has to balance limiting negative consequences against the administration’s maximalist promises. The post Rubio Owns the Cuba Intervention—And Its Political Consequences appeared first on The American Conservative ."
-    },
-    {
-     "outlet": "Politico",
-     "headline": "‘A very large wager’: Rubio places a political bet on Cuba",
-     "summary": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Rubio Owns the Cuba Intervention—And Its Political Consequences",
-     "credit": "The American Conservative"
-    },
-    {
-     "title": "‘A very large wager’: Rubio places a political bet on Cuba",
-     "credit": "Politico"
-    }
-   ]
-  },
-  {
-   "id": "c69a1d53",
-   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-   "credit": "NPR",
-   "reach": 5,
+   "id": "79c7b858",
+   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+   "credit": "The Hill",
+   "reach": 3,
    "section": "international",
-   "age": 0.3,
+   "age": 0.5,
    "coverage": [
     {
-     "outlet": "NPR",
-     "headline": "Pope urges peace and salvation for world dominated by 'worship of power'",
-     "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
+     "outlet": "The Hill",
+     "headline": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+     "summary": "China released a draft proposal Friday for a new comprehensive law addressing the use of artificial intelligence that sets legal and financial penalties for AI providers and requires them to control their models."
     },
     {
-     "outlet": "Dawn",
-     "headline": "Pope warns against 'worship of power' in New Year homily",
-     "summary": "Pope Leo warned against the “worship of power” in his New Year’s Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity’s longing for peace and freedom. Celebrating Mass in St Peter’s Basilica, the first US pope urged people to reject ar"
+     "outlet": "Breaking News, Latest News and Videos",
+     "headline": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - ABC News",
+     "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law ABC News - Breaking News, Latest News and Videos China calls for strict controls on AI to curb ‘extreme risks’ in new draft law AP News China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill Bloomberg.com China c"
     },
     {
-     "outlet": "Irish Times",
-     "headline": "Pope Leo warns against ‘worship of power’ in New Year homily",
-     "summary": "First US pope urges people to reject superiority and instead work to heal divisions in a world scarred by conflict"
-    },
-    {
-     "outlet": "ABC News",
-     "headline": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-     "summary": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”"
-    },
-    {
-     "outlet": "Reuters",
-     "headline": "Pope warns against 'worship of power' in New Year homily",
+     "outlet": "AP News",
+     "headline": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
      "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-     "credit": "NPR"
+     "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+     "credit": "The Hill"
     },
     {
-     "title": "Pope warns against 'worship of power' in New Year homily",
-     "credit": "Dawn"
+     "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - ABC News",
+     "credit": "Breaking News, Latest News and Videos",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "af9185c8",
+   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "credit": "Reuters",
+   "reach": 5,
+   "section": "international",
+   "age": 1.0,
+   "coverage": [
+    {
+     "outlet": "Reuters",
+     "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters Britain enacts groundbreaking law to create a smoke-free generation AP News Turning 18 today? Britain bans cigarette sales for anyone born after 2008 NBC News UK law bans sale of cigarettes and tobacco to under-18s fro"
     },
     {
-     "title": "Pope Leo warns against ‘worship of power’ in New Year homily",
+     "outlet": "Irish Times",
+     "headline": "UK becomes first in Europe to ban sale of tobacco to anyone born after 2008",
+     "summary": "Country becomes only second in the world to introduce a generational ban on tobacco sales"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+     "summary": "In 2025, the UK had around 4.9 million adult smokers, nearly 10% of the population, according to the Office for National Statistics (ONS)."
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+     "summary": "Andrew Gregory / The Guardian : UK bans sale of cigarettes and other tobacco products to anyone born after 2008 — Health leaders and politicians hail landmark law designed to create country's first smoke-free generation — The UK has permanently banned the sale or supply of cigarettes to anyone born "
+    },
+    {
+     "outlet": "Dawn",
+     "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "summary": "A British ban on tobacco sales to anyone born on or after January 1, 2009, took effect on Friday, making the country the first in Europe to enforce restrictions designed to prevent successive generations from legally buying cigarettes. The Tobacco and Vapes Act, approved by lawmakers last April, eff"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "UK becomes first in Europe to ban sale of tobacco to anyone born after 2008",
      "credit": "Irish Times",
      "hard_to_open": true
     },
     {
-     "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-     "credit": "ABC News"
+     "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+     "credit": "The Guardian"
+    },
+    {
+     "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+     "credit": "Euronews"
     }
    ]
   },
   {
-   "id": "b7573dcc",
-   "title": "Korea's monthly exports hit $141.3b in December on record chip sales",
-   "credit": "Korea Herald",
+   "id": "92537101",
+   "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+   "credit": "The Hindu",
    "reach": 3,
    "section": "international",
-   "age": 0.4,
+   "age": 1.1,
    "coverage": [
     {
-     "outlet": "Korea Herald",
-     "headline": "Korea's monthly exports hit $141.3b in December on record chip sales",
-     "summary": "Korea's exports more than doubled from a year earlier to a new record monthly high of $141.3 billion in December, driven by a surge in chip shipments, data showed Friday. Monthly exports jumped 103.3 percent from a year earlier, extending their growth streak to 19 consecutive months since June 2025,"
+     "outlet": "The Hindu",
+     "headline": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+     "summary": "The strikes ⁠come a day after Pakistan’s military said it had evidence of Afghanistan’s involvement in the December 4 ‌attack on the Reko Diq copper-gold mine that killed eight"
     },
+    {
+     "outlet": "Dawn",
+     "headline": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
+     "summary": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry has warned the Afghan Taliban of “retribution” if it continues to harbour terrorist groups on its soil. He made the remarks in an interview with The Correspondent’s Caitlin Doornbos, which was released o"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Pakistan: Dozens killed as Baloch rebels target army post",
+     "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
+     "credit": "Dawn"
+    },
+    {
+     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+     "credit": "DW"
+    }
+   ]
+  },
+  {
+   "id": "c22db868",
+   "title": "From job losses to humanoid robots: Seven things experts predict for AI in 2027",
+   "credit": "Euronews",
+   "reach": 2,
+   "section": "international",
+   "age": 1.0,
+   "coverage": [
     {
      "outlet": "Euronews",
-     "headline": "Global AI boom fuels South Korea's fastest export growth in 53 years",
-     "summary": "Soaring global demand for artificial intelligence chips has helped South Korea achieve its fastest annual export growth in more than five decades, as the country ramps up investment in AI and semiconductor technology."
+     "headline": "From job losses to humanoid robots: Seven things experts predict for AI in 2027",
+     "summary": "Could artificial intelligence take over most office tasks, run its own businesses or outperform doctors at diagnosing diseases? Here's what technology leaders, scientists and economists expect in 2027."
     },
     {
-     "outlet": "Reuters",
-     "headline": "South Korea exports post best year in more than half a century on AI boom",
+     "outlet": "Arab News",
+     "headline": "2026 Year in Review: How the global AI race transformed economies — and raised questions about humanity’s future",
      "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Korea's monthly exports hit $141.3b in December on record chip sales",
-     "credit": "Korea Herald"
-    },
-    {
-     "title": "Global AI boom fuels South Korea's fastest export growth in 53 years",
+     "title": "From job losses to humanoid robots: Seven things experts predict for AI in 2027",
      "credit": "Euronews"
     },
     {
-     "title": "South Korea exports post best year in more than half a century on AI boom",
-     "credit": "Reuters",
+     "title": "2026 Year in Review: How the global AI race transformed economies — and raised questions about humanity’s future",
+     "credit": "Arab News",
      "hard_to_open": true
     }
    ]
   },
   {
-   "id": "2d626aab",
-   "title": "Can Japan break China's grip on rare earths?",
-   "credit": "DW",
-   "reach": 2,
+   "id": "2f8838d7",
+   "title": "North America rings in 2027 with firework celebrations in Las Vegas - following huge displays around the rest of the world",
+   "credit": "Daily Mail",
+   "reach": 7,
    "section": "international",
-   "age": 0.2,
+   "age": 2.0,
    "coverage": [
     {
-     "outlet": "DW",
-     "headline": "Can Japan break China's grip on rare earths?",
-     "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry."
-    },
-    {
-     "outlet": "Asia Times",
-     "headline": "Japan enters 2027 with no relief from China’s rare earths squeeze",
-     "summary": "Nearly a year after Beijing began restricting critical mineral exports to Japan, shipments of seven rare earths have fallen 45% year-on-year for January to November, forcing Tokyo to look for supplies on the Pacific seabed as a new US arms-sales-for-Taiwan law angers China. The decline was calculate"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Can Japan break China's grip on rare earths?",
-     "credit": "DW"
-    },
-    {
-     "title": "Japan enters 2027 with no relief from China’s rare earths squeeze",
-     "credit": "Asia Times"
-    }
-   ]
-  },
-  {
-   "id": "04cdca03",
-   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-   "credit": "The Guardian World",
-   "reach": 2,
-   "section": "international",
-   "age": 1.4,
-   "coverage": [
-    {
-     "outlet": "The Guardian World",
-     "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-     "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebol"
-    },
-    {
-     "outlet": "Washington Times",
-     "headline": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+     "outlet": "Daily Mail",
+     "headline": "North America rings in 2027 with firework celebrations in Las Vegas - following huge displays around the rest of the world",
      "summary": ""
+    },
+    {
+     "outlet": "New York Times",
+     "headline": "New Year’s 2027: Celebrations Around the World",
+     "summary": ""
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+     "summary": "New York's Times Square welcomed 2027 with the famous ball drop, music from Train and Carly Rae Jepsen, and extra security amid Iran war concerns."
+    },
+    {
+     "outlet": "Irish Times",
+     "headline": "Thousands celebrate new year in Times Square as 2027 dawns across world",
+     "summary": "Across Europe, there were large celebrations at Colosseum in Rome, along Champs-Elysees in Paris, and around Big Ben in London"
+    },
+    {
+     "outlet": "CBS News",
+     "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
+     "summary": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security."
+    },
+    {
+     "outlet": "CBC World",
+     "headline": "World welcomes 2027 with fireworks and celebration",
+     "summary": "Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand."
+    },
+    {
+     "outlet": "France 24",
+     "headline": "The world ushers in 2027 with fireworks and festivities",
+     "summary": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027."
     }
    ],
    "headlines": [
     {
-     "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-     "credit": "The Guardian World"
+     "title": "North America rings in 2027 with firework celebrations in Las Vegas - following huge displays around the rest of the world",
+     "credit": "Daily Mail"
     },
     {
-     "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
-     "credit": "Washington Times",
+     "title": "New Year’s 2027: Celebrations Around the World",
+     "credit": "New York Times",
      "hard_to_open": true
+    },
+    {
+     "title": "World welcomes 2027 with fireworks and celebration",
+     "credit": "CBC World"
+    },
+    {
+     "title": "The world ushers in 2027 with fireworks and festivities",
+     "credit": "France 24"
+    },
+    {
+     "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Thousands celebrate new year in Times Square as 2027 dawns across world",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+     "credit": "Euronews"
     }
    ]
   },
   {
-   "id": "5fa38adb",
-   "title": "The Year of AI Acceleration",
-   "credit": "RealClearPolitics",
+   "id": "e6293a48",
+   "title": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign",
+   "credit": "Zero Hedge",
    "reach": 2,
-   "section": "international",
-   "age": 22.1,
+   "section": "tech",
+   "age": 4.2,
    "coverage": [
     {
-     "outlet": "RealClearPolitics",
-     "headline": "The Year of AI Acceleration",
-     "summary": "Joshua Rothman, The New Yorker In 2026, the distant future started to feel uncomfortably close."
+     "outlet": "Zero Hedge",
+     "headline": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign",
+     "summary": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign Authored by Milton Ezrati via The Epoch Times , Although Europeans would never admit it, they have increasingly agreed with U.S. President Donald Trump on China . In his first term, Trump began to complain about China's u"
     },
     {
-     "outlet": "The New Yorker",
-     "headline": "The Year of A.I. Acceleration",
-     "summary": "In 2026, the distant future started to feel uncomfortably close."
+     "outlet": "Electrek",
+     "headline": "EV predictions for 2027: China nears 90%, US bets on Ford and Rivian",
+     "summary": "I think plug-in vehicles will make up close to 90% of new car sales in China by the end of 2027. In the US, the year comes down to a cheaper Rivian, a $28,350 Ford pickup, and whether Tesla can build Semis in real volume. Those are my calls for electrification next year, and I checked each one again"
     }
    ],
    "headlines": [
     {
-     "title": "The Year of AI Acceleration",
-     "credit": "RealClearPolitics"
+     "title": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign",
+     "credit": "Zero Hedge"
     },
     {
-     "title": "The Year of A.I. Acceleration",
-     "credit": "The New Yorker",
-     "hard_to_open": true
+     "title": "EV predictions for 2027: China nears 90%, US bets on Ford and Rivian",
+     "credit": "Electrek"
     }
    ]
   },
@@ -2058,7 +2227,7 @@
    "credit": "Financial Times",
    "reach": 2,
    "section": "tech",
-   "age": 7.2,
+   "age": 9.2,
    "coverage": [
     {
      "outlet": "Financial Times",
@@ -2090,7 +2259,7 @@
    "credit": "Washington Post",
    "reach": 2,
    "section": "tech",
-   "age": 1.2,
+   "age": 3.2,
    "coverage": [
     {
      "outlet": "Washington Post",
@@ -2116,43 +2285,12 @@
    ]
   },
   {
-   "id": "a35dca1e",
-   "title": "FCC grants second approval for an orbital AI data center",
-   "credit": "Engadget",
-   "reach": 2,
-   "section": "tech",
-   "age": 8.5,
-   "coverage": [
-    {
-     "outlet": "Engadget",
-     "headline": "FCC grants second approval for an orbital AI data center",
-     "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites."
-    },
-    {
-     "outlet": "Bloomberg",
-     "headline": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
-     "summary": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November — The US Federal Communications Commission issued its second approval for an orbital data center network, author"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "FCC grants second approval for an orbital AI data center",
-     "credit": "Engadget"
-    },
-    {
-     "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
-     "credit": "Bloomberg",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
    "id": "b9a1e19b",
    "title": "Scientists Turned Fish Cells Into Lasers",
    "credit": "Slashdot",
    "reach": 2,
    "section": "tech",
-   "age": 4.2,
+   "age": 6.2,
    "coverage": [
     {
      "outlet": "Slashdot",
@@ -2173,62 +2311,34 @@
    ]
   },
   {
-   "id": "44e81651",
-   "title": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
-   "credit": "The Hill",
+   "id": "c52348e0",
+   "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+   "credit": "Yahoo Finance",
    "reach": 2,
    "section": "tech",
-   "age": 11.8,
+   "age": 16.5,
    "coverage": [
     {
-     "outlet": "The Hill",
-     "headline": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
-     "summary": "The Federal Aviation Administration (FAA) has signed a deal with Air Space Intelligence (ASI), the startup behind the agency’s AI-powered air traffic management tool, which would reportedly pave the way for the government to own a stake in the firm, it announced Thursday. The agreement with the star"
+     "outlet": "Yahoo Finance",
+     "headline": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+     "summary": ""
     },
     {
-     "outlet": "CNBC",
-     "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-     "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure."
+     "outlet": "MarketWatch",
+     "headline": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+     "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide."
     }
    ],
    "headlines": [
     {
-     "title": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
-     "credit": "The Hill"
+     "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
     },
     {
-     "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-     "credit": "CNBC"
-    }
-   ]
-  },
-  {
-   "id": "ff9e451a",
-   "title": "Notable works that entered the public domain in 2027",
-   "credit": "CBS News",
-   "reach": 2,
-   "section": "culture",
-   "age": 1.2,
-   "coverage": [
-    {
-     "outlet": "CBS News",
-     "headline": "Notable works that entered the public domain in 2027",
-     "summary": "A new batch of creative works entered the U.S. public domain on Jan. 1, 2027. Errol Barnett explains the history of the public domain and breaks down some of the most notable pieces of art, music and literature now freely available for the public to remix and use."
-    },
-    {
-     "outlet": "Open Culture",
-     "headline": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
-     "summary": "Image by The Center for the Study of the Public Domain at Duke University Boundaries between high and low culture are collapsing. Around the world, high financial abstraction coexists with economic struggle on the ground. War impinges on our consciousness in ways we can sense, and ways we can’t. Wes"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Notable works that entered the public domain in 2027",
-     "credit": "CBS News"
-    },
-    {
-     "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
-     "credit": "Open Culture"
+     "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+     "credit": "MarketWatch",
+     "hard_to_open": true
     }
    ]
   },
@@ -2238,7 +2348,7 @@
    "credit": "Hyperallergic",
    "reach": 2,
    "section": "culture",
-   "age": 16.3,
+   "age": 18.3,
    "coverage": [
     {
      "outlet": "Hyperallergic",
@@ -2263,217 +2373,74 @@
    ]
   },
   {
-   "id": "9946594d",
-   "title": "Pope Benedict XVI’s 1934 Christmas letter to go on display in 2027",
+   "id": "076880cf",
+   "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
    "credit": "Catholic News Agency",
    "reach": 2,
    "section": "culture",
-   "age": 21.2,
+   "age": 24.2,
    "coverage": [
     {
      "outlet": "Catholic News Agency",
-     "headline": "Pope Benedict XVI’s 1934 Christmas letter to go on display in 2027",
-     "summary": "Remembering the passing of the Bavarian pope this week on New Year’s Eve, a new exhibit will feature the young Ratzinger’s writings just in time for his 100th birthday in 2027."
+     "headline": "Rest in peace: A look back at notable Catholics who passed away in 2026",
+     "summary": "Many prominent Catholics died in 2026 — among them journalists, scholars, Church leaders, sports figures, and politicians."
     },
     {
-     "outlet": "National Catholic Register",
-     "headline": "Pope Benedict XVI’s 1934 Christmas Letter Goes on Display in 2027",
-     "summary": "Remembering the passing of the Bavarian pope this week on New Year's Eve, a new exhibit will feature the young Ratzinger's writings just in time for his 100th birthday in 2027."
+     "outlet": "America Magazine",
+     "headline": "8 big Catholic moments that made us proud to be Catholic in 2026",
+     "summary": "Pilgrims process during the kickoff of the 2026 National Eucharistic Pilgrimage in St. Augustine, Fla., May 24. \" data-large-file=\"https://i0.wp.com/www.americamagazine.org/wp-content/uploads/2026/12/20261228T1530-YEAR-END-2026-BIG-CATHOLIC-MOMENTS-1832584-scaled.jpg?fit=780%2C520&ssl=1\" /> During t"
     }
    ],
    "headlines": [
     {
-     "title": "Pope Benedict XVI’s 1934 Christmas letter to go on display in 2027",
+     "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
      "credit": "Catholic News Agency"
     },
     {
-     "title": "Pope Benedict XVI’s 1934 Christmas Letter Goes on Display in 2027",
-     "credit": "National Catholic Register"
+     "title": "8 big Catholic moments that made us proud to be Catholic in 2026",
+     "credit": "America Magazine"
     }
    ]
   },
   {
-   "id": "b0afc925",
-   "title": "10 of Pope Leo XIV’s most memorable moments in 2026",
-   "credit": "Catholic News Agency",
-   "reach": 2,
+   "id": "10ad4c11",
+   "title": "Taylor Swift breaks cover in surprise New Year’s Eve 2027 appearance",
+   "credit": "New York Post",
+   "reach": 3,
    "section": "culture",
-   "age": 25.2,
+   "age": 0.7,
    "coverage": [
     {
-     "outlet": "Catholic News Agency",
-     "headline": "10 of Pope Leo XIV’s most memorable moments in 2026",
-     "summary": "After closing the Jubilee of Hope, the pontiff drew record crowds across four continents during his first full calendar year."
+     "outlet": "New York Post",
+     "headline": "Taylor Swift breaks cover in surprise New Year’s Eve 2027 appearance",
+     "summary": "The pop star came out of the woodwork during the final hour of 2026."
     },
     {
-     "outlet": "Religion News Service",
-     "headline": "This year, Pope Leo XIV stepped into his own, but major tests await in 2027",
-     "summary": "VATICAN CITY (RNS) — After taking on Trump, confronting the AI revolution and drawing millions of faithful, Pope Leo XIV faces a year that could test his leadership on clerical abuse, Vatican reform and set the stage for a possible homecoming visit for the American pope to the United States."
+     "outlet": "Rolling Stone",
+     "headline": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+     "summary": "The musician made a brief appearance during the telecast to help ring in the New Year"
+    },
+    {
+     "outlet": "Variety",
+     "headline": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
+     "summary": "Taylor Swift stayed home, but she still took part in ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a prerecorded message for the annual ABC broadcast that rings in the new year with host Seacrest and satellite feeds in Las Vegas and Chicago."
     }
    ],
    "headlines": [
     {
-     "title": "10 of Pope Leo XIV’s most memorable moments in 2026",
-     "credit": "Catholic News Agency"
+     "title": "Taylor Swift breaks cover in surprise New Year’s Eve 2027 appearance",
+     "credit": "New York Post"
     },
     {
-     "title": "This year, Pope Leo XIV stepped into his own, but major tests await in 2027",
-     "credit": "Religion News Service"
-    }
-   ]
-  },
-  {
-   "id": "19f184f0",
-   "title": "Bengals 37-30 Ravens (Dec 31, 2026) Game Recap",
-   "credit": "ESPN",
-   "reach": 2,
-   "section": "culture",
-   "age": 3.7,
-   "coverage": [
-    {
-     "outlet": "ESPN",
-     "headline": "Bengals 37-30 Ravens (Dec 31, 2026) Game Recap",
-     "summary": ""
-    },
-    {
-     "outlet": "Fox News",
-     "headline": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
-     "summary": "Ja'Marr Chase caught two touchdowns from Joe Burrow on New Year's Eve as the Bengals and Ravens battled with the AFC North title on the line."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Bengals 37-30 Ravens (Dec 31, 2026) Game Recap",
-     "credit": "ESPN",
+     "title": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+     "credit": "Rolling Stone",
      "hard_to_open": true
     },
     {
-     "title": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
-     "credit": "Fox News"
+     "title": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
+     "credit": "Variety"
     }
    ]
-  }
- ],
- "more": [
-  {
-   "id": "e044c176",
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "credit": "BBC World",
-   "reach": 11,
-   "section": "international",
-   "age": 0.3
-  },
-  {
-   "id": "55ad50cd",
-   "title": "In final New Year's address, Macron defends record and lauds 'spirit of resistance'",
-   "credit": "Le Monde",
-   "reach": 7,
-   "section": "international",
-   "age": 4.4
-  },
-  {
-   "id": "23c7367d",
-   "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
-   "credit": "Euronews",
-   "reach": 5,
-   "section": "international",
-   "age": 0.4
-  },
-  {
-   "id": "f00d0967",
-   "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
-   "credit": "Fox News",
-   "reach": 5,
-   "section": "international",
-   "age": 2.2
-  },
-  {
-   "id": "af328af5",
-   "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
-   "credit": "Variety",
-   "reach": 4,
-   "section": "culture",
-   "age": 10.9
-  },
-  {
-   "id": "5c7d6b6a",
-   "title": "Alicia Keys to Return as Host of the 2027 Grammys",
-   "credit": "The Hollywood Reporter",
-   "reach": 3,
-   "section": "culture",
-   "age": 6.8
-  },
-  {
-   "id": "26a7628c",
-   "title": "S&P stock index ends year on four-month losing streak for first time since 1941",
-   "credit": "NBC News",
-   "reach": 3,
-   "section": "tech",
-   "age": 7.7
-  },
-  {
-   "id": "82d67aa4",
-   "title": "Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says",
-   "credit": "Washington Post",
-   "reach": 3,
-   "section": "domestic",
-   "age": 12.9
-  },
-  {
-   "id": "b6f15af7",
-   "title": "DOJ and NIH Probe AI-Flagged Research Papers Worth Hundreds of Millions for Fraud",
-   "credit": "RedState",
-   "reach": 3,
-   "section": "tech",
-   "age": 19.3
-  },
-  {
-   "id": "ed5b6d35",
-   "title": "Guterres praises UN force in Lebanon as its mandate ends",
-   "credit": "Al-Monitor",
-   "reach": 3,
-   "section": "international",
-   "age": 24.7
-  },
-  {
-   "id": "48f3c7af",
-   "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-   "credit": "Engadget",
-   "reach": 3,
-   "section": "tech",
-   "age": 31.1
-  },
-  {
-   "id": "e36b917d",
-   "title": "Virginia Declares ‘State Of Emergency’ In Response To AI-Assisted Cyberattacks",
-   "credit": "Daily Caller",
-   "reach": 2,
-   "section": "domestic",
-   "age": 14.5
-  },
-  {
-   "id": "5985c73a",
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-   "credit": "CNBC",
-   "reach": 2,
-   "section": "tech",
-   "age": 16.8
-  },
-  {
-   "id": "1dd87d29",
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "credit": "CNBC",
-   "reach": 2,
-   "section": "international",
-   "age": 19.1
-  },
-  {
-   "id": "2e6c663b",
-   "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-   "credit": "CNBC",
-   "reach": 2,
-   "section": "domestic",
-   "age": 19.8
   },
   {
    "id": "b9d1b208",
@@ -2481,7 +2448,135 @@
    "credit": "ARTnews",
    "reach": 2,
    "section": "culture",
-   "age": 20.3
+   "age": 22.3,
+   "coverage": [
+    {
+     "outlet": "ARTnews",
+     "headline": "Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK",
+     "summary": "She won the 2025 prize for swirling abstract drawings and cocoon-like sculptures bound with VHS tape."
+    },
+    {
+     "outlet": "The Art Newspaper",
+     "headline": "UK New Year Honours—Turner Prize winner Nnena Kalu is made a Dame",
+     "summary": "Other art world figures recognised include the textile artist Alice Kettle and the ceramicist Felicity Aylieff"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK",
+     "credit": "ARTnews"
+    },
+    {
+     "title": "UK New Year Honours—Turner Prize winner Nnena Kalu is made a Dame",
+     "credit": "The Art Newspaper"
+    }
+   ]
+  },
+  {
+   "id": "5c7d6b6a",
+   "title": "Alicia Keys to Return as Host of the 2027 Grammys",
+   "credit": "The Hollywood Reporter",
+   "reach": 3,
+   "section": "culture",
+   "age": 8.8,
+   "coverage": [
+    {
+     "outlet": "The Hollywood Reporter",
+     "headline": "Alicia Keys to Return as Host of the 2027 Grammys",
+     "summary": "The 17-time Grammy winner served as the host of music's biggest night in 2019 and 2020."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "headline": "Alicia Keys to Host 2027 Grammys",
+     "summary": "Music's Biggest Night gig arrives during busy week that will see Keys perform during Super Bowl pregame and release new album Lovers Rose with husband Swizz Beatz"
+    },
+    {
+     "outlet": "Variety",
+     "headline": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+     "summary": "Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019 and 2020. The announcement came shortly into the new year on the east coast, […]"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Alicia Keys to Return as Host of the 2027 Grammys",
+     "credit": "The Hollywood Reporter"
+    },
+    {
+     "title": "Alicia Keys to Host 2027 Grammys",
+     "credit": "Rolling Stone",
+     "hard_to_open": true
+    },
+    {
+     "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+     "credit": "Variety"
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "id": "af328af5",
+   "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+   "credit": "Variety",
+   "reach": 4,
+   "section": "culture",
+   "age": 12.9
+  },
+  {
+   "id": "82d67aa4",
+   "title": "Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says",
+   "credit": "Washington Post",
+   "reach": 3,
+   "section": "domestic",
+   "age": 14.9
+  },
+  {
+   "id": "ed5b6d35",
+   "title": "Guterres praises UN force in Lebanon as its mandate ends",
+   "credit": "Al-Monitor",
+   "reach": 3,
+   "section": "international",
+   "age": 26.7
+  },
+  {
+   "id": "48f3c7af",
+   "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+   "credit": "Engadget",
+   "reach": 3,
+   "section": "tech",
+   "age": 33.1
+  },
+  {
+   "id": "14f4ded1",
+   "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+   "credit": "Engadget",
+   "reach": 3,
+   "section": "tech",
+   "age": 44.8
+  },
+  {
+   "id": "1f9327cd",
+   "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+   "credit": "Forbes",
+   "reach": 2,
+   "section": "tech",
+   "age": 15.2
+  },
+  {
+   "id": "1dd87d29",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "credit": "CNBC",
+   "reach": 2,
+   "section": "international",
+   "age": 21.1
+  },
+  {
+   "id": "c3d31d14",
+   "title": "In 2026, Top Asian Automakers Outsold America's 'Big 3' in US Markets for the First Time",
+   "credit": "Slashdot",
+   "reach": 2,
+   "section": "domestic",
+   "age": 22.2
   },
   {
    "id": "c576557a",
@@ -2489,7 +2584,15 @@
    "credit": "Al-Monitor",
    "reach": 2,
    "section": "international",
-   "age": 20.4
+   "age": 22.4
+  },
+  {
+   "id": "ea1e9786",
+   "title": "AI Exposing Fraud, Error in Scientific Papers",
+   "credit": "RealClearPolitics",
+   "reach": 2,
+   "section": "tech",
+   "age": 24.1
   },
   {
    "id": "2824b4ef",
@@ -2497,7 +2600,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "tech",
-   "age": 11.2
+   "age": 13.2
   },
   {
    "id": "c9afdddb",
@@ -2505,7 +2608,7 @@
    "credit": "Axios",
    "reach": 1,
    "section": "domestic",
-   "age": 12.4
+   "age": 14.4
   },
   {
    "id": "439212fe",
@@ -2513,7 +2616,55 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 13.2
+   "age": 15.2
+  },
+  {
+   "id": "87350b33",
+   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "credit": "CNBC",
+   "reach": 1,
+   "section": "tech",
+   "age": 16.9
+  },
+  {
+   "id": "5985c73a",
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "credit": "CNBC",
+   "reach": 1,
+   "section": "tech",
+   "age": 18.8
+  },
+  {
+   "id": "2b8eed78",
+   "title": "9th Circuit Doubles Down on Parents' Rights in California Gender Notification Fight",
+   "credit": "RedState",
+   "reach": 1,
+   "section": "domestic",
+   "age": 19.2
+  },
+  {
+   "id": "8bd54492",
+   "title": "Florida's development boom leads to growth — in local backlash",
+   "credit": "Politico",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.3
+  },
+  {
+   "id": "8b28ac69",
+   "title": "Mamdani’s Pro-Worker Economic Development Strategy at Year One",
+   "credit": "Jacobin",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.9
+  },
+  {
+   "id": "434338d2",
+   "title": "Happy Prime New Year!",
+   "credit": "Reason",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
   },
   {
    "id": "ac69c02a",
@@ -2521,7 +2672,31 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
+   "age": 3.2
+  },
+  {
+   "id": "11c63ae9",
+   "title": "A Tale of Post-Election Strategies: the US and Israel",
+   "credit": "RedState",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
+  },
+  {
+   "id": "c559ea7f",
+   "title": "Same scan, five times the price: Medicare must stop overpaying for routine care",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
    "age": 1.2
+  },
+  {
+   "id": "5846dbe7",
+   "title": "Sevgi Soysal’s Politics of Everyday Life",
+   "credit": "Jacobin",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.9
   },
   {
    "id": "2d0089b7",
@@ -2529,15 +2704,15 @@
    "credit": "NPR",
    "reach": 1,
    "section": "domestic",
-   "age": 2.9
+   "age": 4.9
   },
   {
-   "id": "5e70debe",
-   "title": "Higher education: Waving farewell to a turbulent 2026",
-   "credit": "Deseret News",
+   "id": "4254cadc",
+   "title": "NYC co-op combats out-of-control package deliveries with hefty quarterly fees — leaving residents split",
+   "credit": "New York Post",
    "reach": 1,
    "section": "domestic",
-   "age": 1.2
+   "age": 0.2
   },
   {
    "id": "69d873f1",
@@ -2545,92 +2720,36 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 2.2
+   "age": 4.2
   },
   {
-   "id": "149c15e1",
-   "title": "Test Your Knowledge of 2026’s Biggest Stories",
-   "credit": "Slate",
+   "id": "c3ce9689",
+   "title": "Pentagon awards $250 million conditional loan for North Carolina advanced battery production plant",
+   "credit": "Washington Times",
    "reach": 1,
    "section": "domestic",
-   "age": 1.3
+   "age": 0.3
   },
   {
-   "id": "7adca98e",
-   "title": "Gen Z is skeptical of Trump’s wars. Cuba is no exception",
-   "credit": "The Hill",
+   "id": "5e70debe",
+   "title": "Higher education: Waving farewell to a turbulent 2026",
+   "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 1.2
+   "age": 3.2
   },
   {
-   "id": "ae327e63",
-   "title": "I decided to make 2026 as difficult as possible. Here’s what I learned the hard way",
+   "id": "142bad2f",
+   "title": "How to claim your child’s Trump Account and request $1,000",
    "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 2.2
-  },
-  {
-   "id": "a1192bb7",
-   "title": "USA: Economic Juggernaut",
-   "credit": "Townhall",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.2
-  },
-  {
-   "id": "006d1474",
-   "title": "Talarico’s church rejects ‘Lord’ and ‘King’ titles for Jesus Christ",
-   "credit": "Washington Examiner",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.1
-  },
-  {
-   "id": "d64d6e24",
-   "title": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "domestic",
    "age": 0.2
   },
   {
-   "id": "9460cd2b",
-   "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
-   "credit": "New York Times",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.6
-  },
-  {
-   "id": "a26eb36c",
-   "title": "2026: The Dystopian Tech of the Year",
-   "credit": "Slate",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.8
-  },
-  {
-   "id": "6279c9c3",
-   "title": "Millions of holiday returns flood shipping facilities as some retailers tighten policies",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 11.3
-  },
-  {
-   "id": "2590a504",
-   "title": "Hate Pap smears? Your insurance now has to pay for an alternative.",
-   "credit": "Vox",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.2
-  },
-  {
-   "id": "f9e01885",
-   "title": "How to live a more analog life in 2027",
-   "credit": "Vox",
+   "id": "60a63fc6",
+   "title": "Lawmakers Have Tried Nearly 10 Times for a Sales Tax Holiday. None Reached the Governor.",
+   "credit": "Daily Signal",
    "reach": 1,
    "section": "domestic",
    "age": 1.2
@@ -2641,6 +2760,110 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
+   "age": 0.3
+  },
+  {
+   "id": "fc57eb9d",
+   "title": "Dangerous weather wrecks parts of California, tornadoes still possible in the West",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.3
+  },
+  {
+   "id": "149c15e1",
+   "title": "Test Your Knowledge of 2026’s Biggest Stories",
+   "credit": "Slate",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.3
+  },
+  {
+   "id": "7adca98e",
+   "title": "Gen Z is skeptical of Trump’s wars. Cuba is no exception",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.2
+  },
+  {
+   "id": "96775485",
+   "title": "Could AI crack encryption that protects your money?",
+   "credit": "Fox News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.5
+  },
+  {
+   "id": "a1192bb7",
+   "title": "USA: Economic Juggernaut",
+   "credit": "Townhall",
+   "reach": 1,
+   "section": "domestic",
+   "age": 9.2
+  },
+  {
+   "id": "9def2f07",
+   "title": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.4
+  },
+  {
+   "id": "1882bdd8",
+   "title": "How Democrats Form a Lasting Governing Majority",
+   "credit": "New York Times",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.3
+  },
+  {
+   "id": "d64d6e24",
+   "title": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 2.2
+  },
+  {
+   "id": "7367e8f1",
+   "title": "Why your New Year’s resolutions won’t stick, and how to fix them",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 2.2
+  },
+  {
+   "id": "94e30387",
+   "title": "Anti-Racism Needs Working-Class Politics",
+   "credit": "Jacobin",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.9
+  },
+  {
+   "id": "a26eb36c",
+   "title": "2026: The Dystopian Tech of the Year",
+   "credit": "Slate",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.8
+  },
+  {
+   "id": "f9e01885",
+   "title": "How to live a more analog life in 2027",
+   "credit": "Vox",
+   "reach": 1,
+   "section": "domestic",
+   "age": 3.2
+  },
+  {
+   "id": "2590a504",
+   "title": "Hate Pap smears? Your insurance now has to pay for an alternative.",
+   "credit": "Vox",
+   "reach": 1,
+   "section": "domestic",
    "age": 2.2
   },
   {
@@ -2649,15 +2872,31 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
+   "age": 3.2
+  },
+  {
+   "id": "c7cd997e",
+   "title": "Christian voters told us what issues Republicans need to take seriously",
+   "credit": "Washington Examiner",
+   "reach": 1,
+   "section": "domestic",
    "age": 1.2
   },
   {
-   "id": "92e9c7de",
-   "title": "DeWine signs data center bill as Ohio awaits Democratic governor",
-   "credit": "Politico",
+   "id": "b5bebeac",
+   "title": "5 micro New Year’s resolutions you should actually make for your health",
+   "credit": "New York Post",
    "reach": 1,
    "section": "domestic",
-   "age": 7.6
+   "age": 0.2
+  },
+  {
+   "id": "1d8e78bc",
+   "title": "Hochul to revive plan that could undo NY zoning for high-density housing near train stations",
+   "credit": "New York Post",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
   },
   {
    "id": "474ae44e",
@@ -2665,7 +2904,15 @@
    "credit": "Politico",
    "reach": 1,
    "section": "domestic",
-   "age": 2.2
+   "age": 4.2
+  },
+  {
+   "id": "d6e46120",
+   "title": "Is the Lincoln Memorial a building? Trump officials say no in heated NYE meeting",
+   "credit": "Politico",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.3
   },
   {
    "id": "9c8c08a7",
@@ -2673,47 +2920,7 @@
    "credit": "Daily Signal",
    "reach": 1,
    "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "d177f36a",
-   "title": "Congressional Dems mull how to pay for Trump policy-reversals as new majority",
-   "credit": "Washington Examiner",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.0
-  },
-  {
-   "id": "7ebff56c",
-   "title": "Millions of kids in these states won't receive Trump's school choice tax credit",
-   "credit": "ABC News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.1
-  },
-  {
-   "id": "51696bd6",
-   "title": "Heart surgery, addiction and homelessness led retired NYPD detective to life-saving faith discovery",
-   "credit": "Fox News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.2
-  },
-  {
-   "id": "a5482da5",
-   "title": "Open Thread",
-   "credit": "Reason",
-   "reach": 1,
-   "section": "domestic",
-   "age": 4.2
-  },
-  {
-   "id": "88a4aa0d",
-   "title": "Tina Brown’s Take on the Year Ahead",
-   "credit": "Bloomberg Politics",
-   "reach": 1,
-   "section": "domestic",
-   "age": 6.2
+   "age": 3.2
   },
   {
    "id": "a846736d",
@@ -2721,7 +2928,15 @@
    "credit": "Reason",
    "reach": 1,
    "section": "domestic",
-   "age": 15.5
+   "age": 17.5
+  },
+  {
+   "id": "ab3933cd",
+   "title": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
+   "credit": "Fox News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.5
   },
   {
    "id": "3897cfb0",
@@ -2729,95 +2944,7 @@
    "credit": "NewsNation",
    "reach": 1,
    "section": "domestic",
-   "age": 10.3
-  },
-  {
-   "id": "34045d7e",
-   "title": "How a Trump appointee is trying to keep power over DC projects",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "5580f88a",
-   "title": "California Promotes a Failing School District",
-   "credit": "National Review",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "22a6ed22",
-   "title": "You're Doing the Gym Wrong (with Dr. Shannon Ritchey) | Straight Up with Vlad and Kelly",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "4509bda8",
-   "title": "What's open and closed on New Year's Day 2027?",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.2
-  },
-  {
-   "id": "df204363",
-   "title": "As Soon As We Broke Up, My Ex’s Friends Started Sending Me _______________. I Might Need to Come Clean to Him.",
-   "credit": "Slate",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "78ad1806",
-   "title": "Everything You Need to Know About the D.C. Inauguration",
-   "credit": "Washington Sun",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.0
-  },
-  {
-   "id": "d4bbaa17",
-   "title": "Today in Supreme Court History: January 1, 1863",
-   "credit": "Reason",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.2
-  },
-  {
-   "id": "a4af8564",
-   "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
-   "credit": "White House",
-   "reach": 1,
-   "section": "domestic",
-   "age": 14.7
-  },
-  {
-   "id": "96134b0b",
-   "title": "Trump hands GOP fresh headaches as Democrats seize Congress",
-   "credit": "Washington Examiner",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "e39c31b4",
-   "title": "Democrats are coming into a cushy Senate majority. They’ll still need GOP votes",
-   "credit": "Washington Examiner",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
-  },
-  {
-   "id": "83fe2a9e",
-   "title": "Trump faces lame-duck reality while eyeing bipartisan opportunities",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 1.2
+   "age": 12.3
   },
   {
    "id": "de262b6c",
@@ -2825,15 +2952,7 @@
    "credit": "The Spectator",
    "reach": 1,
    "section": "international",
-   "age": 1.5
-  },
-  {
-   "id": "c3a85dd8",
-   "title": "Can the Burnham bounce survive Britain's 2027 cost-of-living crisis?",
-   "credit": "Middle East Eye",
-   "reach": 1,
-   "section": "international",
-   "age": 2.4
+   "age": 0.4
   },
   {
    "id": "69ce3924",
@@ -2852,20 +2971,12 @@
    "age": 0
   },
   {
-   "id": "bd4e120b",
-   "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-   "credit": "Al Jazeera",
+   "id": "ca71b021",
+   "title": "‘A giant meteor is coming our way’: will AI scupper Andy Burnham’s plans?",
+   "credit": "The Spectator",
    "reach": 1,
    "section": "international",
    "age": 0.4
-  },
-  {
-   "id": "304d7c45",
-   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
-   "credit": "New York Times",
-   "reach": 1,
-   "section": "international",
-   "age": 2.0
   },
   {
    "id": "a98a6bc9",
@@ -2876,20 +2987,52 @@
    "age": 0
   },
   {
-   "id": "ca71b021",
-   "title": "‘A giant meteor is coming our way’: will AI scupper Andy Burnham’s plans?",
-   "credit": "The Spectator",
+   "id": "109c92e2",
+   "title": "Binance Wallet suspends crypto relay services after security incident",
+   "credit": "Reuters",
    "reach": 1,
    "section": "international",
-   "age": 1.5
+   "age": 2.3
   },
   {
-   "id": "d0dd299b",
-   "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government",
-   "credit": "Associated Press",
+   "id": "c3a85dd8",
+   "title": "Can the Burnham bounce survive Britain's 2027 cost-of-living crisis?",
+   "credit": "Middle East Eye",
    "reach": 1,
    "section": "international",
-   "age": 1.2
+   "age": 4.4
+  },
+  {
+   "id": "080a9c1e",
+   "title": "IRGC chief says ‘enemy’ counting on Iran’s economic collapse after military defeat",
+   "credit": "Middle East Eye",
+   "reach": 1,
+   "section": "international",
+   "age": 0.1
+  },
+  {
+   "id": "bd4e120b",
+   "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+   "credit": "Al Jazeera",
+   "reach": 1,
+   "section": "international",
+   "age": 2.4
+  },
+  {
+   "id": "304d7c45",
+   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+   "credit": "New York Times",
+   "reach": 1,
+   "section": "international",
+   "age": 4.0
+  },
+  {
+   "id": "3d6a57b7",
+   "title": "Ukrainian Special Forces Helped Genocidal Paramilitaries Capture City In Sudanese Civil War",
+   "credit": "Zero Hedge",
+   "reach": 2,
+   "section": "international",
+   "age": 0.8
   },
   {
    "id": "cc6a9c0c",
@@ -2900,68 +3043,36 @@
    "age": 0
   },
   {
-   "id": "bcd33d27",
-   "title": "Storm Eric disrupts travel in France with wind, rain and snow",
-   "credit": "Le Monde",
+   "id": "315ac3e8",
+   "title": "Game on! How a tiny Swedish city became a video game colossus",
+   "credit": "Euronews",
    "reach": 1,
    "section": "international",
    "age": 0.2
   },
   {
-   "id": "140e1391",
-   "title": "General Staff: Russia has lost 1,715,836 troops in Ukraine since Feb. 24, 2022",
-   "credit": "Kyiv Independent",
+   "id": "2748280c",
+   "title": "2026: Al Jazeera’s year in numbers",
+   "credit": "Al Jazeera",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 0.8
   },
   {
-   "id": "51e66833",
-   "title": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
-   "credit": "Korea Herald",
-   "reach": 1,
-   "section": "international",
-   "age": 0
-  },
-  {
-   "id": "fd368ca4",
-   "title": "Move faster to protect data from AI, firms told - as world braces for a year of more cyber-attacks",
-   "credit": "Daily Mail",
+   "id": "aad77186",
+   "title": "From Anta to Bingxue: Chinese brands rapidly expand in US despite tensions",
+   "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
    "age": 1.2
   },
   {
-   "id": "d137da43",
-   "title": "New Year travellers stuck for over 10 hours as Cathay flight from Taipei delayed",
-   "credit": "South China Morning Post",
+   "id": "5916304e",
+   "title": "Brussels' Denials Collapse As Telegraph Counts Millions Channeled Directly Into Cuba's State",
+   "credit": "Zero Hedge",
    "reach": 1,
    "section": "international",
-   "age": 2.1
-  },
-  {
-   "id": "bde3c853",
-   "title": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
-   "credit": "Dawn",
-   "reach": 1,
-   "section": "international",
-   "age": 0.3
-  },
-  {
-   "id": "d34c6071",
-   "title": "Sports ministry to meet IPL franchises on January 13 in Delhi",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "international",
-   "age": 1.2
-  },
-  {
-   "id": "135c14d6",
-   "title": "Why China’s air force has turned to Russia to ease its tanker shortage",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "international",
-   "age": 2.2
+   "age": 2.0
   },
   {
    "id": "ce2ddf8e",
@@ -2969,7 +3080,151 @@
    "credit": "Jacobin",
    "reach": 1,
    "section": "international",
-   "age": 0
+   "age": 1.0
+  },
+  {
+   "id": "eaa0f0f7",
+   "title": "What are soothsayers predicting for 2027?",
+   "credit": "The Spectator",
+   "reach": 1,
+   "section": "international",
+   "age": 2.1
+  },
+  {
+   "id": "985a1ac1",
+   "title": "Archaeologists unearth mysterious figure buried under city tied to Apostle Paul",
+   "credit": "Fox News",
+   "reach": 1,
+   "section": "international",
+   "age": 1.2
+  },
+  {
+   "id": "0b3a55d4",
+   "title": "A New Lula?",
+   "credit": "Foreign Affairs",
+   "reach": 1,
+   "section": "international",
+   "age": 6.2
+  },
+  {
+   "id": "b7573dcc",
+   "title": "Korea's monthly exports hit $141.3b in December on record chip sales",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "international",
+   "age": 2.4
+  },
+  {
+   "id": "efb24b12",
+   "title": "Istanbul Gaza march: Thousands rally for Palestine on New Year's Day",
+   "credit": "Middle East Eye",
+   "reach": 2,
+   "section": "international",
+   "age": 0.5
+  },
+  {
+   "id": "2d626aab",
+   "title": "Can Japan break China's grip on rare earths?",
+   "credit": "DW",
+   "reach": 2,
+   "section": "international",
+   "age": 2.2
+  },
+  {
+   "id": "bcd33d27",
+   "title": "Storm Eric disrupts travel in France with wind, rain and snow",
+   "credit": "Le Monde",
+   "reach": 1,
+   "section": "international",
+   "age": 2.2
+  },
+  {
+   "id": "4b9a388e",
+   "title": "Eisenkot keeps military pressure on Gaza, Lebanon with eye on diplomacy",
+   "credit": "Al-Monitor",
+   "reach": 1,
+   "section": "international",
+   "age": 1.7
+  },
+  {
+   "id": "3ccc68b0",
+   "title": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
+   "credit": "Dawn",
+   "reach": 1,
+   "section": "international",
+   "age": 0.7
+  },
+  {
+   "id": "140e1391",
+   "title": "General Staff: Russia has lost 1,715,836 troops in Ukraine since Feb. 24, 2022",
+   "credit": "Kyiv Independent",
+   "reach": 1,
+   "section": "international",
+   "age": 2.7
+  },
+  {
+   "id": "63b39067",
+   "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
+   "credit": "Al Jazeera",
+   "reach": 1,
+   "section": "international",
+   "age": 0.8
+  },
+  {
+   "id": "3f32e324",
+   "title": "SBU arrests barista allegedly recruited by Russia to poison Ukrainian soldiers' coffee",
+   "credit": "Kyiv Independent",
+   "reach": 1,
+   "section": "international",
+   "age": 0.4
+  },
+  {
+   "id": "d137da43",
+   "title": "New Year travellers stuck for over 10 hours as Cathay flight from Taipei delayed",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 4.1
+  },
+  {
+   "id": "5fa38adb",
+   "title": "The Year of AI Acceleration",
+   "credit": "RealClearPolitics",
+   "reach": 2,
+   "section": "international",
+   "age": 24.1
+  },
+  {
+   "id": "efd1829e",
+   "title": "Inflation rises to 10pc in December on costly food, energy",
+   "credit": "Dawn",
+   "reach": 1,
+   "section": "international",
+   "age": 0.4
+  },
+  {
+   "id": "04cdca03",
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "credit": "The Guardian World",
+   "reach": 2,
+   "section": "international",
+   "age": 3.4
+  },
+  {
+   "id": "135c14d6",
+   "title": "Why China’s air force has turned to Russia to ease its tanker shortage",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 4.2
+  },
+  {
+   "id": "cb57c48b",
+   "title": "A World Spinning Out of Control",
+   "credit": "Foreign Policy",
+   "reach": 1,
+   "section": "international",
+   "age": 2.2
   },
   {
    "id": "65f6699e",
@@ -2977,151 +3232,39 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 1.8
+   "age": 3.8
   },
   {
-   "id": "2e1a8f4a",
-   "title": "Hong Kong caps 2026 with record 360 million passenger trips as arrivals jump 11%",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "international",
-   "age": 3.4
-  },
-  {
-   "id": "8bcbf07c",
-   "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
-   "credit": "The Intercept",
+   "id": "1b57f4e5",
+   "title": "Ethiopia’s elusive quest for regional hegemony",
+   "credit": "Al Jazeera",
    "reach": 1,
    "section": "international",
    "age": 2.2
   },
   {
-   "id": "1af24b58",
-   "title": "Pakistan records deadliest year in over a decade as violence escalates in Balochistan",
-   "credit": "Times of India",
+   "id": "183be3c8",
+   "title": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
+   "credit": "Dawn",
    "reach": 1,
    "section": "international",
-   "age": 0.3
+   "age": 1.5
   },
   {
-   "id": "83947ab8",
-   "title": "Will 2027 Be an AI Inflection Point?",
-   "credit": "Foreign Policy",
+   "id": "1d83786c",
+   "title": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier",
+   "credit": "Reuters",
    "reach": 1,
-   "section": "international",
-   "age": 1.2
+   "section": "tech",
+   "age": 2.6
   },
   {
-   "id": "56c4e8aa",
-   "title": "Seven Books That Won’t Improve You",
-   "credit": "The Atlantic",
+   "id": "a4e0e9b9",
+   "title": "Walmart embraced Meta’s Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products",
+   "credit": "Fortune",
    "reach": 1,
-   "section": "international",
-   "age": 0.2
-  },
-  {
-   "id": "375a6e43",
-   "title": "There’s growing anger after a year of climate setbacks. That could be a good thing for 2027",
-   "credit": "CBC World",
-   "reach": 1,
-   "section": "international",
-   "age": 3.2
-  },
-  {
-   "id": "cdb520b0",
-   "title": "Punjab teen, 19, builds Rs 70 lakh dairy business from three buffaloes",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "international",
-   "age": 0.7
-  },
-  {
-   "id": "d48151cb",
-   "title": "Avalache in Indian Kashmir buries Himalaya village",
-   "credit": "France 24",
-   "reach": 1,
-   "section": "international",
-   "age": 2.7
-  },
-  {
-   "id": "0a23f370",
-   "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-   "credit": "Al Jazeera",
-   "reach": 1,
-   "section": "international",
-   "age": 0.9
-  },
-  {
-   "id": "9e3e748b",
-   "title": "Magnitude 6 earthquake strikes off Indonesia's Java island",
-   "credit": "The Hindu",
-   "reach": 1,
-   "section": "international",
+   "section": "tech",
    "age": 2.2
-  },
-  {
-   "id": "e724376a",
-   "title": "New Year traditions in Greece and Cyprus for luck, health and prosperity",
-   "credit": "Euronews",
-   "reach": 1,
-   "section": "international",
-   "age": 5.5
-  },
-  {
-   "id": "55b41fd9",
-   "title": "Old Advice on Technology for a New Year",
-   "credit": "War on the Rocks",
-   "reach": 1,
-   "section": "international",
-   "age": 3.2
-  },
-  {
-   "id": "f7023fb5",
-   "title": "Burkina Faso activists express solidarity with Cuba following US military strikes",
-   "credit": "Africanews",
-   "reach": 1,
-   "section": "international",
-   "age": 2.3
-  },
-  {
-   "id": "63afc05b",
-   "title": "Uzbekistan’s riverside forests help bring Bukhara deer back from the brink of extinction",
-   "credit": "Euronews",
-   "reach": 1,
-   "section": "international",
-   "age": 4.6
-  },
-  {
-   "id": "263d1e21",
-   "title": "Who did New Year best? The world welcomes 2027",
-   "credit": "Al Jazeera",
-   "reach": 1,
-   "section": "international",
-   "age": 0.6
-  },
-  {
-   "id": "e667aa50",
-   "title": "Bank of Maharashtra customers report ‘zero balance’ after salary credit; bank responds",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "international",
-   "age": 1.1
-  },
-  {
-   "id": "4d63b1fc",
-   "title": "The Bar for American Military Intervention Has Been Slipping for Decades",
-   "credit": "Wall Street Journal",
-   "reach": 1,
-   "section": "international",
-   "age": 9.3
-  },
-  {
-   "id": "9622cf87",
-   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 5.7
   },
   {
    "id": "4e7b5131",
@@ -3129,15 +3272,31 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "tech",
-   "age": 2.7
+   "age": 4.7
   },
   {
-   "id": "eb061eb8",
-   "title": "China court declares Evergrande's main property unit bankrupt",
-   "credit": "Reuters",
+   "id": "a50bf715",
+   "title": "Strange prehistoric squid was the chunkiest of its kind",
+   "credit": "Ars Technica",
    "reach": 1,
    "section": "tech",
-   "age": 9.9
+   "age": 1.2
+  },
+  {
+   "id": "e7896530",
+   "title": "Housing market outlook: Why 2027 will look a lot like 2026",
+   "credit": "Yahoo Finance",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
+  },
+  {
+   "id": "c897913a",
+   "title": "Jensen Huang donated $126 million in Nvidia stock in a single day, including $42 million to an unnamed donor-advised fund",
+   "credit": "Fortune",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
   },
   {
    "id": "e4da0e86",
@@ -3145,7 +3304,7 @@
    "credit": "MIT Technology Review",
    "reach": 1,
    "section": "tech",
-   "age": 2.2
+   "age": 4.2
   },
   {
    "id": "51d75e3a",
@@ -3153,7 +3312,23 @@
    "credit": "Wired",
    "reach": 1,
    "section": "tech",
-   "age": 1.0
+   "age": 3.0
+  },
+  {
+   "id": "3e872d99",
+   "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+   "credit": "Phys.org",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.8
+  },
+  {
+   "id": "40fe0fc0",
+   "title": "Some US data center developers are offering cash payments and \"rebates\" to residents to back their projects, as well as hiring \"local liaisons\" to persuade them",
+   "credit": "Financial Times",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.2
   },
   {
    "id": "89ffe154",
@@ -3161,23 +3336,31 @@
    "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
-   "age": 0.2
+   "age": 2.2
   },
   {
-   "id": "f8ab262e",
-   "title": "Indian shares end the week little changed; oil, Fed dent risk appetite",
-   "credit": "Reuters",
+   "id": "983fd24e",
+   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 1.7
+   "age": 1.9
   },
   {
-   "id": "ba5aa27d",
-   "title": "The world’s 500 richest people added $617 billion in 2026. They would have done better in an index fund",
+   "id": "3fc712e1",
+   "title": "‘DOD faces uncertainty’: The Pentagon wanted $1.5 trillion. A stopgap bill gives it a $30 billion bump instead",
    "credit": "Fortune",
    "reach": 1,
    "section": "tech",
-   "age": 1.2
+   "age": 1.9
+  },
+  {
+   "id": "644f9fc2",
+   "title": "Larry Ellison bought eight homes for his staff. Now a British billionaire wants to build eight cottages for workers who must be ‘available 24/7’",
+   "credit": "Fortune",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.6
   },
   {
    "id": "b5370495",
@@ -3185,15 +3368,7 @@
    "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 0.7
-  },
-  {
-   "id": "3c295582",
-   "title": "The U.S. and UAE are taking different approaches to AI rules. That could shape where companies invest",
-   "credit": "Fortune",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.5
+   "age": 2.7
   },
   {
    "id": "849d9fac",
@@ -3201,39 +3376,7 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "tech",
-   "age": 1.8
-  },
-  {
-   "id": "242f862a",
-   "title": "Using AI to dissect UAP videos",
-   "credit": "Marginal Revolution",
-   "reach": 1,
-   "section": "tech",
-   "age": 4.2
-  },
-  {
-   "id": "9c687980",
-   "title": "The entry-level pay gap has more than doubled in a year as employers ‘are losing consensus on what a junior is worth’",
-   "credit": "Fortune",
-   "reach": 1,
-   "section": "tech",
-   "age": 2.2
-  },
-  {
-   "id": "680490b1",
-   "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-   "credit": "Wired",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.2
-  },
-  {
-   "id": "857b0ae2",
-   "title": "Tech helping older Americans is taking off. Some fear it's moving too fast.",
-   "credit": "Business Insider",
-   "reach": 1,
-   "section": "tech",
-   "age": 2.2
+   "age": 3.8
   },
   {
    "id": "7e123992",
@@ -3241,7 +3384,47 @@
    "credit": "Simon Willison",
    "reach": 1,
    "section": "tech",
-   "age": 12.4
+   "age": 14.4
+  },
+  {
+   "id": "d0ee4045",
+   "title": "After years of trying to optimize every minute of my family's lives with extracurriculars and activities, I stopped",
+   "credit": "Business Insider",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.6
+  },
+  {
+   "id": "242f862a",
+   "title": "Using AI to dissect UAP videos",
+   "credit": "Marginal Revolution",
+   "reach": 1,
+   "section": "tech",
+   "age": 6.2
+  },
+  {
+   "id": "680490b1",
+   "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+   "credit": "Wired",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.2
+  },
+  {
+   "id": "857b0ae2",
+   "title": "Tech helping older Americans is taking off. Some fear it's moving too fast.",
+   "credit": "Business Insider",
+   "reach": 1,
+   "section": "tech",
+   "age": 4.2
+  },
+  {
+   "id": "6d2175c5",
+   "title": "What to expect at CES 2027",
+   "credit": "The Verge",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
   },
   {
    "id": "dea9809e",
@@ -3249,7 +3432,31 @@
    "credit": "Wired",
    "reach": 1,
    "section": "tech",
-   "age": 1.7
+   "age": 3.7
+  },
+  {
+   "id": "23a64bed",
+   "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+   "credit": "Hackaday",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.2
+  },
+  {
+   "id": "b9e99144",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "credit": "Ars Technica",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.2
+  },
+  {
+   "id": "c6fd94d5",
+   "title": "Meet the new tech laws of 2027",
+   "credit": "The Verge",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.2
   },
   {
    "id": "c37e7cf5",
@@ -3257,23 +3464,7 @@
    "credit": "The Register",
    "reach": 1,
    "section": "tech",
-   "age": 2.9
-  },
-  {
-   "id": "b8e67b8a",
-   "title": "Snap SVP says engineers are now holding standups with their AI agents",
-   "credit": "Business Insider",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.9
-  },
-  {
-   "id": "16cca715",
-   "title": "Japan's Word of the Year Is Slang For 'AI Took My Job'",
-   "credit": "Slashdot",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.2
+   "age": 4.9
   },
   {
    "id": "a6f96c9f",
@@ -3281,31 +3472,15 @@
    "credit": "Symbolic Software",
    "reach": 1,
    "section": "tech",
-   "age": 8.3
+   "age": 10.3
   },
   {
-   "id": "a382d619",
-   "title": "January effect: Could gold and copper lead markets higher in 2027?",
-   "credit": "Euronews",
+   "id": "c8966e6b",
+   "title": "I tried Tesla's Cybercab. It was pretty impressive — with a few hiccups.",
+   "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
-   "age": 4.0
-  },
-  {
-   "id": "daf92876",
-   "title": "Why the 2027 total solar eclipse will be especially spectacular",
-   "credit": "New Scientist",
-   "reach": 1,
-   "section": "tech",
-   "age": 2.2
-  },
-  {
-   "id": "82430daa",
-   "title": "Best Humidifier for Home, Travel & More (2026)",
-   "credit": "Wired",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.6
+   "age": 4.2
   },
   {
    "id": "73112bb8",
@@ -3313,15 +3488,31 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 7.2
+   "age": 9.2
   },
   {
-   "id": "b189ce34",
-   "title": "I make $150,000 a year but racked up nearly $100K in shopping debt. Here are 4 changes I'm making to pay it off.",
-   "credit": "Business Insider",
+   "id": "16cca715",
+   "title": "Japan's Word of the Year Is Slang For 'AI Took My Job'",
+   "credit": "Slashdot",
    "reach": 1,
    "section": "tech",
-   "age": 2.1
+   "age": 2.2
+  },
+  {
+   "id": "daf92876",
+   "title": "Why the 2027 total solar eclipse will be especially spectacular",
+   "credit": "New Scientist",
+   "reach": 1,
+   "section": "tech",
+   "age": 4.2
+  },
+  {
+   "id": "82430daa",
+   "title": "Best Humidifier for Home, Travel & More (2026)",
+   "credit": "Wired",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.6
   },
   {
    "id": "511a81fa",
@@ -3329,23 +3520,15 @@
    "credit": "LessWrong",
    "reach": 1,
    "section": "tech",
-   "age": 6.3
+   "age": 8.3
   },
   {
-   "id": "5ad16065",
-   "title": "Execs from Mars, BCG, and H&R Block reveal what they’re bringing into 2027: smarter AI habits, 4:30 a.m. morning routines, and human connection",
-   "credit": "Fortune",
+   "id": "2395f177",
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 2.2
-  },
-  {
-   "id": "e01288e9",
-   "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
-   "credit": "Financial Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 7.2
+   "age": 1.9
   },
   {
    "id": "c530fce9",
@@ -3353,79 +3536,31 @@
    "credit": "Simon Willison",
    "reach": 1,
    "section": "tech",
-   "age": 10.5
+   "age": 12.5
   },
   {
-   "id": "219885d0",
-   "title": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January",
-   "credit": "Bloomberg Law",
-   "reach": 1,
-   "section": "tech",
-   "age": 6.6
-  },
-  {
-   "id": "0f6c375d",
-   "title": "Did we misread the youth mental health crisis?",
+   "id": "e01288e9",
+   "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
    "credit": "Financial Times",
    "reach": 1,
    "section": "tech",
-   "age": 7.2
+   "age": 9.2
   },
   {
-   "id": "548040a3",
-   "title": "How software development lost its way, and how we can continue to make serious software",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.6
-  },
-  {
-   "id": "87dfb7ba",
-   "title": "Cookies refreshed: RFC 10025",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 11.6
-  },
-  {
-   "id": "eecce8ac",
-   "title": "Blendy, CAD for Android",
-   "credit": "Hackaday",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.2
-  },
-  {
-   "id": "3a4c1318",
-   "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other",
+   "id": "b7bac49d",
+   "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 14.3
+   "age": 5.6
   },
   {
-   "id": "ed16d2a7",
-   "title": "2026 Year in Review: How the global AI race transformed economies — and raised questions about humanity’s future",
-   "credit": "Arab News",
+   "id": "dd3eb087",
+   "title": "Your guide to building the Sagrada Família Lego set",
+   "credit": "Catholic News Agency",
    "reach": 1,
-   "section": "tech",
-   "age": 13.6
-  },
-  {
-   "id": "fff7b28a",
-   "title": "Sysadmins: Just use RSA-4096 and stop caring",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 20.1
-  },
-  {
-   "id": "ab9d27f1",
-   "title": "How Copenhagen charts a path forward for clean shipping",
-   "credit": "MIT Technology Review",
-   "reach": 1,
-   "section": "tech",
-   "age": 26.2
+   "section": "culture",
+   "age": 3.2
   },
   {
    "id": "a7cd0e41",
@@ -3433,7 +3568,7 @@
    "credit": "First Things",
    "reach": 1,
    "section": "culture",
-   "age": 2.2
+   "age": 4.2
   },
   {
    "id": "5271c6bc",
@@ -3441,7 +3576,7 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 0.2
+   "age": 2.2
   },
   {
    "id": "0582717c",
@@ -3449,7 +3584,7 @@
    "credit": "Chronicles",
    "reach": 1,
    "section": "culture",
-   "age": 6.0
+   "age": 8.0
   },
   {
    "id": "8db6de85",
@@ -3457,7 +3592,7 @@
    "credit": "Chronicles",
    "reach": 1,
    "section": "culture",
-   "age": 6.0
+   "age": 8.0
   },
   {
    "id": "7315031f",
@@ -3465,7 +3600,7 @@
    "credit": "The New Yorker",
    "reach": 1,
    "section": "culture",
-   "age": 1.2
+   "age": 3.2
   },
   {
    "id": "b596f742",
@@ -3473,7 +3608,23 @@
    "credit": "Front Porch Republic",
    "reach": 1,
    "section": "culture",
-   "age": 3.2
+   "age": 5.2
+  },
+  {
+   "id": "9abf17d4",
+   "title": "Life According to Chris Ware",
+   "credit": "Hyperallergic",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.2
+  },
+  {
+   "id": "27581d0d",
+   "title": "50 Years Ago Today: Genesis Launch ‘Wind & Wuthering’ Tour and Unveil New Drummer",
+   "credit": "Rolling Stone",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.2
   },
   {
    "id": "0cdea99c",
@@ -3481,15 +3632,7 @@
    "credit": "First Things",
    "reach": 1,
    "section": "culture",
-   "age": 4.7
-  },
-  {
-   "id": "a91589f5",
-   "title": "The Lasting Legacy of ‘True Grit’",
-   "credit": "The Bulwark",
-   "reach": 1,
-   "section": "culture",
-   "age": 1.1
+   "age": 6.7
   },
   {
    "id": "9ef9f064",
@@ -3497,7 +3640,7 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 16.2
+   "age": 18.2
   },
   {
    "id": "ebe67ca8",
@@ -3505,23 +3648,31 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 16.8
+   "age": 18.8
   },
   {
-   "id": "3a37f60c",
-   "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-   "credit": "ESPN",
+   "id": "a91589f5",
+   "title": "The Lasting Legacy of ‘True Grit’",
+   "credit": "The Bulwark",
    "reach": 1,
    "section": "culture",
-   "age": 3.2
+   "age": 3.1
   },
   {
-   "id": "2cc4e348",
-   "title": "Remembering Richard Nixon",
-   "credit": "Chronicles",
+   "id": "6ed7bf05",
+   "title": "Why on earth should children read ‘relatable’ literature?",
+   "credit": "The Spectator",
    "reach": 1,
    "section": "culture",
-   "age": 5.6
+   "age": 1.8
+  },
+  {
+   "id": "380c5f9a",
+   "title": "Works by Salvador Dalí, Diego Rivera, Frida Kahlo, and More Have Officially Entered the Public Domain",
+   "credit": "ARTnews",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.2
   },
   {
    "id": "0ee710ad",
@@ -3529,15 +3680,15 @@
    "credit": "Daily Signal",
    "reach": 1,
    "section": "culture",
-   "age": 25.2
+   "age": 27.2
   },
   {
-   "id": "3dfbb4f1",
-   "title": "Peacock Promo Codes: 40% Off January 2027",
-   "credit": "Wired",
+   "id": "2cc4e348",
+   "title": "Remembering Richard Nixon",
+   "credit": "Chronicles",
    "reach": 1,
    "section": "culture",
-   "age": 6.2
+   "age": 7.6
   },
   {
    "id": "d73e099d",
@@ -3545,23 +3696,7 @@
    "credit": "Spiked",
    "reach": 1,
    "section": "culture",
-   "age": 3.3
-  },
-  {
-   "id": "1fc5897f",
-   "title": "The Catholic Charities Immigration Complex",
-   "credit": "Chronicles",
-   "reach": 1,
-   "section": "culture",
-   "age": 5.6
-  },
-  {
-   "id": "5995b7cc",
-   "title": "Cinematrix No. 1011: January 1, 2027",
-   "credit": "Vulture",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.2
+   "age": 5.3
   },
   {
    "id": "0b22e61f",
@@ -3569,7 +3704,31 @@
    "credit": "Smithsonian",
    "reach": 1,
    "section": "culture",
-   "age": 20.0
+   "age": 22.0
+  },
+  {
+   "id": "1fc5897f",
+   "title": "The Catholic Charities Immigration Complex",
+   "credit": "Chronicles",
+   "reach": 1,
+   "section": "culture",
+   "age": 7.6
+  },
+  {
+   "id": "ff9e451a",
+   "title": "Notable works that entered the public domain in 2027",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "culture",
+   "age": 3.2
+  },
+  {
+   "id": "5995b7cc",
+   "title": "Cinematrix No. 1011: January 1, 2027",
+   "credit": "Vulture",
+   "reach": 1,
+   "section": "culture",
+   "age": 4.2
   },
   {
    "id": "f69a024e",
@@ -3577,23 +3736,7 @@
    "credit": "The Spectator",
    "reach": 1,
    "section": "culture",
-   "age": 7.2
-  },
-  {
-   "id": "691eae5e",
-   "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being",
-   "credit": "The Marginalian",
-   "reach": 1,
-   "section": "culture",
-   "age": 35.5
-  },
-  {
-   "id": "8c1cbf97",
-   "title": "How to Win the War on America",
-   "credit": "First Things",
-   "reach": 1,
-   "section": "culture",
-   "age": 6.2
+   "age": 9.2
   },
   {
    "id": "a8df28eb",
@@ -3601,23 +3744,7 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 19.2
-  },
-  {
-   "id": "bc376501",
-   "title": "Why Marxists are lazy",
-   "credit": "UnHerd",
-   "reach": 1,
-   "section": "culture",
-   "age": 12.2
-  },
-  {
-   "id": "b9dc92bf",
-   "title": "Year in review: For whom the pendulum swings",
-   "credit": "Asia Times",
-   "reach": 1,
-   "section": "culture",
-   "age": 14.4
+   "age": 21.2
   },
   {
    "id": "fa72573a",
@@ -3625,15 +3752,47 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 19.2
+   "age": 21.2
   },
   {
-   "id": "3f7b169c",
-   "title": "How to make New Year’s resolutions you can keep: 3 lessons from Jain vows",
-   "credit": "Religion News Service",
+   "id": "fea18996",
+   "title": "A View From the Easel: Maddy Inez",
+   "credit": "Hyperallergic",
    "reach": 1,
    "section": "culture",
-   "age": 17.8
+   "age": 1.2
+  },
+  {
+   "id": "b9dc92bf",
+   "title": "Year in review: For whom the pendulum swings",
+   "credit": "Asia Times",
+   "reach": 1,
+   "section": "culture",
+   "age": 16.4
+  },
+  {
+   "id": "52c08820",
+   "title": "Thousands of youth gather in Poland for Taizé European Youth Meeting",
+   "credit": "Catholic News Agency",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.2
+  },
+  {
+   "id": "bc376501",
+   "title": "Why Marxists are lazy",
+   "credit": "UnHerd",
+   "reach": 1,
+   "section": "culture",
+   "age": 14.2
+  },
+  {
+   "id": "8c1cbf97",
+   "title": "How to Win the War on America",
+   "credit": "First Things",
+   "reach": 1,
+   "section": "culture",
+   "age": 8.2
   },
   {
    "id": "29617c88",
@@ -3641,15 +3800,15 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 20.2
+   "age": 22.2
   },
   {
-   "id": "5e2ce9d9",
-   "title": "Forrest McDonald and the Sixth Street Redemption",
-   "credit": "National Review",
+   "id": "3f7b169c",
+   "title": "How to make New Year’s resolutions you can keep: 3 lessons from Jain vows",
+   "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 1.2
+   "age": 19.8
   },
   {
    "id": "4df301fa",
@@ -3657,15 +3816,7 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 20.3
-  },
-  {
-   "id": "b8f701be",
-   "title": "Best of 2026: Naomi Bethune",
-   "credit": "American Prospect",
-   "reach": 1,
-   "section": "culture",
-   "age": 25.9
+   "age": 22.3
   },
   {
    "id": "cfa6ba8e",
@@ -3673,7 +3824,31 @@
    "credit": "Religion News Service",
    "reach": 1,
    "section": "culture",
-   "age": 15.9
+   "age": 17.9
+  },
+  {
+   "id": "94ac33f5",
+   "title": "Netflix’s New Releases Coming in January 2027",
+   "credit": "The Hollywood Reporter",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.2
+  },
+  {
+   "id": "5e2ce9d9",
+   "title": "Forrest McDonald and the Sixth Street Redemption",
+   "credit": "National Review",
+   "reach": 1,
+   "section": "culture",
+   "age": 3.2
+  },
+  {
+   "id": "55e1c4ff",
+   "title": "50 Most Anticipated Movies of 2027",
+   "credit": "Rolling Stone",
+   "reach": 1,
+   "section": "culture",
+   "age": 0.2
   },
   {
    "id": "6f3df616",
@@ -3681,55 +3856,7 @@
    "credit": "The Art Newspaper",
    "reach": 1,
    "section": "culture",
-   "age": 1.0
-  },
-  {
-   "id": "9e613cdc",
-   "title": "As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
-   "credit": "ESPN",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.2
-  },
-  {
-   "id": "c3108fa9",
-   "title": "Why Star Wars – and Harry Potter – will always enchant us",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "culture",
-   "age": 7.5
-  },
-  {
-   "id": "6b10e715",
-   "title": "The Post’s 225 Icons: Brooklyn Bridge is an engineering marvel that shaped NYC",
-   "credit": "New York Post",
-   "reach": 1,
-   "section": "culture",
-   "age": 1.2
-  },
-  {
-   "id": "ad37d6c0",
-   "title": "The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry",
-   "credit": "New Scientist",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.2
-  },
-  {
-   "id": "9b9c7f70",
-   "title": "Religion-related deaths in 2026: Preachers, scholars and advocates",
-   "credit": "Religion News Service",
-   "reach": 1,
-   "section": "culture",
-   "age": 28.2
-  },
-  {
-   "id": "ac494ddf",
-   "title": "Read an extract from Stories of Your Life and Others by Ted Chiang",
-   "credit": "New Scientist",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.2
+   "age": 3.0
   }
  ]
 }
