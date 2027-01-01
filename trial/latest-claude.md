@@ -1,4 +1,4 @@
-# Front page trial, January 1, 02:10 UTC
+# Front page trial, January 1, 14:10 UTC
 
 **Live** is the site as published. The trial ranks by what each story tells you, not by how many outlets carry it.
 
@@ -6,145 +6,143 @@
 
 | Live | Claude |
 |---|---|
-| [Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war](<https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms>) · Times of India, 22 outlets | [Trump hikes Canada auto tariffs to 35%](<https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html>) · CNBC, 22 outlets |
+| [Trump raises U.S. tariffs on Canadian cars and auto parts to 35%](<https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/>) · CBS News, 16 outlets | [New Medicaid work requirements are about to go into effect. Many states are not ready](<https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html>) · CNBC, 3 outlets |
 
-Claude's reason: A signed, immediate tariff increase hits an industry the two neighbors share and opens a sharper trade fight with a close ally.
+Claude's reason: New work rules for Medicaid take effect today, putting many people's health coverage at risk while many states are reportedly not ready.
 
 ## U.S. News
 
 | Live | Claude |
 |---|---|
-| [Trump’s terrorist-financing crackdown backed by government records on US-Somali money transfers](<https://www.washingtonexaminer.com/news/investigations/4849315/terrorist-financing-crackdown-somali-money-transfers/>) · Washington Examiner, 4 outlets | [Trump revives a Red Scare law that sought to outlaw an American political party](<https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare>) · Axios, 1 outlet |
-| [Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says](<https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/>) · Washington Post, 6 outlets | [Virginia is the 5th state this month to declare a cyber emergency](<https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia>) · Axios, 6 outlets |
-| [Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz](<https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5>) · AP News, 16 outlets | [New Medicaid work requirements are about to go into effect. Many states are not ready](<https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html>) · CNBC, 2 outlets |
-| [Snap has agreed to pay $350 million to settle suit involving underage social media addiction](<https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/>) · Engadget, 3 outlets | [Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says](<https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/>) · Washington Post, 6 outlets |
-| [California Faces Flooding as Storm Disrupts New Years Plans](<https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html>) · New York Times, 3 outlets | [Trump-aligned panel approves his D.C. golf course renovation plan](<https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050>) · NBC News, 6 outlets |
-| [Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control](<https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html>) · New York Times, 6 outlets | [In 2026, Top Asian Automakers Outsold America's 'Big 3' in US Markets for the First Time](<https://tech.slashdot.org/story/26/12/30/047213/in-2026-top-asian-automakers-outsold-americas-big-3-in-us-markets-for-the-first-time?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 2 outlets |
+| [Sick people face stress test from Medicaid work rules](<https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test>) · Axios, 3 outlets | [Virginia is the 5th state this month to declare a cyber emergency](<https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia>) · Axios, 5 outlets |
+| [Trump revives a Red Scare law that sought to outlaw an American political party](<https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare>) · Axios, 1 outlet | [California high court rejects governor's request to commute hundreds of death row sentences](<https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences>) · NPR, 7 outlets |
+| [California top court rejects governor's bid to commute all death sentences](<https://www.lemonde.fr/en/international/article/2027/01/01/california-top-court-rejects-governor-s-bid-to-commute-all-death-sentences_6816864_4.html>) · Le Monde, 7 outlets | [Trump revives a Red Scare law that sought to outlaw an American political party](<https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare>) · Axios, 1 outlet |
+| [Another US state has declared an AI-powered cyberattack emergency](<https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1>) · Business Insider, 5 outlets | [Newsom opts California into federal school tax credit](<https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXdkbF9yYzlCdWh4c3pibkRyaUUwRS1sRm5MN0lQVFg1dm5YdWZwYjdEU1VsdG1qWlBKR0oxTzZYN3ZuQjFHTnRvTzdnbUl6ZlpwMkZhVGNCRHlhaFNMZm5odVNQX015UVkyWkthM1JiOXNFTXBJMVlKeWpSSG9lU0hvY0tPeEdIX0E?oc=5>) · Politico, 3 outlets |
+| [Planning commission approves Trump's DC golf course project despite overwhelming public opposition](<https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE?oc=5>) · AP News, 5 outlets | [Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says](<https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/>) · Washington Post, 3 outlets |
+| [Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says](<https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/>) · Washington Post, 3 outlets | [Hate Pap smears? Your insurance now has to pay for an alternative.](<https://www.vox.com/future-perfect/515462/cervical-cancer-screening-insurance-updates>) · Vox, 1 outlet |
 
 ## International News
 
 | Live | Claude |
 |---|---|
-| [Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps](<https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss>) · Al Jazeera, 17 outlets | [UN mandate in Lebanon ends: Peacekeeping forces to withdraw after nearly 50 years](<https://www.france24.com/en/video/20261231-un-mandate-in-lebanon-ends-peacekeeing-forces-to-withdraw-after-nearly-50-years>) · France 24, 4 outlets |
-| [Russia and Ukraine mark the New Year after trading accusations of breaking truce](<https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/>) · Japan Times, 15 outlets | [Al Jazeera cameraman killed in drone strike on hotel in Sudan](<https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss>) · BBC World, 3 outlets |
-| [Cuban drones could reach Mar-a-Lago, Trump says](<https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/>) · The Hill, 10 outlets | [China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says](<https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html>) · CNBC, 3 outlets |
-| [At least 60 dead after avalanche buries Kashmir village](<https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss>) · BBC World, 13 outlets | [Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations](<https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss>) · BBC World, 15 outlets |
-| [Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence](<https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece>) · The Hindu, 39 outlets | [In Mozambique, Islamic militants behead, kidnap Christians before Christmas](<https://www.americamagazine.org/from-our-archives/2026/12/29/mozambique-islamic-militants-behead-kidnap-christians-christmas/>) · America Magazine, 3 outlets |
-| [Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded](<https://www.ewtnnews.com/world/africa/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-catholics>) · Catholic News Agency, 3 outlets | [Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence](<https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece>) · The Hindu, 39 outlets |
+| [Guterres praises UN force in Lebanon as its mandate ends](<https://www.al-monitor.com/originals/2026/12/guterres-praises-un-force-lebanon-its-mandate-ends>) · Al-Monitor, 3 outlets | [China calls for strict controls on AI to curb ‘extreme risks’ in new draft law](<https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/>) · The Hill, 3 outlets |
+| [Russia, Ukraine accuse each other of thousands of New Year truce violations](<https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5>) · Reuters, 17 outlets | [Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people](<https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people>) · PBS NewsHour, 12 outlets |
+| [At New Year’s Angelus, Pope Leo urges Catholics to imitate Mary, hope in what ‘may seem impossible’](<https://www.ewtnnews.com/vatican/at-new-year-s-angelus-pope-leo-invites-catholics-to-imitate-the-virgin-mary>) · Catholic News Agency, 10 outlets | [UK becomes first in Europe to ban sale of tobacco to anyone born after 2008](<https://www.irishtimes.com/world/uk/2027/01/01/uk-bans-sale-of-cigarettes-and-other-tobacco-products-to-anyone-born-after-2008/>) · Irish Times, 5 outlets |
+| [Trump says he expects Castros to leave Cuba as Havana signals openness to 'responsible dialogue'](<https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmNycDQ0TERBQmdmWkRJbFBwRWt2TXhWQ1B0VkpjV3hkQVpKQTBlX1RGc05lUmRqODRPR0EzWnRNalJwVkFPaDZBZnJQWTZVN3lKdmRkZEoyUVgzSFdQX21VNzN1RVUyRGpEZHpXUWJiMEp0UHhPdFJkdHc0aHFoQ01yeHNIN3JKcFBHMk96bEZzYTRNTXZ0djI2WlNCa2pCdzkzVGlUaTFsNWtsY1RJ?oc=5>) · Washington Times, 33 outlets | [Trump hikes Canada auto tariffs to 35%](<https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html>) · CNBC, 16 outlets |
+| [China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says](<https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html>) · CNBC, 2 outlets | [Guterres praises UN force in Lebanon as its mandate ends](<https://www.al-monitor.com/originals/2026/12/guterres-praises-un-force-lebanon-its-mandate-ends>) · Al-Monitor, 3 outlets |
+| [Israeli attacks kill at least 18 Palestinians in Gaza since dawn](<https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn>) · Middle East Eye, 14 outlets | [Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot](<https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ3ByYnRZQ0lHYVptMGdIWDFQRHZkWnFLYnpXc1V5VnNnZl9PWEM0WlVfdlJ1eHlDN2F4Qmp5SENJZmlSUC1EZ1V1cW1yV2lITVpoYzB3OHozUzlpUzZXdVFBNDhEUDhYU2JOcEVDaDdOWFFsNlU3eDlaY0xFcWktMTFXazQ4dlozVzR4cjFHQk9KbGVVdV9qTXZxVUtQXzhsRk1BbVBvNUFWbXFmOWhHN3VMRE05U0hRZ0tJ?oc=5>) · Arab News, 14 outlets |
 
 ## Tech & Business
 
 | Live | Claude |
 |---|---|
-| [Trump Signs 16-Year Ban On Chinese Vehicles](<https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed>) · Slashdot, 12 outlets | [Trump signs bill banning Chinese car sales in US until at least 2042](<https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill>) · The Guardian World, 12 outlets |
-| [Trump announces 15 percent tariff on copper imports to US](<https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss>) · Al Jazeera, 3 outlets | [FAA strikes deal for potential stake in AI firm Air Space Intelligence](<https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html>) · CNBC, 4 outlets |
-| [FAA says it landed ownership stake with AI startup Air Space Intelligence](<https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/>) · The Hill, 4 outlets | [DOJ and NIH Probe AI-Flagged Research Papers Worth Hundreds of Millions for Fraud](<https://redstate.com/streiff/2026/12/31/doj-and-nih-probe-ai-flagged-research-papers-worth-hundreds-of-millions-for-fraud-n2211096>) · RedState, 4 outlets |
-| [DOJ and NIH Probe AI-Flagged Research Papers Worth Hundreds of Millions for Fraud](<https://redstate.com/streiff/2026/12/31/doj-and-nih-probe-ai-flagged-research-papers-worth-hundreds-of-millions-for-fraud-n2211096>) · RedState, 4 outlets | [Trump announces 15 percent tariff on copper imports to US](<https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss>) · Al Jazeera, 3 outlets |
-| [US stocks close out year with worst final trading day since 2015](<https://www.scmp.com/news/world/united-states-canada/article/3380006/us-stocks-close-out-year-worst-final-trading-day-2015>) · South China Morning Post, 4 outlets | [US stocks post slim gains in worst year since 2022](<https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1>) · Financial Times, 4 outlets |
-| [AI's road to new medical cures](<https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research>) · Axios, 3 outlets | [SpaceX accused of training AI model on Anthropic's Claude](<https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude>) · Semafor, 6 outlets |
+| [China vows countermeasures over US law banning Chinese cars](<https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5>) · Reuters, 10 outlets | [New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours](<https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5>) · Reuters, 4 outlets |
+| [AI Exposing Fraud, Error in Scientific Papers](<https://www.realclearpolitics.com/technology/links/ai-exposing-fraud-error-in-scientific-papers-2026-12-31>) · RealClearPolitics, 2 outlets | [Trump signs bill banning Chinese car sales in US until at least 2042](<https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill>) · The Guardian World, 10 outlets |
+| [FAA strikes deal for potential stake in AI firm Air Space Intelligence](<https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html>) · CNBC, 1 outlet | [FCC grants second approval for an orbital AI data center](<https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/>) · Engadget, 2 outlets |
+| [New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours](<https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5>) · Reuters, 4 outlets | [SpaceX accused of training AI model on Anthropic's Claude](<https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude>) · Semafor, 6 outlets |
+| [Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research](<https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1>) · Business Insider, 6 outlets | [Trump signs Death Bets Act banning prediction market wagers on wars and death](<https://www.engadget.com/2360764/trump-signs-death-bets-act/>) · Engadget, 3 outlets |
+| [Many longtime skeptics now say AI can create new ideas, like "tensor geometry", which OpenAI's agents used to solve the Riemann hypothesis and other problems](<https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share>) · New York Times, 3 outlets | [Snap has agreed to pay $350 million to settle suit involving underage social media addiction](<https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/>) · Engadget, 3 outlets |
 
 ## Arts & Culture
 
 | Live | Claude |
 |---|---|
-| [‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war](<https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war>) · Catholic News Agency, 1 outlet | [‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war](<https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war>) · Catholic News Agency, 1 outlet |
-| [Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney](<https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/>) · Variety, 5 outlets | [Gwangju Biennale Foundation Ousts President Over Taiwan Controversy](<https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/>) · Hyperallergic, 2 outlets |
-| [Where to Watch ‘Dick Clark’s New Year’s Rockin Eve’ Online Free](<https://www.rollingstone.com/tv-movies/tv-movie-news/watch-dick-clark-new-years-rockin-eve-2026-2027-free-stream-1235685275/>) · Rolling Stone, 3 outlets | [21 missionaries and pastoral agents were murdered worldwide in 2026](<https://www.ewtnnews.com/world/africa/21-missionaries-and-pastoral-agents-were-murdered-in-2026-6-of-them-in-the-americas>) · Catholic News Agency, 1 outlet |
-| [49ers to ‘talk about’ potential James Pearce addition despite checkered past](<https://nypost.com/2026/12/31/sports/49ers-talk-about-james-pearce-after-falcons-release/>) · New York Post, 2 outlets | [Kiefer Sutherland charged with 3 misdemeanors in alleged Uber driver altercation](<https://abcnews.com/GMA/Culture/kiefer-sutherland-charged-3-misdemeanors-alleged-uber-driver/story?id=139290946>) · ABC News, 5 outlets |
-| [Gwangju Biennale Foundation Ousts President Over Taiwan Controversy](<https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/>) · Hyperallergic, 2 outlets | [Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK](<https://www.artnews.com/art-news/news/nnena-kalu-damehood-new-year-honours-1234812379/>) · ARTnews, 2 outlets |
-| [21 missionaries and pastoral agents were murdered worldwide in 2026](<https://www.ewtnnews.com/world/africa/21-missionaries-and-pastoral-agents-were-murdered-in-2026-6-of-them-in-the-americas>) · Catholic News Agency, 1 outlet | [Pope Benedict XVI’s 1934 Christmas letter to go on display in 2027](<https://www.ewtnnews.com/world/europe/pope-benedict-xvi-s-1934-christmas-letter-to-go-on-display-in-2027>) · Catholic News Agency, 2 outlets |
+| [Gwangju Biennale Foundation Ousts President Over Taiwan Controversy](<https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/>) · Hyperallergic, 2 outlets | [What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin &amp; More](<https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html>) · Open Culture, 2 outlets |
+| [Pope Leo XIV Deplores Attacks on Christians in Mozambique](<https://www.ncregister.com/cna/pope-leo-xiv-deplores-attacks-on-christians-in-mozambique>) · National Catholic Register, 3 outlets | [Pope urges peace and salvation for world dominated by 'worship of power'](<https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message>) · NPR, 10 outlets |
+| [Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK](<https://www.artnews.com/art-news/news/nnena-kalu-damehood-new-year-honours-1234812379/>) · ARTnews, 2 outlets | [Gwangju Biennale Foundation Dismisses President Over Taiwan Pavilion, Looted Artworks Found in Ukraine, and More: Morning Links for December 31, 2026](<https://www.artnews.com/art-news/news/gwangju-biennale-president-looted-art-ukraine-morning-links-1234812344/>) · ARTnews, 2 outlets |
+| [Taylor Swift breaks cover in surprise New Year’s Eve 2027 appearance](<https://pagesix.com/2027/01/01/entertainment/taylor-swift-breaks-cover-in-surprise-new-years-eve-2027-appearance/>) · New York Post, 3 outlets | [Alicia Keys to Host 2027 Grammys](<https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/>) · Rolling Stone, 3 outlets |
+| [Alicia Keys to Return as Host of the 2027 Grammys](<https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483/>) · The Hollywood Reporter, 3 outlets | [UK New Year Honours—Turner Prize winner Nnena Kalu is made a Dame](<https://www.theartnewspaper.com/2026/12/31/uk-new-year-honoursturner-prize-winner-nnena-kalu-is-made-a-dame>) · The Art Newspaper, 2 outlets |
+| [Pope Leo XIV: Salvation Calls Us to Fight Modern Forms of Slavery](<https://www.ncregister.com/cna/pope-leo-xiv-salvation-calls-us-to-fight-modern-forms-of-slavery>) · National Catholic Register, 2 outlets | [The world ushers in 2027 with fireworks and festivities](<https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities>) · France 24, 7 outlets |
 
 ## Brought in by Claude
 
-- Trump revives a Red Scare law that sought to outlaw an American political party: Reviving a Cold War law against groups tied to Cuba could reach Americans' political activity and will likely be fought in court.
-- Virginia is the 5th state this month to declare a cyber emergency: A run of states invoking emergency powers is a clear warning that public systems are struggling to fend off hackers.
-- New Medicaid work requirements are about to go into effect. Many states are not ready: Many eligible people could lose health coverage to paperwork as states struggle to apply the new rules.
-- In 2026, Top Asian Automakers Outsold America's 'Big 3' in US Markets for the First Time: A lasting shift in which companies American drivers buy from, with effects on jobs and trade policy.
-- UN mandate in Lebanon ends: Peacekeeping forces to withdraw after nearly 50 years: Ends a long international buffer on a volatile border, leaving security there to others.
-- Al Jazeera cameraman killed in drone strike on hotel in Sudan: Another journalist killed in Sudan's war, with the UN asking for those responsible to be held to account.
-- China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says: The Pentagon says a rival practiced blocking American help to Taiwan, a sign of how a crisis might unfold.
-- In Mozambique, Islamic militants behead, kidnap Christians before Christmas: A mass killing of Christians shows an insurgency spreading and drawing foreign condemnation.
-- SpaceX accused of training AI model on Anthropic's Claude: Accusations that one AI developer trained on a rival's system point to a growing fight over how models are built.
-- Gwangju Biennale Foundation Ousts President Over Taiwan Controversy: Shows how pressure over Taiwan can reach into international art institutions.
-- 21 missionaries and pastoral agents were murdered worldwide in 2026: A yearly count that shows the dangers church workers face in many countries.
-- Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK: An honor for an artist that matters mostly within the art world.
-- Pope Benedict XVI’s 1934 Christmas letter to go on display in 2027: A small exhibit of interest to readers of church history.
+- Newsom opts California into federal school tax credit: A large Democratic state joining a federal school tax credit widens public support for private schooling options.
+- Hate Pap smears? Your insurance now has to pay for an alternative.: Insured patients gain a covered alternative that may bring more people into cancer screening.
+- China calls for strict controls on AI to curb ‘extreme risks’ in new draft law: A leading AI power proposes legal penalties over extreme risks, which could shape global rules if passed.
+- Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people: Many dead in a village cut off for days raises questions about rescue and warnings in remote regions.
+- UK becomes first in Europe to ban sale of tobacco to anyone born after 2008: A whole generation can never legally buy tobacco, a model other countries may weigh.
+- FCC grants second approval for an orbital AI data center: Regulators are opening low orbit to huge numbers of computing satellites, with effects on crowding and the night sky.
+- Trump signs Death Bets Act banning prediction market wagers on wars and death: Puts in law that fast-growing prediction markets may not take wagers on killing or war.
+- Snap has agreed to pay $350 million to settle suit involving underage social media addiction: A large payment adds pressure on social media firms to answer for harm to young users.
+- What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin &amp; More: Well-known books and films become free for anyone to reuse, opening them to new work.
+- Alicia Keys to Host 2027 Grammys: An awards show booking.
+- The world ushers in 2027 with fireworks and festivities: Holiday celebrations that change nothing.
 
 ## Dropped by Claude
 
-- Trump signs order banning money transfers to Somalia from or through the US: Cuts a lifeline many families and a fragile country rely on, and tests how far a president can block private transfers.
-- Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations: Puts an environmental agency chief in a second job at the United Nations, leaving a key diplomatic post without a permanent holder.
-- Snap has agreed to pay $350 million to settle suit involving underage social media addiction: A large payment adds pressure on social media companies to answer for harm to young users.
-- California storms bring record rain and heavy snow on New Year's Eve: Flooding, mudslides and blizzards put many Californians at risk and disrupt holiday travel.
-- Trump mulling new attacks on Iran, US media reports: A wider war remains a live risk, but reports say no decision has been made.
-- Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago: A claim from foreign intelligence that may bear on the case for force, but little evidence has been shown.
-- At least 65 people killed by avalanche in Himalayan village in Kashmir: A heavy loss of life in a remote community, with questions about evacuation during extreme snow.
-- How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free: Viewing instructions for a holiday broadcast that has passed.
-- Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles: Routine sports roster talk with no wider effect.
+- Trump-aligned panel approves his D.C. golf course renovation plan: An allied panel advances the president's remake of public land, though a judge still blocks work.
+- Ukraine accuses Russia of killing 6 people during New Year truce: Deaths during the pause show how weak it is, though the prisoner exchange brought hundreds home.
+- Trump says he expects Castros to leave Cuba as Havana signals openness to 'responsible dialogue': The stated aim of removing a ruling family suggests pressure on Cuba will not end with the strikes.
+- China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says: The Pentagon says a rival practiced blocking American help to Taiwan, hinting how a crisis might unfold.
+- AI Exposing Fraud, Error in Scientific Papers: Automated checking of research is starting to prompt legal inquiries, though flagged errors may not be fraud.
+- FAA strikes deal for potential stake in AI firm Air Space Intelligence: A regulator could become part owner of its own supplier, mixing oversight with investment.
+- Pope Leo urges Mozambique to protect Christians after deadly attacks: The pope adds pressure for protection, part of the same story as the attacks themselves.
+- Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’: A brief celebrity appearance with no wider effect.
 
 <details><summary>All of Claude's scores</summary>
 
 | Story | Consequence | Substance | Insight | New | Clarity | Outlets | Total |
 |---|---|---|---|---|---|---|---|
-| Trump revives a Red Scare law that sought to outlaw an American political party | 3 | 3 | 2 | 3 | 3 | 1 | 10.78 |
-| Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war | 3 | 3 | 1 | 3 | 3 | 22 | 10.75 |
-| Trump Signs 16-Year Ban On Chinese Vehicles | 3 | 3 | 2 | 1 | 3 | 12 | 10.58 |
-| Virginia declares state of emergency, deploys National Guard over cyberattacks | 2 | 3 | 2 | 2 | 3 | 6 | 10.15 |
-| UN mandate in Lebanon ends: Peacekeeping forces to withdraw after nearly 50 years | 2 | 3 | 2 | 2 | 3 | 4 | 9.73 |
-| New Medicaid work requirements are about to go into effect. Many states are not ready | 3 | 2 | 2 | 2 | 3 | 2 | 9.68 |
-| Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says | 2 | 3 | 2 | 1 | 3 | 6 | 9.55 |
-| Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control | 2 | 3 | 1 | 2 | 3 | 6 | 9.29 |
-| FAA says it landed ownership stake with AI startup Air Space Intelligence | 2 | 3 | 1 | 2 | 3 | 4 | 9.2 |
-| UN condemns drone strike that killed Al Jazeera cameraman in Sudan | 2 | 3 | 1 | 2 | 3 | 3 | 9.06 |
-| DOJ and NIH Probe AI-Flagged Research Papers Worth Hundreds of Millions for Fraud | 2 | 2 | 2 | 2 | 3 | 4 | 9.0 |
-| China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says | 2 | 2 | 2 | 2 | 3 | 3 | 9.0 |
-| Trump announces 15 percent tariff on copper imports to US | 2 | 3 | 1 | 1 | 3 | 3 | 8.77 |
-| Russia and Ukraine mark the New Year after trading accusations of breaking truce | 2 | 3 | 1 | 1 | 3 | 15 | 8.74 |
-| In 2026, Top Asian Automakers Outsold America's 'Big 3' in US Markets for the First Time | 2 | 2 | 2 | 2 | 3 | 2 | 8.67 |
-| Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded | 2 | 3 | 1 | 1 | 3 | 3 | 8.61 |
-| Trump signs Death Bets Act banning prediction market wagers on wars and death | 2 | 3 | 1 | 2 | 3 | 3 | 8.61 |
-| Trump’s terrorist-financing crackdown backed by government records on US-Somali money transfers | 2 | 3 | 1 | 1 | 3 | 4 | 8.6 |
-| Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence | 3 | 2 | 1 | 1 | 2 | 39 | 8.59 |
-| California Faces Flooding as Storm Disrupts New Years Plans | 2 | 2 | 1 | 2 | 3 | 3 | 8.49 |
-| Ninth Circuit hands parents win in fight over California schools’ secret gender-transition policy | 2 | 3 | 1 | 2 | 2 | 2 | 8.43 |
-| At least 60 dead after avalanche buries Kashmir village | 2 | 3 | 0 | 2 | 3 | 13 | 8.37 |
-| Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat | 2 | 2 | 1 | 2 | 3 | 4 | 8.29 |
-| Chief Justice Roberts extols independence as Democrats push Supreme Court changes | 2 | 1 | 2 | 1 | 3 | 4 | 8.09 |
-| Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed | 2 | 2 | 1 | 2 | 2 | 3 | 8.0 |
-| Snap has agreed to pay $350 million to settle suit involving underage social media addiction | 2 | 3 | 1 | 1 | 3 | 3 | 7.96 |
-| ‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war | 2 | 2 | 2 | 2 | 3 | 1 | 7.82 |
-| DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting | 2 | 2 | 1 | 2 | 2 | 2 | 7.68 |
-| US stocks close out year with worst final trading day since 2015 | 1 | 2 | 1 | 2 | 3 | 4 | 7.38 |
-| America's historic homicide decline could change the fortunes of a generation | 2 | 1 | 3 | 1 | 2 | 1 | 7.22 |
-| Is Virginia Required to Participate in Federal School-Choice Tax Credit Program? | 1 | 2 | 2 | 1 | 2 | 2 | 6.95 |
-| Gwangju Biennale Foundation Ousts President Over Taiwan Controversy | 1 | 2 | 1 | 2 | 3 | 2 | 6.9 |
-| SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks | 1 | 2 | 1 | 2 | 2 | 6 | 6.85 |
-| Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps | 2 | 1 | 1 | 1 | 2 | 17 | 6.7 |
-| Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz | 1 | 2 | 0 | 2 | 3 | 16 | 6.47 |
-| DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety | 2 | 1 | 1 | 2 | 2 | 1 | 6.47 |
-| The world’s richest got richer for a fourth straight year in 2026 | 1 | 2 | 1 | 1 | 3 | 1 | 6.14 |
-| 21 missionaries and pastoral agents were murdered worldwide in 2026 | 1 | 2 | 1 | 1 | 3 | 1 | 6.04 |
-| AI is coming up with math that even experts find strange | 1 | 1 | 2 | 1 | 1 | 2 | 5.69 |
-| Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney | 0 | 2 | 0 | 2 | 3 | 5 | 5.55 |
-| Cuban drones could reach Mar-a-Lago, Trump says | 1 | 1 | 0 | 2 | 2 | 10 | 5.35 |
-| Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation | 1 | 1 | 1 | 1 | 2 | 2 | 5.34 |
-| Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK | 0 | 2 | 1 | 1 | 3 | 2 | 5.26 |
-| Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning | 1 | 1 | 1 | 1 | 2 | 2 | 5.25 |
-| Postponed Rose Parade will take place Saturday, officials say | 0 | 2 | 0 | 1 | 3 | 7 | 5.06 |
-| Grok 5 and River-1-Base | 0 | 2 | 1 | 1 | 1 | 2 | 4.77 |
-| Yemeni government forces renew amnesty offer for Houthi defectors | 1 | 1 | 0 | 1 | 2 | 2 | 4.48 |
-| Pope Benedict XVI’s 1934 Christmas letter to go on display in 2027 | 0 | 1 | 1 | 1 | 3 | 2 | 4.44 |
-| Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show | 0 | 2 | 0 | 1 | 2 | 2 | 4.38 |
-| Stunning London New Year's Eve fireworks display rings in 2027 | 0 | 1 | 0 | 1 | 3 | 2 | 3.99 |
-| AI's road to new medical cures | 0 | 0 | 2 | 0 | 2 | 3 | 3.82 |
-| Read Alexandr Wang's memo telling Meta employees he doesn't believe 'humans are stupid' or replaceable | 0 | 1 | 0 | 1 | 2 | 2 | 3.35 |
-| Moments From 2026 That Brought Us Closer to the Sun, the Moon and the Stars | 0 | 0 | 1 | 0 | 2 | 3 | 3.29 |
-| Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire | 0 | 0 | 0 | 1 | 2 | 2 | 2.77 |
-| Rest in peace: A look back at notable Catholics who passed away in 2026 | 0 | 0 | 1 | 0 | 1 | 3 | 2.61 |
-| 49ers to ‘talk about’ potential James Pearce addition despite checkered past | 0 | 0 | 0 | 1 | 1 | 2 | 2.35 |
-| 10 of Pope Leo XIV’s most memorable moments in 2026 | 0 | 0 | 1 | 0 | 1 | 2 | 2.23 |
-| Where to Watch ‘Dick Clark’s New Year’s Rockin Eve’ Online Free | 0 | 0 | 0 | 0 | 1 | 3 | 2.0 |
-| The Best Horror Movies of 2026 | 0 | 0 | 0 | 0 | 1 | 2 | 1.78 |
-| Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More | 0 | 0 | 0 | 0 | 1 | 2 | 1.75 |
+| Sick people face stress test from Medicaid work rules | 3 | 3 | 2 | 3 | 3 | 3 | 11.68 |
+| China calls for strict controls on AI to curb ‘extreme risks’ in new draft law | 3 | 2 | 2 | 3 | 3 | 3 | 10.87 |
+| New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours | 2 | 3 | 2 | 3 | 3 | 4 | 10.58 |
+| China vows countermeasures over US law banning Chinese cars | 3 | 3 | 2 | 1 | 3 | 10 | 10.44 |
+| Another US state has declared an AI-powered cyberattack emergency | 2 | 3 | 2 | 2 | 3 | 5 | 10.18 |
+| News of Kashmir avalanche did not reach outside world for days, locals tell BBC | 2 | 3 | 2 | 2 | 3 | 12 | 10.15 |
+| Britain becomes first in Europe to enforce generational tobacco sales ban | 2 | 3 | 2 | 2 | 3 | 5 | 10.15 |
+| California top court rejects governor's bid to commute all death sentences | 2 | 3 | 2 | 2 | 3 | 7 | 10.04 |
+| Trump revives a Red Scare law that sought to outlaw an American political party | 3 | 3 | 2 | 2 | 3 | 1 | 9.85 |
+| Trump raises U.S. tariffs on Canadian cars and auto parts to 35% | 3 | 3 | 1 | 1 | 3 | 16 | 9.79 |
+| Guterres praises UN force in Lebanon as its mandate ends | 2 | 3 | 2 | 2 | 3 | 3 | 9.43 |
+| Newsom Opts California Into Trump's Federal School Choice Program | 2 | 3 | 2 | 1 | 3 | 3 | 9.37 |
+| Israeli attacks kill at least 18 Palestinians in Gaza since dawn | 2 | 3 | 1 | 2 | 3 | 14 | 9.28 |
+| Russia, Ukraine accuse each other of thousands of New Year truce violations | 2 | 3 | 1 | 2 | 3 | 17 | 9.24 |
+| Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says | 2 | 3 | 2 | 1 | 3 | 3 | 9.14 |
+| Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded. | 2 | 3 | 2 | 1 | 3 | 3 | 9.11 |
+| FCC approves up to 88,000 satellites for second set of data centers in space | 2 | 3 | 1 | 2 | 3 | 2 | 8.99 |
+| Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain | 1 | 3 | 2 | 2 | 3 | 2 | 8.89 |
+| Hate Pap smears? Your insurance now has to pay for an alternative. | 2 | 3 | 2 | 2 | 2 | 1 | 8.88 |
+| What you’ll gain and lose under 2027 student loan rules | 2 | 2 | 2 | 2 | 2 | 2 | 8.54 |
+| Iran to host meeting with five regional countries: Why it matters | 2 | 2 | 1 | 2 | 3 | 20 | 8.46 |
+| Pakistan says 19 terrorists killed in targeted strikes in Afghanistan | 2 | 2 | 1 | 2 | 3 | 3 | 8.44 |
+| Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research | 2 | 2 | 2 | 1 | 2 | 6 | 8.35 |
+| Trump says he expects Castros to leave Cuba as Havana signals openness to 'responsible dialogue' | 3 | 1 | 1 | 1 | 3 | 33 | 8.16 |
+| US auto suppliers seek a future beyond the car industry as Trump tariffs bite | 2 | 2 | 2 | 1 | 2 | 2 | 8.04 |
+| DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups | 2 | 2 | 1 | 2 | 3 | 2 | 8.03 |
+| Trump signs Death Bets Act banning prediction market wagers on wars and death | 2 | 3 | 1 | 1 | 3 | 3 | 7.96 |
+| China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says | 2 | 2 | 2 | 1 | 3 | 2 | 7.91 |
+| Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve | 2 | 2 | 2 | 1 | 3 | 1 | 7.9 |
+| Snap has agreed to pay $350 million to settle suit involving underage social media addiction | 2 | 3 | 1 | 1 | 3 | 3 | 7.88 |
+| AI Exposing Fraud, Error in Scientific Papers | 2 | 2 | 2 | 1 | 3 | 2 | 7.86 |
+| Southern California Braces for Peak of an Already Powerful Storm System | 2 | 2 | 1 | 2 | 2 | 2 | 7.79 |
+| UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman | 2 | 3 | 1 | 1 | 3 | 2 | 7.79 |
+| Planning commission approves Trump's DC golf course project despite overwhelming public opposition | 1 | 3 | 1 | 1 | 3 | 5 | 7.7 |
+| Many longtime skeptics now say AI can create new ideas, like "tensor geometry", which OpenAI's agents used to solve the Riemann hypothesis and other problems | 2 | 1 | 2 | 1 | 2 | 3 | 7.39 |
+| FAA strikes deal for potential stake in AI firm Air Space Intelligence | 2 | 3 | 1 | 1 | 3 | 1 | 7.39 |
+| What Should Happen to Prisoners on Death Row? States Diverge Wildly on the Answer. | 1 | 1 | 3 | 1 | 2 | 2 | 7.09 |
+| BYD posts weakest sales growth in six years as competition intensifies | 1 | 2 | 1 | 2 | 3 | 2 | 7.06 |
+| Happy Public Domain Day | 1 | 2 | 2 | 1 | 2 | 2 | 7.04 |
+| Pope Leo XIV Deplores Attacks on Christians in Mozambique | 1 | 1 | 1 | 2 | 3 | 3 | 6.64 |
+| Scientists Turned Fish Cells Into Lasers | 0 | 2 | 2 | 1 | 3 | 2 | 6.31 |
+| At New Year’s Angelus, Pope Leo urges Catholics to imitate Mary, hope in what ‘may seem impossible’ | 1 | 1 | 1 | 1 | 2 | 10 | 5.79 |
+| Gwangju Biennale Foundation Ousts President Over Taiwan Controversy | 1 | 2 | 1 | 1 | 2 | 2 | 5.66 |
+| Nvidia closes 2026 down 28%, erases $1.3 trillion in value | 1 | 2 | 1 | 0 | 3 | 2 | 5.6 |
+| During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside | 0 | 2 | 0 | 2 | 3 | 3 | 5.58 |
+| Rose Parade Set for Saturday After Storms Force Postponement | 0 | 2 | 0 | 1 | 3 | 5 | 4.99 |
+| Alicia Keys to Return as Host of the 2027 Grammys | 0 | 2 | 0 | 1 | 3 | 3 | 4.71 |
+| Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign | 1 | 0 | 2 | 0 | 1 | 2 | 4.49 |
+| Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK | 0 | 2 | 1 | 0 | 3 | 2 | 4.49 |
+| Pope Leo XIV: Salvation Calls Us to Fight Modern Forms of Slavery | 0 | 1 | 1 | 1 | 2 | 2 | 4.48 |
+| Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of | 1 | 0 | 1 | 0 | 2 | 4 | 4.21 |
+| North America rings in 2027 with firework celebrations in Las Vegas - following huge displays around the rest of the world | 0 | 1 | 0 | 1 | 3 | 7 | 4.19 |
+| AI's road to new medical cures | 0 | 0 | 2 | 0 | 2 | 3 | 3.61 |
+| Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance | 0 | 0 | 1 | 0 | 3 | 2 | 3.35 |
+| Kering chief’s comments could breach code of ethics, experts say | 0 | 1 | 0 | 1 | 2 | 2 | 3.2 |
+| From job losses to humanoid robots: Seven things experts predict for AI in 2027 | 0 | 0 | 1 | 0 | 2 | 2 | 3.15 |
+| Taylor Swift breaks cover in surprise New Year’s Eve 2027 appearance | 0 | 0 | 0 | 1 | 2 | 3 | 3.06 |
+| Why We Honor Mary as Mother of God on Jan. 1 | 0 | 0 | 1 | 0 | 3 | 1 | 2.94 |
+| Eight Big Predictions for Tech in 2027 | 0 | 0 | 1 | 0 | 1 | 2 | 2.74 |
+| Rest in peace: A look back at notable Catholics who passed away in 2026 | 0 | 0 | 1 | 0 | 2 | 2 | 2.46 |
+| 2026 year in review: Looking back at the biggest stories and moments that defined OutKick | 0 | 0 | 0 | 0 | 2 | 2 | 2.26 |
 
 </details>
