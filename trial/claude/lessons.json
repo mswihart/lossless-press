@@ -1,5 +1,5 @@
 {
- "next": 2,
+ "next": 3,
  "lessons": [
   {
    "id": "L1",
@@ -35,11 +35,24 @@
      "story": "a private choice of the publisher's",
      "because": "private",
      "choice": "C1a7ab1"
+    },
+    {
+     "at": "2027-01-02T0211Z",
+     "story": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+     "because": "The weighed strikes, a warning of intent I had ranked below completed acts, became the gravest event within a day."
     }
    ],
    "proven": true
+  },
+  {
+   "id": "L2",
+   "rule": "When someone with the means openly weighs a grave act, treat a denial that it is imminent as weak reason to stop watching it.",
+   "since": "2027-01-02T0211Z",
+   "because": "I wrote off weighed strikes on Iran as faded after a not-imminent statement, and they happened soon after.",
+   "for": [],
+   "against": []
   }
  ],
  "dropped": [],
- "at": "2027-01-01T1410Z"
+ "at": "2027-01-02T0211Z"
 }

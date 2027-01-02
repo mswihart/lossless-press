@@ -20855,5 +20855,1131 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2027-01-02T0211Z",
+  "lead": "4f0cbd8d",
+  "lead_why": "The United States and Israel have resumed major strikes on Iran and Tehran has fired back, reopening a war that could spread across the region.",
+  "look_back": "The weighed Iran strikes I had written off as fading happened, and Medicaid work rules and AI oversight still matter; watch Iran's retaliation, the war powers vote and Cuba's justification.",
+  "brief": "69b21375",
+  "lessons": [
+   "L1"
+  ],
+  "model": "claude-sonnet-5-6",
+  "stories": [
+   {
+    "id": "2c7c6f0f",
+    "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+    "section": "domestic",
+    "total": 10.26,
+    "why": "Millions now face paperwork that can cost them coverage, and states reportedly lack the guidance to apply exemptions for sick people.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "2c7c6f0f",
+     "2e6c663b",
+     "3a9490c1"
+    ]
+   },
+   {
+    "id": "a0f1246f",
+    "title": "Rose Bowl game postponed due to Southern California storm",
+    "section": "domestic",
+    "total": 6.36,
+    "why": "Severe weather matters, but moving a football game changes little beyond fans and organizers.",
+    "lasts": "day",
+    "reach": 14,
+    "keys": [
+     "0e55a462",
+     "0fd6f4fd",
+     "15a34fbc",
+     "2375a0f9",
+     "5b0b093a",
+     "6dd8beef",
+     "a0f1246f",
+     "a0f7b854",
+     "a1543ae4",
+     "b2f150c7",
+     "b8008557",
+     "e473cc81",
+     "ed2fdfb1",
+     "f33bc302",
+     "fdb161e2"
+    ]
+   },
+   {
+    "id": "8bb504f4",
+    "title": "Truck explosion in New York City injures eight people",
+    "section": "domestic",
+    "total": 6.59,
+    "why": "Eight hurt on a city block; officials' early findings point to an accident, not an attack.",
+    "lasts": "day",
+    "reach": 14,
+    "keys": [
+     "0305930a",
+     "0387d245",
+     "21d892bb",
+     "2ceab4d3",
+     "349cf1be",
+     "40bb2986",
+     "4995591c",
+     "521e1fe7",
+     "56bedb17",
+     "5f52260c",
+     "812e4b17",
+     "8285f7ba",
+     "8bb504f4",
+     "9c75c363",
+     "af10e995",
+     "b70b4569",
+     "e3624a01"
+    ]
+   },
+   {
+    "id": "f148ca05",
+    "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "section": "tech",
+    "total": 11.0,
+    "why": "Locks Chinese carmakers out of the American market for years, shaping prices, competition and relations with Beijing.",
+    "lasts": "longer",
+    "reach": 7,
+    "keys": [
+     "0ca0b60a",
+     "21ab6582",
+     "50fb1df2",
+     "96f5e9f3",
+     "b499d53a",
+     "bbcd8f58",
+     "bf1d5b16",
+     "c5c5460f",
+     "dfae5685",
+     "ea91f43a",
+     "f148ca05"
+    ]
+   },
+   {
+    "id": "65f0c622",
+    "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+    "section": "domestic",
+    "total": 6.58,
+    "why": "A frightening failure with few injuries; any wider lesson waits on investigators.",
+    "lasts": "day",
+    "reach": 10,
+    "keys": [
+     "053dd317",
+     "1b744fd0",
+     "3759bb35",
+     "63499446",
+     "64cd8258",
+     "65f0c622",
+     "872adbeb",
+     "9a35cf35",
+     "9de6500f",
+     "a5165101",
+     "b7f9d5b5",
+     "d920eeb8",
+     "e3ab7cba"
+    ]
+   },
+   {
+    "id": "66f21e51",
+    "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+    "section": "domestic",
+    "total": 10.17,
+    "why": "A court limits a governor's clemency power, leaving hundreds on death row under sentence as Newsom prepares to leave office.",
+    "lasts": "longer",
+    "reach": 9,
+    "keys": [
+     "08c8d4fb",
+     "2ad8b8aa",
+     "3673b714",
+     "66f21e51",
+     "7a08f8fb",
+     "9721aa6d",
+     "97e49963",
+     "b4c96393",
+     "dec07ed8",
+     "f31df053"
+    ]
+   },
+   {
+    "id": "da2026df",
+    "title": "Trump says Iran planned to disperse ‘aerosolized fentanyl’ over population centers",
+    "section": "domestic",
+    "total": 7.63,
+    "why": "A grave claim offered as justification for war, so far resting on the president's own account of intelligence.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "5c5ea98e",
+     "5e7e4ec1",
+     "da2026df"
+    ]
+   },
+   {
+    "id": "4f0cbd8d",
+    "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+    "section": "international",
+    "total": 12.59,
+    "why": "Reopens a war with no announced end, drawing Iranian missile fire and a fight with the new Congress over who can authorize it.",
+    "lasts": "longer",
+    "reach": 56,
+    "keys": [
+     "005305c3",
+     "031eaf26",
+     "033ae397",
+     "04277eb7",
+     "064f15ea",
+     "0687bf11",
+     "06bb01ba",
+     "0899c955",
+     "0a499dcf",
+     "0aa7c339",
+     "0b932abc",
+     "0cd3e4ee",
+     "0ddb7ee2",
+     "0e73b417",
+     "1103fdc4",
+     "1152b1b0",
+     "123dc02a",
+     "12498fa3",
+     "12867fbf",
+     "13ce231e",
+     "14f734c2",
+     "198d857e",
+     "1cd37fd0",
+     "1cf5fafd",
+     "1dc4d54d",
+     "1e9de68c",
+     "1fbe7360",
+     "20bcd4fd",
+     "21e0d033",
+     "230505bc",
+     "25ce1e72",
+     "27ecc846",
+     "281a7e18",
+     "28e9294c",
+     "2977d407",
+     "2faea98f",
+     "30846412",
+     "33a8e12e",
+     "3bb5155a",
+     "3c2c94fd",
+     "3c68307b",
+     "3fef9208",
+     "43888811",
+     "48ac70c1",
+     "4b469cef",
+     "4c5a2913",
+     "4f000333",
+     "4f0cbd8d",
+     "555f7e4e",
+     "55d41568",
+     "59296b28",
+     "5b236f3b",
+     "5b29c5fa",
+     "5b497b28",
+     "5f165a3a",
+     "60761d02",
+     "60e1962d",
+     "6177f4f9",
+     "6333a4a3",
+     "6a67b798",
+     "6a966e44",
+     "6aac2061",
+     "6db7e276",
+     "70fbd551",
+     "710fbaf8",
+     "72822c88",
+     "76ced02b",
+     "7b913e03",
+     "7be27530",
+     "7e02d139",
+     "80399516",
+     "819a3fce",
+     "85de8a1a",
+     "866badf6",
+     "8832e293",
+     "88f598e5",
+     "89e19d22",
+     "916033ff",
+     "97491577",
+     "97be1ddf",
+     "999bb75f",
+     "9b87e944",
+     "9c940189",
+     "a0146585",
+     "a2549846",
+     "a28403a5",
+     "a4133a10",
+     "a6fd79b2",
+     "a87c85d6",
+     "a91015ba",
+     "aa2f6673",
+     "aaa999f5",
+     "abf0f776",
+     "ac069930",
+     "aca4f382",
+     "adc0e681",
+     "af92b4aa",
+     "b26c846d",
+     "b66063ef",
+     "b6a37333",
+     "bc844a5d",
+     "bdccf311",
+     "be672fca",
+     "becfa698",
+     "c03c7828",
+     "c1d6d24b",
+     "c26a99e4",
+     "c65cd822",
+     "c7dbf00e",
+     "ccfa16a1",
+     "cd20d925",
+     "ce464897",
+     "ce9b037c",
+     "d04a671b",
+     "d13fffec",
+     "d147cfef",
+     "d443c5d4",
+     "d885df4e",
+     "da7db3a9",
+     "dbaee2e5",
+     "dbe94514",
+     "df6608e6",
+     "e07d0163",
+     "e7125c94",
+     "e9ebf1d2",
+     "e9fc06b7",
+     "edbf452d",
+     "f02db2ac",
+     "f0c770d8",
+     "f0ebf839",
+     "f26949e6",
+     "f4993844",
+     "f6234a1c",
+     "f797a16d",
+     "f965c2dc",
+     "fea2c353"
+    ]
+   },
+   {
+    "id": "63f1a4af",
+    "title": "US intelligence agencies did not indicate imminent threat before strikes on Cuba",
+    "section": "international",
+    "total": 8.78,
+    "why": "Casts doubt on the urgency behind an attack on another country, which bears on whether it was justified.",
+    "lasts": "week",
+    "reach": 41,
+    "keys": [
+     "0600b228",
+     "1488c86c",
+     "2a8d0888",
+     "2af467eb",
+     "2e948320",
+     "2f62b1e1",
+     "3206f347",
+     "34428251",
+     "384da2e9",
+     "38b7c2a1",
+     "3f289883",
+     "40c5729a",
+     "4382a09d",
+     "4b51d09c",
+     "4c79dc53",
+     "513ce633",
+     "537f0399",
+     "53e3404f",
+     "56993be7",
+     "56b4b6f9",
+     "5cf42c2c",
+     "5f4721e6",
+     "5fb5e812",
+     "5fe03445",
+     "61f16e7f",
+     "63f1a4af",
+     "6f0c2d58",
+     "72ffd718",
+     "779837fb",
+     "782a170b",
+     "7ad7c6a1",
+     "7d1058a7",
+     "80ae4e80",
+     "85e3859a",
+     "86fe744b",
+     "88508603",
+     "8dd57117",
+     "8e43f900",
+     "90fec42a",
+     "98454206",
+     "a016afa8",
+     "a3a24883",
+     "a736ec30",
+     "b8c81233",
+     "c5327ca6",
+     "d5f78ee2",
+     "f0be4490",
+     "f1462102",
+     "f6a0e4d8",
+     "fb01370c",
+     "fc19854c",
+     "ffc845a8"
+    ]
+   },
+   {
+    "id": "57e8c4d1",
+    "title": "Trump hikes Canada auto tariffs to 35%",
+    "section": "international",
+    "total": 10.08,
+    "why": "Raises costs across a tightly linked car industry and deepens a trade rift with one of America's closest partners.",
+    "lasts": "longer",
+    "reach": 11,
+    "keys": [
+     "26ac3264",
+     "2c09e066",
+     "37842579",
+     "56c59c97",
+     "57e8c4d1",
+     "8020f86b",
+     "9244f34d",
+     "94b30081",
+     "d5a4164a",
+     "f4c8e1b2",
+     "f98e7f95"
+    ]
+   },
+   {
+    "id": "f2224ab3",
+    "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+    "section": "international",
+    "total": 7.87,
+    "why": "Shows the brief pause gave way to renewed danger, with each side blaming the other and no peace in sight.",
+    "lasts": "week",
+    "reach": 13,
+    "keys": [
+     "056f968d",
+     "184fb382",
+     "201de138",
+     "36ddc98f",
+     "3775e63b",
+     "4343937d",
+     "87a2f697",
+     "b0837269",
+     "b6311ed4",
+     "c146488e",
+     "d08e6dcc",
+     "d1b3c296",
+     "de438d86",
+     "e7f2478e",
+     "ef040f19",
+     "efbb94e2",
+     "f2224ab3"
+    ]
+   },
+   {
+    "id": "9a61296d",
+    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "section": "international",
+    "total": 7.93,
+    "why": "A close ally distancing itself from the renewed war, and keeping its bases out, matters for how alone Washington is.",
+    "lasts": "day",
+    "reach": 7,
+    "keys": [
+     "0d241df1",
+     "499f0d6c",
+     "5ef2cb25",
+     "9a61296d",
+     "c61786db",
+     "e18c6eed",
+     "e6a01e17"
+    ]
+   },
+   {
+    "id": "cb15c1c7",
+    "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+    "section": "international",
+    "total": 8.88,
+    "why": "Israel's new leader signals a long campaign, not a single night of raids.",
+    "lasts": "week",
+    "reach": 6,
+    "keys": [
+     "2a2d546c",
+     "5684cb20",
+     "56d4eadf",
+     "a33bc952",
+     "bf263e17",
+     "cb15c1c7",
+     "ddde6824"
+    ]
+   },
+   {
+    "id": "b03f61a6",
+    "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+    "section": "international",
+    "total": 9.11,
+    "why": "Heavy civilian deaths show Israel's change of government has not ended the killing in Gaza.",
+    "lasts": "week",
+    "reach": 8,
+    "keys": [
+     "3d2ab223",
+     "43be1d3d",
+     "5ac88559",
+     "81504489",
+     "b03f61a6",
+     "c93f16b0",
+     "c97417b4",
+     "ebbefe17"
+    ]
+   },
+   {
+    "id": "8dcd0101",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "section": "tech",
+    "total": 9.52,
+    "why": "Users of a major AI product learn private details reached an outside firm for over two years.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "339c32c6",
+     "8dcd0101",
+     "95329280",
+     "e100885d"
+    ]
+   },
+   {
+    "id": "69a3bfd8",
+    "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+    "section": "tech",
+    "total": 3.97,
+    "why": "A preview of scheduled launches and sky events, with nothing yet happened.",
+    "lasts": "week",
+    "reach": 3,
+    "keys": [
+     "000694f5",
+     "69a3bfd8",
+     "80074921",
+     "a8048181",
+     "b67dd441"
+    ]
+   },
+   {
+    "id": "955365d4",
+    "title": "AI is coming up with math that even experts find strange",
+    "section": "tech",
+    "total": 9.45,
+    "why": "If the proofs hold, machines are producing original mathematics, changing what researchers and society can expect from AI.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "447a923c",
+     "7d23d7b4",
+     "955365d4",
+     "a1e87253"
+    ]
+   },
+   {
+    "id": "bea238d3",
+    "title": "Bacterial debris can reset cells' internal clocks",
+    "section": "tech",
+    "total": 8.67,
+    "why": "A clue that microbes help set the body's daily rhythms, which could later matter for health.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "bea238d3",
+     "c963a160"
+    ]
+   },
+   {
+    "id": "e95e6495",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "section": "tech",
+    "total": 6.68,
+    "why": "A practitioner's review helps explain how AI agents changed software work over a year.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "e95e6495"
+    ]
+   },
+   {
+    "id": "1b69efb2",
+    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "section": "tech",
+    "total": 2.04,
+    "why": "Routine investing tips with no event behind them.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "1b69efb2",
+     "e211b21a"
+    ]
+   },
+   {
+    "id": "fadf835e",
+    "title": "Eight Big Predictions for Tech in 2027",
+    "section": "tech",
+    "total": 2.28,
+    "why": "Forecasts and event promotion rather than anything that occurred.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "4578982f",
+     "fadf835e",
+     "fe37c7b9"
+    ]
+   },
+   {
+    "id": "e2e0d007",
+    "title": "Pope Leo calls for peace and salvation in New Year's message",
+    "section": "culture",
+    "total": 6.98,
+    "why": "A widely heard religious leader frames the year around peace and warns against the pursuit of power.",
+    "lasts": "week",
+    "reach": 7,
+    "keys": [
+     "5ca31a96",
+     "9bb4dae0",
+     "a4ff23e5",
+     "c69a1d53",
+     "d4dfd4e4",
+     "e2e0d007",
+     "e32eed46",
+     "eba1a74e",
+     "ebe67ca8"
+    ]
+   },
+   {
+    "id": "bb16cef3",
+    "title": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas",
+    "section": "culture",
+    "total": 9.0,
+    "why": "Draws attention to deadly militant violence against villagers in Mozambique that gets little notice.",
+    "lasts": "week",
+    "reach": 6,
+    "keys": [
+     "10b1801a",
+     "63b02c3a",
+     "7dec3df1",
+     "a1fcacbf",
+     "afc7ee6d",
+     "b02de427",
+     "b425947d",
+     "bb16cef3"
+    ]
+   },
+   {
+    "id": "d60967f3",
+    "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+    "section": "culture",
+    "total": 7.65,
+    "why": "A loss to American music, especially Mexican American culture, though it alters little else.",
+    "lasts": "day",
+    "reach": 7,
+    "keys": [
+     "23f1f70e",
+     "3623a95e",
+     "6aaba634",
+     "879aace6",
+     "b2985dc4",
+     "d60967f3",
+     "df88c06e"
+    ]
+   },
+   {
+    "id": "bcefab0a",
+    "title": "Pope Leo XIV: Salvation Calls Us to Fight Modern Forms of Slavery",
+    "section": "culture",
+    "total": 3.2,
+    "why": "A second homily on the same theme, adding little beyond the main papal address.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "bcefab0a",
+     "cce8b853"
+    ]
+   },
+   {
+    "id": "8faf1209",
+    "title": "Gunner Stockton, No. 1 Georgia rout BYU to reach CFP semifinals",
+    "section": "culture",
+    "total": 4.25,
+    "why": "Matters to fans of two teams and little beyond.",
+    "lasts": "day",
+    "reach": 5,
+    "keys": [
+     "0bd8079b",
+     "65efd036",
+     "73a4b5e4",
+     "8faf1209",
+     "a6da65a5",
+     "ad83386f",
+     "d82f56e3",
+     "ffd19619"
+    ]
+   },
+   {
+    "id": "47bc7f51",
+    "title": "The Inconvenient Truths About British Landscape",
+    "section": "culture",
+    "total": 4.12,
+    "why": "An exhibition that asks viewers to see empire and industry behind familiar pastoral painting.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "47bc7f51"
+    ]
+   },
+   {
+    "id": "85adf509",
+    "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+    "section": "culture",
+    "total": 6.28,
+    "why": "A famous work attacked in a political protest; one arrest, and little changes unless the damage proves lasting.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "85adf509",
+     "b90da38f"
+    ]
+   },
+   {
+    "id": "aa1e5ff5",
+    "title": "Where things stand as U.S.-Iran tensions rise again",
+    "section": "domestic",
+    "total": 6.52,
+    "why": "Background on the standoff that the strikes have already overtaken.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "4fcada9f",
+     "aa1e5ff5"
+    ]
+   },
+   {
+    "id": "d6f7e4de",
+    "title": "House Democrats plan early votes targeting Trump's Medicaid cuts, war powers and Canada tariffs",
+    "section": "domestic",
+    "total": 8.12,
+    "why": "Shows the incoming majority will challenge the president on war, health cuts and tariffs, though its reach is limited.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "2fc1c1e5",
+     "4a6c2e86",
+     "d6f7e4de"
+    ]
+   },
+   {
+    "id": "4608d664",
+    "title": "DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
+    "section": "domestic",
+    "total": 8.1,
+    "why": "Officials say a criminal inquiry will target activists and leakers, raising questions about political speech being investigated.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "4608d664",
+     "f137dee4"
+    ]
+   },
+   {
+    "id": "1c4e5ddc",
+    "title": "The school choice tax credit Arizona rejected, but California approved",
+    "section": "domestic",
+    "total": 8.32,
+    "why": "A new federal tax benefit starts steering public money to private schooling in states that join.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "1c4e5ddc",
+     "3eec9443"
+    ]
+   },
+   {
+    "id": "1a00289f",
+    "title": "House rules package reflects Democrats' priorities on oversight, legislation, conduct",
+    "section": "domestic",
+    "total": 5.57,
+    "why": "Congressional oversight housekeeping with limited effect for now.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "0caf3944",
+     "1a00289f"
+    ]
+   },
+   {
+    "id": "220e0c25",
+    "title": "Explosions reported in Tel Aviv and Jerusalem",
+    "section": "international",
+    "total": 7.61,
+    "why": "Retaliation reaching Israeli cities is part of the same night's war news.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "1242cc64",
+     "220e0c25",
+     "258c9fce"
+    ]
+   },
+   {
+    "id": "47de9aa4",
+    "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+    "section": "international",
+    "total": 10.78,
+    "why": "The other leading AI power is moving to claim shutdown authority over systems that escape control.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "35031bdc",
+     "47de9aa4",
+     "8e440f05",
+     "9afc469a",
+     "9bca54e7",
+     "d0dd299b"
+    ]
+   },
+   {
+    "id": "a4554ee5",
+    "title": "Leeds 3-1 Everton (Jan 1, 2027) Game Analysis",
+    "section": "international",
+    "total": 3.43,
+    "why": "A club match and a player's quarrel with fans.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "578604f9",
+     "a4554ee5"
+    ]
+   },
+   {
+    "id": "2bba5b21",
+    "title": "Sudanese forced to abandon their elderly as they flee fighting in Gedaref",
+    "section": "international",
+    "total": 9.5,
+    "why": "Fighting has reached a former refuge, forcing families into desperate choices most outlets are missing.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "2bba5b21",
+     "53059112"
+    ]
+   },
+   {
+    "id": "3b5e0f6b",
+    "title": "Explosions Reported Across Iran as Conflict Heats Back Up",
+    "section": "international",
+    "total": 6.15,
+    "why": "An early fragment of the strikes story.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "3b5e0f6b",
+     "b69bf12f",
+     "c0df3510"
+    ]
+   },
+   {
+    "id": "e7896530",
+    "title": "Housing market outlook: Why 2027 will look a lot like 2026",
+    "section": "tech",
+    "total": 2.28,
+    "why": "A year-end outlook without a new development.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "13d1ad43",
+     "e7896530"
+    ]
+   },
+   {
+    "id": "c9ea1393",
+    "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie",
+    "section": "tech",
+    "total": 3.63,
+    "why": "A missed promise about a film; no consequence for readers.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "27702e3c",
+     "c9ea1393"
+    ]
+   },
+   {
+    "id": "f2cf206a",
+    "title": "The U.S. economy enters 2027 on solid footing but with new risks",
+    "section": "tech",
+    "total": 2.93,
+    "why": "Speculation about risks rather than events.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "e203b200",
+     "f2cf206a"
+    ]
+   },
+   {
+    "id": "ea1e9786",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "section": "tech",
+    "total": 9.13,
+    "why": "Automated checking is surfacing errors faster than science can follow up, testing how research gets trusted and corrected.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "d80a30cb",
+     "ea1e9786"
+    ]
+   },
+   {
+    "id": "02b32359",
+    "title": "Virginia is the 5th state this month to declare a cyber emergency",
+    "section": "tech",
+    "total": 11.28,
+    "why": "States invoking emergency powers repeatedly suggests hacking, reportedly boosted by AI, is straining public services people depend on.",
+    "lasts": "longer",
+    "reach": 3,
+    "keys": [
+     "02b32359",
+     "276f2b6f",
+     "95608bd5",
+     "f00b14ee"
+    ]
+   },
+   {
+    "id": "ecfeb549",
+    "title": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
+    "section": "culture",
+    "total": 3.48,
+    "why": "A calendar note for observant Catholics.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "5994973f",
+     "ecfeb549"
+    ]
+   },
+   {
+    "id": "8ae0750b",
+    "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+    "section": "culture",
+    "total": 7.61,
+    "why": "Old films, books and songs become free for anyone to reuse and build on.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "8ae0750b",
+     "b622c70d"
+    ]
+   },
+   {
+    "id": "076880cf",
+    "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
+    "section": "culture",
+    "total": 2.73,
+    "why": "A recap of people who died last year.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "076880cf",
+     "0dff3d21"
+    ]
+   },
+   {
+    "id": "a2a22004",
+    "title": "Gwangju Biennale Foundation Ousts President Over Taiwan Controversy",
+    "section": "culture",
+    "total": 5.98,
+    "why": "Shows political pressure over Taiwan reaching a major art institution's leadership.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "6f028e8e",
+     "a2a22004"
+    ]
+   },
+   {
+    "id": "7fa19f6c",
+    "title": "The Best of 2026",
+    "section": "culture",
+    "total": 2.35,
+    "why": "A year-end list with nothing new.",
+    "lasts": "day",
+    "reach": 2,
+    "keys": [
+     "7fa19f6c",
+     "c7082cd6"
+    ]
+   },
+   {
+    "id": "31fa3b99",
+    "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+    "section": "international",
+    "total": 9.27,
+    "why": "A large death toll from extreme snow, with rescue and recovery still under strain.",
+    "lasts": "week",
+    "reach": 12,
+    "keys": [
+     "02eb53c2",
+     "036b28a2",
+     "0fc8fbe6",
+     "31fa3b99",
+     "4e2f5247",
+     "5262aa89",
+     "a3262e4e",
+     "a38c08b3",
+     "ab7bce0b",
+     "b33749f7",
+     "ee50a316",
+     "eff78115"
+    ]
+   },
+   {
+    "id": "82d67aa4",
+    "title": "Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says",
+    "section": "domestic",
+    "total": 9.12,
+    "why": "Points to authorities failing for decades to act on warnings, a question about who gets protected.",
+    "lasts": "longer",
+    "reach": 2,
+    "keys": [
+     "82d67aa4",
+     "ee143571"
+    ]
+   },
+   {
+    "id": "2a4c0f1b",
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "section": "tech",
+    "total": 9.51,
+    "why": "A major state now obliges leading AI firms to report serious failures, a working check while Washington debates.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "2a4c0f1b"
+    ]
+   },
+   {
+    "id": "14e10f5c",
+    "title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
+    "section": "tech",
+    "total": 8.44,
+    "why": "Reported timing raises a conflict-of-interest question about a contractor advising the military that pays it.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "14e10f5c"
+    ]
+   },
+   {
+    "id": "99320bbb",
+    "title": "Hakeem Jeffries calls for pause of advanced AI models",
+    "section": "tech",
+    "total": 6.46,
+    "why": "The incoming speaker backing a halt signals AI limits moving to the center of national politics, though nothing is enacted.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "99320bbb"
+    ]
+   },
+   {
+    "id": "c9afdddb",
+    "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+    "section": "domestic",
+    "total": 9.63,
+    "why": "Reviving a dormant power against a political party could reach lawful association and dissent.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "c9afdddb"
+    ]
+   },
+   {
+    "id": "dfd11751",
+    "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+    "section": "international",
+    "total": 7.97,
+    "why": "A possible pause in a long, deadly conflict, worth watching to see whether it holds.",
+    "lasts": "week",
+    "reach": 2,
+    "keys": [
+     "04cdca03",
+     "dfd11751"
+    ]
+   },
+   {
+    "id": "7bdf3c1e",
+    "title": "At least 31 members of Colombian armed group killed in bombing, president says",
+    "section": "international",
+    "total": 7.55,
+    "why": "A large loss of life in a government operation, per the president, signaling a harder line on armed groups.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "7bdf3c1e"
+    ]
+   },
+   {
+    "id": "2590a504",
+    "title": "Hate Pap smears? Your insurance now has to pay for an alternative.",
+    "section": "domestic",
+    "total": 8.85,
+    "why": "Covered self-sampling could bring more people into cancer screening.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "2590a504"
+    ]
+   },
+   {
+    "id": "2ba6ab50",
+    "title": "Iran experiencing 'near-total internet blackout', Netblocks says",
+    "section": "international",
+    "total": 7.6,
+    "why": "Cuts ordinary Iranians off from information and from each other as bombs fall.",
+    "lasts": "week",
+    "reach": 1,
+    "keys": [
+     "2ba6ab50"
+    ]
+   },
+   {
+    "id": "37954ca7",
+    "title": "Storms continue to hammer California on New Year's Day amid life-threatening rainfall",
+    "section": "domestic",
+    "total": 7.57,
+    "why": "Dangerous rain and flooding threaten lives and homes across a populous state.",
+    "lasts": "day",
+    "reach": 11,
+    "keys": [
+     "14e9cd9c",
+     "2963190a",
+     "37954ca7",
+     "392a8363",
+     "4b8bdc5b",
+     "7178f865",
+     "7fd5a8f3",
+     "8c34f32a",
+     "93af656e",
+     "cc1aa94c",
+     "d2198096",
+     "d4d8897d"
+    ]
+   },
+   {
+    "id": "48f3c7af",
+    "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+    "section": "tech",
+    "total": 7.58,
+    "why": "Bars betting that could reward insiders for knowing about, or causing, violence.",
+    "lasts": "longer",
+    "reach": 1,
+    "keys": [
+     "48f3c7af"
+    ]
+   }
+  ]
  }
 ]
