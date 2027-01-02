@@ -1,77 +1,77 @@
 {
- "at": "2027-01-02T1010Z",
+ "at": "2027-01-02T1210Z",
  "live": {
-  "lead": "cfefd9d9",
+  "lead": "9bf0749b",
   "page": {
    "domestic": [
     "2c7c6f0f",
     "2ad8b8aa",
-    "cdc761de",
     "c9afdddb",
     "2590a504",
-    "18c00a8b",
     "82d67aa4",
-    "14e9cd9c",
-    "3eec9443",
-    "2fc1c1e5"
+    "01f0d4c0",
+    "2fc1c1e5",
+    "f137dee4",
+    "c5ef6e7f",
+    "b7e5f2c7"
    ],
    "international": [
-    "4f50d312",
+    "ed2cbbf0",
     "57e8c4d1",
     "3573ce5a",
     "fa359b2d",
     "34d8c27c",
-    "af9c1a3d",
+    "9c6233ed",
     "2bba5b21",
-    "eff78115",
-    "8c309104",
+    "02eb53c2",
+    "b3683976",
     "de4bc262"
    ],
    "tech": [
-    "02b32359",
     "4147358e",
-    "489f332c",
     "2a4c0f1b",
     "8dcd0101",
     "ea1e9786",
     "a1e87253",
     "bea238d3",
     "14e10f5c",
-    "48f3c7af"
+    "48f3c7af",
+    "e95e6495",
+    "3c41f770"
    ],
    "culture": [
-    "10b1801a",
+    "b02de427",
     "8ae0750b",
     "d60967f3",
     "e2e0d007",
     "a2a22004",
     "b90da38f",
-    "7e9209f6",
-    "2465c09f",
-    "0b7b9f86",
-    "0ae28ffd"
+    "3abd8fd9",
+    "dc0ae39e",
+    "10b1801a",
+    "32f532ff"
    ]
   }
  },
  "small": null,
  "stories": [
   {
-   "id": "cfefd9d9",
-   "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
-   "credit": "Fox News",
+   "id": "9bf0749b",
+   "title": "Russia Condemns Renewed U.S.-Israeli Strikes on Iran",
+   "credit": "Moscow Times",
    "reach": 59,
    "section": "international",
-   "age": 0,
+   "age": 0.1,
    "coverage": [
     {
-     "outlet": "Fox News",
-     "headline": "Israel braces for prolonged Iran war but rules out regime change as military objective",
-     "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran's military and new nuclear sites."
+     "outlet": "Moscow Times",
+     "headline": "Russia Condemns Renewed U.S.-Israeli Strikes on Iran",
+     "summary": "The Foreign Ministry called the attacks an “unprovoked act of aggression” and expressed solidarity with the leadership and people of Iran."
     },
     {
-     "outlet": "DW",
+     "outlet": "NewsNation",
      "headline": "US, Israel launch new strikes on Iran",
-     "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more."
+     "summary": "President Trump says Tehran was plotting new terror campaigns against the West."
     },
     {
      "outlet": "Fortune",
@@ -79,14 +79,14 @@
      "summary": "President Donald Trump confirmed the attacks Sunday evening in a Truth Social post, saying the U.S. attack consisted of missiles, aircraft, and drones."
     },
     {
-     "outlet": "Washington Examiner",
-     "headline": "‘Mother of All Bombs’ used on Iran for first time in new year strikes",
-     "summary": "US drops MOAB on Iran's Farsi Island as Epic Fury resumes, blasting IRGC threats in Hormuz—watch the strike that shook the Gulf."
+     "outlet": "Euronews",
+     "headline": "Iran reels from deadly US-Israeli strikes as death toll rises to at least 58",
+     "summary": "Thick black smoke rose above buildings in the north-eastern city of Mashhad following renewed US-Israeli strikes. Rescue teams searched damaged buildings as uncertainty surrounded the fate of Supreme Leader Mojtaba Khamenei."
     },
     {
-     "outlet": "The Hindu",
-     "headline": "U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; fresh explosions heard in Dubai, Bahrain",
-     "summary": "\"The criminal American and Zionist enemy continued its aggression against various parts of the country, with areas of the province targeted from early this morning,\" IRNA quoted deputy provincial governor Ahmad Ahmadizadeh as saying."
+     "outlet": "Breitbart",
+     "headline": "Israeli PM Says Iran Accelerated Push for Weapons of Mass Destruction",
+     "summary": "Israeli Prime Minister Gadi Eisenkot said late Friday that Israel and the United States opened a joint campaign against Iran's nuclear program and war machine, citing an accelerated Iranian push for weapons of mass destruction. The post Israeli PM Says Iran Accelerated Push for Weapons of Mass Destr"
     },
     {
      "outlet": "New York Post",
@@ -94,24 +94,25 @@
      "summary": "Director of National Intelligence Jay Clayton and CIA Director John Ratcliffe confirmed Waltz's report that a number of US officials were being targeted by Iran."
     },
     {
-     "outlet": "Japan Times",
-     "headline": "Takaichi urges diplomacy as U.S.-Israeli strikes on Iran threaten energy supplies",
-     "summary": "The prime minister emphasized the importance of peace and stability in the Middle East for Japan's energy security."
+     "outlet": "Fox News",
+     "headline": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+     "summary": "Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday."
     },
     {
-     "outlet": "The Guardian World",
-     "headline": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-     "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to w"
+     "outlet": "Al-Monitor",
+     "headline": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
+     "summary": "By Richard Cowan WASHINGTON, Jan 2 (Reuters) - Renewed US attacks on Iran intensified Democrats' calls to limit President Donald Trump's ability to carry out further military operations against Iran and Cuba without consulting Congress."
     }
    ],
    "headlines": [
     {
-     "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
-     "credit": "Fox News"
+     "title": "Russia Condemns Renewed U.S.-Israeli Strikes on Iran",
+     "credit": "Moscow Times",
+     "hard_to_open": true
     },
     {
      "title": "US, Israel launch new strikes on Iran",
-     "credit": "DW"
+     "credit": "NewsNation"
     },
     {
      "title": "The U.S. and Israel have launched new strikes against Iran",
@@ -120,6 +121,10 @@
     {
      "title": "Iran war reignited with new strikes from U.S. and Israel",
      "credit": "Deseret News"
+    },
+    {
+     "title": "Iran retaliates after US, Israel launch new strikes",
+     "credit": "DW"
     },
     {
      "title": "US and Israel launch new wave of strikes on Iran",
@@ -139,44 +144,117 @@
      "credit": "Semafor"
     },
     {
-     "title": "The U.S. and Israel launch new joint strikes against Iran on Saturday",
-     "credit": "Africanews"
+     "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
+     "credit": "The Intercept"
     },
     {
      "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
      "credit": "PBS NewsHour"
     },
     {
-     "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
-     "credit": "The Intercept"
-    },
-    {
      "title": "Trump Weighs New Round of Major Strikes vs. Iran",
      "credit": "RealClearPolitics"
     },
     {
-     "title": "US and Israel launch strikes against Iran as Middle East war reignites",
-     "credit": "Financial Times",
+     "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+     "credit": "New York Times",
      "hard_to_open": true
     },
     {
-     "title": "US and Israel launch strikes against Iran as war resumes across region",
-     "credit": "Euronews"
+     "title": "US and Israel return to full conflict in Iran",
+     "credit": "Asia Times"
     }
    ]
   },
   {
-   "id": "14e9cd9c",
-   "title": "Massive storm ramps up in Southern California",
-   "credit": "CBS News",
-   "reach": 8,
+   "id": "b7e5f2c7",
+   "title": "One runway reopens at Fort Lauderdale-Hollywood International Airport after aircraft emergency",
+   "credit": "WPBF",
+   "reach": 7,
    "section": "domestic",
-   "age": 6.2,
+   "age": 2.7,
+   "coverage": [
+    {
+     "outlet": "WPBF",
+     "headline": "One runway reopens at Fort Lauderdale-Hollywood International Airport after aircraft emergency",
+     "summary": "One runway reopens at Fort Lauderdale-Hollywood International Airport after aircraft emergency WPBF Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport CNN JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up The New York Time"
+    },
+    {
+     "outlet": "New York Times",
+     "headline": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "summary": "A Jet Blue airliner at Fort Lauderdale-Hollywood International Airport landed without its nose gear on Friday."
+    },
+    {
+     "outlet": "New York Post",
+     "headline": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
+     "summary": "Airbus A320 jets typically have a lifespan of 25-30 years in commercial operation with periodic maintenance checks, according to the manufacturer and aviation blog SIMon A320 — meaning that particular JetBlue plane should be nearing retirement."
+    },
+    {
+     "outlet": "CBS News",
+     "headline": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+     "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say."
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "JetBlue plane crash lands at Florida airport",
+     "summary": "A JetBlue plane crash landed with its nose gear up at Fort Lauderdale-Hollywood International Airport Friday. NBC News’ Priscilla Thompson reports."
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+     "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport on Friday."
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "JetBlue Flight Makes Emergency Landing Without Front Gear in Fort Lauderdale, Airport Closed",
+     "summary": "A JetBlue flight landed in Fort Lauderdale, Florida, on Friday with its nose gear still retracted, forcing passengers to evacuate on the runway and prompting officials to halt all arrivals and departures at one of the country's busiest airports. The post JetBlue Flight Makes Emergency Landing Withou"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "One runway reopens at Fort Lauderdale-Hollywood International Airport after aircraft emergency",
+     "credit": "WPBF",
+     "hard_to_open": true
+    },
+    {
+     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "credit": "New York Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "JetBlue plane crash lands at Florida airport",
+     "credit": "NBC News"
+    },
+    {
+     "title": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+     "credit": "CBS News"
+    },
+    {
+     "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+     "credit": "ABC News"
+    },
+    {
+     "title": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
+     "credit": "New York Post"
+    },
+    {
+     "title": "JetBlue Flight Makes Emergency Landing Without Front Gear in Fort Lauderdale, Airport Closed",
+     "credit": "Breitbart"
+    }
+   ]
+  },
+  {
+   "id": "01f0d4c0",
+   "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+   "credit": "CBS News",
+   "reach": 10,
+   "section": "domestic",
+   "age": 1.3,
    "coverage": [
     {
      "outlet": "CBS News",
-     "headline": "Massive storm ramps up in Southern California",
-     "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service."
+     "headline": "Storm batters California with flash floods, tornadoes and a blizzard",
+     "summary": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game."
     },
     {
      "outlet": "Le Monde",
@@ -199,6 +277,11 @@
      "summary": "Californians are starting the New Year with another powerful winter storm, continuing a pattern of weather that's drenched the coast, caused flooding inland and buried its mountains in snow. William Brangham reports."
     },
     {
+     "outlet": "NBC Los Angeles",
+     "headline": "Recap: New Year's Day storm triggers flooding, tornado",
+     "summary": "Recap: New Year's Day storm triggers flooding, tornado NBC Los Angeles He lost his home in the deadly 2025 Eaton fire. On New Year’s Eve, he survived a tornado that destroyed the RV he lived in CNN Live updates: Storm brings widespread flooding, tornadoes to Southern California KTLA Storm Brings Fre"
+    },
+    {
      "outlet": "DW",
      "headline": "Severe storm washes out New Year celebrations across California",
      "summary": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade."
@@ -207,16 +290,11 @@
      "outlet": "NewsNation",
      "headline": "New Year's storm hits Southern California with life-threatening conditions",
      "summary": "Several emergency shelters are open across Los Angeles County for those displaced because of the storm."
-    },
-    {
-     "outlet": "NPR",
-     "headline": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-     "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
     }
    ],
    "headlines": [
     {
-     "title": "Massive storm ramps up in Southern California",
+     "title": "Storm batters California with flash floods, tornadoes and a blizzard",
      "credit": "CBS News"
     },
     {
@@ -229,20 +307,30 @@
      "credit": "NPR"
     },
     {
-     "title": "New Year's storm hits Southern California with life-threatening conditions",
-     "credit": "NewsNation"
-    },
-    {
      "title": "Storm system brings flooding, tornadoes to Southern California",
      "credit": "PBS NewsHour"
+    },
+    {
+     "title": "New Year's storm hits Southern California with life-threatening conditions",
+     "credit": "NewsNation"
     },
     {
      "title": "Severe storm washes out New Year celebrations across California",
      "credit": "DW"
     },
     {
+     "title": "Recap: New Year's Day storm triggers flooding, tornado",
+     "credit": "NBC Los Angeles",
+     "hard_to_open": true
+    },
+    {
      "title": "Second Tornado in Two Days Hits Southern California as Storm Floods Region",
      "credit": "Breitbart"
+    },
+    {
+     "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+     "credit": "Reuters",
+     "hard_to_open": true
     },
     {
      "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
@@ -251,139 +339,134 @@
    ]
   },
   {
-   "id": "3759bb35",
-   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-   "credit": "New York Times",
-   "reach": 7,
+   "id": "c5ef6e7f",
+   "title": "Dad narrowly survives NYC truck blast — as it explodes right behind his car with 17-day newborn, 4-year-old inside",
+   "credit": "New York Post",
+   "reach": 9,
    "section": "domestic",
-   "age": 2.7,
+   "age": 0.6,
    "coverage": [
     {
-     "outlet": "New York Times",
-     "headline": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-     "summary": "A Jet Blue airliner at Fort Lauderdale-Hollywood International Airport landed without its nose gear on Friday."
+     "outlet": "New York Post",
+     "headline": "Dad narrowly survives NYC truck blast — as it explodes right behind his car with 17-day newborn, 4-year-old inside",
+     "summary": "\"It was a loud blast. I landed on top of debris... I just scrambled, got up, and then got my wife and kids out of the car and ran up to Second [Avenue],\" survivor Dan Hunnewell, 43, told The Post."
+    },
+    {
+     "outlet": "BBC World",
+     "headline": "Truck explosion in New York City injures eight people",
+     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+    },
+    {
+     "outlet": "Mediaite",
+     "headline": "Probe Underway As Eight Hurt After Box Truck Explodes in New York City’s East Village",
+     "summary": "Nearly a dozen people were hurt Friday when a box truck exploded in the East Village, blowing out nearby windows and leaving a widespread debris field. The post Probe Underway As Eight Hurt After Box Truck Explodes in New York City’s East Village first appeared on Mediaite ."
     },
     {
      "outlet": "CBS News",
-     "headline": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
-     "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say."
+     "headline": "Man charged in NYC truck explosion that injured 8, sources say",
+     "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show."
     },
     {
-     "outlet": "New York Post",
-     "headline": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
-     "summary": "Airbus A320 jets typically have a lifespan of 25-30 years in commercial operation with periodic maintenance checks, according to the manufacturer and aviation blog SIMon A320 — meaning that particular JetBlue plane should be nearing retirement."
+     "outlet": "Washington Post",
+     "headline": "A box truck explosion in New York City injures eight people",
+     "summary": "The explosion appeared to be accidental and was caused by a propane tank “attached to a makeshift stove,\" according to the New York Police Department."
     },
     {
-     "outlet": "WPEC",
-     "headline": "JetBlue landing issue prompts ground stop at FLL; passenger shares experience",
-     "summary": "JetBlue landing issue prompts ground stop at FLL; passenger shares experience WPEC Accident: Jetblue A320 at Fort Lauderdale on Jan 1st 2027, nose gear up landing The Aviation Herald Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport CNN JetBl"
+     "outlet": "NewsNation",
+     "headline": "At least 8 injured after box truck explosion in NYC: Reports",
+     "summary": "Those injured have been taken to a nearby hospital, according to local reports."
     },
     {
-     "outlet": "ABC News",
-     "headline": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
-     "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport on Friday."
+     "outlet": "ABC7 New York",
+     "headline": "East Village box truck explosion injures 8 on East 10th Street",
+     "summary": "East Village box truck explosion injures 8 on East 10th Street ABC7 New York Truck explosion in New York City injures eight people BBC Dad narrowly survives NYC truck blast — as it explodes right behind his car with 17-day newborn, 4-year-old inside New York Post Box Truck Explosion in NYC Leaves 8 "
     },
     {
-     "outlet": "Breitbart",
-     "headline": "JetBlue Flight Makes Emergency Landing Without Front Gear in Fort Lauderdale, Airport Closed",
-     "summary": "A JetBlue flight landed in Fort Lauderdale, Florida, on Friday with its nose gear still retracted, forcing passengers to evacuate on the runway and prompting officials to halt all arrivals and departures at one of the country's busiest airports. The post JetBlue Flight Makes Emergency Landing Withou"
-    },
-    {
-     "outlet": "NBC News",
-     "headline": "JetBlue plane crash lands at Florida airport",
-     "summary": "A JetBlue plane crash landed with its nose gear up at Fort Lauderdale-Hollywood International Airport Friday. NBC News’ Priscilla Thompson reports."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
-     "credit": "CBS News"
-    },
-    {
-     "title": "JetBlue plane crash lands at Florida airport",
-     "credit": "NBC News"
-    },
-    {
-     "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
-     "credit": "ABC News"
-    },
-    {
-     "title": "JetBlue Flight Makes Emergency Landing Without Front Gear in Fort Lauderdale, Airport Closed",
-     "credit": "Breitbart"
-    },
-    {
-     "title": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
-     "credit": "New York Post"
-    },
-    {
-     "title": "JetBlue landing issue prompts ground stop at FLL; passenger shares experience",
-     "credit": "WPEC",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "57e8c4d1",
-   "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
-   "credit": "Japan Times",
-   "reach": 5,
-   "section": "domestic",
-   "age": 10.3,
-   "coverage": [
-    {
-     "outlet": "Japan Times",
-     "headline": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
-     "summary": "Canadian Prime Minister Mark Carney will be under pressure to publicly stand up for an industry that's both politically and economically important."
-    },
-    {
-     "outlet": "CNBC",
-     "headline": "Trump hikes Canada auto tariffs to 35%",
-     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-     "summary": "Vehicles crossing the Gordie Howe International Bridge connecting Windsor, Ontario, and Detroit."
-    },
-    {
-     "outlet": "Sky News World",
-     "headline": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-     "summary": "Mr Trump at Mar-a-Lago in Palm Beach on Tuesday. Pic: Reuters"
-    },
-    {
-     "outlet": "AP News",
-     "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "outlet": "Washington Times",
+     "headline": "Truck explodes in lower Manhattan",
      "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
-     "credit": "Japan Times",
+     "title": "Dad narrowly survives NYC truck blast — as it explodes right behind his car with 17-day newborn, 4-year-old inside",
+     "credit": "New York Post"
+    },
+    {
+     "title": "Truck explosion in New York City injures eight people",
+     "credit": "BBC World"
+    },
+    {
+     "title": "A box truck explosion in New York City injures eight people",
+     "credit": "Washington Post",
      "hard_to_open": true
     },
     {
-     "title": "Trump hikes Canada auto tariffs to 35%",
-     "credit": "CNBC"
+     "title": "Man charged in NYC truck explosion that injured 8, sources say",
+     "credit": "CBS News"
     },
     {
-     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "title": "At least 8 injured after box truck explosion in NYC: Reports",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "Truck explodes in lower Manhattan",
+     "credit": "Washington Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "East Village box truck explosion injures 8 on East 10th Street",
+     "credit": "ABC7 New York",
+     "hard_to_open": true
+    },
+    {
+     "title": "Several Injured After Box Truck Apparently Explodes In Manhattan",
+     "credit": "Daily Caller"
+    },
+    {
+     "title": "Probe Underway As Eight Hurt After Box Truck Explodes in New York City’s East Village",
+     "credit": "Mediaite"
+    }
+   ]
+  },
+  {
+   "id": "5684cb20",
+   "title": "Eisenkot Tells Israelis to Prepare for 'Challenging Days' of War With Iran",
+   "credit": "New York Times",
+   "reach": 3,
+   "section": "domestic",
+   "age": 6.3,
+   "coverage": [
+    {
+     "outlet": "New York Times",
+     "headline": "Eisenkot Tells Israelis to Prepare for 'Challenging Days' of War With Iran",
+     "summary": "Aaron Boxerman / New York Times : Eisenkot Tells Israelis to Prepare for ‘Challenging Days’ of War With Iran — The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.” — Prime Minister Gadi Eisenkot"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Eisenkot Warns Israel of 'Prolonged Effort' in Iran Fight",
+     "summary": ""
+    },
+    {
+     "outlet": "RedState",
+     "headline": "Eisenkot Vows to Create a 'New Reality in the Middle East' As US and Israel Strike Iran",
+     "summary": "As RedState reported earlier, the United States and Israel took part in joint air strikes against Iran on Friday, in hopes of assassinating Iran's Supreme Leader, Mojtaba Khamenei, and President Donald Trump released a statement confirming the strikes are in response to nearly five decades of attack"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Eisenkot Tells Israelis to Prepare for 'Challenging Days' of War With Iran",
      "credit": "New York Times",
      "hard_to_open": true
     },
     {
-     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-     "credit": "Sky News World"
+     "title": "Eisenkot Warns Israel of 'Prolonged Effort' in Iran Fight",
+     "credit": "Newsmax",
+     "hard_to_open": true
     },
     {
-     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-     "credit": "AP News",
-     "hard_to_open": true
+     "title": "Eisenkot Vows to Create a 'New Reality in the Middle East' As US and Israel Strike Iran",
+     "credit": "RedState"
     }
    ]
   },
@@ -393,7 +476,7 @@
    "credit": "The Hollywood Reporter",
    "reach": 11,
    "section": "domestic",
-   "age": 5.7,
+   "age": 7.7,
    "coverage": [
     {
      "outlet": "The Hollywood Reporter",
@@ -487,168 +570,309 @@
    ]
   },
   {
-   "id": "5930e45d",
-   "title": "A box truck explosion in New York City injures eight people",
-   "credit": "The Washington Post",
-   "reach": 8,
-   "section": "domestic",
-   "age": 5.9,
-   "coverage": [
-    {
-     "outlet": "The Washington Post",
-     "headline": "A box truck explosion in New York City injures eight people",
-     "summary": "A box truck explosion in New York City injures eight people The Washington Post Truck explosion in New York City injures eight people BBC Manhattan explosion linked to makeshift stove on truck injures eight The Guardian Box Truck Explosion in NYC Leaves 8 Injured The New York Times Box truck explode"
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Box Truck Explosion in NYC Leaves 8 Injured",
-     "summary": "The police received a call around 11:30 a.m. of a vehicle explosion at 210 East 10th Street, between First and Second Avenues, officials said."
-    },
-    {
-     "outlet": "Mediaite",
-     "headline": "Probe Underway As Eight Hurt After Box Truck Explodes in New York City’s East Village",
-     "summary": "Nearly a dozen people were hurt Friday when a box truck exploded in the East Village, blowing out nearby windows and leaving a widespread debris field. The post Probe Underway As Eight Hurt After Box Truck Explodes in New York City’s East Village first appeared on Mediaite ."
-    },
-    {
-     "outlet": "CBS News",
-     "headline": "Man charged in NYC truck explosion that injured 8, sources say",
-     "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show."
-    },
-    {
-     "outlet": "BBC World",
-     "headline": "Truck explosion in New York City injures eight people",
-     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
-    },
-    {
-     "outlet": "NewsNation",
-     "headline": "At least 8 injured after box truck explosion in NYC: Reports",
-     "summary": "Those injured have been taken to a nearby hospital, according to local reports."
-    },
-    {
-     "outlet": "Washington Times",
-     "headline": "Truck explodes in lower Manhattan",
-     "summary": ""
-    },
-    {
-     "outlet": "Daily Caller",
-     "headline": "Several Injured After Box Truck Apparently Explodes In Manhattan",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "A box truck explosion in New York City injures eight people",
-     "credit": "The Washington Post",
-     "hard_to_open": true
-    },
-    {
-     "title": "Box Truck Explosion in NYC Leaves 8 Injured",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Man charged in NYC truck explosion that injured 8, sources say",
-     "credit": "CBS News"
-    },
-    {
-     "title": "At least 8 injured after box truck explosion in NYC: Reports",
-     "credit": "NewsNation"
-    },
-    {
-     "title": "Truck explodes in lower Manhattan",
-     "credit": "Washington Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Several Injured After Box Truck Apparently Explodes In Manhattan",
-     "credit": "Daily Caller"
-    },
-    {
-     "title": "Truck explosion in New York City injures eight people",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Probe Underway As Eight Hurt After Box Truck Explodes in New York City’s East Village",
-     "credit": "Mediaite"
-    }
-   ]
-  },
-  {
-   "id": "24fcea27",
-   "title": "House Dems plot their first 25 votes back in power",
-   "credit": "Axios",
-   "reach": 3,
-   "section": "domestic",
-   "age": 5.8,
-   "coverage": [
-    {
-     "outlet": "Axios",
-     "headline": "House Dems plot their first 25 votes back in power",
-     "summary": "House Democrats on Friday unveiled a list of 25 bills and resolutions that will get priority status when the 120th Congress convenes Sunday. Why it matters: While some of the bills are bipartisan, others set up early showdowns between the new Democratic majority and the Trump administration on key i"
-    },
-    {
-     "outlet": "Daily Signal",
-     "headline": "House Democrats to Continue GOP-Initiated Probe Into Biden-Era Fentanyl Walking",
-     "summary": "Summary In 2027, House Democrats will continue an investigation into a Biden-era fentanyl walking controversy that hit New Mexico. Outgoing House Oversight Committee Chairman James Comer, R-Ky., launched a probe into an operation of the Drug Enforcement Administration and the Justice Department that"
-    },
-    {
-     "outlet": "Roll Call",
-     "headline": "House rules package reflects Democrats' priorities on oversight, legislation, conduct",
-     "summary": "Democrats also propose stricter sexual harassment, anti-corruption measures"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "House Dems plot their first 25 votes back in power",
-     "credit": "Axios"
-    },
-    {
-     "title": "House Democrats to Continue GOP-Initiated Probe Into Biden-Era Fentanyl Walking",
-     "credit": "Daily Signal"
-    },
-    {
-     "title": "House rules package reflects Democrats' priorities on oversight, legislation, conduct",
-     "credit": "Roll Call"
-    }
-   ]
-  },
-  {
-   "id": "cdc761de",
-   "title": "Vance calls US troops best in the world in first comments since new strikes",
+   "id": "0dae56f0",
+   "title": "Clint Eastwood was a star in front of the camera, and brilliant behind it",
    "credit": "Washington Examiner",
-   "reach": 3,
+   "reach": 4,
    "section": "domestic",
-   "age": 6.4,
+   "age": 1.4,
    "coverage": [
     {
      "outlet": "Washington Examiner",
-     "headline": "Vance calls US troops best in the world in first comments since new strikes",
-     "summary": "Vice President JD Vance hailed U.S. troops as the “best in the world” in his first comments since the United States and Israel renewed the intensive war against Iran. President Donald Trump was the first to announce the resumption of the intensive phase of the war, justifying it as a response to imm"
+     "headline": "Clint Eastwood was a star in front of the camera, and brilliant behind it",
+     "summary": "Thirty-four years ago, when Clint Eastwood won an Academy Award for directing his great Western Unforgiven, in addition to thanking numerous individuals in an appealingly shambling speech, he acknowledged three institutions: “the French film critics,” as he put it, the British Film Institute, and th"
     },
     {
-     "outlet": "Newsmax",
-     "headline": "JD Vance Tweets Support for Troops, Not Attack on Iran",
+     "outlet": "Spiked",
+     "headline": "Clint Eastwood: master of Hollywood",
      "summary": ""
     },
     {
-     "outlet": "The Hill",
-     "headline": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
-     "summary": "Vice President Vance wished goodwill on U.S. troops Friday as strikes resumed on Iran but stopped short of expressing support for the renewed military action. “God bless our troops. They’re the best in the world at what they do and their service is an inspiration to us all,” Vance wrote in an X post"
+     "outlet": "Engelsberg Ideas",
+     "headline": "Clint Eastwood’s greatest Western is the greatest of them all",
+     "summary": "From start to finish, ‘The Outlaw Josey Wales’ is a masterpiece on horseback – and once watched, it stays with you."
+    },
+    {
+     "outlet": "RealClearPolitics",
+     "headline": "Clint Eastwood, the Last Great American Antihero",
+     "summary": "Victor Davis Hanson, Daily Signal"
     }
    ],
    "headlines": [
     {
-     "title": "Vance calls US troops best in the world in first comments since new strikes",
+     "title": "Clint Eastwood was a star in front of the camera, and brilliant behind it",
      "credit": "Washington Examiner"
     },
     {
-     "title": "JD Vance Tweets Support for Troops, Not Attack on Iran",
+     "title": "Clint Eastwood: master of Hollywood",
+     "credit": "Spiked"
+    },
+    {
+     "title": "Clint Eastwood’s greatest Western is the greatest of them all",
+     "credit": "Engelsberg Ideas"
+    },
+    {
+     "title": "Clint Eastwood, the Last Great American Antihero",
+     "credit": "RealClearPolitics"
+    }
+   ]
+  },
+  {
+   "id": "69f9aee0",
+   "title": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+   "credit": "CBS News",
+   "reach": 3,
+   "section": "domestic",
+   "age": 9.4,
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "headline": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+     "summary": "Democratic lawmakers responded critically after President Trump announced that the U.S. launched a new wave of strikes against Iran with Israel on the first day of the new year. Retired Navy Vice Admiral Robert Murrett joins CBS News to discuss and Dov Lieber reports."
+    },
+    {
+     "outlet": "NewsNation",
+     "headline": "Republican lawmakers line up behind Trump's action against Iran",
+     "summary": "Congressional Republicans were quick to back President Trump's renewed military action against Iran on New Year's Day. Senate Majority Leader John Thune (R-S.D.) reiterated his support for trying to end the Islamic Republic's \"reign of terror\" in a Friday evening post to social platform X. “For near"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Republican lawmakers line up behind Trump’s action against Iran",
+     "summary": "Congressional Republicans were quick to back President Trump’s renewed military action against Iran on New Year’s Day. Senate Majority Leader John Thune (R-S.D.) reiterated his support for trying to end the Islamic Republic’s “reign of terror” in a Friday evening post to social platform X. “For near"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Republican lawmakers line up behind Trump's action against Iran",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "Republican lawmakers line up behind Trump’s action against Iran",
+     "credit": "The Hill"
+    }
+   ]
+  },
+  {
+   "id": "3573ce5a",
+   "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
+   "credit": "Euronews",
+   "reach": 18,
+   "section": "international",
+   "age": 2.3,
+   "coverage": [
+    {
+     "outlet": "Euronews",
+     "headline": "Cuba calls drones targeted in US strikes 'purely defensive'",
+     "summary": "Trump has warned that the US \"may go all the way\" in Cuba, suggesting a potential push to topple the island's government."
+    },
+    {
+     "outlet": "Irish Times",
+     "headline": "US intelligence agencies did not indicate imminent threat before strikes on Cuba",
+     "summary": "Cuba has been working with China and probably Russia to improve its drone programme, CIA report states"
+    },
+    {
+     "outlet": "Defense One",
+     "headline": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
+     "summary": "A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation."
+    },
+    {
+     "outlet": "Mediaite",
+     "headline": "Cuba Claims Drones Destroyed in U.S. Military Strike Were ‘Purely Defensive’",
+     "summary": "The Cuban official assured reporters Friday that the drones destroyed by the American military action \"could not in any way be offensive.\" The post Cuba Claims Drones Destroyed in U.S. Military Strike Were ‘Purely Defensive’ first appeared on Mediaite ."
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "Trump officials say China and possibly Russia are helping Cuba with drones",
+     "summary": "In a declassified letter, Trump officials say Cuba has been building up a drone program since at least 2019 while relying on components and support from China and possibly Russia. NBC News' Gabe Gutierrez has details on the report and what President Trump's potential plans may be moving forward."
+    },
+    {
+     "outlet": "UN News",
+     "headline": "Security Council LIVE: US attack on Cuba",
+     "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba."
+    },
+    {
+     "outlet": "NPR",
+     "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program."
+    },
+    {
+     "outlet": "The Washington Post",
+     "headline": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+     "summary": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress The Washington Post Inside the Cuban military drone facility hit by US airstrikes CNN Cuba shows strike damage as U.S. intelligence offers cautious assessment NPR U.S. intelligence chiefs warn of Cuba's growing drone capabili"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
+     "credit": "Euronews"
+    },
+    {
+     "title": "US intelligence agencies did not indicate imminent threat before strikes on Cuba",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
+     "credit": "Defense One"
+    },
+    {
+     "title": "US Intelligence Chiefs Cite Cuba Threat in Letter to Lawmakers",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "US intelligence says Cuba stepped up drone programme after Maduro's removal",
+     "credit": "MercoPress"
+    },
+    {
+     "title": "Trump’s Intelligence Officials Make the Case to Congress for Cuba Strikes",
+     "credit": "Washington Sun",
+     "hard_to_open": true
+    },
+    {
+     "title": "Cuba was developing drones as early as 2022, intelligence memo says",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "credit": "BBC World"
+    },
+    {
+     "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "credit": "NPR"
+    },
+    {
+     "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+     "credit": "PBS NewsHour"
+    },
+    {
+     "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
+     "credit": "Sky News World"
+    },
+    {
+     "title": "Security Council LIVE: US attack on Cuba",
+     "credit": "UN News"
+    },
+    {
+     "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
+     "credit": "NBC News"
+    },
+    {
+     "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+     "credit": "The Washington Post",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "9c6233ed",
+   "title": "US strikes in Iran: What is the 'Mother of All Bombs'?",
+   "credit": "Dawn",
+   "reach": 13,
+   "section": "international",
+   "age": 0.1,
+   "coverage": [
+    {
+     "outlet": "Dawn",
+     "headline": "US strikes in Iran: What is the 'Mother of All Bombs'?",
+     "summary": "The United States says it has used its biggest non-nuclear weapon, nicknamed the “Mother of All Bombs”, against Iran as it and Israel resume strikes against the Middle East nation . The GBU-43 Massive Ordnance Air Blast bomb was dropped on Islamic Revolutionary Guard Corps (IRGC) forces on an Irania"
+    },
+    {
+     "outlet": "France 24",
+     "headline": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+     "summary": "Weighing nearly 10 tonnes and capable of causing widespread destruction within a 150-metre radius, the GBU-43 is the largest non-nuclear bomb in the US arsenal. Developed in the early 2000s, the weapon was dropped on an Iranian island on Saturday, marking only its second use in combat after a 2017 s"
+    },
+    {
+     "outlet": "Fortune",
+     "headline": "U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’",
+     "summary": "Bombers flew from U.S. bases and dropped “big bombs, including a MOAB,” an official told CNN on Friday night."
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "U.S. Drops ‘Mother of All Bombs’ on Iran for First Time — Pickaxe Mountain Nuclear Site Reportedly Struck",
+     "summary": "The U.S. deployed the so-called “Mother of All Bombs” against Iran for the first time during its renewed military offensive against the Islamic Republic, CENTCOM confirmed. The post U.S. Drops ‘Mother of All Bombs’ on Iran for First Time — Pickaxe Mountain Nuclear Site Reportedly Struck appeared fir"
+    },
+    {
+     "outlet": "RedState",
+     "headline": "The Mullahs Meet Mama: US Unleashes 'Mother of All Bombs' on Iran",
+     "summary": "There are little bombs, bigger ones, huge ones — and then there’s the Mother of All Bombs, the MOAB. It’s not just a place in Utah."
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "US releases footage of 'mother of all bombs' strike on Iranian island",
+     "summary": "US Central Command released footage of a GBU-43 bomb, known as the \"mother of all bombs\", being dropped on an Iranian island it said was used by the Revolutionary Guards."
+    },
+    {
+     "outlet": "Bloomberg Politics",
+     "headline": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War",
+     "summary": "As part of its renewed campaign against Iran, US forces dropped a GBU-43/B MOAB bomb on a tiny Iranian island, resorting to one of just a few of the aging weapons left in the US arsenal that military experts say likely had little military effect."
+    },
+    {
+     "outlet": "Middle East Eye",
+     "headline": "US releases footage of 'Mother of All Bombs' dropped on Iran's Farsi Island",
+     "summary": "US releases footage of 'Mother of All Bombs' dropped on Iran's Farsi Island Submitted by MEE staff on Sat, 01/02/2027 - 09:26 The island, home to an Iranian naval installation, was reportedly targeted as Washington resumed its military campaign against Tehran Footage released by US Central Command ("
+    }
+   ],
+   "headlines": [
+    {
+     "title": "US strikes in Iran: What is the 'Mother of All Bombs'?",
+     "credit": "Dawn"
+    },
+    {
+     "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+     "credit": "France 24"
+    },
+    {
+     "title": "US Drops 'Mother of All Bombs' on Iran for First Time",
      "credit": "Newsmax",
      "hard_to_open": true
     },
     {
-     "title": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
+     "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+     "credit": "Axios"
+    },
+    {
+     "title": "US military drops ‘Mother of All Bombs’ for first time against Iran",
      "credit": "The Hill"
+    },
+    {
+     "title": "US using ‘mother of all bombs’ against Iran: US media",
+     "credit": "Arab News",
+     "hard_to_open": true
+    },
+    {
+     "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+     "credit": "Al Jazeera"
+    },
+    {
+     "title": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "The Mullahs Meet Mama: US Unleashes 'Mother of All Bombs' on Iran",
+     "credit": "RedState"
+    },
+    {
+     "title": "U.S. Drops ‘Mother of All Bombs’ on Iran for First Time — Pickaxe Mountain Nuclear Site Reportedly Struck",
+     "credit": "Breitbart"
+    },
+    {
+     "title": "U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’",
+     "credit": "Fortune",
+     "hard_to_open": true
+    },
+    {
+     "title": "US releases footage of 'mother of all bombs' strike on Iranian island",
+     "credit": "Euronews"
+    },
+    {
+     "title": "US releases footage of 'Mother of All Bombs' dropped on Iran's Farsi Island",
+     "credit": "Middle East Eye"
     }
    ]
   },
@@ -656,19 +880,19 @@
    "id": "34d8c27c",
    "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
    "credit": "Reuters",
-   "reach": 22,
+   "reach": 20,
    "section": "international",
-   "age": 0.9,
+   "age": 2.9,
    "coverage": [
     {
      "outlet": "Reuters",
      "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
-     "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency The Guardian Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran PBS Republicans Will Pay a Price for Trump’s Legacy Obsession Foreign"
+     "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters Trump’s wars could reshape US power for years Politico Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran PBS Lame duck? No such luck: brace for Donald Trump versus everyone The Times Strikes on Cuba and Iran"
     },
     {
-     "outlet": "Compact",
-     "headline": "Trump Doesn’t Get Cuba’s Regime",
-     "summary": "Unlike the personalist dictatorship of Nicolás Maduro, the legitimacy and integrity of the Cuban government is not based on the authority of one person."
+     "outlet": "The New Yorker",
+     "headline": "The Lawlessness of Trump’s Attack on Cuba",
+     "summary": "The President and his lieutenants, Marco Rubio and Pete Hegseth, are pursuing a new Manifest Destiny that seems destined to fail."
     },
     {
      "outlet": "Townhall",
@@ -681,6 +905,11 @@
      "summary": "Donald Trump’s second term is often called the moment Europe finally found its voice on the global stage. On Monday, most EU leaders tried to find reasons not to criticize Trump’s warmongering in Cuba."
     },
     {
+     "outlet": "The Guardian World",
+     "headline": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stag"
+    },
+    {
      "outlet": "The American Conservative",
      "headline": "Trump’s Cuba Strike Gets Cool Reaction From Latin American Conservatives",
      "summary": "Most right-wing governments in the region declined to endorse the attack. The post Trump’s Cuba Strike Gets Cool Reaction From Latin American Conservatives appeared first on The American Conservative ."
@@ -689,11 +918,6 @@
      "outlet": "Slate",
      "headline": "Trump Bombed Cuba on a Maybe. China and Russia Are Taking Notes.",
      "summary": "With no evidence of imminent danger, the U.S. undercuts its case against other aggressors. Taiwan should worry."
-    },
-    {
-     "outlet": "Vox",
-     "headline": "Trump bombed Cuba. What comes next?",
-     "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. I’m struggling to find metaphors that adequately convey the cartoonish military imbalance between the US and Cuba. It’s like David and Goliath, if Go"
     },
     {
      "outlet": "Japan Times",
@@ -708,10 +932,6 @@
      "hard_to_open": true
     },
     {
-     "title": "Trump Doesn’t Get Cuba’s Regime",
-     "credit": "Compact"
-    },
-    {
      "title": "The Lawlessness of Trump’s Attack on Cuba",
      "credit": "The New Yorker",
      "hard_to_open": true
@@ -721,12 +941,12 @@
      "credit": "Jacobin"
     },
     {
-     "title": "Americans Oppose Trump’s Cuba Strikes 2 to 1",
-     "credit": "Mother Jones"
+     "title": "Trump Doesn’t Get Cuba’s Regime",
+     "credit": "Compact"
     },
     {
-     "title": "Trump bombed Cuba. What comes next?",
-     "credit": "Vox"
+     "title": "Americans Oppose Trump’s Cuba Strikes 2 to 1",
+     "credit": "Mother Jones"
     },
     {
      "title": "Trump Collects Cuba Endorsements at Mar-a-Lago",
@@ -747,134 +967,25 @@
      "credit": "Responsible Statecraft"
     },
     {
-     "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
-     "credit": "CBC World"
-    },
-    {
      "title": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
      "credit": "The Intercept"
-    },
-    {
-     "title": "Regime Change in Cuba Just Got Harder",
-     "credit": "The Atlantic",
-     "hard_to_open": true
     },
     {
      "title": "Trump’s Cuba Fascination Started With Hotels Long Before Bombing",
      "credit": "Bloomberg Politics",
      "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "3573ce5a",
-   "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
-   "credit": "Euronews",
-   "reach": 19,
-   "section": "international",
-   "age": 0.3,
-   "coverage": [
-    {
-     "outlet": "Euronews",
-     "headline": "Cuba calls drones targeted in US strikes 'purely defensive'",
-     "summary": "Trump has warned that the US \"may go all the way\" in Cuba, suggesting a potential push to topple the island's government."
     },
     {
-     "outlet": "Irish Times",
-     "headline": "US intelligence agencies did not indicate imminent threat before strikes on Cuba",
-     "summary": "Cuba has been working with China and probably Russia to improve its drone programme, CIA report states"
+     "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "credit": "The Guardian World"
     },
     {
-     "outlet": "Defense One",
-     "headline": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
-     "summary": "A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation."
+     "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+     "credit": "CBC World"
     },
     {
-     "outlet": "Washington Examiner",
-     "headline": "US prepares for possible second round of Cuba strikes: Report",
-     "summary": "The White House is preparing for a second strike on Cuba and has begun moving offensive military weaponry into place, according to a report. U.S. officials said that President Donald Trump is still open to diplomacy with Cuba and hasn’t ruled out launching another round of strikes on the island, acc"
-    },
-    {
-     "outlet": "Financial Times",
-     "headline": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-     "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components"
-    },
-    {
-     "outlet": "UN News",
-     "headline": "Security Council LIVE: US attack on Cuba",
-     "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba."
-    },
-    {
-     "outlet": "NBC News",
-     "headline": "Trump officials say China and possibly Russia are helping Cuba with drones",
-     "summary": "In a declassified letter, Trump officials say Cuba has been building up a drone program since at least 2019 while relying on components and support from China and possibly Russia. NBC News' Gabe Gutierrez has details on the report and what President Trump's potential plans may be moving forward."
-    },
-    {
-     "outlet": "NPR",
-     "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-     "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
-     "credit": "Euronews"
-    },
-    {
-     "title": "US intelligence agencies did not indicate imminent threat before strikes on Cuba",
-     "credit": "Irish Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "US Intelligence Chiefs Cite Cuba Threat in Letter to Lawmakers",
-     "credit": "Bloomberg Politics",
-     "hard_to_open": true
-    },
-    {
-     "title": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
-     "credit": "Defense One"
-    },
-    {
-     "title": "Trump’s Intelligence Officials Make the Case to Congress for Cuba Strikes",
-     "credit": "Washington Sun",
-     "hard_to_open": true
-    },
-    {
-     "title": "US intelligence says Cuba stepped up drone programme after Maduro's removal",
-     "credit": "MercoPress"
-    },
-    {
-     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Cuba was developing drones as early as 2022, intelligence memo says",
-     "credit": "NewsNation"
-    },
-    {
-     "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-     "credit": "NPR"
-    },
-    {
-     "title": "US prepares for possible second round of Cuba strikes: Report",
-     "credit": "Washington Examiner"
-    },
-    {
-     "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Security Council LIVE: US attack on Cuba",
-     "credit": "UN News"
-    },
-    {
-     "title": "U.S. Reportedly ‘Moving’ Military Equipment for Potential Round Two of Strikes on Cuba",
-     "credit": "Mediaite"
+     "title": "President Donald Trump launches overnight ‘precision strike’ on Cuba",
+     "credit": "Roll Call"
     }
    ]
   },
@@ -882,9 +993,9 @@
    "id": "de4bc262",
    "title": "Russia kills 3, injures over 20 in Ukraine over past day despite New Year's ceasefire",
    "credit": "Kyiv Independent",
-   "reach": 12,
+   "reach": 11,
    "section": "international",
-   "age": 1.5,
+   "age": 3.5,
    "coverage": [
     {
      "outlet": "Kyiv Independent",
@@ -942,21 +1053,17 @@
      "credit": "Brussels Signal"
     },
     {
-     "title": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire",
-     "credit": "Moscow Times",
-     "hard_to_open": true
+     "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire",
+     "credit": "Euronews"
     },
     {
      "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
      "credit": "Sky News World"
     },
     {
-     "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire",
-     "credit": "Euronews"
-    },
-    {
-     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-     "credit": "France 24"
+     "title": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire",
+     "credit": "Moscow Times",
+     "hard_to_open": true
     },
     {
      "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
@@ -968,129 +1075,105 @@
      "credit": "BBC World"
     },
     {
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "credit": "CBC World"
-    },
-    {
      "title": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
      "credit": "Meduza"
+    },
+    {
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "credit": "CBC World"
     }
    ]
   },
   {
-   "id": "fa359b2d",
-   "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
-   "credit": "South China Morning Post",
-   "reach": 9,
+   "id": "b3683976",
+   "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+   "credit": "Reuters",
+   "reach": 6,
    "section": "international",
-   "age": 3.6,
+   "age": 0.9,
    "coverage": [
     {
-     "outlet": "South China Morning Post",
-     "headline": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
-     "summary": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Palestinians in the enclave and one of the deadliest days since Israel’s new government was sworn in last month. Among thos"
+     "outlet": "Reuters",
+     "headline": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+     "summary": ""
     },
     {
-     "outlet": "Le Monde",
-     "headline": "Israeli strikes in Gaza kill 18, including two children",
-     "summary": "The Israeli military said it carried out two strikes against 'terrorists,' without providing details."
+     "outlet": "Al Jazeera",
+     "headline": "New wave of US-Iran strikes disrupts air travel across Middle East",
+     "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region."
     },
     {
-     "outlet": "BBC World",
-     "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+     "outlet": "New York Post",
+     "headline": "Iran war throws NYC air travel into chaos as JFK flights canceled, Newark jet forced to turn around over Atlantic",
+     "summary": "The disruptions come nearly 10 months after an Iranian drone struck a fuel tank at Dubai International Airport, temporarily bringing flights to a halt."
     },
     {
-     "outlet": "Euronews",
-     "headline": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
-     "summary": "New Year’s Day marked the most deadly day in Gaza since PM Gadi Eisenkot succeeded Benjamin Netanyahu. His coalition, backed by Israel’s Arab-led Joint List party, has vowed to hold officials, who ran on a ticket of ending violence in the enclave, to account."
+     "outlet": "CNBC",
+     "headline": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+     "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman."
     },
     {
-     "outlet": "Zero Hedge",
-     "headline": "Israel's Military Unleashes Huge First Strikes Of New Year, Killing 20 In Gaza",
-     "summary": "Israel's Military Unleashes Huge First Strikes Of New Year, Killing 20 In Gaza Israel's military has kicked off 2027 with a series of fresh airstrikes on Gaza, and the death toll has been climbing on Friday. \"Hamas-linked health officials in Gaza have updated the death toll from today’s Israelis str"
+     "outlet": "Dawn",
+     "headline": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
+     "summary": "Pakistan International Airlines (PIA) said on Saturday that it had decided to temporarily suspend all flight operations to the United Arab Emirates (UAE) and Saudi Arabia’s Dammam and Riyadh. In a statement, a spokesperson for the airline said that the decision was taken due to “airspace restriction"
     },
     {
-     "outlet": "Irish Times",
-     "headline": "Israeli strikes kill 18 in Gaza, the highest daily toll under new prime minister Gadi Eisenkot",
-     "summary": "Local authorities say those killed include a medic and members of his family, among them a woman and two children"
-    },
-    {
-     "outlet": "CBC World",
-     "headline": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
-     "summary": "Israeli strikes in Gaza killed at least 20 people on Friday, Palestinian officials said, the highest single-day death toll in the devastated territory since Gadi Eisenkot replaced Benjamin Netanyahu as Israeli prime minister more than three weeks ago."
-    },
-    {
-     "outlet": "AP News",
-     "headline": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-     "summary": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News Israeli strikes in Gaza kill at least 20 Palestinians The Guardian Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say BBC 20 Palestinians said killed by IDF strikes in Gaza, including at least t"
+     "outlet": "Arab News",
+     "headline": "Regional airlines adjust flight schedules amid US-Israel war on Iran",
+     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
-     "credit": "South China Morning Post",
+     "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+     "credit": "Reuters",
      "hard_to_open": true
     },
     {
-     "title": "Israeli strikes in Gaza kill 18, including two children",
-     "credit": "Le Monde",
+     "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+     "credit": "Al Jazeera"
+    },
+    {
+     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+     "credit": "CNBC"
+    },
+    {
+     "title": "Regional airlines adjust flight schedules amid US-Israel war on Iran",
+     "credit": "Arab News",
      "hard_to_open": true
     },
     {
-     "title": "Family killed as Israeli strikes on Gaza continue",
-     "credit": "DW"
+     "title": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
+     "credit": "Dawn"
     },
     {
-     "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-     "credit": "BBC World"
-    },
-    {
-     "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
-     "credit": "Euronews"
-    },
-    {
-     "title": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
-     "credit": "CBC World"
-    },
-    {
-     "title": "Israeli strikes kill 18 in Gaza, the highest daily toll under new prime minister Gadi Eisenkot",
-     "credit": "Irish Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Israel's Military Unleashes Huge First Strikes Of New Year, Killing 20 In Gaza",
-     "credit": "Zero Hedge"
+     "title": "Iran war throws NYC air travel into chaos as JFK flights canceled, Newark jet forced to turn around over Atlantic",
+     "credit": "New York Post"
     }
    ]
   },
   {
-   "id": "af9c1a3d",
-   "title": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces",
-   "credit": "Middle East Eye",
+   "id": "d8309967",
+   "title": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
+   "credit": "Euronews",
    "reach": 5,
    "section": "international",
-   "age": 3.3,
+   "age": 0.2,
    "coverage": [
     {
-     "outlet": "Middle East Eye",
-     "headline": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces",
-     "summary": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces Three Iraqi soldiers were killed and 14 wounded in three airstrikes on an army site in the Rutba district, Iraq’s Defence Ministry said. Separately, the Popular Mobilisation Forces (PMF) said 10 of its fighters were kil"
-    },
-    {
-     "outlet": "Reuters",
-     "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
-     "summary": ""
+     "outlet": "Euronews",
+     "headline": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
+     "summary": "On Saturday 2 January 2027, rescue workers cleared rubble from damaged buildings and a destroyed Shia religious centre in Karbala following strikes amid renewed US-Israeli attacks on Iran. Across Iraq, strikes killed at least 28 people and wounded around 120, Iraqi authorities said."
     },
     {
      "outlet": "Al-Monitor",
      "headline": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
      "summary": "Jan 2 (Reuters) - At least 10 people were killed and another 10 wounded in strikes on Iraq's Popular Mobilisation Forces early on Saturday, the PMF said, after the US and Israel launched fresh attacks on Iran. The PMF, an umbrella grouping of armed factions that forms part of Iraq's state security a"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "headline": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces",
+     "summary": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces Three Iraqi soldiers were killed and 14 wounded in three airstrikes on an army site in the Rutba district, Iraq’s Defence Ministry said. Separately, the Popular Mobilisation Forces (PMF) said 10 of its fighters were kil"
     },
     {
      "outlet": "Times of Israel",
@@ -1105,13 +1188,12 @@
    ],
    "headlines": [
     {
-     "title": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces",
-     "credit": "Middle East Eye"
+     "title": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
+     "credit": "Euronews"
     },
     {
      "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
-     "credit": "Reuters",
-     "hard_to_open": true
+     "credit": "Al-Monitor"
     },
     {
      "title": "At least five killed in strikes on Iraq’s Popular Mobilization Forces",
@@ -1122,115 +1204,50 @@
      "title": "At least 10 killed in strikes on Iraq’s Iran-backed militia",
      "credit": "Times of Israel",
      "hard_to_open": true
+    },
+    {
+     "title": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces",
+     "credit": "Middle East Eye"
     }
    ]
   },
   {
-   "id": "4147358e",
-   "title": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
-   "credit": "CBS News",
-   "reach": 7,
-   "section": "international",
-   "age": 12.3,
-   "coverage": [
-    {
-     "outlet": "CBS News",
-     "headline": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
-     "summary": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years CBS News Opinion | Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them? The New York Times Trump signs law banning Chinese cars from US for 15 years CNN China vows countermeasures over US law bannin"
-    },
-    {
-     "outlet": "Hong Kong Free Press",
-     "headline": "Trump signs bill banning Chinese car sales in US for 15 years",
-     "summary": "President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, US lawmakers said, drawing strong criticism from Beijing on Thursday. The legislation is the latest move by Washington to restrict Chinese technology and products over nati"
-    },
-    {
-     "outlet": "Brussels Signal",
-     "headline": "China voices ‘strong dissatisfaction’ over US ban on Chinese cars",
-     "summary": "Beijing's protest comes a week after both governments extended their trade truce and leaves the European Union as the main Western market still open to Chinese carmakers. Source"
-    },
-    {
-     "outlet": "Daily Signal",
-     "headline": "Moreno Bill Cracking Down on Chinese Influence for Auto Industry Now the Law of the Land",
-     "summary": "Summary In the final days before the 120th Congress begins, President Donald Trump signed the Connected Vehicle Security Act, a bill sponsored by Sen. Bernie Moreno, R-Ohio. The bill passed the Senate by unanimous consent and the House by a 405-7 vote before making its way to the president’s desk ea"
-    },
-    {
-     "outlet": "The Guardian World",
-     "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
-     "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security conc"
-    },
-    {
-     "outlet": "Slashdot",
-     "headline": "Trump Signs 16-Year Ban On Chinese Vehicles",
-     "summary": "President Trump signed a bipartisan bill on Wednesday that bans Chinese cars through at least 2042. The Hill reports: The Connected Vehicle Security Act of 2026 passed Congress with bipartisan support earlier this month. It bans the import, manufacture and sale of vehicles linked to China, Russia, I"
-    },
-    {
-     "outlet": "AP News",
-     "headline": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
-     "credit": "CBS News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Trump signs bill banning Chinese car sales in US for 15 years",
-     "credit": "Hong Kong Free Press"
-    },
-    {
-     "title": "Trump Signs 16-Year Ban On Chinese Vehicles",
-     "credit": "Slashdot"
-    },
-    {
-     "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-     "credit": "The Guardian World"
-    },
-    {
-     "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-     "credit": "AP News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Moreno Bill Cracking Down on Chinese Influence for Auto Industry Now the Law of the Land",
-     "credit": "Daily Signal"
-    },
-    {
-     "title": "China voices ‘strong dissatisfaction’ over US ban on Chinese cars",
-     "credit": "Brussels Signal"
-    }
-   ]
-  },
-  {
-   "id": "88e2b5fe",
-   "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+   "id": "ed2cbbf0",
+   "title": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
    "credit": "South China Morning Post",
-   "reach": 2,
+   "reach": 3,
    "section": "tech",
-   "age": 3.9,
+   "age": 6.2,
    "coverage": [
     {
      "outlet": "South China Morning Post",
-     "headline": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
-     "summary": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. West Texas Intermediate crude futures surged nearly 8 per cent in wee"
+     "headline": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
+     "summary": "For years, China’s robotics industry has wondered when its “ChatGPT moment” would arrive – the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and generates economic value, similar to what OpenAI’s flagship AI chatbot did in late 2022. I"
     },
     {
-     "outlet": "MarketWatch",
-     "headline": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-     "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday."
+     "outlet": "Dan Wang",
+     "headline": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more",
+     "summary": "Dan Wang : Tech analyst Dan Wang reflects on becoming “illegible” to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more — I've begun to ask my friends what they think AI knows about them. Do the models know as much as a government official, a coworker"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+     "summary": "The Guardian : China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing"
     }
    ],
    "headlines": [
     {
-     "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+     "title": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
      "credit": "South China Morning Post",
      "hard_to_open": true
     },
     {
-     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-     "credit": "MarketWatch",
-     "hard_to_open": true
+     "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more",
+     "credit": "Dan Wang"
+    },
+    {
+     "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+     "credit": "The Guardian"
     }
    ]
   },
@@ -1240,7 +1257,7 @@
    "credit": "Euronews",
    "reach": 2,
    "section": "tech",
-   "age": 4.2,
+   "age": 6.2,
    "coverage": [
     {
      "outlet": "Euronews",
@@ -1265,23 +1282,66 @@
    ]
   },
   {
-   "id": "e8b62d99",
-   "title": "New Zealand dairy land leased for solar project; annual rent nears NZ$397k",
-   "credit": "Times of India",
+   "id": "2e548919",
+   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+   "credit": "TechCrunch",
+   "reach": 1,
+   "section": "tech",
+   "age": 44.2,
+   "coverage": [
+    {
+     "outlet": "TechCrunch",
+     "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
+     "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+     "credit": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "id": "6fadd5c7",
+   "title": "Exoskeletons Are Coming for Your Knees",
+   "credit": "Wired",
    "reach": 1,
    "section": "tech",
    "age": 0.7,
    "coverage": [
     {
-     "outlet": "Times of India",
-     "headline": "New Zealand dairy land leased for solar project; annual rent nears NZ$397k",
-     "summary": "A 90.69-hectare dairy property near Pahiatua is generating NZ$396,855 a year through a solar developer’s ground lease. Starting in May 2025 and running to 2060, the agreement includes three optional five-year renewals. The landowner retains ownership, while the developer owns the infrastructure and "
+     "outlet": "Wired",
+     "headline": "Exoskeletons Are Coming for Your Knees",
+     "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski."
     }
    ],
    "headlines": [
     {
-     "title": "New Zealand dairy land leased for solar project; annual rent nears NZ$397k",
-     "credit": "Times of India"
+     "title": "Exoskeletons Are Coming for Your Knees",
+     "credit": "Wired",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "0664479e",
+   "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+   "credit": "The Register",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.9,
+   "coverage": [
+    {
+     "outlet": "The Register",
+     "headline": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+     "summary": "Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+     "credit": "The Register"
     }
    ]
   },
@@ -1291,7 +1351,7 @@
    "credit": "Engadget",
    "reach": 3,
    "section": "tech",
-   "age": 11.6,
+   "age": 13.6,
    "coverage": [
     {
      "outlet": "Engadget",
@@ -1325,75 +1385,24 @@
    ]
   },
   {
-   "id": "7e9209f6",
-   "title": "Stewart Brand, RIP",
-   "credit": "Marginal Revolution",
-   "reach": 2,
-   "section": "tech",
-   "age": 7.3,
-   "coverage": [
-    {
-     "outlet": "Marginal Revolution",
-     "headline": "Stewart Brand, RIP",
-     "summary": "Here is the NYT obituary. Here is my earlier CWT with the great Stewart Brand. The post Stewart Brand, RIP appeared first on Marginal REVOLUTION ."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Stewart Brand, RIP",
-     "credit": "Marginal Revolution"
-    }
-   ]
-  },
-  {
-   "id": "d5464d4f",
-   "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data",
-   "credit": "Financial Times",
+   "id": "4f801624",
+   "title": "The job seekers outsourcing some of their networking",
+   "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
-   "age": 4.2,
+   "age": 1.6,
    "coverage": [
     {
-     "outlet": "Financial Times",
-     "headline": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data",
-     "summary": "Barbara Moens / Financial Times : EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data — The European Commission is planning a review of the bloc's legislation to ensure publishers, musicians and"
+     "outlet": "Business Insider",
+     "headline": "The job seekers outsourcing some of their networking",
+     "summary": "Job seekers share how they turned other people's connections into job leads, interviews, and offers."
     }
    ],
    "headlines": [
     {
-     "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data",
-     "credit": "Financial Times",
+     "title": "The job seekers outsourcing some of their networking",
+     "credit": "Business Insider",
      "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "bea238d3",
-   "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
-   "credit": "Phys.org",
-   "reach": 2,
-   "section": "tech",
-   "age": 15.2,
-   "coverage": [
-    {
-     "outlet": "Phys.org",
-     "headline": "Common bacteria can mess with the timing of biological clocks, new study finds",
-     "summary": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances, reports that soluble bacterial components directly alter circadian rhythms, s"
-    },
-    {
-     "outlet": "Ars Technica",
-     "headline": "Bacterial debris can reset cells' internal clocks",
-     "summary": "Different cells respond differently, and we don't know what mediates the effect."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
-     "credit": "Phys.org"
-    },
-    {
-     "title": "Bacterial debris can reset cells' internal clocks",
-     "credit": "Ars Technica"
     }
    ]
   },
@@ -1403,7 +1412,7 @@
    "credit": "National Catholic Register",
    "reach": 4,
    "section": "culture",
-   "age": 10.4,
+   "age": 12.4,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1448,7 +1457,7 @@
    "credit": "Africanews",
    "reach": 4,
    "section": "culture",
-   "age": 16.3,
+   "age": 18.3,
    "coverage": [
     {
      "outlet": "Africanews",
@@ -1487,50 +1496,104 @@
    ]
   },
   {
-   "id": "10b1801a",
-   "title": "Poland condemns killings of Christians in Nigeria and Mozambique",
-   "credit": "Notes from Poland",
-   "reach": 4,
+   "id": "3abd8fd9",
+   "title": "The Lonely Bureaucrat",
+   "credit": "The New Yorker",
+   "reach": 1,
    "section": "culture",
-   "age": 16.3,
+   "age": 1.2,
    "coverage": [
     {
-     "outlet": "Notes from Poland",
-     "headline": "Poland condemns killings of Christians in Nigeria and Mozambique",
-     "summary": "Dozens were killed in recent attacks in the two countries, including many reportedly beheaded in Mozambique."
-    },
-    {
-     "outlet": "National Catholic Register",
-     "headline": "State Department Condemns ‘Devastating Murder’ of More Than 30 Christians in Mozambique",
-     "summary": "The brutal attack occurred on Dec. 20 in Niassa province in the northern region of the country."
-    },
-    {
-     "outlet": "America Magazine",
-     "headline": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas",
-     "summary": "Mozambican Bishop António Juliasse of Pemba, pictured in a 2024 photo, recounted a Dec. 27, 2026, attack on Christians in the nearby Diocese of Lichinga, in which approximately 50 men were abducted and over half of those later found beheaded. \" data-large-file=\"https://i0.wp.com/www.americamagazine."
-    },
-    {
-     "outlet": "Catholic News Agency",
-     "headline": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded",
-     "summary": "Mozambique, the U.S., and the U.N. have condemned the terrorist attack. Religious freedom advocates warn of the rising Islamist insurgency in the northern part of the country."
+     "outlet": "The New Yorker",
+     "headline": "The Lonely Bureaucrat",
+     "summary": "The Dutch photographer Jan Banning’s classic book “Bureaucratics,” recently expanded and reissued, portrays the comedy and the tragedy of government work."
     }
    ],
    "headlines": [
     {
-     "title": "Poland condemns killings of Christians in Nigeria and Mozambique",
-     "credit": "Notes from Poland"
+     "title": "The Lonely Bureaucrat",
+     "credit": "The New Yorker",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "44dccac4",
+   "title": "How to watch BYU’s Big 12 opener against Arizona State",
+   "credit": "Deseret News",
+   "reach": 5,
+   "section": "culture",
+   "age": 1.2,
+   "coverage": [
+    {
+     "outlet": "Deseret News",
+     "headline": "How to watch BYU’s Big 12 opener against Arizona State",
+     "summary": "BYU (11-3) at Arizona State (11-3) Tip: Saturday, 8 p.m. MST Venue: Desert Financial Arena (Tempe, Arizona) TV: ESPN2 Streaming: espn.com/live Radio: KSL 1160 AM / 102.7 FM / BYU Radio Sirius XM 166 Series: BYU leads, 31-22 (most recent meeting: 2026) The trends For BYU: No. 27 in KenPom, No. 27 in "
     },
     {
-     "title": "State Department Condemns ‘Devastating Murder’ of More Than 30 Christians in Mozambique",
-     "credit": "National Catholic Register"
+     "outlet": "Rolling Stone",
+     "headline": "Peach Bowl Livestream: How to Watch BYU vs. Georgia Game for Free Online",
+     "summary": "The No. 8 BYU Cougars look to continue a historic first CFP run, but they’ll need to get through the No. 1 Georgia Bulldogs"
     },
     {
-     "title": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded",
+     "outlet": "Fox News",
+     "headline": "Georgia didn’t even need to be perfect to crush BYU’s playoff dreams, and that should terrify everyone left",
+     "summary": "The Georgia Bulldogs overcame turnovers and a Gunner Stockton interception to smother BYU in Atlanta, with Kirby Smart's team now eyeing a Miami semifinal."
+    },
+    {
+     "outlet": "ESPN",
+     "headline": "Georgia defense dominates Bear Bachmeier, BYU to reach CFP semifinals",
+     "summary": ""
+    },
+    {
+     "outlet": "The Hollywood Reporter",
+     "headline": "Peach Bowl Livestream: Where To Watch Georgia Bulldogs vs. BYU Cougars Game Online",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "How to watch BYU’s Big 12 opener against Arizona State",
+     "credit": "Deseret News"
+    },
+    {
+     "title": "Peach Bowl Livestream: How to Watch BYU vs. Georgia Game for Free Online",
+     "credit": "Rolling Stone",
+     "hard_to_open": true
+    },
+    {
+     "title": "Peach Bowl Livestream: Where To Watch Georgia Bulldogs vs. BYU Cougars Game Online",
+     "credit": "The Hollywood Reporter"
+    },
+    {
+     "title": "Georgia defense dominates Bear Bachmeier, BYU to reach CFP semifinals",
+     "credit": "ESPN",
+     "hard_to_open": true
+    },
+    {
+     "title": "Georgia didn’t even need to be perfect to crush BYU’s playoff dreams, and that should terrify everyone left",
+     "credit": "Fox News"
+    }
+   ]
+  },
+  {
+   "id": "dc0ae39e",
+   "title": "As 2027 begins, 10 words of wisdom from Pope Leo XIV about AI",
+   "credit": "Catholic News Agency",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.2,
+   "coverage": [
+    {
+     "outlet": "Catholic News Agency",
+     "headline": "As 2027 begins, 10 words of wisdom from Pope Leo XIV about AI",
+     "summary": "The pope’s guidance about how to live in the age of articificial intelligence can offer the world assistance at the dawn of a new year."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "As 2027 begins, 10 words of wisdom from Pope Leo XIV about AI",
      "credit": "Catholic News Agency"
-    },
-    {
-     "title": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas",
-     "credit": "America Magazine"
     }
    ]
   },
@@ -1540,7 +1603,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 20.4,
+   "age": 22.4,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1561,123 +1624,71 @@
    ]
   },
   {
-   "id": "d60967f3",
-   "title": "Los Lobos co-founder Louie Perez dead at 73",
-   "credit": "Le Monde",
-   "reach": 6,
+   "id": "10b1801a",
+   "title": "Poland condemns killings of Christians in Nigeria and Mozambique",
+   "credit": "Notes from Poland",
+   "reach": 3,
    "section": "culture",
-   "age": 10.9,
+   "age": 18.3,
    "coverage": [
     {
-     "outlet": "Le Monde",
-     "headline": "Los Lobos co-founder Louie Perez dead at 73",
-     "summary": "Perez was one of the band's main songwriters. Los Lobos are best known for 'La Bamba,' a version of a Mexican folk song, which topped charts in the late 1980s and earned the band international stardom."
+     "outlet": "Notes from Poland",
+     "headline": "Poland condemns killings of Christians in Nigeria and Mozambique",
+     "summary": "Dozens were killed in recent attacks in the two countries, including many reportedly beheaded in Mozambique."
     },
     {
-     "outlet": "Vulture",
-     "headline": "Louie Pérez, Founding Member of Los Lobos, Dies at 73",
-     "summary": "The band’s cover of “La Bamba” topped the Hot 100 for three weeks."
+     "outlet": "America Magazine",
+     "headline": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas",
+     "summary": "Mozambican Bishop António Juliasse of Pemba, pictured in a 2024 photo, recounted a Dec. 27, 2026, attack on Christians in the nearby Diocese of Lichinga, in which approximately 50 men were abducted and over half of those later found beheaded. \" data-large-file=\"https://i0.wp.com/www.americamagazine."
     },
     {
-     "outlet": "Rolling Stone",
-     "headline": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
-     "summary": "The musician co-founded the popular Latin group, who released 17 albums, in Los Angeles in 1973"
+     "outlet": "Catholic News Agency",
+     "headline": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded",
+     "summary": "Mozambique, the U.S., and the U.N. have condemned the terrorist attack. Religious freedom advocates warn of the rising Islamist insurgency in the northern part of the country."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Poland condemns killings of Christians in Nigeria and Mozambique",
+     "credit": "Notes from Poland"
     },
     {
-     "outlet": "PBS NewsHour",
-     "headline": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
-     "summary": "Louie Pérez, a founding member of the Grammy-winning Chicano rockers Los Lobos, whose songwriting, drumming and guitar work helped lead the band's rise from East Los Angeles to international acclaim, has died at age 73."
+     "title": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas",
+     "credit": "America Magazine"
     },
     {
-     "outlet": "Pitchfork",
-     "headline": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
-     "summary": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo"
+     "title": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded",
+     "credit": "Catholic News Agency"
+    }
+   ]
+  },
+  {
+   "id": "aabe8619",
+   "title": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
+   "credit": "The Hill",
+   "reach": 2,
+   "section": "domestic",
+   "age": 1.2,
+   "coverage": [
+    {
+     "outlet": "The Hill",
+     "headline": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
+     "summary": "As Democrats prepare to take control of Congress next week, they face an approaching debt ceiling fight that highlights how both parties have failed to tackle America’s ballooning deficit. The looming fiscal cliff adds another item to lawmakers’ lengthy to-do list and puts the spotlight on the natio"
     },
     {
-     "outlet": "Washington Times",
-     "headline": "Louie Perez, founding member of Los Lobos, dead at 73",
+     "outlet": "Roll Call",
+     "headline": "Senate Democrats make history with Appropriations, Finance picks",
      "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Los Lobos co-founder Louie Perez dead at 73",
-     "credit": "Le Monde",
-     "hard_to_open": true
+     "title": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
+     "credit": "The Hill"
     },
     {
-     "title": "Louie Pérez, Founding Member of Los Lobos, Dies at 73",
-     "credit": "Vulture",
-     "hard_to_open": true
-    },
-    {
-     "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
-     "credit": "Pitchfork"
-    },
-    {
-     "title": "Louie Perez, founding member of Los Lobos, dead at 73",
-     "credit": "Washington Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
-     "credit": "Rolling Stone",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "47bc7f51",
-   "title": "The Inconvenient Truths About British Landscape",
-   "credit": "Hyperallergic",
-   "reach": 1,
-   "section": "culture",
-   "age": 16.7,
-   "coverage": [
-    {
-     "outlet": "Hyperallergic",
-     "headline": "The Inconvenient Truths About British Landscape",
-     "summary": "A new exhibition at the Yale Center for British Art trades pastoral views for the grim realities of empire and industrialization."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "The Inconvenient Truths About British Landscape",
-     "credit": "Hyperallergic"
-    }
-   ]
-  },
-  {
-   "id": "ecfeb549",
-   "title": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
-   "credit": "Catholic News Agency",
-   "reach": 2,
-   "section": "culture",
-   "age": 25.2,
-   "coverage": [
-    {
-     "outlet": "Catholic News Agency",
-     "headline": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
-     "summary": "Just as was the case on Dec. 25, Catholics may eat meat on Friday, Jan. 1, 2027, with no need to substitute another penitential practice."
-    },
-    {
-     "outlet": "America Magazine",
-     "headline": "On the Solemnity of Mary, the Holy Mother of God, we recall how Christ conquered time",
-     "summary": "How better to claim the coming year for the Lord than to ponder the beginning of it all? The post On the Solemnity of Mary, the Holy Mother of God, we recall how Christ conquered time appeared first on America Magazine ."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
-     "credit": "Catholic News Agency"
-    },
-    {
-     "title": "On the Solemnity of Mary, the Holy Mother of God, we recall how Christ conquered time",
-     "credit": "America Magazine"
+     "title": "Senate Democrats make history with Appropriations, Finance picks",
+     "credit": "Roll Call"
     }
    ]
   },
@@ -1687,7 +1698,7 @@
    "credit": "Axios",
    "reach": 2,
    "section": "domestic",
-   "age": 21.8,
+   "age": 23.8,
    "coverage": [
     {
      "outlet": "Axios",
@@ -1717,7 +1728,7 @@
    "credit": "Breitbart",
    "reach": 3,
    "section": "domestic",
-   "age": 6.1,
+   "age": 8.1,
    "coverage": [
     {
      "outlet": "Breitbart",
@@ -1756,7 +1767,7 @@
    "credit": "AP News",
    "reach": 2,
    "section": "domestic",
-   "age": 10.1,
+   "age": 12.1,
    "coverage": [
     {
      "outlet": "AP News",
@@ -1782,100 +1793,124 @@
    ]
   },
   {
-   "id": "d8606a93",
-   "title": "What you’ll gain and lose under 2027 student loan rules",
-   "credit": "Washington Post",
+   "id": "e40f3230",
+   "title": "Schumer: Trump Thinks He Can 'Bomb His Way Out' of War with Iran amid Strikes on Islamic Republic",
+   "credit": "Breitbart",
    "reach": 2,
    "section": "domestic",
-   "age": 23.2,
+   "age": 10.8,
    "coverage": [
     {
-     "outlet": "Washington Post",
-     "headline": "What you’ll gain and lose under 2027 student loan rules",
-     "summary": "Loan forbearance and rehabilitation benefits will change while garnishments are expected to restart."
+     "outlet": "Breitbart",
+     "headline": "Schumer: Trump Thinks He Can 'Bomb His Way Out' of War with Iran amid Strikes on Islamic Republic",
+     "summary": "Incoming Senate Majority Leader Chuck Schumer (D-NY) said Friday that Democrats will \"rein\" in President Donald Trump after the United States and Israel launched military strikes on Iran, his comments coming less than 48 hours before his party will assume control of Congress. The post Schumer: Trump"
     },
     {
-     "outlet": "CNBC",
-     "headline": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-     "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match."
+     "outlet": "The Hill",
+     "headline": "Jeffries, Schumer vow to end ‘reckless’ war after renewed Iran strikes",
+     "summary": "The incoming Democratic leaders of the 120th Congress swiftly decried the U.S.’s New Year’s Day attacks on Iran and vowed to use their upcoming legislative majority to curtail these military operations. Speaker-designate Hakeem Jeffries (D-N.Y.) said the House will vote to advance a war powers resol"
     }
    ],
    "headlines": [
     {
-     "title": "What you’ll gain and lose under 2027 student loan rules",
-     "credit": "Washington Post",
-     "hard_to_open": true
+     "title": "Schumer: Trump Thinks He Can 'Bomb His Way Out' of War with Iran amid Strikes on Islamic Republic",
+     "credit": "Breitbart"
     },
     {
-     "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-     "credit": "CNBC"
+     "title": "Jeffries, Schumer vow to end ‘reckless’ war after renewed Iran strikes",
+     "credit": "The Hill"
     }
    ]
   },
   {
-   "id": "f31df053",
-   "title": "Newsom opts California into federal school choice program dividing Democrats",
-   "credit": "PBS NewsHour",
-   "reach": 2,
-   "section": "domestic",
-   "age": 12.6,
-   "coverage": [
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "Newsom opts California into federal school choice program dividing Democrats",
-     "summary": "The Federal Scholarship Tax Credit is set to launch New Year's Day, establishing a taxpayer-funded incentive for families to choose private school or homeschooling in participating states."
-    },
-    {
-     "outlet": "Daily Caller",
-     "headline": "Newsom Opts Into Trump School Choice Program Just Hours Before Deadline",
-     "summary": "‘If California stays out, those dollars go to students in other states’"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Newsom opts California into federal school choice program dividing Democrats",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Newsom Opts Into Trump School Choice Program Just Hours Before Deadline",
-     "credit": "Daily Caller"
-    }
-   ]
-  },
-  {
-   "id": "489f332c",
-   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "credit": "Reuters",
+   "id": "e461e920",
+   "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+   "credit": "France 24",
    "reach": 4,
    "section": "international",
    "age": 1.6,
    "coverage": [
     {
-     "outlet": "Reuters",
-     "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+     "outlet": "France 24",
+     "headline": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
      "summary": ""
     },
     {
-     "outlet": "Politico",
-     "headline": "Oil prices set to rise on renewed Iran strikes, analysts say",
-     "summary": "Oil prices set to rise on renewed Iran strikes, analysts say Politico Trump, Israeli PM secretly agreed on Iran strikes at Mar-a-Lago - Axios Iran International Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran Axios Iran says revenge for Khamenei killing is 'certain' as Trum"
+     "outlet": "Reuters",
+     "headline": "One killed, 12 injured by debris from air defence interception in Dubai, media office says",
+     "summary": ""
     },
     {
-     "outlet": "CNBC",
-     "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-     "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
+     "outlet": "The Hindu",
+     "headline": "Indian national killed in Dubai after missile debris fall on building",
+     "summary": "The Indian Embassy in Abu Dhabi and the Consulate General of India in Dubai said they are closely monitoring the situation."
     },
     {
-     "outlet": "Semafor",
-     "headline": "Oil surges on renewed Iran risks",
-     "summary": "Several outlets said officials had discussed possible strikes during a meeting at Trump’s Florida residence, though no final decision was taken."
+     "outlet": "Times of Israel",
+     "headline": "One killed, two others hurt from interception debris in Dubai amid Iranian attacks",
+     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+     "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+     "credit": "France 24"
+    },
+    {
+     "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says",
      "credit": "Reuters",
      "hard_to_open": true
+    },
+    {
+     "title": "One killed, two others hurt from interception debris in Dubai amid Iranian attacks",
+     "credit": "Times of Israel",
+     "hard_to_open": true
+    },
+    {
+     "title": "Indian national killed in Dubai after missile debris fall on building",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "322849be",
+   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "credit": "CNBC",
+   "reach": 5,
+   "section": "international",
+   "age": 1.7,
+   "coverage": [
+    {
+     "outlet": "CNBC",
+     "headline": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+     "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran."
+    },
+    {
+     "outlet": "Politico",
+     "headline": "Oil prices set to rise on renewed Iran strikes, analysts say",
+     "summary": "Oil prices set to rise on renewed Iran strikes, analysts say Politico Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran CNBC Trump Makes Alarming New Claim About Iran War Timeline HuffPost Trump’s Advisers Were Divided Over Renewed Attack WSJ Scoop: Trump, Eisenkot speak"
+    },
+    {
+     "outlet": "MarketWatch",
+     "headline": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday."
+    },
+    {
+     "outlet": "South China Morning Post",
+     "headline": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+     "summary": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. While regular oil markets were closed for the New Year holiday, after"
+    },
+    {
+     "outlet": "Reuters",
+     "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+     "credit": "CNBC"
     },
     {
      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
@@ -1883,48 +1918,67 @@
      "hard_to_open": true
     },
     {
-     "title": "Oil surges on renewed Iran risks",
-     "credit": "Semafor"
-    },
-    {
-     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-     "credit": "CNBC"
-    }
-   ]
-  },
-  {
-   "id": "8c309104",
-   "title": "US intelligence chiefs say Iran accelerating chemical weapons development",
-   "credit": "Reuters",
-   "reach": 3,
-   "section": "international",
-   "age": 2.3,
-   "coverage": [
-    {
-     "outlet": "Reuters",
-     "headline": "US intelligence chiefs say Iran accelerating chemical weapons development",
-     "summary": "US intelligence chiefs say Iran accelerating chemical weapons development Reuters Trump lashes out with madness and fire in Iran as his power grows weaker at home The Guardian Iran planned to disperse clouds of fentanyl over US cities, Trump claims The Telegraph Iran is developing chemical weapons a"
-    },
-    {
-     "outlet": "Times of Israel",
-     "headline": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
-     "summary": ""
-    },
-    {
-     "outlet": "Al-Monitor",
-     "headline": "US intelligence chiefs say Iran accelerating chemical weapons development",
-     "summary": "Jan 2 (Reuters) - US intelligence chiefs said on Saturday that Iran had been accelerating the development of chemical weapons-filled warheads before the latest US-Israeli strikes on the country as well as tracking the movements of President Donald Trump and other officials. \"As of November 2026, Ira"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "US intelligence chiefs say Iran accelerating chemical weapons development",
+     "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
      "credit": "Reuters",
      "hard_to_open": true
     },
     {
-     "title": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
-     "credit": "Times of Israel",
+     "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+     "credit": "South China Morning Post",
+     "hard_to_open": true
+    },
+    {
+     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "credit": "MarketWatch",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "ddcd0341",
+   "title": "US Embassy in Riyadh ablaze after drone attack",
+   "credit": "Middle East Eye",
+   "reach": 4,
+   "section": "international",
+   "age": 0.2,
+   "coverage": [
+    {
+     "outlet": "Middle East Eye",
+     "headline": "US Embassy in Riyadh ablaze after drone attack",
+     "summary": "US Embassy in Riyadh ablaze after drone attack Saudi Arabia’s defense ministry confirmed that two Iranian drones have struck the US embassy in Riyadh. The official spokesperson for the Ministry of Defense, Staff Major General Turki Al-Maliki, said that the building was attacked on Saturday morning. "
+    },
+    {
+     "outlet": "RedState",
+     "headline": "Now: US Embassy in Saudi Arabia on Fire After Apparent Drone Attack",
+     "summary": "The American embassy in Saudi Arabia is on fire in the early morning hours of Saturday after possible drone strikes reportedly struck the site at least twice."
+    },
+    {
+     "outlet": "NewsNation",
+     "headline": "US embassies in Saudi Arabia and Iraq attacked",
+     "summary": "The U.S. embassy in Riyadh, Saudi Arabia, is on fire and the embassy in Baghdad was hit with at least five drones, according to reports."
+    },
+    {
+     "outlet": "Reuters",
+     "headline": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
+     "summary": ""
+    }
+   ],
+   "headlines": [
+    {
+     "title": "US Embassy in Riyadh ablaze after drone attack",
+     "credit": "Middle East Eye"
+    },
+    {
+     "title": "Now: US Embassy in Saudi Arabia on Fire After Apparent Drone Attack",
+     "credit": "RedState"
+    },
+    {
+     "title": "US embassies in Saudi Arabia and Iraq attacked",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
+     "credit": "Reuters",
      "hard_to_open": true
     }
    ]
@@ -1935,7 +1989,7 @@
    "credit": "South China Morning Post",
    "reach": 3,
    "section": "international",
-   "age": 2.2,
+   "age": 4.2,
    "coverage": [
     {
      "outlet": "South China Morning Post",
@@ -1971,43 +2025,12 @@
    ]
   },
   {
-   "id": "40bfdd59",
-   "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
-   "credit": "Reuters",
-   "reach": 2,
-   "section": "international",
-   "age": 3.9,
-   "coverage": [
-    {
-     "outlet": "Reuters",
-     "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
-     "summary": ""
-    },
-    {
-     "outlet": "Middle East Eye",
-     "headline": "Saudi defence ministry says two missiles intercepted over Al-Kharj province",
-     "summary": "Saudi defence ministry says two missiles intercepted over Al-Kharj province Saudi Arabia’s Ministry of Defence says its air defences have intercepted and destroyed two ballistic missiles launched from Iran towards the kingdom’s al-Kharj governorate. Hours earlier, the ministry said that five ballist"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
-    {
-     "title": "Saudi defence ministry says two missiles intercepted over Al-Kharj province",
-     "credit": "Middle East Eye"
-    }
-   ]
-  },
-  {
    "id": "b8763672",
    "title": "Iranian missile attack triggers alert at British base in Cyprus, report says",
    "credit": "Middle East Eye",
    "reach": 2,
    "section": "international",
-   "age": 2.7,
+   "age": 4.7,
    "coverage": [
     {
      "outlet": "Middle East Eye",
@@ -2033,33 +2056,53 @@
    ]
   },
   {
-   "id": "8ebaee36",
-   "title": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
-   "credit": "Yahoo Finance",
+   "id": "7e9209f6",
+   "title": "Stewart Brand, RIP",
+   "credit": "Marginal Revolution",
    "reach": 2,
    "section": "tech",
-   "age": 16.1,
+   "age": 9.3,
    "coverage": [
     {
-     "outlet": "Yahoo Finance",
-     "headline": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
-     "summary": ""
-    },
-    {
-     "outlet": "404 Media",
-     "headline": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
-     "summary": "In photos and video: Arizona's Willcox Playa and migrating Sandhill cranes are at the center of a controversy surrounding the newest proposed SpaceX data center project."
+     "outlet": "Marginal Revolution",
+     "headline": "Stewart Brand, RIP",
+     "summary": "Here is the NYT obituary. Here is my earlier CWT with the great Stewart Brand. The post Stewart Brand, RIP appeared first on Marginal REVOLUTION ."
     }
    ],
    "headlines": [
     {
-     "title": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
-     "credit": "Yahoo Finance",
-     "hard_to_open": true
+     "title": "Stewart Brand, RIP",
+     "credit": "Marginal Revolution"
+    }
+   ]
+  },
+  {
+   "id": "bea238d3",
+   "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+   "credit": "Phys.org",
+   "reach": 2,
+   "section": "tech",
+   "age": 17.2,
+   "coverage": [
+    {
+     "outlet": "Phys.org",
+     "headline": "Common bacteria can mess with the timing of biological clocks, new study finds",
+     "summary": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances, reports that soluble bacterial components directly alter circadian rhythms, s"
     },
     {
-     "title": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
-     "credit": "404 Media"
+     "outlet": "Ars Technica",
+     "headline": "Bacterial debris can reset cells' internal clocks",
+     "summary": "Different cells respond differently, and we don't know what mediates the effect."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+     "credit": "Phys.org"
+    },
+    {
+     "title": "Bacterial debris can reset cells' internal clocks",
+     "credit": "Ars Technica"
     }
    ]
   },
@@ -2069,7 +2112,7 @@
    "credit": "The Atlantic",
    "reach": 2,
    "section": "tech",
-   "age": 21.2,
+   "age": 23.2,
    "coverage": [
     {
      "outlet": "The Atlantic",
@@ -2096,12 +2139,43 @@
    ]
   },
   {
+   "id": "8ebaee36",
+   "title": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
+   "credit": "Yahoo Finance",
+   "reach": 2,
+   "section": "tech",
+   "age": 18.1,
+   "coverage": [
+    {
+     "outlet": "Yahoo Finance",
+     "headline": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
+     "summary": ""
+    },
+    {
+     "outlet": "404 Media",
+     "headline": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
+     "summary": "In photos and video: Arizona's Willcox Playa and migrating Sandhill cranes are at the center of a controversy surrounding the newest proposed SpaceX data center project."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
+     "credit": "Yahoo Finance",
+     "hard_to_open": true
+    },
+    {
+     "title": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
+     "credit": "404 Media"
+    }
+   ]
+  },
+  {
    "id": "1b69efb2",
    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
    "credit": "MarketWatch",
    "reach": 2,
    "section": "tech",
-   "age": 16.1,
+   "age": 18.1,
    "coverage": [
     {
      "outlet": "MarketWatch",
@@ -2127,82 +2201,70 @@
    ]
   },
   {
-   "id": "e95e6495",
-   "title": "2026 in LLMs: The year of tools in a loop",
-   "credit": "Simon Willison",
-   "reach": 2,
-   "section": "tech",
-   "age": 10.2,
+   "id": "32f532ff",
+   "title": "The most anticipated movies coming in 2027",
+   "credit": "Deseret News",
+   "reach": 3,
+   "section": "culture",
+   "age": 1.2,
    "coverage": [
     {
-     "outlet": "Simon Willison",
-     "headline": "2026 in LLMs: The year of tools in a loop",
-     "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI"
+     "outlet": "Deseret News",
+     "headline": "The most anticipated movies coming in 2027",
+     "summary": "Following a record-breaking year for Hollywood, 2027 has a difficult act to follow. But with a slate of highly-anticipated sequels, spinoffs and fresh titles, the upcoming year is already shaping up to be another big one. Much of that anticipation is driven by franchise heavyweights like “Avengers: "
+    },
+    {
+     "outlet": "Variety",
+     "headline": "The Most Anticipated Films of 2027",
+     "summary": "After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027. Luckily, there are some major movies on the horizon that should please just about everyone. For many fans, the biggest movie to watch is “Avengers: Secret Wars,” arriving "
+    },
+    {
+     "outlet": "The Hollywood Reporter",
+     "headline": "The Most Anticipated Horror Movies of 2027",
+     "summary": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year."
     }
    ],
    "headlines": [
     {
-     "title": "2026 in LLMs: The year of tools in a loop",
-     "credit": "Simon Willison"
+     "title": "The most anticipated movies coming in 2027",
+     "credit": "Deseret News"
+    },
+    {
+     "title": "The Most Anticipated Films of 2027",
+     "credit": "Variety"
+    },
+    {
+     "title": "The Most Anticipated Horror Movies of 2027",
+     "credit": "The Hollywood Reporter"
     }
    ]
   },
   {
-   "id": "80074921",
-   "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
-   "credit": "Space.com",
-   "reach": 2,
-   "section": "tech",
-   "age": 45.2,
-   "coverage": [
-    {
-     "outlet": "Space.com",
-     "headline": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
-     "summary": ""
-    },
-    {
-     "outlet": "Smithsonian",
-     "headline": "Marvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial Events in 2027",
-     "summary": "From a bright supermoon to the solar “eclipse of the century,” don’t miss these sky phenomena that promise to dazzle all throughout the year"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
-     "credit": "Space.com"
-    },
-    {
-     "title": "Marvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial Events in 2027",
-     "credit": "Smithsonian"
-    }
-   ]
-  },
-  {
-   "id": "076880cf",
-   "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
+   "id": "ecfeb549",
+   "title": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
    "credit": "Catholic News Agency",
    "reach": 2,
    "section": "culture",
-   "age": 44.2,
+   "age": 27.2,
    "coverage": [
     {
      "outlet": "Catholic News Agency",
-     "headline": "Rest in peace: A look back at notable Catholics who passed away in 2026",
-     "summary": "Many prominent Catholics died in 2026 — among them journalists, scholars, Church leaders, sports figures, and politicians."
+     "headline": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
+     "summary": "Just as was the case on Dec. 25, Catholics may eat meat on Friday, Jan. 1, 2027, with no need to substitute another penitential practice."
     },
     {
      "outlet": "America Magazine",
-     "headline": "8 big Catholic moments that made us proud to be Catholic in 2026",
-     "summary": "Pilgrims process during the kickoff of the 2026 National Eucharistic Pilgrimage in St. Augustine, Fla., May 24. \" data-large-file=\"https://i0.wp.com/www.americamagazine.org/wp-content/uploads/2026/12/20261228T1530-YEAR-END-2026-BIG-CATHOLIC-MOMENTS-1832584-scaled.jpg?fit=780%2C520&ssl=1\" /> During t"
+     "headline": "On the Solemnity of Mary, the Holy Mother of God, we recall how Christ conquered time",
+     "summary": "How better to claim the coming year for the Lord than to ponder the beginning of it all? The post On the Solemnity of Mary, the Holy Mother of God, we recall how Christ conquered time appeared first on America Magazine ."
     }
    ],
    "headlines": [
     {
-     "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
+     "title": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
      "credit": "Catholic News Agency"
     },
     {
-     "title": "8 big Catholic moments that made us proud to be Catholic in 2026",
+     "title": "On the Solemnity of Mary, the Holy Mother of God, we recall how Christ conquered time",
      "credit": "America Magazine"
     }
    ]
@@ -2213,7 +2275,7 @@
    "credit": "Hyperallergic",
    "reach": 2,
    "section": "culture",
-   "age": 38.3,
+   "age": 40.3,
    "coverage": [
     {
      "outlet": "Hyperallergic",
@@ -2243,7 +2305,7 @@
    "credit": "The Verge",
    "reach": 2,
    "section": "culture",
-   "age": 20.2,
+   "age": 22.2,
    "coverage": [
     {
      "outlet": "The Verge",
@@ -2273,7 +2335,7 @@
    "credit": "BBC World",
    "reach": 2,
    "section": "culture",
-   "age": 7.6,
+   "age": 9.6,
    "coverage": [
     {
      "outlet": "BBC World",
@@ -2296,62 +2358,48 @@
      "credit": "Variety"
     }
    ]
-  },
-  {
-   "id": "ecd9b2e5",
-   "title": "Happy Public Domain Day",
-   "credit": "Hyperallergic",
-   "reach": 2,
-   "section": "culture",
-   "age": 23.2,
-   "coverage": [
-    {
-     "outlet": "Hyperallergic",
-     "headline": "Happy Public Domain Day",
-     "summary": "Salvador Dalí's “The Persistence of Memory” and Tod Browning's “Dracula” are now copyright-free, but not everywhere."
-    },
-    {
-     "outlet": "Public Domain Review",
-     "headline": "Happy Public Domain Day 2027!",
-     "summary": "Each January 1st is Public Domain Day, when a new crop of works have their copyrights expire and become free to share and reuse for any purpose. Here's our highlights for 2027."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Happy Public Domain Day",
-     "credit": "Hyperallergic"
-    },
-    {
-     "title": "Happy Public Domain Day 2027!",
-     "credit": "Public Domain Review"
-    }
-   ]
   }
  ],
  "more": [
   {
-   "id": "18c00a8b",
-   "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
-   "credit": "NBC News",
-   "reach": 5,
-   "section": "domestic",
-   "age": 4.0
-  },
-  {
-   "id": "eff78115",
-   "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-   "credit": "France 24",
-   "reach": 5,
+   "id": "fa359b2d",
+   "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
+   "credit": "South China Morning Post",
+   "reach": 7,
    "section": "international",
-   "age": 16.1
+   "age": 5.6
   },
   {
-   "id": "4f50d312",
-   "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
-   "credit": "The Hindu",
+   "id": "4147358e",
+   "title": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
+   "credit": "CBS News",
+   "reach": 7,
+   "section": "international",
+   "age": 14.3
+  },
+  {
+   "id": "d60967f3",
+   "title": "Los Lobos co-founder Louie Perez dead at 73",
+   "credit": "Le Monde",
+   "reach": 6,
+   "section": "culture",
+   "age": 12.9
+  },
+  {
+   "id": "57e8c4d1",
+   "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
+   "credit": "Japan Times",
    "reach": 4,
    "section": "international",
-   "age": 3.3
+   "age": 12.3
+  },
+  {
+   "id": "02eb53c2",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "credit": "BBC World",
+   "reach": 4,
+   "section": "international",
+   "age": 18.5
   },
   {
    "id": "2ad8b8aa",
@@ -2359,47 +2407,15 @@
    "credit": "Daily Caller",
    "reach": 3,
    "section": "domestic",
-   "age": 16.1
+   "age": 18.1
   },
   {
-   "id": "0ae28ffd",
-   "title": "Dezeen's top five houses of December 2026",
-   "credit": "Dezeen",
-   "reach": 1,
-   "section": "culture",
-   "age": 0.2
-  },
-  {
-   "id": "0b7b9f86",
-   "title": "Beauty, Farms, and Kitchens",
-   "credit": "Front Porch Republic",
-   "reach": 1,
-   "section": "culture",
-   "age": 1.2
-  },
-  {
-   "id": "02b32359",
-   "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard",
-   "credit": "NBC News",
+   "id": "e95e6495",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "credit": "Simon Willison",
    "reach": 2,
    "section": "tech",
-   "age": 17.9
-  },
-  {
-   "id": "2465c09f",
-   "title": "Will mathematical economics (“theory”) just die?",
-   "credit": "Marginal Revolution",
-   "reach": 1,
-   "section": "tech",
-   "age": 4.6
-  },
-  {
-   "id": "b90da38f",
-   "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
-   "credit": "ARTnews",
-   "reach": 1,
-   "section": "culture",
-   "age": 8.7
+   "age": 12.2
   },
   {
    "id": "a1e87253",
@@ -2407,7 +2423,7 @@
    "credit": "TechCrunch",
    "reach": 2,
    "section": "tech",
-   "age": 38.7
+   "age": 40.7
   },
   {
    "id": "ea1e9786",
@@ -2415,7 +2431,15 @@
    "credit": "RealClearPolitics",
    "reach": 2,
    "section": "tech",
-   "age": 44.1
+   "age": 46.1
+  },
+  {
+   "id": "b90da38f",
+   "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+   "credit": "ARTnews",
+   "reach": 1,
+   "section": "culture",
+   "age": 10.7
   },
   {
    "id": "14e10f5c",
@@ -2423,7 +2447,7 @@
    "credit": "Fortune",
    "reach": 1,
    "section": "tech",
-   "age": 11.1
+   "age": 13.0
   },
   {
    "id": "2fc1c1e5",
@@ -2431,7 +2455,15 @@
    "credit": "CBC World",
    "reach": 1,
    "section": "international",
-   "age": 12.6
+   "age": 14.6
+  },
+  {
+   "id": "f137dee4",
+   "title": "DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
+   "credit": "Axios",
+   "reach": 1,
+   "section": "domestic",
+   "age": 17.4
   },
   {
    "id": "2a4c0f1b",
@@ -2439,7 +2471,7 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 16.8
+   "age": 18.8
   },
   {
    "id": "2bba5b21",
@@ -2447,7 +2479,7 @@
    "credit": "Africanews",
    "reach": 1,
    "section": "international",
-   "age": 17.3
+   "age": 19.3
   },
   {
    "id": "2590a504",
@@ -2455,7 +2487,7 @@
    "credit": "Vox",
    "reach": 1,
    "section": "domestic",
-   "age": 22.2
+   "age": 24.2
   },
   {
    "id": "c9afdddb",
@@ -2463,7 +2495,7 @@
    "credit": "Axios",
    "reach": 1,
    "section": "domestic",
-   "age": 34.4,
+   "age": 36.4,
    "marks": {
     "signal": 1,
     "noise": 0
@@ -2475,15 +2507,7 @@
    "credit": "Washington Post",
    "reach": 1,
    "section": "domestic",
-   "age": 34.9
-  },
-  {
-   "id": "3eec9443",
-   "title": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
-   "credit": "Reason",
-   "reach": 1,
-   "section": "domestic",
-   "age": 37.1
+   "age": 36.9
   },
   {
    "id": "48f3c7af",
@@ -2491,19 +2515,51 @@
    "credit": "Engadget",
    "reach": 1,
    "section": "tech",
-   "age": 53.1,
+   "age": 55.1,
    "marks": {
     "signal": 1,
     "noise": 0
    }
   },
   {
-   "id": "13e673f4",
-   "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
-   "credit": "NPR",
+   "id": "4e58b101",
+   "title": "The Best Way to Solve Today’s Higher-Ed Crisis Comes From a 175-Year-Old Book",
+   "credit": "The Atlantic",
    "reach": 1,
    "section": "domestic",
    "age": 0.2
+  },
+  {
+   "id": "ac18948e",
+   "title": "Democrats’ clean energy agenda need not crowd out oil and gas production",
+   "credit": "Washington Examiner",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.6
+  },
+  {
+   "id": "9545b1fb",
+   "title": "Before Gavin Newsom Runs on Climate, Check the Math",
+   "credit": "Mother Jones",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
+  },
+  {
+   "id": "52bb0cce",
+   "title": "What is the 'mother of all bombs?'",
+   "credit": "NewsNation",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
+  },
+  {
+   "id": "231dc40c",
+   "title": "It Was Once One of America’s Most Iconic Stores. What’s Happening to It Now Is Telling.",
+   "credit": "Slate",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.3
   },
   {
    "id": "b4587a49",
@@ -2511,7 +2567,31 @@
    "credit": "Slate",
    "reach": 1,
    "section": "domestic",
-   "age": 2.2
+   "age": 4.2
+  },
+  {
+   "id": "d8875e08",
+   "title": "Former TV anchor's ex-wife accuses him of killing their son as she awaits trial for allegedly hiring hitman",
+   "credit": "Fox News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
+  },
+  {
+   "id": "7e9ae6a9",
+   "title": "The cheap, popular cars Congress won’t let you buy",
+   "credit": "Vox",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.7
+  },
+  {
+   "id": "b8ec1ab8",
+   "title": "First round of January Social Security payments goes out in 11 days",
+   "credit": "Washington Examiner",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
   },
   {
    "id": "d7b78740",
@@ -2519,39 +2599,15 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 3.9
+   "age": 5.9
   },
   {
-   "id": "2b979a67",
-   "title": "US embassies in Saudi Arabia and Iraq attacked",
-   "credit": "NewsNation",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.5
-  },
-  {
-   "id": "33fe0889",
-   "title": "Read: White House declassifies intelligence documents on Iran",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 6.3
-  },
-  {
-   "id": "0cd3e4ee",
-   "title": "Israel tells U.S. Khamenei was in building it \"flattened\"",
-   "credit": "Axios",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.3
-  },
-  {
-   "id": "f23be3a9",
-   "title": "Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?",
+   "id": "dcf0258d",
+   "title": "Return to War",
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 13.3
+   "age": 0.5
   },
   {
    "id": "53831b1f",
@@ -2559,7 +2615,23 @@
    "credit": "Hot Air",
    "reach": 1,
    "section": "domestic",
-   "age": 14.2
+   "age": 16.2
+  },
+  {
+   "id": "33fe0889",
+   "title": "Read: White House declassifies intelligence documents on Iran",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 8.3
+  },
+  {
+   "id": "098bb37a",
+   "title": "U.S. Embassy in Riyadh Is Hit",
+   "credit": "Wall Street Journal",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.6
   },
   {
    "id": "101ec582",
@@ -2567,23 +2639,47 @@
    "credit": "Mother Jones",
    "reach": 1,
    "section": "domestic",
-   "age": 2.2
+   "age": 4.2
   },
   {
-   "id": "f4a7238b",
-   "title": "Now: US Embassy in Saudi Arabia on Fire After Apparent Drone Attack",
-   "credit": "RedState",
+   "id": "6e6af82b",
+   "title": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+   "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 0.5
+   "age": 1.6
   },
   {
-   "id": "0e11008c",
-   "title": "A new left-wing bloc is heading to the Senate. How does it differ?",
+   "id": "097ded1f",
+   "title": "Republicans divided over which Democrat they want to face in 2028",
    "credit": "Washington Examiner",
    "reach": 1,
    "section": "domestic",
    "age": 0.2
+  },
+  {
+   "id": "469e7562",
+   "title": "Looking ahead to religion and politics in 2027",
+   "credit": "Washington Examiner",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.1
+  },
+  {
+   "id": "1ca74e95",
+   "title": "Sarah Saw the GOP Collapse Coming but Couldn’t Quite Believe It (w/ Conor Kilgore)",
+   "credit": "The Bulwark",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.1
+  },
+  {
+   "id": "945d9d27",
+   "title": "The Search for Four Republican Votes",
+   "credit": "The Atlantic",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
   },
   {
    "id": "6a0dd850",
@@ -2591,15 +2687,55 @@
    "credit": "Reason",
    "reach": 1,
    "section": "domestic",
-   "age": 11.8
+   "age": 13.8
   },
   {
-   "id": "62debec1",
-   "title": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
-   "credit": "CBS News",
+   "id": "b0725743",
+   "title": "Today in Supreme Court History: January 2, 1923",
+   "credit": "Reason",
    "reach": 1,
    "section": "domestic",
-   "age": 10.0
+   "age": 0.2
+  },
+  {
+   "id": "2aece0b2",
+   "title": "The U.S. Must Be Ready to Deploy a Modern Nuclear ICBM Force",
+   "credit": "National Review",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
+  },
+  {
+   "id": "9ae3f231",
+   "title": "It’s Not You. It’s Your Politics.",
+   "credit": "The Atlantic",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
+  },
+  {
+   "id": "10c37673",
+   "title": "Year in review: Deseret News’ top opinion and perspective pieces of 2026",
+   "credit": "Deseret News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
+  },
+  {
+   "id": "133c02f1",
+   "title": "What to do if you're having trouble getting your estrogen patch",
+   "credit": "NPR",
+   "reach": 1,
+   "section": "domestic",
+   "age": 2.2
+  },
+  {
+   "id": "24fcea27",
+   "title": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
+   "credit": "Axios",
+   "reach": 1,
+   "section": "domestic",
+   "age": 8.4
   },
   {
    "id": "d4ace46c",
@@ -2607,23 +2743,15 @@
    "credit": "Newsmax",
    "reach": 1,
    "section": "domestic",
-   "age": 7.7
+   "age": 9.7
   },
   {
-   "id": "42156057",
-   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
-   "credit": "New York Times",
+   "id": "0b381dc3",
+   "title": "Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never said this publicly’",
+   "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 11.4
-  },
-  {
-   "id": "d4cde800",
-   "title": "Declassified Intel Says Iran Widens Terror Plotting Against U.S. Officials",
-   "credit": "Breitbart",
-   "reach": 1,
-   "section": "domestic",
-   "age": 5.4
+   "age": 1.2
   },
   {
    "id": "043be9f6",
@@ -2631,23 +2759,15 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 6.4
+   "age": 8.4
   },
   {
-   "id": "e2ea426f",
-   "title": "Nets have finally found an identity by living and dying with the 3",
-   "credit": "New York Post",
-   "reach": 1,
-   "section": "domestic",
-   "age": 6.2
-  },
-  {
-   "id": "3d0477ab",
-   "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
+   "id": "0ae8deff",
+   "title": "7 underrated Buc-ee's snacks beyond brisket that regular customers swear by",
    "credit": "Fox News",
    "reach": 1,
    "section": "domestic",
-   "age": 11.1
+   "age": 1.2
   },
   {
    "id": "67799648",
@@ -2655,7 +2775,39 @@
    "credit": "Axios",
    "reach": 1,
    "section": "domestic",
-   "age": 13.3
+   "age": 15.3
+  },
+  {
+   "id": "4ec6591f",
+   "title": "I Keep Noticing Something About the Women Who Are Regulars at My Gym. What I Want to Do Next Could Make Me Seem Creepy.",
+   "credit": "Slate",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.4
+  },
+  {
+   "id": "165e5f3b",
+   "title": "Paige Winfield Cunningham",
+   "credit": "Washington Sun",
+   "reach": 1,
+   "section": "domestic",
+   "age": 6.2
+  },
+  {
+   "id": "ac1b80c4",
+   "title": "Extended interview: Outgoing Speaker Mike Johnson",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
+  },
+  {
+   "id": "d4cde800",
+   "title": "Declassified Intel Says Iran Widens Terror Plotting Against U.S. Officials",
+   "credit": "Breitbart",
+   "reach": 1,
+   "section": "domestic",
+   "age": 7.4
   },
   {
    "id": "ce97aa5f",
@@ -2663,163 +2815,43 @@
    "credit": "The Dispatch",
    "reach": 1,
    "section": "domestic",
-   "age": 4.2
+   "age": 6.2
   },
   {
-   "id": "982d3796",
-   "title": "Trump in the Gaps | Ruminant",
-   "credit": "The Dispatch",
+   "id": "1dae071f",
+   "title": "A look back at some of America’s biggest political moments in 2026",
+   "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 2.2
+   "age": 1.2
   },
   {
-   "id": "f137dee4",
-   "title": "DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
-   "credit": "Axios",
-   "reach": 1,
-   "section": "domestic",
-   "age": 15.4
-  },
-  {
-   "id": "3b96e2f3",
-   "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
-   "credit": "PBS NewsHour",
-   "reach": 1,
-   "section": "domestic",
-   "age": 10.6
-  },
-  {
-   "id": "662f5b7d",
-   "title": "Iran war throws NYC air travel into chaos as JFK flights canceled, Newark jet forced to turn around over Atlantic",
-   "credit": "New York Post",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.1
-  },
-  {
-   "id": "054f9140",
-   "title": "The Trouble With Being Sherlock Holmes",
-   "credit": "The Bulwark",
-   "reach": 1,
-   "section": "domestic",
-   "age": 11.5
-  },
-  {
-   "id": "58db113d",
-   "title": "GOP’s Cotton, Thune jump to defend New Year’s Day strikes against Iran",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.9
-  },
-  {
-   "id": "71164679",
-   "title": "Incoming House Intelligence panel chair worried about ‘crazy’ Iran response after US strikes",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.0
-  },
-  {
-   "id": "5846dbe7",
-   "title": "Sevgi Soysal’s Politics of Everyday Life",
-   "credit": "Jacobin",
-   "reach": 1,
-   "section": "domestic",
-   "age": 20.9
-  },
-  {
-   "id": "8b28ac69",
-   "title": "Mamdani’s Pro-Worker Economic Development Strategy at Year One",
-   "credit": "Jacobin",
-   "reach": 1,
-   "section": "domestic",
-   "age": 20.9
-  },
-  {
-   "id": "ee426676",
-   "title": "Trump rescues America’s franchises, again",
-   "credit": "Washington Examiner",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.2
-  },
-  {
-   "id": "d0e16919",
-   "title": "War with Iran Resumes",
-   "credit": "National Review",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.0
-  },
-  {
-   "id": "93bc9ece",
-   "title": "Open Thread",
-   "credit": "Reason",
-   "reach": 1,
-   "section": "domestic",
-   "age": 2.2
-  },
-  {
-   "id": "434338d2",
-   "title": "Happy Prime New Year!",
-   "credit": "Reason",
-   "reach": 1,
-   "section": "domestic",
-   "age": 21.2
-  },
-  {
-   "id": "a1370f66",
-   "title": "In Iran and Cuba, a President Unbound",
-   "credit": "National Review",
-   "reach": 1,
-   "section": "domestic",
-   "age": 6.4
-  },
-  {
-   "id": "b988a7ce",
-   "title": "2026 Was a Year of Extraordinary Human Progress—if You Ignore the Politics",
-   "credit": "Hot Air",
-   "reach": 1,
-   "section": "domestic",
-   "age": 12.7
-  },
-  {
-   "id": "873a73a0",
-   "title": "Tejano Grammy winner heads to Congress seeking centrist path on immigration",
-   "credit": "Washington Post",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.2
-  },
-  {
-   "id": "b3df66ea",
-   "title": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
-   "credit": "Axios",
-   "reach": 1,
-   "section": "domestic",
-   "age": 9.2
-  },
-  {
-   "id": "60f00c22",
-   "title": "Pakistan says troops kill 30 militants as violence flares in northwest",
-   "credit": "The Hindu",
+   "id": "1aca1ff0",
+   "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+   "credit": "New York Times",
    "reach": 1,
    "section": "international",
-   "age": 0.9
+   "age": 0.5
   },
   {
-   "id": "49c4463d",
-   "title": "JCS chief inspects frontline readiness, vows firm response to provocations",
+   "id": "6a7acf6d",
+   "title": "Attacks severely disrupt Gulf air travel",
+   "credit": "Financial Times",
+   "reach": 1,
+   "section": "international",
+   "age": 1.1
+  },
+  {
+   "id": "01d0f179",
+   "title": "Is there still such a thing as a safe asset? [Humanity in Tech]",
    "credit": "Korea Herald",
    "reach": 1,
    "section": "international",
    "age": 0
   },
   {
-   "id": "01d0f179",
-   "title": "Is there still such a thing as a safe asset? [Humanity in Tech]",
+   "id": "49c4463d",
+   "title": "JCS chief inspects frontline readiness, vows firm response to provocations",
    "credit": "Korea Herald",
    "reach": 1,
    "section": "international",
@@ -2834,52 +2866,44 @@
    "age": 0
   },
   {
-   "id": "6cd3d7ef",
-   "title": "West Asia war: MEA monitoring situation, says impact on Indian travellers unclear",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "international",
-   "age": 0.8
-  },
-  {
-   "id": "fe3dabca",
-   "title": "Fars province deputy governor says 13 killed in US-Israeli attacks",
+   "id": "a7ff2537",
+   "title": "Israel seals off Al-Aqsa Mosque to Muslim worshippers amid attacks on Iran",
    "credit": "Middle East Eye",
    "reach": 1,
    "section": "international",
-   "age": 3.4
+   "age": 0.4
   },
   {
-   "id": "5f1ba3fb",
-   "title": "Morning recap",
-   "credit": "Middle East Eye",
+   "id": "f3ff37c3",
+   "title": "America Didn’t Bring War to Ukraine",
+   "credit": "National Review",
    "reach": 1,
    "section": "international",
-   "age": 2.3
+   "age": 1.2
   },
   {
-   "id": "8bbf7d88",
-   "title": "Israel says Iran assault will take time",
-   "credit": "Reuters",
-   "reach": 2,
+   "id": "0536ceb4",
+   "title": "Govt decides to keep power tariff unchanged for another year after Nepra okays 11-paisa hike",
+   "credit": "Dawn",
+   "reach": 1,
    "section": "international",
-   "age": 6.0
+   "age": 1.2
   },
   {
-   "id": "4cdf5249",
-   "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
-   "credit": "Reuters",
-   "reach": 2,
-   "section": "international",
-   "age": 2.2
-  },
-  {
-   "id": "224aced9",
-   "title": "Roughly 9.87 million people in Japan born in year of sheep",
+   "id": "10356052",
+   "title": "Hormuz shipping halts again as attacks on Iran reignite risk",
    "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 3.8
+   "age": 1.2
+  },
+  {
+   "id": "60f00c22",
+   "title": "Pakistan says troops kill 30 militants as violence flares in northwest",
+   "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 2.9
   },
   {
    "id": "a81d610a",
@@ -2890,20 +2914,100 @@
    "age": 0
   },
   {
+   "id": "c99a9f5c",
+   "title": "Bogs are squishy, smelly, and full of bugs. They’re more important than ever.",
+   "credit": "Vox",
+   "reach": 1,
+   "section": "international",
+   "age": 1.2
+  },
+  {
+   "id": "3604e5b7",
+   "title": "US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 0.2
+  },
+  {
+   "id": "5e273736",
+   "title": "America’s military supremacy is exposing the limits of its power",
+   "credit": "Al Jazeera",
+   "reach": 1,
+   "section": "international",
+   "age": 1.1
+  },
+  {
+   "id": "819d6d0a",
+   "title": "Iranian Embassy in Delhi rejects U.S. claims of attack plots targeting India, other countries as ‘propaganda’",
+   "credit": "The Hindu",
+   "reach": 1,
+   "section": "international",
+   "age": 0.4
+  },
+  {
+   "id": "987c572b",
+   "title": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
+   "credit": "Dawn",
+   "reach": 1,
+   "section": "international",
+   "age": 0.6
+  },
+  {
+   "id": "cfefd9d9",
+   "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+   "credit": "Fox News",
+   "reach": 1,
+   "section": "international",
+   "age": 0
+  },
+  {
+   "id": "5f1ba3fb",
+   "title": "Morning recap",
+   "credit": "Middle East Eye",
+   "reach": 1,
+   "section": "international",
+   "age": 4.3
+  },
+  {
+   "id": "40bfdd59",
+   "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+   "credit": "Reuters",
+   "reach": 1,
+   "section": "international",
+   "age": 5.9
+  },
+  {
+   "id": "224aced9",
+   "title": "Roughly 9.87 million people in Japan born in year of sheep",
+   "credit": "Japan Times",
+   "reach": 1,
+   "section": "international",
+   "age": 5.8
+  },
+  {
+   "id": "8bc9b4d5",
+   "title": "EU aviation agency advises airlines to avoid Middle East airspace",
+   "credit": "Times of Israel",
+   "reach": 1,
+   "section": "international",
+   "age": 0.9
+  },
+  {
+   "id": "4cdf5249",
+   "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+   "credit": "Reuters",
+   "reach": 2,
+   "section": "international",
+   "age": 4.2
+  },
+  {
    "id": "b3f4ab91",
    "title": "Eyeing China, US turns to Asian allies to plug weapons production gaps",
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 0.1
-  },
-  {
-   "id": "0c010654",
-   "title": "Debris, projectiles hit Oman sites as IRGC claims radar facilities destroyed",
-   "credit": "Middle East Eye",
-   "reach": 2,
-   "section": "international",
-   "age": 3.2
+   "age": 2.1
   },
   {
    "id": "5ef37ada",
@@ -2911,63 +3015,7 @@
    "credit": "Middle East Eye",
    "reach": 1,
    "section": "international",
-   "age": 2.1
-  },
-  {
-   "id": "59793bcb",
-   "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
-   "credit": "Reuters",
-   "reach": 1,
-   "section": "international",
-   "age": 8.9
-  },
-  {
-   "id": "d22c2dca",
-   "title": "31 killed in Colombian military strike on drug-trafficking group",
-   "credit": "Euronews",
-   "reach": 2,
-   "section": "international",
-   "age": 3.1
-  },
-  {
-   "id": "a39f8e53",
-   "title": "IRGC announces prohibition on the docking of all oil tankers in Persian Gulf and Sea of Oman",
-   "credit": "Washington Examiner",
-   "reach": 2,
-   "section": "international",
-   "age": 3.9
-  },
-  {
-   "id": "08d688cc",
-   "title": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR",
-   "credit": "Dawn",
-   "reach": 1,
-   "section": "international",
-   "age": 0.8
-  },
-  {
-   "id": "83b71cbf",
-   "title": "Incoming Baptist University president pledges open dialogue and transparency",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "international",
-   "age": 0.2
-  },
-  {
-   "id": "22860d0d",
-   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "credit": "CNBC",
-   "reach": 3,
-   "section": "international",
-   "age": 1.2
-  },
-  {
-   "id": "daba8065",
-   "title": "The joyless Puritanism of Dry January",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "international",
-   "age": 3.2
+   "age": 4.1
   },
   {
    "id": "d4e9ec8c",
@@ -2975,7 +3023,47 @@
    "credit": "Hong Kong Free Press",
    "reach": 1,
    "section": "international",
-   "age": 6.5
+   "age": 8.5
+  },
+  {
+   "id": "daba8065",
+   "title": "The joyless Puritanism of Dry January",
+   "credit": "The Spectator",
+   "reach": 1,
+   "section": "international",
+   "age": 5.2
+  },
+  {
+   "id": "38f4e012",
+   "title": "Saddam’s Victory",
+   "credit": "The American Conservative",
+   "reach": 1,
+   "section": "international",
+   "age": 7.2
+  },
+  {
+   "id": "e2219425",
+   "title": "Latest news bulletin | January 2nd, 2027 – Midday",
+   "credit": "Euronews",
+   "reach": 1,
+   "section": "international",
+   "age": 1.2
+  },
+  {
+   "id": "83b71cbf",
+   "title": "Incoming Baptist University president pledges open dialogue and transparency",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "international",
+   "age": 2.2
+  },
+  {
+   "id": "08d688cc",
+   "title": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR",
+   "credit": "Dawn",
+   "reach": 1,
+   "section": "international",
+   "age": 2.8
   },
   {
    "id": "6d261874",
@@ -2983,23 +3071,15 @@
    "credit": "The Hindu",
    "reach": 2,
    "section": "international",
-   "age": 2.8
+   "age": 4.8
   },
   {
-   "id": "e9cbfe1e",
-   "title": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
-   "credit": "France 24",
-   "reach": 3,
-   "section": "international",
-   "age": 1.6
-  },
-  {
-   "id": "3d47fec0",
-   "title": "General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
-   "credit": "Kyiv Independent",
+   "id": "65a220c2",
+   "title": "'US and Israel trying to subjugate Iran by force': Pezeshkian vows 'crushing response'",
+   "credit": "Middle East Eye",
    "reach": 1,
    "section": "international",
-   "age": 3.0
+   "age": 4.9
   },
   {
    "id": "43386e39",
@@ -3007,23 +3087,39 @@
    "credit": "Financial Times",
    "reach": 1,
    "section": "international",
-   "age": 5.2
+   "age": 7.2
   },
   {
-   "id": "5baf1754",
-   "title": "After AI threat warning to banks, RBI hiring staff to tackle rising cyberattacks",
-   "credit": "Times of India",
+   "id": "e9cbfe1e",
+   "title": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+   "credit": "France 24",
+   "reach": 3,
+   "section": "international",
+   "age": 3.6
+  },
+  {
+   "id": "3d47fec0",
+   "title": "General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
+   "credit": "Kyiv Independent",
+   "reach": 1,
+   "section": "international",
+   "age": 5.0
+  },
+  {
+   "id": "a2fe2d71",
+   "title": "2026 in review: Ideas",
+   "credit": "Defense One",
    "reach": 1,
    "section": "international",
    "age": 1.2
   },
   {
-   "id": "65a621ca",
-   "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
-   "credit": "Reuters",
-   "reach": 2,
+   "id": "bc3e4108",
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "credit": "Al Jazeera",
+   "reach": 3,
    "section": "international",
-   "age": 1.5
+   "age": 2.4
   },
   {
    "id": "cf751e9b",
@@ -3031,79 +3127,47 @@
    "credit": "Zero Hedge",
    "reach": 1,
    "section": "international",
-   "age": 3.7
+   "age": 5.7
   },
   {
-   "id": "b19dfc8a",
-   "title": "Food delivery riders deserve proper work protection, not just sympathy",
-   "credit": "South China Morning Post",
+   "id": "a129bf9e",
+   "title": "Here’s All the Best Undersung Science from 2026",
+   "credit": "404 Media",
    "reach": 1,
-   "section": "international",
-   "age": 1.7
+   "section": "tech",
+   "age": 0.2
   },
   {
-   "id": "cdd06f39",
-   "title": "Ryanair launches 180 new flight routes for 2027: Here’s where you can fly",
-   "credit": "Euronews",
+   "id": "b1727ece",
+   "title": "Identical artificial reefs off Tasmania attract different fish, study finds",
+   "credit": "Times of India",
    "reach": 1,
-   "section": "international",
-   "age": 4.7
+   "section": "tech",
+   "age": 0.8
   },
   {
-   "id": "defbaec4",
-   "title": "A sea of opportunity: How MEXT scholarships connect global talent with Japan",
-   "credit": "Japan Times",
+   "id": "826c9f8a",
+   "title": "I drove Lexus's new electric sedan. It's cheaper than the hybrid.",
+   "credit": "Business Insider",
    "reach": 1,
-   "section": "international",
-   "age": 11.2
+   "section": "tech",
+   "age": 1.3
   },
   {
-   "id": "6026a484",
-   "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more",
-   "credit": "Dan Wang",
+   "id": "d5464d4f",
+   "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data",
+   "credit": "Financial Times",
    "reach": 1,
-   "section": "international",
-   "age": 6.5
-  },
-  {
-   "id": "4fd48955",
-   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
-   "credit": "Al Jazeera",
-   "reach": 1,
-   "section": "international",
-   "age": 1.6
-  },
-  {
-   "id": "8257b242",
-   "title": "Maduro was set to remove Delcy Rodríguez two days after the operation that ousted him",
-   "credit": "MercoPress",
-   "reach": 1,
-   "section": "international",
-   "age": 4.3
-  },
-  {
-   "id": "80d2c1fb",
-   "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
-   "credit": "Al-Monitor",
-   "reach": 2,
-   "section": "international",
-   "age": 1.4
-  },
-  {
-   "id": "ce3c31b0",
-   "title": "‘They scream at night’: Italy’s secretive offshore migrant detention experiment",
-   "credit": "Irish Times",
-   "reach": 1,
-   "section": "international",
-   "age": 4.2
-  },
-  {
-   "id": "eaa0f0f7",
-   "title": "What are soothsayers predicting for 2027?",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "international",
+   "section": "tech",
    "age": 6.1
+  },
+  {
+   "id": "7ed7921c",
+   "title": "10 years of Wall Street rising stars who made their mark, from Goldman Sachs to Citadel",
+   "credit": "Business Insider",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.6
   },
   {
    "id": "de262b6c",
@@ -3111,7 +3175,47 @@
    "credit": "The Spectator",
    "reach": 1,
    "section": "tech",
-   "age": 11.1
+   "age": 13.1
+  },
+  {
+   "id": "2baf6a46",
+   "title": "How and why Windows 3.1 used VGA latches to draw window outlines",
+   "credit": "Lobsters",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.1
+  },
+  {
+   "id": "e24db7e3",
+   "title": "How US-Iran war puts undersea cables at risk and threatens world’s Internet access",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.0
+  },
+  {
+   "id": "2465c09f",
+   "title": "Will mathematical economics (“theory”) just die?",
+   "credit": "Marginal Revolution",
+   "reach": 1,
+   "section": "tech",
+   "age": 6.6
+  },
+  {
+   "id": "19247a0a",
+   "title": "United Airlines CEO Scott Kirby reads 3 hours a day—and warns Gen Z that using AI to summarize is ‘guaranteeing that you’re going to be mediocre’",
+   "credit": "Fortune",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.7
+  },
+  {
+   "id": "50e7a813",
+   "title": "I made a lateral career move at Amazon. Here are 4 questions to ask yourself before doing the same.",
+   "credit": "Business Insider",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.9
   },
   {
    "id": "e1ce28b2",
@@ -3119,7 +3223,7 @@
    "credit": "New Scientist",
    "reach": 1,
    "section": "tech",
-   "age": 1.2
+   "age": 3.2
   },
   {
    "id": "863d13b6",
@@ -3127,71 +3231,23 @@
    "credit": "Marginal Revolution",
    "reach": 1,
    "section": "tech",
-   "age": 14.0
+   "age": 16.0
   },
   {
-   "id": "ddc66229",
-   "title": "Gym collapses raise concerns over excess protein, supplements and heart health",
-   "credit": "Euronews",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.1
-  },
-  {
-   "id": "039a5161",
-   "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more",
-   "credit": "South China Morning Post",
-   "reach": 1,
-   "section": "tech",
-   "age": 3.6
-  },
-  {
-   "id": "02e3161d",
-   "title": "10 money moments of 2026 that made our jaws drop",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.5
-  },
-  {
-   "id": "cf14f1ae",
-   "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats",
-   "credit": "Financial Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 2.7
-  },
-  {
-   "id": "caeda1b9",
-   "title": "Savia 84LP homebrew Z80 trainer",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.7
-  },
-  {
-   "id": "1381e16b",
-   "title": "Meet the AI customer service crusaders",
-   "credit": "Business Insider",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.3
-  },
-  {
-   "id": "88fd2a73",
-   "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+   "id": "9b3722a3",
+   "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
    "credit": "Wired",
    "reach": 1,
    "section": "tech",
-   "age": 0.2
+   "age": 1.7
   },
   {
-   "id": "97f5d802",
-   "title": "John Burn-Murdoch on mental health",
-   "credit": "Marginal Revolution",
+   "id": "99cc7af4",
+   "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+   "credit": "Wired",
    "reach": 1,
    "section": "tech",
-   "age": 2.0
+   "age": 0.7
   },
   {
    "id": "80427309",
@@ -3202,20 +3258,100 @@
    "age": 0
   },
   {
+   "id": "e5831008",
+   "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+   "credit": "Wired",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.7
+  },
+  {
+   "id": "d7e7b7ee",
+   "title": "Germany news: Industry expects surge in electric vehicle sales",
+   "credit": "DW",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.8
+  },
+  {
+   "id": "039a5161",
+   "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more",
+   "credit": "South China Morning Post",
+   "reach": 1,
+   "section": "tech",
+   "age": 5.6
+  },
+  {
+   "id": "2b7d78c4",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "credit": "MarketWatch",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.9
+  },
+  {
    "id": "28aa5774",
    "title": "The synthesis of algorithmic systems (1966)",
    "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 9.8
+   "age": 11.8
   },
   {
-   "id": "226603d0",
-   "title": "Thunderbolt: a runtime for the Bolt scripting language",
-   "credit": "Lobsters",
+   "id": "19d785d9",
+   "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+   "credit": "Wired",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.2
+  },
+  {
+   "id": "d2dc5516",
+   "title": "California woman resold home for $168k more; must pay original buyers",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "tech",
+   "age": 0.7
+  },
+  {
+   "id": "2e216d13",
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "credit": "CNBC",
+   "reach": 1,
+   "section": "tech",
+   "age": 7.2
+  },
+  {
+   "id": "1381e16b",
+   "title": "Meet the AI customer service crusaders",
+   "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
    "age": 2.3
+  },
+  {
+   "id": "97f5d802",
+   "title": "John Burn-Murdoch on mental health",
+   "credit": "Marginal Revolution",
+   "reach": 1,
+   "section": "tech",
+   "age": 4.0
+  },
+  {
+   "id": "cdefb37a",
+   "title": "\"Into Harm's Way\": Army's New Abrams Moves All Three Soldiers Down Into The Hull",
+   "credit": "Zero Hedge",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.4
+  },
+  {
+   "id": "12132c1b",
+   "title": "Elon Musk calls 2008 as the toughest year of his life",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "tech",
+   "age": 3.1
   },
   {
    "id": "4c96807e",
@@ -3223,15 +3359,15 @@
    "credit": "Livemint",
    "reach": 1,
    "section": "tech",
-   "age": 4.4
+   "age": 6.4
   },
   {
-   "id": "659c6f11",
-   "title": "Dell’s AI chief gave his team holiday homework — have AI audit how they spent 2026",
-   "credit": "Business Insider",
+   "id": "226603d0",
+   "title": "Thunderbolt: a runtime for the Bolt scripting language",
+   "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 0.8
+   "age": 4.3
   },
   {
    "id": "9687562f",
@@ -3239,23 +3375,7 @@
    "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 6.6
-  },
-  {
-   "id": "68329073",
-   "title": "Landlord lock-in effect looms as capital gains tax changes take effect in 2027",
-   "credit": "Yahoo Finance",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.4
-  },
-  {
-   "id": "4325c629",
-   "title": "Wayfair Coupons: Up to 80% Off January 2027",
-   "credit": "Wired",
-   "reach": 1,
-   "section": "tech",
-   "age": 4.2
+   "age": 8.6
   },
   {
    "id": "51d23a27",
@@ -3263,15 +3383,15 @@
    "credit": "The Verge",
    "reach": 1,
    "section": "tech",
-   "age": 13.0
+   "age": 15.0
   },
   {
-   "id": "fda8f97e",
-   "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
-   "credit": "Wired",
+   "id": "68329073",
+   "title": "Landlord lock-in effect looms as capital gains tax changes take effect in 2027",
+   "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 4.2
+   "age": 7.4
   },
   {
    "id": "4de8c7af",
@@ -3279,15 +3399,7 @@
    "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 4.2
-  },
-  {
-   "id": "c3e6632d",
-   "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
-   "credit": "Financial Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.2
+   "age": 6.2
   },
   {
    "id": "a4c58228",
@@ -3295,23 +3407,7 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 13.1
-  },
-  {
-   "id": "9553576c",
-   "title": "Open Source DIY Smart Candle",
-   "credit": "Hackaday",
-   "reach": 1,
-   "section": "tech",
-   "age": 1.2
-  },
-  {
-   "id": "687b7ba0",
-   "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
-   "credit": "Wired",
-   "reach": 1,
-   "section": "tech",
-   "age": 4.2
+   "age": 15.1
   },
   {
    "id": "5090f6b1",
@@ -3319,23 +3415,7 @@
    "credit": "TechCrunch",
    "reach": 1,
    "section": "tech",
-   "age": 17.2
-  },
-  {
-   "id": "f723aa76",
-   "title": "HENON – A CubeSat In Harm’s Way",
-   "credit": "Hackaday",
-   "reach": 1,
-   "section": "tech",
-   "age": 13.2
-  },
-  {
-   "id": "90624933",
-   "title": "Penguin Random House owner targets AI earnings boost",
-   "credit": "Financial Times",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.2
+   "age": 19.2
   },
   {
    "id": "e4da0e86",
@@ -3343,71 +3423,63 @@
    "credit": "MIT Technology Review",
    "reach": 1,
    "section": "tech",
-   "age": 24.2
+   "age": 26.2
   },
   {
-   "id": "93929e21",
-   "title": "Snap's $350 million settlement includes increased protections from online predators",
-   "credit": "Engadget",
-   "reach": 1,
-   "section": "tech",
-   "age": 8.5
-  },
-  {
-   "id": "43978f9a",
-   "title": "After visiting all 50 states and hundreds of US cities, there are only 5 cities that I'd choose to live in",
-   "credit": "Business Insider",
-   "reach": 1,
-   "section": "tech",
-   "age": 15.1
-  },
-  {
-   "id": "cdb5ccaa",
-   "title": "Balcony solar panels offer a new way to cut utility bills",
-   "credit": "PBS NewsHour",
-   "reach": 1,
-   "section": "tech",
-   "age": 10.7
-  },
-  {
-   "id": "4fafa882",
-   "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
-   "credit": "Space.com",
-   "reach": 1,
-   "section": "tech",
-   "age": 17.6
-  },
-  {
-   "id": "885ce793",
-   "title": "Passively Detecting Airplanes with Weather Radar",
+   "id": "f723aa76",
+   "title": "HENON – A CubeSat In Harm’s Way",
    "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 7.2
+   "age": 15.2
   },
   {
-   "id": "141e9de5",
-   "title": "How to regain control of your feed if you’re sticking with social media",
-   "credit": "TechCrunch",
+   "id": "775df224",
+   "title": "6 Things That Made Flannery O’Connor a Great Catholic Writer",
+   "credit": "National Catholic Register",
    "reach": 1,
-   "section": "tech",
-   "age": 16.2
+   "section": "culture",
+   "age": 1.2
   },
   {
-   "id": "a37e9a71",
-   "title": "Your supply chain isn’t resilient—it’s just hiding risk on your smallest supplier’s balance sheet",
-   "credit": "Fortune",
+   "id": "b3c0e668",
+   "title": "Getting Back What the Nazis Stole",
+   "credit": "The New Yorker",
    "reach": 1,
-   "section": "tech",
-   "age": 12.2
+   "section": "culture",
+   "age": 1.2
   },
   {
-   "id": "f0a85c1f",
-   "title": "No more trivial problems",
-   "credit": "Simon Willison",
+   "id": "47bc7f51",
+   "title": "The Inconvenient Truths About British Landscape",
+   "credit": "Hyperallergic",
    "reach": 1,
-   "section": "tech",
-   "age": 1.1
+   "section": "culture",
+   "age": 18.7
+  },
+  {
+   "id": "2b66b48e",
+   "title": "NFL players chasing millions in incentives over next 2 weeks",
+   "credit": "ESPN",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.2
+  },
+  {
+   "id": "0b7b9f86",
+   "title": "Beauty, Farms, and Kitchens",
+   "credit": "Front Porch Republic",
+   "reach": 1,
+   "section": "culture",
+   "age": 3.2
+  },
+  {
+   "id": "0ae28ffd",
+   "title": "Dezeen's top five houses of December 2026",
+   "credit": "Dezeen",
+   "reach": 1,
+   "section": "culture",
+   "age": 2.2
   },
   {
    "id": "c2e46b18",
@@ -3415,15 +3487,7 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 2.4
-  },
-  {
-   "id": "5565ff5b",
-   "title": "Melt restaurant is a blend of American diner and Parisian brasserie",
-   "credit": "Dezeen",
-   "reach": 1,
-   "section": "culture",
-   "age": 4.2
+   "age": 4.4
   },
   {
    "id": "beceea8c",
@@ -3431,7 +3495,15 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 8.2
+   "age": 10.2
+  },
+  {
+   "id": "5565ff5b",
+   "title": "Melt restaurant is a blend of American diner and Parisian brasserie",
+   "credit": "Dezeen",
+   "reach": 1,
+   "section": "culture",
+   "age": 6.2
   },
   {
    "id": "2407e7d8",
@@ -3439,15 +3511,23 @@
    "credit": "Spiked",
    "reach": 1,
    "section": "culture",
-   "age": 0.2
+   "age": 2.2
   },
   {
-   "id": "c14b1165",
-   "title": "Stewart Brand’s List of 76 Books for Rebuilding Civilization",
-   "credit": "Open Culture",
+   "id": "91164c27",
+   "title": "A new book shows the persistent relevance of Dante’s ‘The Divine Comedy’",
+   "credit": "Washington Examiner",
    "reach": 1,
    "section": "culture",
-   "age": 1.8
+   "age": 0.9
+  },
+  {
+   "id": "120a1cd8",
+   "title": "Van Eyck’s Portraits, on View in London",
+   "credit": "National Review",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.2
   },
   {
    "id": "66f317d5",
@@ -3455,7 +3535,23 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 8.2
+   "age": 10.2
+  },
+  {
+   "id": "c14b1165",
+   "title": "Stewart Brand’s List of 76 Books for Rebuilding Civilization",
+   "credit": "Open Culture",
+   "reach": 1,
+   "section": "culture",
+   "age": 3.7
+  },
+  {
+   "id": "5995b7cc",
+   "title": "Cinematrix No. 1012: January 2, 2027",
+   "credit": "Vulture",
+   "reach": 1,
+   "section": "culture",
+   "age": 2.2
   },
   {
    "id": "f86ab893",
@@ -3463,23 +3559,15 @@
    "credit": "Commonweal",
    "reach": 1,
    "section": "culture",
-   "age": 11.7
+   "age": 13.7
   },
   {
-   "id": "6a820322",
-   "title": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88",
-   "credit": "New York Times",
+   "id": "d7e2b332",
+   "title": "Claire’s Weekly Letter: What’s Ahead in 2027",
+   "credit": "Quillette",
    "reach": 1,
    "section": "culture",
-   "age": 5.9
-  },
-  {
-   "id": "439212fe",
-   "title": "21 missionaries and pastoral agents were murdered worldwide in 2026",
-   "credit": "Catholic News Agency",
-   "reach": 1,
-   "section": "culture",
-   "age": 35.2
+   "age": 13.7
   },
   {
    "id": "2e390339",
@@ -3487,15 +3575,15 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 23.2
+   "age": 25.2
   },
   {
-   "id": "a7cd0e41",
-   "title": "Boomers, Zoomers, and Doomers",
-   "credit": "First Things",
+   "id": "6a820322",
+   "title": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88",
+   "credit": "New York Times",
    "reach": 1,
    "section": "culture",
-   "age": 24.2
+   "age": 7.9
   },
   {
    "id": "0582717c",
@@ -3503,7 +3591,23 @@
    "credit": "Chronicles",
    "reach": 1,
    "section": "culture",
-   "age": 28.0
+   "age": 30.0
+  },
+  {
+   "id": "a7cd0e41",
+   "title": "Boomers, Zoomers, and Doomers",
+   "credit": "First Things",
+   "reach": 1,
+   "section": "culture",
+   "age": 26.2
+  },
+  {
+   "id": "75337f8c",
+   "title": "The Painting Is Fine",
+   "credit": "Hyperallergic",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.2
   },
   {
    "id": "c96f4bf1",
@@ -3511,15 +3615,7 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "culture",
-   "age": 16.8
-  },
-  {
-   "id": "b433959f",
-   "title": "No Machine Could Build St. Peter’s Basilica",
-   "credit": "Hyperallergic",
-   "reach": 1,
-   "section": "culture",
-   "age": 17.7
+   "age": 18.8
   },
   {
    "id": "dd3eb087",
@@ -3527,7 +3623,15 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 23.2
+   "age": 25.2
+  },
+  {
+   "id": "b433959f",
+   "title": "No Machine Could Build St. Peter’s Basilica",
+   "credit": "Hyperallergic",
+   "reach": 1,
+   "section": "culture",
+   "age": 19.7
   },
   {
    "id": "5790483a",
@@ -3535,23 +3639,7 @@
    "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 8.2
-  },
-  {
-   "id": "c222f9e9",
-   "title": "The year of the reparations grift",
-   "credit": "Spiked",
-   "reach": 1,
-   "section": "culture",
-   "age": 4.2
-  },
-  {
-   "id": "466f6ad0",
-   "title": "Brigitte Bardot, Meghan Markle and the death of the femme fatale",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "culture",
-   "age": 6.6
+   "age": 10.2
   },
   {
    "id": "c69a1d53",
@@ -3559,31 +3647,31 @@
    "credit": "NPR",
    "reach": 1,
    "section": "culture",
-   "age": 22.3
+   "age": 24.3
   },
   {
-   "id": "37d5735d",
-   "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
-   "credit": "Al Jazeera",
+   "id": "466f6ad0",
+   "title": "Brigitte Bardot, Meghan Markle and the death of the femme fatale",
+   "credit": "The Spectator",
    "reach": 1,
    "section": "culture",
-   "age": 3.0
+   "age": 8.6
   },
   {
-   "id": "a7432969",
-   "title": "Nanni Moretti, the political filmmaker who no longer wants to talk politics",
-   "credit": "Le Monde",
+   "id": "c222f9e9",
+   "title": "The year of the reparations grift",
+   "credit": "Spiked",
    "reach": 1,
    "section": "culture",
    "age": 6.2
   },
   {
-   "id": "cd0f4579",
-   "title": "Box office hits post-pandemic low in December as 'Avengers: Doomsday' falls short",
-   "credit": "Korea Herald",
+   "id": "85f5eb28",
+   "title": "1,200+ LGBTQ Books That Came Out in 2026",
+   "credit": "Book Riot",
    "reach": 1,
    "section": "culture",
-   "age": 0
+   "age": 1.1
   },
   {
    "id": "5271c6bc",
@@ -3591,15 +3679,31 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 22.2
+   "age": 24.2
   },
   {
-   "id": "25b3f4ac",
-   "title": "A modest proposal for a united Ireland",
-   "credit": "UnHerd",
+   "id": "f3886fc3",
+   "title": "Limestone bricks and timber enclose garden potting shed and sauna in London",
+   "credit": "Dezeen",
    "reach": 1,
    "section": "culture",
-   "age": 10.1
+   "age": 1.2
+  },
+  {
+   "id": "cd0f4579",
+   "title": "Box office hits post-pandemic low in December as 'Avengers: Doomsday' falls short",
+   "credit": "Korea Herald",
+   "reach": 1,
+   "section": "culture",
+   "age": 1.1
+  },
+  {
+   "id": "a7432969",
+   "title": "Nanni Moretti, the political filmmaker who no longer wants to talk politics",
+   "credit": "Le Monde",
+   "reach": 1,
+   "section": "culture",
+   "age": 8.2
   },
   {
    "id": "7315031f",
@@ -3607,7 +3711,7 @@
    "credit": "The New Yorker",
    "reach": 1,
    "section": "culture",
-   "age": 23.2
+   "age": 25.2
   },
   {
    "id": "b596f742",
@@ -3615,7 +3719,7 @@
    "credit": "Front Porch Republic",
    "reach": 1,
    "section": "culture",
-   "age": 25.2
+   "age": 27.2
   },
   {
    "id": "52c08820",
@@ -3623,7 +3727,7 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 21.2
+   "age": 23.2
   },
   {
    "id": "d36934fa",
@@ -3631,87 +3735,7 @@
    "credit": "The Hollywood Reporter",
    "reach": 1,
    "section": "culture",
-   "age": 15.9
-  },
-  {
-   "id": "b65f8dee",
-   "title": "Leftist Indoctrination Ruins Meditation, Among Other Things",
-   "credit": "Townhall",
-   "reach": 1,
-   "section": "culture",
-   "age": 5.2
-  },
-  {
-   "id": "ceba8c59",
-   "title": "Hidden sanctuary of rare plants",
-   "credit": "Arab News",
-   "reach": 1,
-   "section": "culture",
-   "age": 8.6
-  },
-  {
-   "id": "b9ec38e6",
-   "title": "Marital Rape Lecture Sparks Call To Strip UK Mosque's Power To Import Preachers",
-   "credit": "Zero Hedge",
-   "reach": 1,
-   "section": "culture",
-   "age": 1.2
-  },
-  {
-   "id": "d6788da3",
-   "title": "A Spell Against Stagnation: John O’Donohue on Beginnings",
-   "credit": "The Marginalian",
-   "reach": 1,
-   "section": "culture",
-   "age": 34.3
-  },
-  {
-   "id": "0cdea99c",
-   "title": "Curiositas Enthroned",
-   "credit": "First Things",
-   "reach": 1,
-   "section": "culture",
-   "age": 26.7
-  },
-  {
-   "id": "077108f4",
-   "title": "Park Bo-young and Gong Myung are dating, agency confirms",
-   "credit": "Korea Herald",
-   "reach": 1,
-   "section": "culture",
-   "age": 0
-  },
-  {
-   "id": "6ed7bf05",
-   "title": "Why on earth should children read ‘relatable’ literature?",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "culture",
-   "age": 12.7
-  },
-  {
-   "id": "56c4e8aa",
-   "title": "Resolve to Read These Seven Books",
-   "credit": "The Atlantic",
-   "reach": 1,
-   "section": "culture",
-   "age": 22.2
-  },
-  {
-   "id": "b4b814ed",
-   "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
-   "credit": "Space.com",
-   "reach": 1,
-   "section": "culture",
-   "age": 18.1
-  },
-  {
-   "id": "36b64c53",
-   "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
-   "credit": "Variety",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.0
+   "age": 17.9
   }
  ]
 }
