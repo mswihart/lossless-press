@@ -1,111 +1,489 @@
 {
- "at": "2027-01-02T0211Z",
+ "at": "2027-01-02T0410Z",
  "live": {
-  "lead": "2c7c6f0f",
+  "lead": "f594bced",
   "page": {
    "domestic": [
-    "66f21e51",
-    "02b32359",
-    "a0f1246f",
+    "2c7c6f0f",
+    "0a61a72b",
+    "cdc761de",
     "c9afdddb",
     "82d67aa4",
-    "8bb504f4",
     "2590a504",
-    "d8606a93",
-    "65f0c622",
-    "37954ca7"
+    "1c4e5ddc",
+    "4608d664",
+    "14e9cd9c",
+    "2fc1c1e5"
    ],
    "international": [
     "47de9aa4",
-    "31fa3b99",
-    "9a61296d",
-    "b1f525a5",
-    "0de94b1b",
-    "cb15c1c7",
     "57e8c4d1",
-    "bb16cef3",
-    "f2224ab3",
-    "b03f61a6"
+    "93b0f55e",
+    "2bba5b21",
+    "31fa3b99",
+    "ddc9c12f",
+    "b03f61a6",
+    "4c01e7d1",
+    "b624b4f4",
+    "dfd11751"
    ],
    "tech": [
+    "02b32359",
     "f148ca05",
     "2a4c0f1b",
     "8dcd0101",
-    "a35dca1e",
-    "ea1e9786",
-    "45fefad3",
-    "48f3c7af",
     "955365d4",
-    "86a6edb9",
-    "b9a1e19b"
+    "ea1e9786",
+    "bea238d3",
+    "14e10f5c",
+    "48f3c7af",
+    "e95e6495"
    ],
    "culture": [
+    "10b1801a",
+    "d60967f3",
     "8ae0750b",
     "e2e0d007",
-    "d60967f3",
     "a2a22004",
-    "8faf1209",
-    "f6af12ee",
-    "47bc7f51",
-    "85adf509",
-    "f86ab893",
-    "3d0477ab"
+    "b90da38f",
+    "b02de427",
+    "7e9209f6",
+    "d3d3848c",
+    "beceea8c"
    ]
   }
  },
  "small": null,
  "stories": [
   {
-   "id": "2c7c6f0f",
-   "title": "Sick people face stress test from Medicaid work rules",
-   "credit": "Axios",
-   "reach": 3,
-   "section": "domestic",
-   "age": 13.9,
+   "id": "f594bced",
+   "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on Iranian island",
+   "credit": "Korea Herald",
+   "reach": 56,
+   "section": "international",
+   "age": 0,
    "coverage": [
     {
-     "outlet": "Axios",
-     "headline": "Sick people face stress test from Medicaid work rules",
-     "summary": "People with serious medical conditions could get tripped up by the new Medicaid work requirements that take effect on Friday and lose coverage, with state programs winging it through legal uncertainty and a lack of detailed federal guidance. Why it matters: The law is supposed to let sick people off"
+     "outlet": "Korea Herald",
+     "headline": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on Iranian island",
+     "summary": "WASHINGTON (AP) — US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz. President Donald Trump said Friday that the US and Israel have launched new joint strikes against Iran, marking an apparent return to major operations after a months-"
     },
     {
-     "outlet": "Washington Monthly",
-     "headline": "Medicaid Work Requirements Don’t Have to Be a Paperwork Trap",
-     "summary": "Britain's Labour Party is borrowing an American idea. Its plan offers states a lesson on helping people into jobs, not just cutting the rolls. The post Medicaid Work Requirements Don’t Have to Be a Paperwork Trap appeared first on Washington Monthly ."
+     "outlet": "France 24",
+     "headline": "US and Israel launch strikes on Iran",
+     "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded."
     },
     {
-     "outlet": "CNBC",
-     "headline": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-     "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk."
+     "outlet": "The Hindu",
+     "headline": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; IRGC says attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE",
+     "summary": "Iran to strike U.S., Israeli interests across region and beyond, says security chief Mohsen Rezaei; Iran says ex-nuclear negotiator Saeed Jalili killed in strikes"
+    },
+    {
+     "outlet": "Asia Times",
+     "headline": "Iran vows ‘prompt, decisive response’ as Trump weighs new attacks",
+     "summary": "Fresh off his bombing of Cuba, US President Donald Trump is reportedly mulling a new round of airstrikes against Iran – prompting the Middle East country’s top diplomat on Thursday to warn of a “prompt and decisive response” to any further aggression from the United States. “Our powerful armed force"
+    },
+    {
+     "outlet": "New York Post",
+     "headline": "Saudi Arabia shoots down 5 Iranian missiles as Tehran targets US Gulf allies",
+     "summary": "The Saudi Defense Ministry said the projectiles were bound for Al-Kharj, a region southeast of Riyadh that is home to a military base housing American troops."
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "What we know Iran strikes, including US using 'Mother of All Bombs' and B-1 bombers",
+     "summary": "The US used the Massive Ordnance Air Blast bomb, nicknamed the \"Mother of All Bombs,\" in Friday’s strikes against Iran, according to a source familiar with the attack."
+    },
+    {
+     "outlet": "RedState",
+     "headline": "Trump Has More to Say on Iran Strikes, Comparing Operation True Alliance to Epic Fury",
+     "summary": "After news broke about the United States and our ally Israel carrying out serious strikes on Iran in a New Year's Day mission on Friday called Operation True Alliance, President Trump jumped on his Truth Social account, releasing a statement:"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Israeli PM Says Iran Accelerated Push for Weapons of Mass Destruction",
+     "summary": "Israeli Prime Minister Gadi Eisenkot said late Friday that Israel and the United States opened a joint campaign against Iran's nuclear program and war machine, citing an accelerated Iranian push for weapons of mass destruction. The post Israeli PM Says Iran Accelerated Push for Weapons of Mass Destr"
     }
    ],
    "headlines": [
     {
-     "title": "Sick people face stress test from Medicaid work rules",
+     "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on Iranian island",
+     "credit": "Korea Herald"
+    },
+    {
+     "title": "US and Israel launch strikes on Iran",
+     "credit": "France 24"
+    },
+    {
+     "title": "US, Israel launch new strikes on Iran",
+     "credit": "DW"
+    },
+    {
+     "title": "U.S. and Israel hit Iran with fresh strikes",
+     "credit": "Washington Post",
+     "hard_to_open": true
+    },
+    {
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "credit": "NPR"
+    },
+    {
+     "title": "U.S. and Israel launch major strikes against Iran",
      "credit": "Axios"
     },
     {
-     "title": "Medicaid Work Requirements Don’t Have to Be a Paperwork Trap",
-     "credit": "Washington Monthly"
+     "title": "US, Israel Launch Major Strikes on Iran",
+     "credit": "Newsmax",
+     "hard_to_open": true
     },
     {
-     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-     "credit": "CNBC"
+     "title": "US, Israel Resume Major Strikes Against Iran",
+     "credit": "Daily Caller"
+    },
+    {
+     "title": "Live Updates: US, Israel Launch New Strikes Against Iran",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "U.S. and Israel launch new strikes against Iran after monthslong lull",
+     "credit": "Japan Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "BREAKING: U.S. Resumes Strikes Against Iran",
+     "credit": "The Bulwark"
+    },
+    {
+     "title": "Trump strikes Iran before Democratic takeover",
+     "credit": "Semafor"
+    },
+    {
+     "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+     "credit": "PBS NewsHour"
+    },
+    {
+     "title": "US and Israel launch joint campaign against Iran",
+     "credit": "Deseret News"
     }
    ]
   },
   {
-   "id": "a0f1246f",
-   "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
-   "credit": "AP News",
-   "reach": 14,
+   "id": "93b0f55e",
+   "title": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
+   "credit": "The Hindu",
+   "reach": 15,
    "section": "domestic",
-   "age": 0.8,
+   "age": 0.5,
    "coverage": [
     {
-     "outlet": "AP News",
-     "headline": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
+     "outlet": "The Hindu",
+     "headline": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
+     "summary": "The U.S. and Israeli strikes reignited a highly unpopular war, following months of economic pressure on Tehran that failed to bring an end to the conflict launched by Trump last February"
+    },
+    {
+     "outlet": "Washington Examiner",
+     "headline": "Democrats vow to take action to end the war in Iran",
+     "summary": "Democrats vow to rein in Trump’s Iran war as new strikes spike costs and impeachment talk grows. Watch Congress move next."
+    },
+    {
+     "outlet": "NewsNation",
+     "headline": "Republican lawmakers line up behind Trump's action against Iran",
+     "summary": "Congressional Republicans were quick to back President Trump's renewed military action against Iran on New Year's Day. Senate Majority Leader John Thune (R-S.D.) reiterated his support for trying to end the Islamic Republic's \"reign of terror\" in a Friday evening post to social platform X. “For near"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Jeffries Vows Binding Bill to End Iran War Minutes After Trump Announces It",
+     "summary": "House Democrats will advance binding legislation early next week to end the \"reckless and costly war of choice in Iran,\" incoming House Speaker Hakeem Jeffries (D-NY) vowed Friday, roughly half an hour after President Donald Trump announced renewed strikes on the country. The post Jeffries Vows Bind"
+    },
+    {
+     "outlet": "RedState",
+     "headline": "Hot Takes: Dems Lose It Over New Iran Strikes and Are Already Demanding Impeachment",
+     "summary": "It looks like things are back on with attacks on the Iranian regime."
+    },
+    {
+     "outlet": "Axios",
+     "headline": "Democrats, poised for new power, slam fresh Iran strikes",
+     "summary": "On the heels of fresh U.S. strikes in Iran , Democrats are planning to open their majority with legislation to halt the conflict, incoming House Speaker Hakeem Jeffries (D-N.Y.) pledged Friday. The big picture: The escalation in a war that defined the midterms comes two days before Democrats take co"
+    },
+    {
+     "outlet": "Bloomberg Politics",
+     "headline": "Democrats Say They’ll Try to Curb Trump’s Escalation in Iran",
+     "summary": "Democrats pledged in the moments after President Donald Trump’s new round of strikes on Iran to curb the White House’s ability to wage war unilaterally once they take control of Congress on Sunday, while casting doubt on the president’s claims underlying the fresh attack."
+    },
+    {
+     "outlet": "CBS News",
+     "headline": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+     "summary": "Democratic lawmakers responded critically after President Trump announced that the U.S. launched a new wave of strikes against Iran with Israel on the first day of the new year. Retired Navy Vice Admiral Robert Murrett joins CBS News to discuss and Dov Lieber reports."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "Democrats vow to take action to end the war in Iran",
+     "credit": "Washington Examiner"
+    },
+    {
+     "title": "New Strikes Put Iran at the Top of Democrats’ Packed To-Do List",
+     "credit": "Washington Sun",
+     "hard_to_open": true
+    },
+    {
+     "title": "Democrats Say They’ll Try to Curb Trump’s Escalation in Iran",
+     "credit": "Bloomberg Politics",
+     "hard_to_open": true
+    },
+    {
+     "title": "Jeffries, Schumer Vow to End Trump's Iran War",
+     "credit": "Newsmax",
+     "hard_to_open": true
+    },
+    {
+     "title": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Democrats, poised for new power, slam fresh Iran strikes",
+     "credit": "Axios"
+    },
+    {
+     "title": "Trump’s Iran strikes set up showdown with incoming Democratic Congress",
+     "credit": "The Hill"
+    },
+    {
+     "title": "Democrats face choice on how hard to fight Iran war",
+     "credit": "Politico"
+    },
+    {
+     "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+     "credit": "Fox News"
+    },
+    {
+     "title": "Democrats to introduce Trump impeachment articles on January 3 over Iran war, Rep. Khanna says",
+     "credit": "Arab News",
+     "hard_to_open": true
+    },
+    {
+     "title": "Republican lawmakers line up behind Trump's action against Iran",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "Hot Takes: Dems Lose It Over New Iran Strikes and Are Already Demanding Impeachment",
+     "credit": "RedState"
+    },
+    {
+     "title": "Jeffries Vows Binding Bill to End Iran War Minutes After Trump Announces It",
+     "credit": "Breitbart"
+    }
+   ]
+  },
+  {
+   "id": "14e9cd9c",
+   "title": "Massive storm ramps up in Southern California",
+   "credit": "CBS News",
+   "reach": 12,
+   "section": "domestic",
+   "age": 0.2,
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "headline": "Massive storm ramps up in Southern California",
+     "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service."
+    },
+    {
+     "outlet": "France 24",
+     "headline": "Powerful storm batters California",
+     "summary": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Severe storm washes out New Year celebrations across California",
+     "summary": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade."
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
+     "summary": "Powerful winter storms slam California, flooding Los Angeles, postponing the Rose Parade and burying Sierra Nevada towns under heavy snow."
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "headline": "Storm system brings flooding, tornadoes to Southern California",
+     "summary": "Californians are starting the New Year with another powerful winter storm, continuing a pattern of weather that's drenched the coast, caused flooding inland and buried its mountains in snow. William Brangham reports."
+    },
+    {
+     "outlet": "NewsNation",
+     "headline": "New Year's storm hits Southern California with life-threatening conditions",
+     "summary": "Several emergency shelters are open across Los Angeles County for those displaced because of the storm."
+    },
+    {
+     "outlet": "The New York Times",
+     "headline": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California",
+     "summary": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California The New York Times The Los Angeles Flood Control System Confronts a Deluge The New York Times LA County Dams Spillover For First Time In Decades Patch 2 Los Angeles County dams spill over during powerful storm KTL"
+    },
+    {
+     "outlet": "NPR",
+     "headline": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Massive storm ramps up in Southern California",
+     "credit": "CBS News"
+    },
+    {
+     "title": "Powerful storm batters California",
+     "credit": "France 24"
+    },
+    {
+     "title": "New Year's storm batters California with flash floods and tornadoes",
+     "credit": "Le Monde",
+     "hard_to_open": true
+    },
+    {
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "credit": "NPR"
+    },
+    {
+     "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+     "credit": "AP News",
+     "hard_to_open": true
+    },
+    {
+     "title": "Powerful storm hits California and disrupts New Year’s Eve for millions",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Storm system brings flooding, tornadoes to Southern California",
+     "credit": "PBS NewsHour"
+    },
+    {
+     "title": "New Year's storm hits Southern California with life-threatening conditions",
+     "credit": "NewsNation"
+    },
+    {
+     "title": "Severe storm washes out New Year celebrations across California",
+     "credit": "DW"
+    },
+    {
+     "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
+     "credit": "CBC World"
+    },
+    {
+     "title": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California",
+     "credit": "The New York Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
+     "credit": "Euronews"
+    }
+   ]
+  },
+  {
+   "id": "3759bb35",
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "credit": "New York Times",
+   "reach": 8,
+   "section": "domestic",
+   "age": 1.0,
+   "coverage": [
+    {
+     "outlet": "New York Times",
+     "headline": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "summary": "A Jet Blue airliner at Fort Lauderdale-Hollywood International Airport landed without its nose gear at the airport on Friday."
+    },
+    {
+     "outlet": "Reuters",
+     "headline": "JetBlue flight lands in Florida with nose gear up",
      "summary": ""
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+     "summary": "Passengers and crew on the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood International Airport, the Federal Aviation Administration said"
+    },
+    {
+     "outlet": "CBS News",
+     "headline": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+     "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say."
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "JetBlue plane crash lands at Florida airport",
+     "summary": "A JetBlue plane crash landed with its nose gear up at Fort Lauderdale-Hollywood International Airport Friday. NBC News’ Priscilla Thompson reports."
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+     "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport on Friday."
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "JetBlue Flight Makes Emergency Landing Without Front Gear in Fort Lauderdale, Airport Closed",
+     "summary": "A JetBlue flight landed in Fort Lauderdale, Florida, on Friday with its nose gear still retracted, forcing passengers to evacuate on the runway and prompting officials to halt all arrivals and departures at one of the country's busiest airports. The post JetBlue Flight Makes Emergency Landing Withou"
+    },
+    {
+     "outlet": "WPEC",
+     "headline": "JetBlue plane lands without nose gear, injuring 3 and shutting down FLL",
+     "summary": "JetBlue plane lands without nose gear, injuring 3 and shutting down FLL WPEC JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up The New York Times JetBlue passenger, 15, recalls fearing death during emergency landing at Fort Lauderdale airport WPTV 1 runway reopens at FLL after J"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "credit": "New York Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "JetBlue flight lands in Florida with nose gear up",
+     "credit": "Reuters",
+     "hard_to_open": true
+    },
+    {
+     "title": "JetBlue plane crash lands at Florida airport",
+     "credit": "NBC News"
+    },
+    {
+     "title": "JetBlue plane lands without nose gear, injuring 3 and shutting down FLL",
+     "credit": "WPEC",
+     "hard_to_open": true
+    },
+    {
+     "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+     "credit": "ABC News"
+    },
+    {
+     "title": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+     "credit": "CBS News"
+    },
+    {
+     "title": "JetBlue Flight Makes Emergency Landing Without Front Gear in Fort Lauderdale, Airport Closed",
+     "credit": "Breitbart"
+    },
+    {
+     "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "2375a0f9",
+   "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+   "credit": "CBS News",
+   "reach": 12,
+   "section": "domestic",
+   "age": 1.3,
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "headline": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+     "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal."
     },
     {
      "outlet": "The Hollywood Reporter",
@@ -113,17 +491,17 @@
      "summary": ""
     },
     {
-     "outlet": "RedState",
-     "headline": "Officials Have Made a Decision on the Rose Bowl Game As Strong Storms, Flooding Are Forecast",
-     "summary": "One of the yearly traditions as part of the turning of the calendar is the College Football Playoff game known as the Rose Bowl, being played on New Year's Day in Pasadena, California. The 2027 game is set to feature a matchup of No. 5-ranked Texas and No. 4-ranked Wake Forest."
-    },
-    {
      "outlet": "BBC World",
      "headline": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
     },
     {
-     "outlet": "The Hill",
+     "outlet": "RedState",
+     "headline": "Officials Have Made a Decision on the Rose Bowl Game As Strong Storms, Flooding Are Forecast",
+     "summary": "One of the yearly traditions as part of the turning of the calendar is the College Football Playoff game known as the Rose Bowl, being played on New Year's Day in Pasadena, California. The 2027 game is set to feature a matchup of No. 5-ranked Texas and No. 4-ranked Wake Forest."
+    },
+    {
+     "outlet": "NewsNation",
      "headline": "Rose Bowl game postponed due to Southern California storm",
      "summary": "The decision comes after significant rainfall and flooding overnight and Friday morning, with another band of storms expected to move through the area in the afternoon."
     },
@@ -133,21 +511,20 @@
      "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off."
     },
     {
+     "outlet": "ABC Australia",
+     "headline": "Rainstorm postpones California's Rose Bowl game",
+     "summary": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California."
+    },
+    {
      "outlet": "NBC News",
      "headline": "Rose Bowl game, parade postponed due to severe weather in Southern California",
      "summary": "The Rose Bowl Game was postponed until Saturday after a dangerous winter storm pummeled parts of California, flooding streets and causing tornadoes. NBC News' Andres Gutierrez has the latest details."
-    },
-    {
-     "outlet": "Variety",
-     "headline": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
-     "summary": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted online, with kickoff scheduled for 1 p.m. PT/4 p.m. ET. It will also still be broadcast on ABC. Per the st"
     }
    ],
    "headlines": [
     {
-     "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
-     "credit": "AP News",
-     "hard_to_open": true
+     "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+     "credit": "CBS News"
     },
     {
      "title": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California",
@@ -155,15 +532,7 @@
     },
     {
      "title": "Rose Bowl game postponed due to Southern California storm",
-     "credit": "The Hill"
-    },
-    {
-     "title": "Rose Bowl postponed as severe storms hit Southern California",
-     "credit": "Washington Examiner"
-    },
-    {
-     "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
-     "credit": "CBS News"
+     "credit": "NewsNation"
     },
     {
      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
@@ -186,6 +555,11 @@
      "credit": "ABC Australia"
     },
     {
+     "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
+     "credit": "AP News",
+     "hard_to_open": true
+    },
+    {
      "title": "Rose Bowl College Football Playoff quarterfinal game postponed due to severe weather",
      "credit": "Washington Times",
      "hard_to_open": true
@@ -204,9 +578,9 @@
    "id": "8bb504f4",
    "title": "Man charged in NYC truck explosion that injured 8, sources say",
    "credit": "CBS News",
-   "reach": 14,
+   "reach": 8,
    "section": "domestic",
-   "age": 0.2,
+   "age": 2.2,
    "coverage": [
     {
      "outlet": "CBS News",
@@ -214,9 +588,9 @@
      "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show."
     },
     {
-     "outlet": "New York Times",
-     "headline": "Box Truck Explosion in NYC Leaves 8 Injured",
-     "summary": "The police received a call around 11:30 a.m. of a vehicle explosion at 210 East 10th Street, between First and Second Avenues, officials said."
+     "outlet": "BBC World",
+     "headline": "Truck explosion in New York City injures eight people",
+     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
     },
     {
      "outlet": "Mediaite",
@@ -229,44 +603,30 @@
      "summary": "The blast left debris scattered on the street and shattered windows in adjacent buildings, including residential blocks"
     },
     {
-     "outlet": "Washington Examiner",
-     "headline": "Eight sent to hospital after reported vehicle explosion in NYC: FDNY",
-     "summary": "Eight people were hospitalized after a reported vehicle explosion in New York City, authorities said Friday. The city’s fire department told the Washington Examiner there is a large debris field following the reported blast Friday morning in Manhattan’s East Village. A total of eight people are bein"
-    },
-    {
      "outlet": "Washington Post",
      "headline": "A box truck explosion in New York City injures eight people",
      "summary": "The explosion appeared to be accidental and was caused by a propane tank “attached to a makeshift stove,\" according to the New York Police Department."
     },
     {
-     "outlet": "The Hill",
-     "headline": "Propane tank believed to have caused truck explosion that injured 8 in New York City",
-     "summary": "Police say eight people are injured after a propane tank aboard a box truck exploded in New York City's East Village on New Year's Day, destroying the vehicle and shattering nearby windows."
-    },
-    {
      "outlet": "NewsNation",
      "headline": "At least 8 injured after box truck explosion in NYC: Reports",
      "summary": "Those injured have been taken to a nearby hospital, according to local reports."
+    },
+    {
+     "outlet": "Washington Times",
+     "headline": "Truck explodes in lower Manhattan",
+     "summary": ""
+    },
+    {
+     "outlet": "Daily Caller",
+     "headline": "Several Injured After Box Truck Apparently Explodes In Manhattan",
+     "summary": ""
     }
    ],
    "headlines": [
     {
      "title": "Man charged in NYC truck explosion that injured 8, sources say",
      "credit": "CBS News"
-    },
-    {
-     "title": "Box Truck Explosion in NYC Leaves 8 Injured",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Several injured after truck explodes in New York",
-     "credit": "Al Jazeera"
-    },
-    {
-     "title": "NYC Truck Explosion Leaves 7 Injured, 2 Seriously",
-     "credit": "Newsmax",
-     "hard_to_open": true
     },
     {
      "title": "Truck explosion in New York City injures eight people",
@@ -278,25 +638,17 @@
      "hard_to_open": true
     },
     {
-     "title": "At least 8 injured after box truck explosion in NYC: Reports",
-     "credit": "NewsNation"
-    },
-    {
-     "title": "Eight injured after truck explodes in New York City, fire official says",
-     "credit": "NBC News"
-    },
-    {
      "title": "Truck explodes in lower Manhattan",
      "credit": "Washington Times",
      "hard_to_open": true
     },
     {
-     "title": "Several Injured After Box Truck Apparently Explodes In Manhattan",
-     "credit": "Daily Caller"
+     "title": "At least 8 injured after box truck explosion in NYC: Reports",
+     "credit": "NewsNation"
     },
     {
-     "title": "Propane tank believed to have caused truck explosion that injured 8 in New York City",
-     "credit": "The Hill"
+     "title": "Several Injured After Box Truck Apparently Explodes In Manhattan",
+     "credit": "Daily Caller"
     },
     {
      "title": "Makeshift stove in truck causes blast in New York, eight injured",
@@ -306,212 +658,61 @@
     {
      "title": "Probe Underway As Eight Hurt After Box Truck Explodes in New York City’s East Village",
      "credit": "Mediaite"
-    },
-    {
-     "title": "Eight sent to hospital after reported vehicle explosion in NYC: FDNY",
-     "credit": "Washington Examiner"
     }
    ]
   },
   {
-   "id": "f148ca05",
-   "title": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
+   "id": "cdc761de",
+   "title": "Vance calls US troops best in the world in first comments since new strikes",
    "credit": "Washington Examiner",
-   "reach": 7,
+   "reach": 3,
    "section": "domestic",
-   "age": 4.0,
+   "age": 0.4,
    "coverage": [
     {
      "outlet": "Washington Examiner",
-     "headline": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
-     "summary": "Trump bans China-linked cars over spy fears; Beijing vows payback as the auto-tech war explodes. Read what comes next."
+     "headline": "Vance calls US troops best in the world in first comments since new strikes",
+     "summary": "Vice President JD Vance hailed U.S. troops as the “best in the world” in his first comments since the United States and Israel renewed the intensive war against Iran. President Donald Trump was the first to announce the resumption of the intensive phase of the war, justifying it as a response to imm"
     },
     {
-     "outlet": "Slashdot",
-     "headline": "Trump Signs 16-Year Ban On Chinese Vehicles",
-     "summary": "President Trump signed a bipartisan bill on Wednesday that bans Chinese cars through at least 2042. The Hill reports: The Connected Vehicle Security Act of 2026 passed Congress with bipartisan support earlier this month. It bans the import, manufacture and sale of vehicles linked to China, Russia, I"
-    },
-    {
-     "outlet": "Brussels Signal",
-     "headline": "China voices ‘strong dissatisfaction’ over US ban on Chinese cars",
-     "summary": "Beijing's protest comes a week after both governments extended their trade truce and leaves the European Union as the main Western market still open to Chinese carmakers. Source"
-    },
-    {
-     "outlet": "The Guardian World",
-     "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
-     "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security conc"
+     "outlet": "Newsmax",
+     "headline": "JD Vance Tweets Support for Troops, Not Attack on Iran",
+     "summary": ""
     },
     {
      "outlet": "The Hill",
-     "headline": "China threatens countermeasures after Trump signs car import ban",
-     "summary": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for the Chinese Commerce Ministry slammed the new measure as an example of unilateralism and protectionism, arguing it violates the fundamen"
-    },
-    {
-     "outlet": "Hong Kong Free Press",
-     "headline": "Trump signs bill banning Chinese car sales in US for 15 years",
-     "summary": "President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, US lawmakers said, drawing strong criticism from Beijing on Thursday. The legislation is the latest move by Washington to restrict Chinese technology and products over nati"
-    },
-    {
-     "outlet": "AP News",
-     "headline": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-     "summary": ""
+     "headline": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
+     "summary": "Vice President Vance wished goodwill on U.S. troops Friday as strikes resumed on Iran but stopped short of expressing support for the renewed military action. “God bless our troops. They’re the best in the world at what they do and their service is an inspiration to us all,” Vance wrote in an X post"
     }
    ],
    "headlines": [
     {
-     "title": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
+     "title": "Vance calls US troops best in the world in first comments since new strikes",
      "credit": "Washington Examiner"
     },
     {
-     "title": "Trump Signs 16-Year Ban On Chinese Vehicles",
-     "credit": "Slashdot"
-    },
-    {
-     "title": "Trump signs bill banning Chinese car sales in US for 15 years",
-     "credit": "Hong Kong Free Press"
-    },
-    {
-     "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-     "credit": "The Guardian World"
-    },
-    {
-     "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-     "credit": "AP News",
+     "title": "JD Vance Tweets Support for Troops, Not Attack on Iran",
+     "credit": "Newsmax",
      "hard_to_open": true
     },
     {
-     "title": "China threatens countermeasures after Trump signs car import ban",
+     "title": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
      "credit": "The Hill"
-    },
-    {
-     "title": "China voices ‘strong dissatisfaction’ over US ban on Chinese cars",
-     "credit": "Brussels Signal"
     }
    ]
   },
   {
-   "id": "65f0c622",
-   "title": "JetBlue plane crash lands at Florida airport",
-   "credit": "NBC News",
-   "reach": 10,
+   "id": "0a61a72b",
+   "title": "Newsom Asks California Supreme Court to Reconsider Death Row Decision",
+   "credit": "The New York Times",
+   "reach": 5,
    "section": "domestic",
-   "age": 0.3,
+   "age": 2.8,
    "coverage": [
     {
-     "outlet": "NBC News",
-     "headline": "JetBlue plane crash lands at Florida airport",
-     "summary": "A JetBlue plane crash landed with its nose gear up at Fort Lauderdale-Hollywood International Airport Friday. NBC News’ Priscilla Thompson reports."
-    },
-    {
-     "outlet": "Reuters",
-     "headline": "JetBlue flight lands in Florida with nose gear up",
-     "summary": ""
-    },
-    {
-     "outlet": "The Hindu",
-     "headline": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
-     "summary": "Passengers and crew on the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood International Airport, the Federal Aviation Administration said"
-    },
-    {
-     "outlet": "CBS News",
-     "headline": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
-     "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say."
-    },
-    {
-     "outlet": "ABC News",
-     "headline": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
-     "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport on Friday."
-    },
-    {
-     "outlet": "CNN",
-     "headline": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
-     "summary": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport CNN JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up The New York Times Five passengers taken to hospital after JetBlue flight makes emergency landing in Florida TheGrio "
-    },
-    {
-     "outlet": "WSVN-TV",
-     "headline": "1 runway reopens at FLL after JetBlue flight's nose gear collapsed during landing",
-     "summary": "WSVN-TV : 1 runway reopens at FLL after JetBlue flight's nose gear collapsed during landing — One runway has reopened at Fort Lauderdale-Hollywood International Airport after a JetBlue flight's nose gear failed while landing, leading to the Federal Aviation Administration issuing a complete ground s"
-    },
-    {
-     "outlet": "Times of India",
-     "headline": "Five hospitalised after JetBlue flight carrying 141 skids off Florida runway",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "JetBlue plane crash lands at Florida airport",
-     "credit": "NBC News"
-    },
-    {
-     "title": "JetBlue flight lands in Florida with nose gear up",
-     "credit": "Reuters",
-     "hard_to_open": true
-    },
-    {
-     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
-     "credit": "Fox News"
-    },
-    {
-     "title": "1 runway reopens at FLL after JetBlue flight's nose gear collapsed during landing",
-     "credit": "WSVN-TV"
-    },
-    {
-     "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
-     "credit": "ABC News"
-    },
-    {
-     "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
-     "credit": "The Hindu",
-     "hard_to_open": true
-    },
-    {
-     "title": "Five hospitalised after JetBlue flight carrying 141 skids off Florida runway",
-     "credit": "Times of India"
-    },
-    {
-     "title": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
-     "credit": "CBS News"
-    },
-    {
-     "title": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
-     "credit": "CNN",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "66f21e51",
-   "title": "Gavin Newsom finally finds a Trump policy he can support — and teachers unions hate it",
-   "credit": "New York Post",
-   "reach": 9,
-   "section": "domestic",
-   "age": 0.6,
-   "coverage": [
-    {
-     "outlet": "New York Post",
-     "headline": "Gavin Newsom finally finds a Trump policy he can support — and teachers unions hate it",
-     "summary": "When politicians do the right thing, they deserve applause, even if they are often wrong about everything else."
-    },
-    {
-     "outlet": "Reuters",
-     "headline": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
-     "summary": ""
-    },
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "Newsom opts California into federal school choice program dividing Democrats",
-     "summary": "The Federal Scholarship Tax Credit is set to launch New Year's Day, establishing a taxpayer-funded incentive for families to choose private school or homeschooling in participating states."
-    },
-    {
-     "outlet": "NPR",
-     "headline": "California high court rejects governor's request to commute hundreds of death row sentences",
-     "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
+     "outlet": "The New York Times",
+     "headline": "Newsom Asks California Supreme Court to Reconsider Death Row Decision",
+     "summary": "Newsom Asks California Supreme Court to Reconsider Death Row Decision The New York Times Gov. Newsom renews mass death penalty commutations request KCRA California supreme court blocks Newsom’s mass commutations for death row inmates The Guardian California Supreme Court rejects Newsom commutation p"
     },
     {
      "outlet": "Washington Post",
@@ -519,29 +720,25 @@
      "summary": "The court’s ruling affects around 70 percent of prisoners on death row. Gov. Gavin Newsom said he would still commute some convictions to life in prison."
     },
     {
-     "outlet": "Los Angeles Times",
-     "headline": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more",
-     "summary": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more Los Angeles Times Gov. Newsom renews mass death penalty commutations request KCRA Newsom Asks California Supreme Court to Reconsider Death Row Decision The New York Times California supreme court blocks"
-    },
-    {
      "outlet": "Daily Caller",
      "headline": "‘Countermand The Will Of The Voters’: State Supreme Court Rejects Newsom’s Plan To Commute Death Sentences",
      "summary": "‘This court cannot simply defer to the Governor’s personal view’"
     },
     {
-     "outlet": "The Hill",
-     "headline": "Newsom opts California schools into federal program dividing Democrats",
-     "summary": "Outgoing Gov. Gavin Newsom (D) opted California into the President Trump-backed federal tax-credit program providing educational scholarships — an initiative that has proved controversial among Democrats. In a letter to Treasury Secretary Scott Bessent on Thursday, Newsom said California would parti"
+     "outlet": "CBC World",
+     "headline": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+     "summary": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole."
+    },
+    {
+     "outlet": "Reuters",
+     "headline": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
+     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Gavin Newsom finally finds a Trump policy he can support — and teachers unions hate it",
-     "credit": "New York Post"
-    },
-    {
-     "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
-     "credit": "Reuters",
+     "title": "Newsom Asks California Supreme Court to Reconsider Death Row Decision",
+     "credit": "The New York Times",
      "hard_to_open": true
     },
     {
@@ -550,13 +747,9 @@
      "hard_to_open": true
     },
     {
-     "title": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more",
-     "credit": "Los Angeles Times",
+     "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
+     "credit": "Reuters",
      "hard_to_open": true
-    },
-    {
-     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-     "credit": "NPR"
     },
     {
      "title": "‘Countermand The Will Of The Voters’: State Supreme Court Rejects Newsom’s Plan To Commute Death Sentences",
@@ -565,189 +758,26 @@
     {
      "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
      "credit": "CBC World"
-    },
-    {
-     "title": "Newsom opts California schools into federal program dividing Democrats",
-     "credit": "The Hill"
-    },
-    {
-     "title": "Newsom opts California into federal school choice program dividing Democrats",
-     "credit": "PBS NewsHour"
     }
    ]
   },
   {
-   "id": "da2026df",
-   "title": "Trump says Iran planned to disperse ‘aerosolized fentanyl’ over population centers",
-   "credit": "Washington Examiner",
-   "reach": 3,
-   "section": "domestic",
-   "age": 1.3,
-   "coverage": [
-    {
-     "outlet": "Washington Examiner",
-     "headline": "Trump says Iran planned to disperse ‘aerosolized fentanyl’ over population centers",
-     "summary": "Trump says Iran plotted aerosolized fentanyl attacks as U.S.-Israel strikes roar back; review the explosive claims and judge the evidence."
-    },
-    {
-     "outlet": "Washington Times",
-     "headline": "'Aerosolized fentanyl' attack? Trump says intel shows Iranian plots to hit U.S. cities",
-     "summary": ""
-    },
-    {
-     "outlet": "Mediaite",
-     "headline": "Trump Wildly Accuses Iran of Wanting To Drop ‘Aerosolized Fentanyl’ on Cities",
-     "summary": "President Donald Trump fired off a lengthy social media post shortly after the U.S. and Israel resumed bombing Iran on Friday. The post Trump Wildly Accuses Iran of Wanting To Drop ‘Aerosolized Fentanyl’ on Cities first appeared on Mediaite ."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Trump says Iran planned to disperse ‘aerosolized fentanyl’ over population centers",
-     "credit": "Washington Examiner"
-    },
-    {
-     "title": "'Aerosolized fentanyl' attack? Trump says intel shows Iranian plots to hit U.S. cities",
-     "credit": "Washington Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Trump Wildly Accuses Iran of Wanting To Drop ‘Aerosolized Fentanyl’ on Cities",
-     "credit": "Mediaite"
-    }
-   ]
-  },
-  {
-   "id": "4f0cbd8d",
-   "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-   "credit": "France 24",
-   "reach": 56,
+   "id": "4c01e7d1",
+   "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+   "credit": "South China Morning Post",
+   "reach": 39,
    "section": "international",
-   "age": 0.1,
+   "age": 0.3,
    "coverage": [
     {
-     "outlet": "France 24",
-     "headline": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-     "summary": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation with potentially global repercussio"
-    },
-    {
-     "outlet": "Wall Street Journal",
-     "headline": "U.S., Israel Launch New Strikes on Iran",
-     "summary": "Wall Street Journal : U.S., Israel Launch New Strikes on Iran — Israel tried to kill Iran's supreme leader as part of the first major attack against targets inside the country since the summer. Trump said Iran had been plotting assassination attempts and developing chemical weapons."
-    },
-    {
-     "outlet": "Fox News",
-     "headline": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes",
-     "summary": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set."
-    },
-    {
-     "outlet": "Breitbart",
-     "headline": "Jeffries Vows Binding Bill to End Iran War Minutes After Trump Announces It",
-     "summary": "House Democrats will advance binding legislation early next week to end the \"reckless and costly war of choice in Iran,\" incoming House Speaker Hakeem Jeffries (D-NY) vowed Friday, roughly half an hour after President Donald Trump announced renewed strikes on the country. The post Jeffries Vows Bind"
-    },
-    {
-     "outlet": "The Hindu",
-     "headline": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
-     "summary": "Iranian state media reports explosions in Tehran and other cities"
-    },
-    {
-     "outlet": "The Hill",
-     "headline": "Republican lawmakers line up behind Trump’s action against Iran",
-     "summary": "Congressional Republicans were quick to back President Trump’s renewed military action against Iran on New Year’s Day. Senate Majority Leader John Thune (R-S.D.) reiterated his support for trying to end the Islamic Republic’s “reign of terror” in a Friday evening post to social platform X. “For near"
-    },
-    {
-     "outlet": "The American Conservative",
-     "headline": "BREAKING: U.S., Israel Strike Iran, Apparently Target Khamenei",
-     "summary": "State of the Union: Missile warnings have gone out for the United Arab Emirates, Iraq, and Jordan. The post BREAKING: U.S., Israel Strike Iran, Apparently Target Khamenei appeared first on The American Conservative ."
-    },
-    {
-     "outlet": "Washington Examiner",
-     "headline": "Trump renews strikes on Iran, cites ‘vast lethal plotting and assassination campaign’",
-     "summary": "Trump hits Iran again as explosions rock Tehran, Mashhad and Isfahan, shattering the stalemate—follow the latest updates now."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-     "credit": "France 24"
-    },
-    {
-     "title": "U.S., Israel Launch New Strikes on Iran",
-     "credit": "Wall Street Journal",
-     "hard_to_open": true
-    },
-    {
-     "title": "US, Israel launch new strikes on Iran",
-     "credit": "DW"
-    },
-    {
-     "title": "The U.S. and Israel have launched new strikes against Iran",
-     "credit": "NPR"
-    },
-    {
-     "title": "U.S. and Israel launch major strikes against Iran",
-     "credit": "Axios"
-    },
-    {
-     "title": "US, Israel Resume Major Strikes Against Iran",
-     "credit": "Daily Caller"
-    },
-    {
-     "title": "U.S. launches major new strikes on Iran, Trump says",
-     "credit": "Washington Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Live updates: U.S., Israel launch new strikes against Iran",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "U.S. and Israel launch major new attacks on Iran",
-     "credit": "NBC News"
-    },
-    {
-     "title": "BREAKING: U.S. Resumes Strikes Against Iran",
-     "credit": "The Bulwark"
-    },
-    {
-     "title": "Trump strikes Iran before Democratic takeover",
-     "credit": "Semafor"
-    },
-    {
-     "title": "US and Israel launch joint campaign against Iran",
-     "credit": "Deseret News"
-    },
-    {
-     "title": "Trump says the U.S. has launched airstrikes against Iran",
-     "credit": "CNBC"
-    },
-    {
-     "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
-     "credit": "The Intercept"
-    }
-   ]
-  },
-  {
-   "id": "63f1a4af",
-   "title": "Trump’s Cuba fascination began with golf resort dreams, not politics",
-   "credit": "Japan Times",
-   "reach": 41,
-   "section": "international",
-   "age": 2.3,
-   "coverage": [
-    {
-     "outlet": "Japan Times",
-     "headline": "Trump’s Cuba fascination began with golf resort dreams, not politics",
-     "summary": "Decades before U.S. President Donald Trump ordered an attack on Cuba, he dreamed of building there."
+     "outlet": "South China Morning Post",
+     "headline": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+     "summary": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredde"
     },
     {
      "outlet": "Compact",
      "headline": "Trump Doesn’t Get Cuba’s Regime",
      "summary": "Unlike the personalist dictatorship of Nicolás Maduro, the legitimacy and integrity of the Cuban government is not based on the authority of one person."
-    },
-    {
-     "outlet": "RedState",
-     "headline": "US Intelligence Chiefs Warn of Communist Cuba’s Growing Drone Threat",
-     "summary": "The United States congressional intelligence committees have received quite the New Year's Day present: an unclassified memorandum describing an assessment of the growing threat to the United States from unmanned aerial vehicles (UAVs) or drones, and their nautical counterparts. While there's a fair"
     },
     {
      "outlet": "Townhall",
@@ -760,25 +790,30 @@
      "summary": "A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation."
     },
     {
-     "outlet": "Dawn",
-     "headline": "Cuba says drones built at military site bombed by US were strictly for defence",
-     "summary": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility. US President Donald Trump sa"
-    },
-    {
      "outlet": "Jacobin",
      "headline": "On Cuba, EU Leaders Are Kowtowing to Trump Again",
      "summary": "Donald Trump’s second term is often called the moment Europe finally found its voice on the global stage. On Monday, most EU leaders tried to find reasons not to criticize Trump’s warmongering in Cuba."
     },
     {
+     "outlet": "NBC News",
+     "headline": "Trump officials say China and possibly Russia are helping Cuba with drones",
+     "summary": "In a declassified letter, Trump officials say Cuba has been building up a drone program since at least 2019 while relying on components and support from China and possibly Russia. NBC News' Gabe Gutierrez has details on the report and what President Trump's potential plans may be moving forward."
+    },
+    {
      "outlet": "Washington Examiner",
-     "headline": "Intelligence chiefs warn Congress that China aiding Cuba’s drone buildup",
-     "summary": "The Trump administration supplied Congress with pages of newly declassified evidence detailing Cuba’s interest in military drone capabilities, sending a letter to senior lawmakers that amounts to a defense of its recent precision strike on targets at the Port of Havana. Director of National Intellig"
+     "headline": "US prepares for possible second round of Cuba strikes: Report",
+     "summary": "The White House is preparing for a second strike on Cuba and has begun moving offensive military weaponry into place, according to a report. U.S. officials said that President Donald Trump is still open to diplomacy with Cuba and hasn’t ruled out launching another round of strikes on the island, acc"
+    },
+    {
+     "outlet": "Vox",
+     "headline": "Trump bombed Cuba. What comes next?",
+     "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. I’m struggling to find metaphors that adequately convey the cartoonish military imbalance between the US and Cuba. It’s like David and Goliath, if Go"
     }
    ],
    "headlines": [
     {
-     "title": "Trump’s Cuba fascination began with golf resort dreams, not politics",
-     "credit": "Japan Times",
+     "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+     "credit": "South China Morning Post",
      "hard_to_open": true
     },
     {
@@ -803,8 +838,14 @@
      "credit": "Vox"
     },
     {
-     "title": "Trump says US working to get stranded Americans out of Cuba",
-     "credit": "The Guardian World"
+     "title": "Trump Insists Vance Is on Board With Cuba Strikes",
+     "credit": "Washington Sun",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump Collects Cuba Endorsements at Mar-a-Lago",
+     "credit": "Foreign Policy",
+     "hard_to_open": true
     },
     {
      "title": "Regime Change in Cuba Just Got Harder",
@@ -812,22 +853,13 @@
      "hard_to_open": true
     },
     {
-     "title": "The Cuba strike will test Trump’s imperial presidency",
-     "credit": "Engelsberg Ideas"
-    },
-    {
-     "title": "Trump’s Intelligence Officials Make the Case to Congress for Cuba Strikes",
-     "credit": "Washington Sun",
-     "hard_to_open": true
-    },
-    {
-     "title": "Cuba Is the Logical Endgame of Trump’s Mobster Presidency",
-     "credit": "The Nation",
-     "hard_to_open": true
-    },
-    {
      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
      "credit": "BBC World"
+    },
+    {
+     "title": "Report: US Prepares for Possible 2nd Round of Cuba Strikes",
+     "credit": "Newsmax",
+     "hard_to_open": true
     },
     {
      "title": "US intelligence agencies did not indicate imminent threat before strikes on Cuba",
@@ -835,9 +867,104 @@
      "hard_to_open": true
     },
     {
-     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+     "title": "US prepares for possible second round of Cuba strikes: Report",
+     "credit": "Washington Examiner"
+    },
+    {
+     "title": "U.S. prepares for possible second round of strikes in Cuba, WSJ reports",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "31fa3b99",
+   "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+   "credit": "South China Morning Post",
+   "reach": 9,
+   "section": "international",
+   "age": 2.5,
+   "coverage": [
+    {
+     "outlet": "South China Morning Post",
+     "headline": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+     "summary": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its worst winter storms in more than half "
+    },
+    {
+     "outlet": "Reuters",
+     "headline": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+     "summary": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site Reuters Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them The New York Times Kashmir's locals become lifeline for tourists stranded in snowfall BBC Rescuers search for survivors after avalanche in Hima"
+    },
+    {
+     "outlet": "Brussels Signal",
+     "headline": "Avalanche buries village in Indian Kashmir as dozens remain missing",
+     "summary": "Rescuers are searching for some 60 people in the Gurez valley, close to the Line of Control with Pakistan, after a week of heavy snowfall cut off the area. Source"
+    },
+    {
+     "outlet": "France 24",
+     "headline": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "summary": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of th"
+    },
+    {
+     "outlet": "BBC World",
+     "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+    },
+    {
+     "outlet": "The Diplomat",
+     "headline": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+     "summary": "Gund Gul Sheikh village in Gurez Valley, which was hit by a moving wall of snow early this week, lies along the Line of Control between Indian- and Pakistani-administered Kashmir."
+    },
+    {
+     "outlet": "Irish Times",
+     "headline": "At least 65 killed after avalanche buries Indian village",
+     "summary": "Settlement in Kashmir region had been completely cut off for a week following heaviest snowfall in decades"
+    },
+    {
+     "outlet": "Dawn",
+     "headline": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
+     "summary": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated. At least 65 people were killed by the massive avalanche tha"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+     "credit": "South China Morning Post",
+     "hard_to_open": true
+    },
+    {
+     "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
      "credit": "Reuters",
      "hard_to_open": true
+    },
+    {
+     "title": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
+     "credit": "CBC World"
+    },
+    {
+     "title": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+     "credit": "The Diplomat"
+    },
+    {
+     "title": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
+     "credit": "Dawn"
+    },
+    {
+     "title": "At least 65 killed after avalanche buries Indian village",
+     "credit": "Irish Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Avalanche buries village in Indian Kashmir as dozens remain missing",
+     "credit": "Brussels Signal"
+    },
+    {
+     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "credit": "BBC World"
+    },
+    {
+     "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "credit": "France 24"
     }
    ]
   },
@@ -845,9 +972,9 @@
    "id": "57e8c4d1",
    "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
    "credit": "Japan Times",
-   "reach": 11,
+   "reach": 9,
    "section": "international",
-   "age": 2.3,
+   "age": 4.3,
    "coverage": [
     {
      "outlet": "Japan Times",
@@ -875,11 +1002,6 @@
      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
     },
     {
-     "outlet": "Zero Hedge",
-     "headline": "Carney Warns Canada Won't \"Hesitate\" To Act As Trump Jacks Car Tariffs To 35%",
-     "summary": "Carney Warns Canada Won't \"Hesitate\" To Act As Trump Jacks Car Tariffs To 35% Authored by Omid Ghoreishi via The Epoch Times , Prime Minister Mark Carney called the latest U.S. tariffs on Canadian automobiles and parts \"entirely unjustified\" and said his government is reviewing the measures, which h"
-    },
-    {
      "outlet": "Sky News World",
      "headline": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
      "summary": "Mr Trump at Mar-a-Lago in Palm Beach on Tuesday. Pic: Reuters"
@@ -888,6 +1010,11 @@
      "outlet": "France 24",
      "headline": "Trump escalates trade war with Canada over vehicle tariffs",
      "summary": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
+    },
+    {
+     "outlet": "DW",
+     "headline": "US raises tariffs on Canadian vehicles, auto parts",
+     "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
     }
    ],
    "headlines": [
@@ -909,25 +1036,16 @@
      "credit": "France 24"
     },
     {
-     "title": "US raises tariffs on Canadian vehicles, auto parts",
-     "credit": "DW"
-    },
-    {
      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
      "credit": "The Guardian World"
     },
     {
+     "title": "US raises tariffs on Canadian vehicles, auto parts",
+     "credit": "DW"
+    },
+    {
      "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
      "credit": "Sky News World"
-    },
-    {
-     "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
-     "credit": "Bloomberg Politics",
-     "hard_to_open": true
-    },
-    {
-     "title": "Carney Warns Canada Won't \"Hesitate\" To Act As Trump Jacks Car Tariffs To 35%",
-     "credit": "Zero Hedge"
     },
     {
      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
@@ -945,9 +1063,9 @@
    "id": "f2224ab3",
    "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
    "credit": "Al Jazeera",
-   "reach": 13,
+   "reach": 12,
    "section": "international",
-   "age": 2.6,
+   "age": 4.6,
    "coverage": [
     {
      "outlet": "Al Jazeera",
@@ -1005,8 +1123,8 @@
      "credit": "Brussels Signal"
     },
     {
-     "title": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire",
-     "credit": "Moscow Times",
+     "title": "Russia-Ukraine New Year Truce Ends Amid Tensions",
+     "credit": "Newsmax",
      "hard_to_open": true
     },
     {
@@ -1014,20 +1132,17 @@
      "credit": "Sky News World"
     },
     {
+     "title": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire",
+     "credit": "Moscow Times",
+     "hard_to_open": true
+    },
+    {
      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
      "credit": "France 24"
     },
     {
-     "title": "Ukraine and Russia accuse each other of violating fragile New Year’s truce",
-     "credit": "Washington Examiner"
-    },
-    {
      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "credit": "BBC World"
-    },
-    {
-     "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
-     "credit": "NBC News"
     },
     {
      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
@@ -1044,139 +1159,65 @@
    ]
   },
   {
-   "id": "9a61296d",
-   "title": "British PM Burnham Urged Trump to Consider 'Alternatives to Military Action' in Iran, Says Downing Street",
-   "credit": "Breitbart",
-   "reach": 7,
+   "id": "ddc9c12f",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "credit": "Al Jazeera",
+   "reach": 6,
    "section": "international",
-   "age": 1.3,
+   "age": 1.4,
    "coverage": [
     {
-     "outlet": "Breitbart",
-     "headline": "British PM Burnham Urged Trump to Consider 'Alternatives to Military Action' in Iran, Says Downing Street",
-     "summary": "British Prime Minsiter Andy Burnham spoke with U.S. President Donald Trump on Friday, urging his counterpart to consider \"alternatives to military action\" in Iran, Downing Street said. The post British PM Burnham Urged Trump to Consider ‘Alternatives to Military Action’ in Iran, Says Downing Street "
-    },
-    {
-     "outlet": "Bloomberg Politics",
-     "headline": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
-     "summary": "UK Prime Minister Andy Burnham held an unscheduled meeting with senior ministers and officials to discuss the security situation in Iran as Britain evacuated its diplomatic staff from the country as concerns about US resuming airstrikes grow."
-    },
-    {
-     "outlet": "BBC World",
-     "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening."
-    },
-    {
-     "outlet": "Al-Monitor",
-     "headline": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
-     "summary": "Jan 1 (Reuters) - British Prime Minister Andy Burnham held an unscheduled meeting with senior ministers and officials to discuss developments in Iran after the UK temporarily withdrew its staff from the country over security concerns, Bloomberg News reported on Friday, citing people familiar with th"
+     "outlet": "Al Jazeera",
+     "headline": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+     "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone"
     },
     {
      "outlet": "Middle East Eye",
-     "headline": "Burnham urged Trump to consider 'all alternatives' to resuming war, Downing Street says",
-     "summary": "Burnham urged Trump to consider 'all alternatives' to resuming war, Downing Street says British Prime Minister Andy Burnham urged President Donald Trump to consider \"all alternatives\" to resuming the war against Iran as the two leaders spoke Friday, the premier's office said. US and Israeli forces h"
+     "headline": "Iraq reports attacks on PMF headquarters and three other sites",
+     "summary": "Iraq reports attacks on PMF headquarters and three other sites Iraq says that four locations had been targeted in attacks, including the Chief of Staff headquarters of the Popular Mobilisation Forces in Baghdad's Green Zone. The statement from Iraq's Security Media Cell said three site of the PMF - "
     },
     {
-     "outlet": "Arab News",
-     "headline": "UK leader urged Trump not to resume war: Downing Street",
+     "outlet": "RedState",
+     "headline": "New Unconfirmed Reports of Attack Aimed at US Embassy in Baghdad",
+     "summary": "In the wake of the U.S.-Israeli attacks on Iran late Friday, which my colleague Jennifer Van Laar wrote on earlier, the Iranians lobbed missiles of their own toward Israel—which the Jewish nation's air defenses were seen intercepting in videos like this one."
+    },
+    {
+     "outlet": "Al-Monitor",
+     "headline": "At least five killed in strikes on Iraq's Popular Mobilisation Forces",
+     "summary": "Jan 2 (Reuters) - At least five people, including an officer, were killed and nine wounded in strikes on Iraq's Popular Mobilisation Forces early on Saturday, Iraqi security authorities and the PMF said, after the US and Israel launched fresh attacks on Iran. The PMF, an umbrella grouping of armed f"
+    },
+    {
+     "outlet": "Times of Israel",
+     "headline": "Iraq says three sites belonging to Iran-backed militia hit in attacks",
      "summary": ""
     },
     {
      "outlet": "Reuters",
-     "headline": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
+     "headline": "At least five killed in strikes on Iraq's Popular Mobilisation Forces",
      "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "British PM Burnham Urged Trump to Consider 'Alternatives to Military Action' in Iran, Says Downing Street",
-     "credit": "Breitbart"
+     "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+     "credit": "Al Jazeera"
     },
     {
-     "title": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
-     "credit": "Bloomberg Politics",
-     "hard_to_open": true
-    },
-    {
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "credit": "BBC World"
-    },
-    {
-     "title": "UK leader urged Trump not to resume war: Downing Street",
-     "credit": "Arab News",
-     "hard_to_open": true
-    },
-    {
-     "title": "Burnham urged Trump to consider 'all alternatives' to resuming war, Downing Street says",
+     "title": "Iraq reports attacks on PMF headquarters and three other sites",
      "credit": "Middle East Eye"
     },
     {
-     "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
-     "credit": "Al-Monitor"
-    }
-   ]
-  },
-  {
-   "id": "cb15c1c7",
-   "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-   "credit": "The Hindu",
-   "reach": 6,
-   "section": "international",
-   "age": 0.3,
-   "coverage": [
-    {
-     "outlet": "The Hindu",
-     "headline": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-     "summary": "Eisenkot, less than a month into the job, said he agreed on the strikes with U.S. President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran"
-    },
-    {
-     "outlet": "NBC News",
-     "headline": "Eisenkot says U.S. and Israel fighting hand in hand against Iran",
-     "summary": "Israel's Prime Minister Gadi Eisenkot released a statement on the joint U.S. strikes on Iran, focusing on why the countries decided to carry out new attacks. NBC News' Matt Bradley has more on Eisenkot's decision to launch the attacks."
-    },
-    {
-     "outlet": "RedState",
-     "headline": "Eisenkot Vows to Create a 'New Reality in the Middle East' as US and Israel Strike Iran",
-     "summary": "As RedState reported earlier, the United States and Israel took part in joint air strikes against Iran on Friday, in hopes of assassinating Iran's Supreme Leader, Mojtaba Khamenei, and President Donald Trump released a statement confirming the strikes are in response to nearly five decades of attack"
-    },
-    {
-     "outlet": "New York Times",
-     "headline": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-     "summary": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”"
-    },
-    {
-     "outlet": "Times of Israel",
-     "headline": "Eisenkot: Operation aims at inflicting 'significant, long-term damage' on Iran’s 'accelerated' nuclear and military efforts",
-     "summary": ""
-    },
-    {
-     "outlet": "Arab News",
-     "headline": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-     "credit": "The Hindu",
+     "title": "Iraq says three sites belonging to Iran-backed militia hit in attacks",
+     "credit": "Times of Israel",
      "hard_to_open": true
     },
     {
-     "title": "Eisenkot says U.S. and Israel fighting hand in hand against Iran",
-     "credit": "NBC News"
-    },
-    {
-     "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-     "credit": "New York Times",
-     "hard_to_open": true
-    },
-    {
-     "title": "Eisenkot Vows to Create a 'New Reality in the Middle East' as US and Israel Strike Iran",
+     "title": "New Unconfirmed Reports of Attack Aimed at US Embassy in Baghdad",
      "credit": "RedState"
     },
     {
-     "title": "Eisenkot: Operation aims at inflicting 'significant, long-term damage' on Iran’s 'accelerated' nuclear and military efforts",
-     "credit": "Times of Israel",
+     "title": "At least five killed in strikes on Iraq's Popular Mobilisation Forces",
+     "credit": "Reuters",
      "hard_to_open": true
     }
    ]
@@ -1187,7 +1228,7 @@
    "credit": "BBC World",
    "reach": 8,
    "section": "international",
-   "age": 3.8,
+   "age": 5.8,
    "coverage": [
     {
      "outlet": "BBC World",
@@ -1222,7 +1263,7 @@
     {
      "outlet": "AP News",
      "headline": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-     "summary": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say BBC Israeli Strikes Kill 18 People in Gaza, Health Officials Say The New York Times Israeli strikes in Gaza kill at least 20 Palestinians The G"
+     "summary": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News Israeli strikes in Gaza kill at least 20 Palestinians The Guardian 20 Palestinians said killed by IDF strikes in Gaza, including at least two children The Times of Israel Israeli attacks kill 20 Palestinians in dea"
     },
     {
      "outlet": "DW",
@@ -1269,12 +1310,65 @@
    ]
   },
   {
+   "id": "7e9209f6",
+   "title": "Stewart Brand, RIP",
+   "credit": "Marginal Revolution",
+   "reach": 2,
+   "section": "tech",
+   "age": 1.3,
+   "coverage": [
+    {
+     "outlet": "Marginal Revolution",
+     "headline": "Stewart Brand, RIP",
+     "summary": "Here is the NYT obituary. Here is my earlier CWT with the great Stewart Brand. The post Stewart Brand, RIP appeared first on Marginal REVOLUTION ."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Stewart Brand, RIP",
+     "credit": "Marginal Revolution"
+    }
+   ]
+  },
+  {
+   "id": "5178acfc",
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "credit": "MarketWatch",
+   "reach": 2,
+   "section": "tech",
+   "age": 1.7,
+   "coverage": [
+    {
+     "outlet": "MarketWatch",
+     "headline": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday."
+    },
+    {
+     "outlet": "BeInCrypto",
+     "headline": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+     "summary": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery BeInCrypto Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran MarketWatch Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? The Motley F"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "credit": "MarketWatch",
+     "hard_to_open": true
+    },
+    {
+     "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+     "credit": "BeInCrypto",
+     "hard_to_open": true
+    }
+   ]
+  },
+  {
    "id": "8dcd0101",
    "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
    "credit": "Engadget",
    "reach": 3,
    "section": "tech",
-   "age": 3.6,
+   "age": 5.6,
    "coverage": [
     {
      "outlet": "Engadget",
@@ -1313,7 +1407,7 @@
    "credit": "Space.com",
    "reach": 3,
    "section": "tech",
-   "age": 10.2,
+   "age": 12.2,
    "coverage": [
     {
      "outlet": "Space.com",
@@ -1352,7 +1446,7 @@
    "credit": "New York Times",
    "reach": 3,
    "section": "tech",
-   "age": 18.7,
+   "age": 20.7,
    "coverage": [
     {
      "outlet": "New York Times",
@@ -1392,7 +1486,7 @@
    "credit": "Phys.org",
    "reach": 2,
    "section": "tech",
-   "age": 7.2,
+   "age": 9.2,
    "coverage": [
     {
      "outlet": "Phys.org",
@@ -1417,86 +1511,41 @@
    ]
   },
   {
-   "id": "e95e6495",
-   "title": "2026 in LLMs: The year of tools in a loop",
-   "credit": "Simon Willison",
-   "reach": 2,
+   "id": "73112bb8",
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "credit": "CNBC",
+   "reach": 3,
    "section": "tech",
-   "age": 2.2,
+   "age": 23.2,
    "coverage": [
-    {
-     "outlet": "Simon Willison",
-     "headline": "2026 in LLMs: The year of tools in a loop",
-     "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "2026 in LLMs: The year of tools in a loop",
-     "credit": "Simon Willison"
-    }
-   ]
-  },
-  {
-   "id": "1b69efb2",
-   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "credit": "MarketWatch",
-   "reach": 2,
-   "section": "tech",
-   "age": 8.1,
-   "coverage": [
-    {
-     "outlet": "MarketWatch",
-     "headline": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-     "summary": "January can be a good time for investors to get healthy discounts on quality stocks"
-    },
     {
      "outlet": "CNBC",
-     "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-     "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading."
+     "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+     "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes."
+    },
+    {
+     "outlet": "The Guardian World",
+     "headline": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+     "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffet"
+    },
+    {
+     "outlet": "Science",
+     "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+     "summary": "As major lakes dry up, scientists worry about the region’s ecosystems"
     }
    ],
    "headlines": [
     {
-     "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-     "credit": "MarketWatch",
-     "hard_to_open": true
-    },
-    {
-     "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+     "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
      "credit": "CNBC"
-    }
-   ]
-  },
-  {
-   "id": "fadf835e",
-   "title": "Eight Big Predictions for Tech in 2027",
-   "credit": "The Atlantic",
-   "reach": 2,
-   "section": "tech",
-   "age": 13.2,
-   "coverage": [
-    {
-     "outlet": "The Atlantic",
-     "headline": "Eight Big Predictions for Tech in 2027",
-     "summary": ""
     },
     {
-     "outlet": "MIT Technology Review",
-     "headline": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-     "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Eight Big Predictions for Tech in 2027",
-     "credit": "The Atlantic",
-     "hard_to_open": true
+     "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+     "credit": "The Guardian World"
     },
     {
-     "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-     "credit": "MIT Technology Review",
-     "hard_to_open": true
+     "title": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+     "credit": "Science"
     }
    ]
   },
@@ -1504,9 +1553,9 @@
    "id": "e2e0d007",
    "title": "At New Year’s Angelus, Pope Leo Urges Catholics to Imitate Mary, Hope in What ‘May Seem Impossible’",
    "credit": "National Catholic Register",
-   "reach": 7,
+   "reach": 6,
    "section": "culture",
-   "age": 2.4,
+   "age": 4.4,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1517,11 +1566,6 @@
      "outlet": "NPR",
      "headline": "Pope urges peace and salvation for world dominated by 'worship of power'",
      "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
-    },
-    {
-     "outlet": "Religion News Service",
-     "headline": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom",
-     "summary": "VATICAN CITY (RNS) — Marking the 60th World Day of Peace, Pope Leo XIV offered a message of hope amid global conflicts and condemned recent attacks against Christian communities in Mozambique."
     },
     {
      "outlet": "Euronews",
@@ -1554,16 +1598,12 @@
      "credit": "NPR"
     },
     {
-     "title": "Pope Leo calls for peace and salvation in New Year's message",
-     "credit": "DW"
-    },
-    {
      "title": "Pope urges salvation for world dominated by 'worship of power' in New Year's address",
      "credit": "Euronews"
     },
     {
-     "title": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom",
-     "credit": "Religion News Service"
+     "title": "Pope Leo calls for peace and salvation in New Year's message",
+     "credit": "DW"
     },
     {
      "title": "Pope Leo warns against ‘worship of power’ in New Year homily",
@@ -1573,22 +1613,22 @@
    ]
   },
   {
-   "id": "bb16cef3",
-   "title": "Pope Denounces Beheading of African Christians Without Identifying the Attackers' Jihadist Motivation",
-   "credit": "Breitbart",
-   "reach": 6,
+   "id": "10b1801a",
+   "title": "Poland condemns killings of Christians in Nigeria and Mozambique",
+   "credit": "Notes from Poland",
+   "reach": 4,
    "section": "culture",
-   "age": 6.5,
+   "age": 10.3,
    "coverage": [
     {
-     "outlet": "Breitbart",
-     "headline": "Pope Denounces Beheading of African Christians Without Identifying the Attackers' Jihadist Motivation",
-     "summary": "Pope Leo XIV has denounced the massacre of 34 Christians in Mozambique, but declined to identify the attackers and their jihadist motivations. The post Pope Denounces Beheading of African Christians Without Identifying the Attackers’ Jihadist Motivation appeared first on Breitbart ."
+     "outlet": "Notes from Poland",
+     "headline": "Poland condemns killings of Christians in Nigeria and Mozambique",
+     "summary": "Dozens were killed in recent attacks in the two countries, including many reportedly beheaded in Mozambique."
     },
     {
      "outlet": "National Catholic Register",
-     "headline": "Pope Leo XIV Deplores Attacks on Christians in Mozambique",
-     "summary": "The Pontiff appealed to authorities to protect religious freedom following deadly attacks on Christian communities in northern Mozambique."
+     "headline": "State Department Condemns ‘Devastating Murder’ of More Than 30 Christians in Mozambique",
+     "summary": "The brutal attack occurred on Dec. 20 in Niassa province in the northern region of the country."
     },
     {
      "outlet": "America Magazine",
@@ -1596,14 +1636,47 @@
      "summary": "Mozambican Bishop António Juliasse of Pemba, pictured in a 2024 photo, recounted a Dec. 27, 2026, attack on Christians in the nearby Diocese of Lichinga, in which approximately 50 men were abducted and over half of those later found beheaded. \" data-large-file=\"https://i0.wp.com/www.americamagazine."
     },
     {
+     "outlet": "Catholic News Agency",
+     "headline": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded",
+     "summary": "Mozambique, the U.S., and the U.N. have condemned the terrorist attack. Religious freedom advocates warn of the rising Islamist insurgency in the northern part of the country."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Poland condemns killings of Christians in Nigeria and Mozambique",
+     "credit": "Notes from Poland"
+    },
+    {
+     "title": "State Department Condemns ‘Devastating Murder’ of More Than 30 Christians in Mozambique",
+     "credit": "National Catholic Register"
+    },
+    {
+     "title": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded",
+     "credit": "Catholic News Agency"
+    },
+    {
+     "title": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas",
+     "credit": "America Magazine"
+    }
+   ]
+  },
+  {
+   "id": "b02de427",
+   "title": "Pope Leo XIV calls for religious freedom after deadly attack on Christians in Mozambique",
+   "credit": "Africanews",
+   "reach": 3,
+   "section": "culture",
+   "age": 10.3,
+   "coverage": [
+    {
      "outlet": "Africanews",
      "headline": "Pope Leo XIV calls for religious freedom after deadly attack on Christians in Mozambique",
      "summary": "He also praised initiatives promoting peace, dialogue and reconciliation, expressing gratitude to diplomats and international organisations working to end conflicts through negotiations."
     },
     {
-     "outlet": "Notes from Poland",
-     "headline": "Poland condemns killings of Christians in Nigeria and Mozambique",
-     "summary": "Dozens were killed in recent attacks in the two countries, including many reportedly beheaded in Mozambique."
+     "outlet": "National Catholic Register",
+     "headline": "Pope Leo XIV Deplores Attacks on Christians in Mozambique",
+     "summary": "The Pontiff appealed to authorities to protect religious freedom following deadly attacks on Christian communities in northern Mozambique."
     },
     {
      "outlet": "Catholic News Agency",
@@ -1613,24 +1686,12 @@
    ],
    "headlines": [
     {
-     "title": "Pope Denounces Beheading of African Christians Without Identifying the Attackers' Jihadist Motivation",
-     "credit": "Breitbart"
-    },
-    {
-     "title": "Pope Leo XIV Deplores Attacks on Christians in Mozambique",
-     "credit": "National Catholic Register"
-    },
-    {
-     "title": "Poland condemns killings of Christians in Nigeria and Mozambique",
-     "credit": "Notes from Poland"
-    },
-    {
      "title": "Pope Leo XIV calls for religious freedom after deadly attack on Christians in Mozambique",
      "credit": "Africanews"
     },
     {
-     "title": "In Mozambique, Islamic militants behead, kidnap Christians before Christmas",
-     "credit": "America Magazine"
+     "title": "Pope Leo XIV Deplores Attacks on Christians in Mozambique",
+     "credit": "National Catholic Register"
     }
    ]
   },
@@ -1638,9 +1699,9 @@
    "id": "d60967f3",
    "title": "Los Lobos co-founder Louie Perez dead at 73",
    "credit": "Le Monde",
-   "reach": 7,
+   "reach": 6,
    "section": "culture",
-   "age": 2.9,
+   "age": 4.9,
    "coverage": [
     {
      "outlet": "Le Monde",
@@ -1648,9 +1709,9 @@
      "summary": "Perez was one of the band's main songwriters. Los Lobos are best known for 'La Bamba,' a version of a Mexican folk song, which topped charts in the late 1980s and earned the band international stardom."
     },
     {
-     "outlet": "Vulture",
-     "headline": "Louie Pérez, Founding Member of Los Lobos, Dies at 73",
-     "summary": "The band’s cover of “La Bamba” topped the Hot 100 for three weeks."
+     "outlet": "PBS NewsHour",
+     "headline": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+     "summary": "Louie Pérez, a founding member of the Grammy-winning Chicano rockers Los Lobos, whose songwriting, drumming and guitar work helped lead the band's rise from East Los Angeles to international acclaim, has died at age 73."
     },
     {
      "outlet": "Rolling Stone",
@@ -1658,24 +1719,19 @@
      "summary": "The musician co-founded the popular Latin group, who released 17 albums, in Los Angeles in 1973"
     },
     {
-     "outlet": "Breitbart",
-     "headline": "Louie Perez, Co-Founder of Los Lobos, 'La Bamba' Hitmaker, Dies at 73",
-     "summary": "NEW YORK (AP) — Louie Pérez, a founding member of the Grammy-winning Chicano rockers Los Lobos, whose songwriting, drumming and guitar work helped lead the band’s rise from East Los Angeles to international acclaim, has died at age 73. The The post Louie Pérez, Co-Founder of Los Lobos, ‘La Bamba’ Hi"
-    },
-    {
      "outlet": "Pitchfork",
      "headline": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
      "summary": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo"
     },
     {
-     "outlet": "PBS NewsHour",
-     "headline": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
-     "summary": "Louie Pérez, a founding member of the Grammy-winning Chicano rockers Los Lobos, whose songwriting, drumming and guitar work helped lead the band's rise from East Los Angeles to international acclaim, has died at age 73."
+     "outlet": "Vulture",
+     "headline": "Louie Pérez, Founding Member of Los Lobos, Dies at 73",
+     "summary": "The band’s cover of “La Bamba” topped the Hot 100 for three weeks."
     },
     {
-     "outlet": "Washington Times",
-     "headline": "Louie Perez, founding member of Los Lobos, dead at 73",
-     "summary": ""
+     "outlet": "Breitbart",
+     "headline": "Louie Perez, Co-Founder of Los Lobos, 'La Bamba' Hitmaker, Dies at 73",
+     "summary": "NEW YORK (AP) — Louie Pérez, a founding member of the Grammy-winning Chicano rockers Los Lobos, whose songwriting, drumming and guitar work helped lead the band’s rise from East Los Angeles to international acclaim, has died at age 73. The The post Louie Pérez, Co-Founder of Los Lobos, ‘La Bamba’ Hi"
     }
    ],
    "headlines": [
@@ -1685,22 +1741,17 @@
      "hard_to_open": true
     },
     {
+     "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+     "credit": "PBS NewsHour"
+    },
+    {
      "title": "Louie Pérez, Founding Member of Los Lobos, Dies at 73",
      "credit": "Vulture",
      "hard_to_open": true
     },
     {
-     "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
-     "credit": "PBS NewsHour"
-    },
-    {
      "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
      "credit": "Pitchfork"
-    },
-    {
-     "title": "Louie Perez, founding member of Los Lobos, dead at 73",
-     "credit": "Washington Times",
-     "hard_to_open": true
     },
     {
      "title": "Louie Perez, Co-Founder of Los Lobos, 'La Bamba' Hitmaker, Dies at 73",
@@ -1719,7 +1770,7 @@
    "credit": "National Catholic Register",
    "reach": 2,
    "section": "culture",
-   "age": 12.4,
+   "age": 14.4,
    "coverage": [
     {
      "outlet": "National Catholic Register",
@@ -1740,17 +1791,48 @@
    ]
   },
   {
-   "id": "8faf1209",
-   "title": "How social media reacted to BYU’s Peach Bowl loss to Georgia",
-   "credit": "Deseret News",
-   "reach": 5,
+   "id": "d3d3848c",
+   "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+   "credit": "The New York Times",
+   "reach": 2,
    "section": "culture",
-   "age": 0.9,
+   "age": 5.4,
+   "coverage": [
+    {
+     "outlet": "The New York Times",
+     "headline": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+     "summary": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace The New York Times Pope urges peace and salvation for world dominated by 'worship of power' NPR Pope warns against 'worship of power' in New Year homily Reuters Pope at Mass: Winds of change deepen our desire for peace and freedom Vatican Ne"
+    },
+    {
+     "outlet": "Religion News Service",
+     "headline": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom",
+     "summary": "VATICAN CITY (RNS) — Marking the 60th World Day of Peace, Pope Leo XIV offered a message of hope amid global conflicts and condemned recent attacks against Christian communities in Mozambique."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+     "credit": "The New York Times",
+     "hard_to_open": true
+    },
+    {
+     "title": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom",
+     "credit": "Religion News Service"
+    }
+   ]
+  },
+  {
+   "id": "e5add194",
+   "title": "What Georgia coach Kirby Smart said after beating BYU in the Peach Bowl",
+   "credit": "Deseret News",
+   "reach": 6,
+   "section": "culture",
+   "age": 0.8,
    "coverage": [
     {
      "outlet": "Deseret News",
-     "headline": "How social media reacted to BYU’s Peach Bowl loss to Georgia",
-     "summary": "ATLANTA — A magical, wild ride of a season has ended for BYU. The No. 8 Cougars fell to No. 1 Georgia in Friday’s Peach Bowl, finishing the season 11-3 and as one of the final eight teams standing in the College Football Playoff. It’s a bittersweet feeling for BYU fans. Here’s what some of them had "
+     "headline": "What Georgia coach Kirby Smart said after beating BYU in the Peach Bowl",
+     "summary": "ATLANTA — At one point earlier this season, Georgia ran a practice consisting of nothing but special teams work, as head coach Kirby Smart was unsatisfied with his team’s performance in that area. Friday’s Peach Bowl made Smart’s previous unorthodox practice appear genius. After a scoreless first qu"
     },
     {
      "outlet": "Rolling Stone",
@@ -1759,12 +1841,17 @@
     },
     {
      "outlet": "Fox News",
-     "headline": "BYU came to Atlanta chasing a miracle — Georgia made sure the fairytale ended, and now awaits its next victim",
+     "headline": "Georgia didn’t even need to be perfect to crush BYU’s playoff dreams, and that should terrify everyone left",
      "summary": "The Georgia Bulldogs overcame turnovers and a Gunner Stockton interception to smother BYU in Atlanta, with Kirby Smart's team now eyeing a Miami semifinal."
     },
     {
+     "outlet": "New York Post",
+     "headline": "Georgia star Elijah Griffin suffers possible season-ending injury in major CFP blow",
+     "summary": ""
+    },
+    {
      "outlet": "ESPN",
-     "headline": "Gunner Stockton, No. 1 Georgia rout BYU to reach CFP semifinals",
+     "headline": "Georgia's Rasean Dinkins acknowledges CFP handcuffs celebration in poor taste",
      "summary": ""
     },
     {
@@ -1775,7 +1862,7 @@
    ],
    "headlines": [
     {
-     "title": "How social media reacted to BYU’s Peach Bowl loss to Georgia",
+     "title": "What Georgia coach Kirby Smart said after beating BYU in the Peach Bowl",
      "credit": "Deseret News"
     },
     {
@@ -1788,125 +1875,86 @@
      "credit": "The Hollywood Reporter"
     },
     {
-     "title": "Gunner Stockton, No. 1 Georgia rout BYU to reach CFP semifinals",
-     "credit": "ESPN",
-     "hard_to_open": true
-    },
-    {
-     "title": "BYU came to Atlanta chasing a miracle — Georgia made sure the fairytale ended, and now awaits its next victim",
-     "credit": "Fox News"
-    }
-   ]
-  },
-  {
-   "id": "47bc7f51",
-   "title": "The Inconvenient Truths About British Landscape",
-   "credit": "Hyperallergic",
-   "reach": 1,
-   "section": "culture",
-   "age": 8.7,
-   "coverage": [
-    {
-     "outlet": "Hyperallergic",
-     "headline": "The Inconvenient Truths About British Landscape",
-     "summary": "A new exhibition at the Yale Center for British Art trades pastoral views for the grim realities of empire and industrialization."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "The Inconvenient Truths About British Landscape",
-     "credit": "Hyperallergic"
-    }
-   ]
-  },
-  {
-   "id": "85adf509",
-   "title": "Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre protest at MoMA",
-   "credit": "New York Post",
-   "reach": 2,
-   "section": "culture",
-   "age": 0.4,
-   "coverage": [
-    {
-     "outlet": "New York Post",
-     "headline": "Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre protest at MoMA",
-     "summary": "The unidentified 27-year-old vandal allegedly splashed Vincent van Gogh’s masterpiece around 3:20 p.m. Friday."
-    },
-    {
-     "outlet": "ARTnews",
-     "headline": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
-     "summary": "The NYPD took an unidentified individual into custody."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre protest at MoMA",
+     "title": "Georgia star Elijah Griffin suffers possible season-ending injury in major CFP blow",
      "credit": "New York Post"
     },
     {
-     "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
-     "credit": "ARTnews"
-    }
-   ]
-  },
-  {
-   "id": "aa1e5ff5",
-   "title": "Where things stand as U.S.-Iran tensions rise again",
-   "credit": "PBS NewsHour",
-   "reach": 2,
-   "section": "domestic",
-   "age": 5.9,
-   "coverage": [
-    {
-     "outlet": "PBS NewsHour",
-     "headline": "Where things stand as U.S.-Iran tensions rise again",
-     "summary": "The new, Democrat-controlled U.S. Congress takes office on Sunday. The Israeli leader who pressed Trump into launching the war is out of office. And Iran's neighbors are more outspoken about regional security, with several foreign ministers invited to meet on Sunday in Tehran."
+     "title": "Georgia didn’t even need to be perfect to crush BYU’s playoff dreams, and that should terrify everyone left",
+     "credit": "Fox News"
     },
     {
-     "outlet": "Washington Times",
-     "headline": "Here's where things stand as U.S.-Iran tensions rise again",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Where things stand as U.S.-Iran tensions rise again",
-     "credit": "PBS NewsHour"
-    },
-    {
-     "title": "Here's where things stand as U.S.-Iran tensions rise again",
-     "credit": "Washington Times",
+     "title": "Georgia's Rasean Dinkins acknowledges CFP handcuffs celebration in poor taste",
+     "credit": "ESPN",
      "hard_to_open": true
     }
    ]
   },
   {
-   "id": "d6f7e4de",
-   "title": "House Democrats plan early votes targeting Trump's Medicaid cuts, war powers and Canada tariffs",
-   "credit": "Politico",
+   "id": "4c57e013",
+   "title": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+   "credit": "The Hill",
    "reach": 2,
    "section": "domestic",
-   "age": 1.5,
+   "age": 0.3,
    "coverage": [
     {
-     "outlet": "Politico",
-     "headline": "House Democrats plan early votes targeting Trump's Medicaid cuts, war powers and Canada tariffs",
-     "summary": "Politico : House Democrats plan early votes targeting Trump's Medicaid cuts, war powers and Canada tariffs — House Democratic leaders are laying the groundwork for quick early votes confronting President Donald Trump on war powers, health care and trade in the early days of their new majority."
+     "outlet": "The Hill",
+     "headline": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+     "summary": "Democratic Sen. John Fetterman (Pa.) broke with his party to support the Trump administration’s latest strikes against Iran on Friday. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers resolutions to urge President Trump to wind down military op"
     },
     {
-     "outlet": "CBC World",
-     "headline": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
-     "summary": "House and Senate majorities plan to repeal duties on furniture, dairy and other goods next week. But some of his Canadian trade war's most punishing measures may be out of their legislative reach."
+     "outlet": "The Intercept",
+     "headline": "“Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
+     "summary": "The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept ."
     }
    ],
    "headlines": [
     {
-     "title": "House Democrats plan early votes targeting Trump's Medicaid cuts, war powers and Canada tariffs",
-     "credit": "Politico"
+     "title": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+     "credit": "The Hill"
     },
     {
-     "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
-     "credit": "CBC World"
+     "title": "“Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
+     "credit": "The Intercept"
+    }
+   ]
+  },
+  {
+   "id": "2c7c6f0f",
+   "title": "Sick people face stress test from Medicaid work rules",
+   "credit": "Axios",
+   "reach": 3,
+   "section": "domestic",
+   "age": 15.8,
+   "coverage": [
+    {
+     "outlet": "Axios",
+     "headline": "Sick people face stress test from Medicaid work rules",
+     "summary": "People with serious medical conditions could get tripped up by the new Medicaid work requirements that take effect on Friday and lose coverage, with state programs winging it through legal uncertainty and a lack of detailed federal guidance. Why it matters: The law is supposed to let sick people off"
+    },
+    {
+     "outlet": "Washington Monthly",
+     "headline": "Medicaid Work Requirements Don’t Have to Be a Paperwork Trap",
+     "summary": "Britain's Labour Party is borrowing an American idea. Its plan offers states a lesson on helping people into jobs, not just cutting the rolls. The post Medicaid Work Requirements Don’t Have to Be a Paperwork Trap appeared first on Washington Monthly ."
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+     "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Sick people face stress test from Medicaid work rules",
+     "credit": "Axios"
+    },
+    {
+     "title": "Medicaid Work Requirements Don’t Have to Be a Paperwork Trap",
+     "credit": "Washington Monthly"
+    },
+    {
+     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+     "credit": "CNBC"
     }
    ]
   },
@@ -1916,7 +1964,7 @@
    "credit": "Newsmax",
    "reach": 2,
    "section": "domestic",
-   "age": 1.9,
+   "age": 3.9,
    "coverage": [
     {
      "outlet": "Newsmax",
@@ -1942,42 +1990,12 @@
    ]
   },
   {
-   "id": "1c4e5ddc",
-   "title": "The school choice tax credit Arizona rejected, but California approved",
-   "credit": "Deseret News",
-   "reach": 2,
-   "section": "domestic",
-   "age": 5.8,
-   "coverage": [
-    {
-     "outlet": "Deseret News",
-     "headline": "The school choice tax credit Arizona rejected, but California approved",
-     "summary": "The new year is ringing in a new tax credit. Starting Jan. 1, many Americans can start steering $1,700 of their federal taxes toward K-12 education. Utah opted in to the tax credit over a year ago alongside 37 other states and Washington D.C. The Beehive State’s acceptance of the tax credit comes am"
-    },
-    {
-     "outlet": "Reason",
-     "headline": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
-     "summary": "Allowing Virginia families to obtain tax credits for education may be the right thing to do, but Virginia is not required to do it."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "The school choice tax credit Arizona rejected, but California approved",
-     "credit": "Deseret News"
-    },
-    {
-     "title": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
-     "credit": "Reason"
-    }
-   ]
-  },
-  {
    "id": "1a00289f",
    "title": "House Democrats to Continue GOP-Initiated Probe Into Biden-Era Fentanyl Walking",
    "credit": "Daily Signal",
    "reach": 2,
    "section": "domestic",
-   "age": 7.2,
+   "age": 9.2,
    "coverage": [
     {
      "outlet": "Daily Signal",
@@ -2002,32 +2020,129 @@
    ]
   },
   {
-   "id": "220e0c25",
-   "title": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains'",
-   "credit": "Middle East Eye",
+   "id": "1c4e5ddc",
+   "title": "The school choice tax credit Arizona rejected, but California approved",
+   "credit": "Deseret News",
    "reach": 2,
-   "section": "international",
-   "age": 1.6,
+   "section": "domestic",
+   "age": 7.8,
    "coverage": [
     {
-     "outlet": "Middle East Eye",
-     "headline": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains'",
-     "summary": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains' Here are the latest developments following fresh US-Israeli strikes on Iran: *Several explosions were heard on Saturday by AFP journalists in Tel Aviv and Jerusalem, where interceptor missiles were fired. The detonati"
+     "outlet": "Deseret News",
+     "headline": "The school choice tax credit Arizona rejected, but California approved",
+     "summary": "The new year is ringing in a new tax credit. Starting Jan. 1, many Americans can start steering $1,700 of their federal taxes toward K-12 education. Utah opted in to the tax credit over a year ago alongside 37 other states and Washington D.C. The Beehive State’s acceptance of the tax credit comes am"
     },
     {
-     "outlet": "Al Jazeera",
-     "headline": "Explosions reported in Tel Aviv and Jerusalem",
-     "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran."
+     "outlet": "Reason",
+     "headline": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
+     "summary": "Allowing Virginia families to obtain tax credits for education may be the right thing to do, but Virginia is not required to do it."
     }
    ],
    "headlines": [
     {
-     "title": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains'",
-     "credit": "Middle East Eye"
+     "title": "The school choice tax credit Arizona rejected, but California approved",
+     "credit": "Deseret News"
     },
     {
-     "title": "Explosions reported in Tel Aviv and Jerusalem",
-     "credit": "Al Jazeera"
+     "title": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
+     "credit": "Reason"
+    }
+   ]
+  },
+  {
+   "id": "519b69c0",
+   "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
+   "credit": "Politico",
+   "reach": 3,
+   "section": "international",
+   "age": 0.9,
+   "coverage": [
+    {
+     "outlet": "Politico",
+     "headline": "Oil prices set to rise on renewed Iran strikes, analysts say",
+     "summary": "James Bikales / Politico : Oil prices set to rise on renewed Iran strikes, analysts say — Iran threatens to widen retaliation, while Trump warns against hitting energy infrastructure — President Donald Trump's decision to resume military strikes on Iran on Friday could spike oil prices to levels not"
+    },
+    {
+     "outlet": "Semafor",
+     "headline": "Oil surges on renewed Iran risks",
+     "summary": "Several outlets said officials had discussed possible strikes during a meeting at Trump’s Florida residence, though no final decision was taken."
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+     "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
+     "credit": "Politico"
+    },
+    {
+     "title": "Oil surges on renewed Iran risks",
+     "credit": "Semafor"
+    },
+    {
+     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+     "credit": "CNBC"
+    }
+   ]
+  },
+  {
+   "id": "6d261874",
+   "title": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
+   "credit": "The Hindu",
+   "reach": 2,
+   "section": "international",
+   "age": 0.8,
+   "coverage": [
+    {
+     "outlet": "The Hindu",
+     "headline": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
+     "summary": "The U.S. faces a complex challenge at Iran’s Pickaxe Mountain, where powerful bunker buster bombs face hardy geological formations. Success is also limited by a critical minerals crunch, and could force Trump to shift from total destruction to disabling surface infrastructure and subterranean access"
+    },
+    {
+     "outlet": "Zero Hedge",
+     "headline": "Trump Confirms Massive US Strikes On Iran: Supreme Leader's Hidden Location & Pickaxe Mountain Targeted",
+     "summary": "Trump Confirms Massive US Strikes On Iran: Supreme Leader's Hidden Location & Pickaxe Mountain Targeted Summary: Supreme Leader's hidden bunker allegedly targeted in massive strike: NYT US Bombers Drop ' Mother Of All Bombs ' On Iran Resumption Of Operation Epic Fury White House Declassifies Iran Th"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
+     "credit": "The Hindu",
+     "hard_to_open": true
+    },
+    {
+     "title": "Trump Confirms Massive US Strikes On Iran: Supreme Leader's Hidden Location & Pickaxe Mountain Targeted",
+     "credit": "Zero Hedge"
+    }
+   ]
+  },
+  {
+   "id": "067dc2a0",
+   "title": "Iran missile fire forces Tel Aviv residents underground",
+   "credit": "The Hindu",
+   "reach": 2,
+   "section": "international",
+   "age": 1.4,
+   "coverage": [
+    {
+     "outlet": "The Hindu",
+     "headline": "Iran missile fire forces Tel Aviv residents underground",
+     "summary": "In the centre of the city, incoming missiles forced partygoers who had been hoping to attend a rave to head below ground into a car park"
+    },
+    {
+     "outlet": "Al-Monitor",
+     "headline": "Iran missile fire forces Tel Aviv residents underground",
+     "summary": "Tel Aviv residents ran for bomb shelters and underground car parks as air raid sirens wailed overhead in the early hours of Saturday, as Iran fired missiles in response to the latest round of US-Israeli strikes. AFP journalists reported hearing several rounds of explosions in the Israeli coastal hub"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Iran missile fire forces Tel Aviv residents underground",
+     "credit": "The Hindu",
+     "hard_to_open": true
     }
    ]
   },
@@ -2035,19 +2150,14 @@
    "id": "47de9aa4",
    "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
    "credit": "The Guardian",
-   "reach": 3,
+   "reach": 2,
    "section": "international",
-   "age": 2.4,
+   "age": 4.3,
    "coverage": [
     {
      "outlet": "The Guardian",
      "headline": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
      "summary": "The Guardian : China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing"
-    },
-    {
-     "outlet": "Washington Examiner",
-     "headline": "China looks to tighten government control over AI with new draft law",
-     "summary": "China released a draft law Friday that would promote the use of artificial intelligence while curbing its “extreme” risks. The proposal, currently under consideration by the Standing Committee of the National People’s Congress, would apply to all AI provided or used in China and seeks to “ensure tha"
     },
     {
      "outlet": "AP News",
@@ -2061,10 +2171,6 @@
      "credit": "The Guardian"
     },
     {
-     "title": "China looks to tighten government control over AI with new draft law",
-     "credit": "Washington Examiner"
-    },
-    {
      "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
      "credit": "AP News",
      "hard_to_open": true
@@ -2072,96 +2178,112 @@
    ]
   },
   {
-   "id": "a4554ee5",
-   "title": "Calvert-Lewin takes aim at Everton fans after Leeds surge into top four",
-   "credit": "The Telegraph",
+   "id": "2d65f241",
+   "title": "Israel says Iran assault will take time",
+   "credit": "Al-Monitor",
    "reach": 2,
    "section": "international",
-   "age": 3.3,
+   "age": 1.4,
    "coverage": [
-    {
-     "outlet": "The Telegraph",
-     "headline": "Calvert-Lewin takes aim at Everton fans after Leeds surge into top four",
-     "summary": ""
-    },
-    {
-     "outlet": "ESPN",
-     "headline": "Leeds 3-1 Everton (Jan 1, 2027) Game Analysis",
-     "summary": ""
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Calvert-Lewin takes aim at Everton fans after Leeds surge into top four",
-     "credit": "The Telegraph",
-     "hard_to_open": true
-    },
-    {
-     "title": "Leeds 3-1 Everton (Jan 1, 2027) Game Analysis",
-     "credit": "ESPN",
-     "hard_to_open": true
-    }
-   ]
-  },
-  {
-   "id": "2bba5b21",
-   "title": "Sudanese forced to abandon their elderly as they flee fighting in Gedaref",
-   "credit": "Africanews",
-   "reach": 2,
-   "section": "international",
-   "age": 9.3,
-   "coverage": [
-    {
-     "outlet": "Africanews",
-     "headline": "Sudanese forced to abandon their elderly as they flee fighting in Gedaref",
-     "summary": "Sudan's Gedaref state was once a refuge for families escaping the country's war, but it has now become its newest front. Fighting broke out in the region in late December, forcing thousands of people to flee, sometimes without their elderly relatives."
-    },
     {
      "outlet": "Al-Monitor",
-     "headline": "Sudanese forced to abandon their elderly as they flee fighting in former haven",
-     "summary": "At dawn, Sudanese civilian Hanaa Saleh, fled her home in Gedaref state, a region that had been a refuge for families escaping the country's relentless war, but has become its newest front. Saleh told AFP they were forced to flee early in the morning, \"leaving behind our grandmothers and elderly peop"
+     "headline": "Israel says Iran assault will take time",
+     "summary": "By Maayan Lubell Jan 2 (Reuters) - Israeli Prime Minister Gadi Eisenkot said on Saturday that the military operation against Iran would take time and that it was launched because Tehran had accelerated efforts to arm itself with nuclear weapons and \"mass destruction capabilities\". An Israeli militar"
+    },
+    {
+     "outlet": "Reuters",
+     "headline": "Israel says Iran assault will take time",
+     "summary": ""
     }
    ],
    "headlines": [
     {
-     "title": "Sudanese forced to abandon their elderly as they flee fighting in Gedaref",
-     "credit": "Africanews"
-    },
-    {
-     "title": "Sudanese forced to abandon their elderly as they flee fighting in former haven",
+     "title": "Israel says Iran assault will take time",
      "credit": "Al-Monitor"
     }
    ]
   },
   {
-   "id": "3b5e0f6b",
-   "title": "Explosions Reported Across Iran as Conflict Heats Back Up",
-   "credit": "Washington Sun",
+   "id": "e95e6495",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "credit": "Simon Willison",
    "reach": 2,
-   "section": "international",
-   "age": 3.0,
+   "section": "tech",
+   "age": 4.2,
    "coverage": [
     {
-     "outlet": "Washington Sun",
-     "headline": "Explosions Reported Across Iran as Conflict Heats Back Up",
-     "summary": ""
-    },
-    {
-     "outlet": "Arab News",
-     "headline": "Explosions heard in Tehran, Mashhad: Iranian media",
-     "summary": ""
+     "outlet": "Simon Willison",
+     "headline": "2026 in LLMs: The year of tools in a loop",
+     "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI"
     }
    ],
    "headlines": [
     {
-     "title": "Explosions Reported Across Iran as Conflict Heats Back Up",
-     "credit": "Washington Sun",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "credit": "Simon Willison"
+    }
+   ]
+  },
+  {
+   "id": "fadf835e",
+   "title": "Eight Big Predictions for Tech in 2027",
+   "credit": "The Atlantic",
+   "reach": 2,
+   "section": "tech",
+   "age": 15.2,
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "headline": "Eight Big Predictions for Tech in 2027",
+     "summary": ""
+    },
+    {
+     "outlet": "MIT Technology Review",
+     "headline": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+     "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Eight Big Predictions for Tech in 2027",
+     "credit": "The Atlantic",
      "hard_to_open": true
     },
     {
-     "title": "Explosions heard in Tehran, Mashhad: Iranian media",
-     "credit": "Arab News",
+     "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+     "credit": "MIT Technology Review",
      "hard_to_open": true
+    }
+   ]
+  },
+  {
+   "id": "1b69efb2",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "credit": "MarketWatch",
+   "reach": 2,
+   "section": "tech",
+   "age": 10.1,
+   "coverage": [
+    {
+     "outlet": "MarketWatch",
+     "headline": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+     "summary": "January can be a good time for investors to get healthy discounts on quality stocks"
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+     "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading."
+    }
+   ],
+   "headlines": [
+    {
+     "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+     "credit": "MarketWatch",
+     "hard_to_open": true
+    },
+    {
+     "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+     "credit": "CNBC"
     }
    ]
   },
@@ -2171,7 +2293,7 @@
    "credit": "Yahoo Finance",
    "reach": 2,
    "section": "tech",
-   "age": 13.2,
+   "age": 15.2,
    "coverage": [
     {
      "outlet": "Yahoo Finance",
@@ -2197,42 +2319,12 @@
    ]
   },
   {
-   "id": "c9ea1393",
-   "title": "Elon Musk Fails to Deliver on Promise to Release AI-Generated Version of ‘The Odyssey’ Before the End of 2026",
-   "credit": "Mediaite",
-   "reach": 2,
-   "section": "tech",
-   "age": 8.2,
-   "coverage": [
-    {
-     "outlet": "Mediaite",
-     "headline": "Elon Musk Fails to Deliver on Promise to Release AI-Generated Version of ‘The Odyssey’ Before the End of 2026",
-     "summary": "Elon Musk promised to release an AI-generated movie based on Homer's \"Odyssey\" before the year ended. As of Jan. 1, 2027, that movie has yet to be made. The post Elon Musk Fails to Deliver on Promise to Release AI-Generated Version of ‘The Odyssey’ Before the End of 2026 first appeared on Mediaite ."
-    },
-    {
-     "outlet": "The Hollywood Reporter",
-     "headline": "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie",
-     "summary": "We were supposed to get a full-length \"historically accurate\" and anti-woke version of 'The Odyssey.' This is what we lost in 2026."
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Elon Musk Fails to Deliver on Promise to Release AI-Generated Version of ‘The Odyssey’ Before the End of 2026",
-     "credit": "Mediaite"
-    },
-    {
-     "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie",
-     "credit": "The Hollywood Reporter"
-    }
-   ]
-  },
-  {
    "id": "f2cf206a",
    "title": "The Unforeseen Risks That Could Shake Wall Street in 2027",
    "credit": "Bloomberg Politics",
    "reach": 2,
    "section": "tech",
-   "age": 19.9,
+   "age": 21.9,
    "coverage": [
     {
      "outlet": "Bloomberg Politics",
@@ -2259,82 +2351,12 @@
    ]
   },
   {
-   "id": "ea1e9786",
-   "title": "AI Exposing Fraud, Error in Scientific Papers",
-   "credit": "RealClearPolitics",
-   "reach": 2,
-   "section": "tech",
-   "age": 36.1,
-   "coverage": [
-    {
-     "outlet": "RealClearPolitics",
-     "headline": "AI Exposing Fraud, Error in Scientific Papers",
-     "summary": "Dominic Green, Wall Street Journal"
-    },
-    {
-     "outlet": "Science",
-     "headline": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-     "summary": "Deluge of ambiguous study errors found by AI could overwhelm the ability of humans to follow up"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "AI Exposing Fraud, Error in Scientific Papers",
-     "credit": "RealClearPolitics"
-    },
-    {
-     "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-     "credit": "Science"
-    }
-   ]
-  },
-  {
-   "id": "02b32359",
-   "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard",
-   "credit": "NBC News",
-   "reach": 3,
-   "section": "tech",
-   "age": 9.9,
-   "coverage": [
-    {
-     "outlet": "NBC News",
-     "headline": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard",
-     "summary": "Daniel Arkin / NBC News : Virginia declares an emergency over “escalating cyber threats”, the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard — Virginia is the fifth state this month to declare a state of emergency in direct response to cyberattacks or AI-r"
-    },
-    {
-     "outlet": "Business Insider",
-     "headline": "Another US state has declared an AI-powered cyberattack emergency",
-     "summary": "Cyberattacks over Christmas affected Virginia's online platforms for applying for healthcare benefits and food assistance."
-    },
-    {
-     "outlet": "Axios",
-     "headline": "Virginia is the 5th state this month to declare a cyber emergency",
-     "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world. Why it matters : State and federal agencies have found themselves on the front lines o"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard",
-     "credit": "NBC News"
-    },
-    {
-     "title": "Another US state has declared an AI-powered cyberattack emergency",
-     "credit": "Business Insider",
-     "hard_to_open": true
-    },
-    {
-     "title": "Virginia is the 5th state this month to declare a cyber emergency",
-     "credit": "Axios"
-    }
-   ]
-  },
-  {
    "id": "ecfeb549",
    "title": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
    "credit": "Catholic News Agency",
    "reach": 2,
    "section": "culture",
-   "age": 17.2,
+   "age": 19.2,
    "coverage": [
     {
      "outlet": "Catholic News Agency",
@@ -2359,42 +2381,12 @@
    ]
   },
   {
-   "id": "8ae0750b",
-   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-   "credit": "The Verge",
-   "reach": 2,
-   "section": "culture",
-   "age": 12.2,
-   "coverage": [
-    {
-     "outlet": "The Verge",
-     "headline": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-     "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is "
-    },
-    {
-     "outlet": "Open Culture",
-     "headline": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
-     "summary": "Image by The Center for the Study of the Public Domain at Duke University Boundaries between high and low culture are collapsing. Around the world, high financial abstraction coexists with economic struggle on the ground. War impinges on our consciousness in ways we can sense, and ways we can’t. Wes"
-    }
-   ],
-   "headlines": [
-    {
-     "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-     "credit": "The Verge"
-    },
-    {
-     "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
-     "credit": "Open Culture"
-    }
-   ]
-  },
-  {
    "id": "076880cf",
    "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
    "credit": "Catholic News Agency",
    "reach": 2,
    "section": "culture",
-   "age": 36.2,
+   "age": 38.2,
    "coverage": [
     {
      "outlet": "Catholic News Agency",
@@ -2419,12 +2411,42 @@
    ]
   },
   {
+   "id": "8ae0750b",
+   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "credit": "The Verge",
+   "reach": 2,
+   "section": "culture",
+   "age": 14.2,
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "headline": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+     "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is "
+    },
+    {
+     "outlet": "Open Culture",
+     "headline": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+     "summary": "Image by The Center for the Study of the Public Domain at Duke University Boundaries between high and low culture are collapsing. Around the world, high financial abstraction coexists with economic struggle on the ground. War impinges on our consciousness in ways we can sense, and ways we can’t. Wes"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+     "credit": "The Verge"
+    },
+    {
+     "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+     "credit": "Open Culture"
+    }
+   ]
+  },
+  {
    "id": "a2a22004",
    "title": "Gwangju Biennale Foundation Ousts President Over Taiwan Controversy",
    "credit": "Hyperallergic",
    "reach": 2,
    "section": "culture",
-   "age": 30.4,
+   "age": 32.3,
    "coverage": [
     {
      "outlet": "Hyperallergic",
@@ -2449,96 +2471,100 @@
    ]
   },
   {
-   "id": "7fa19f6c",
-   "title": "The Best of 2026",
+   "id": "ecd9b2e5",
+   "title": "Happy Public Domain Day",
    "credit": "Hyperallergic",
    "reach": 2,
    "section": "culture",
-   "age": 10.7,
+   "age": 17.2,
    "coverage": [
     {
      "outlet": "Hyperallergic",
-     "headline": "The Best of 2026",
-     "summary": "The exhibitions, films, books, protest art, and memes the defined this year, plus our annual list of the 20 Most Powerless People in the Art World."
+     "headline": "Happy Public Domain Day",
+     "summary": "Salvador Dalí's “The Persistence of Memory” and Tod Browning's “Dracula” are now copyright-free, but not everywhere."
     },
     {
-     "outlet": "Law & Liberty",
-     "headline": "The Best of 2026",
-     "summary": ""
+     "outlet": "Public Domain Review",
+     "headline": "Happy Public Domain Day 2027!",
+     "summary": "Each January 1st is Public Domain Day, when a new crop of works have their copyrights expire and become free to share and reuse for any purpose. Here's our highlights for 2027."
     }
    ],
    "headlines": [
     {
-     "title": "The Best of 2026",
+     "title": "Happy Public Domain Day",
      "credit": "Hyperallergic"
+    },
+    {
+     "title": "Happy Public Domain Day 2027!",
+     "credit": "Public Domain Review"
     }
    ]
   }
  ],
  "more": [
   {
-   "id": "31fa3b99",
-   "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
-   "credit": "South China Morning Post",
-   "reach": 12,
+   "id": "f148ca05",
+   "title": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
+   "credit": "Washington Examiner",
+   "reach": 8,
    "section": "international",
-   "age": 0.5
+   "age": 6.0
   },
   {
-   "id": "37954ca7",
-   "title": "Storms continue to hammer California on New Year's Day amid life-threatening rainfall",
-   "credit": "CBS News",
-   "reach": 11,
+   "id": "b624b4f4",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "credit": "Al Jazeera",
+   "reach": 5,
    "section": "international",
-   "age": 0.5
+   "age": 2.1
   },
   {
-   "id": "b1f525a5",
-   "title": "Britain’s Lifetime Cigarette Ban Ignores the Lessons America Learned From Prohibition",
-   "credit": "RedState",
-   "reach": 6,
-   "section": "international",
-   "age": 4.3
-  },
-  {
-   "id": "0de94b1b",
-   "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
-   "credit": "DW",
-   "reach": 4,
-   "section": "international",
-   "age": 7.5
-  },
-  {
-   "id": "f6af12ee",
-   "title": "Draymond Green breaks silence on Warriors trade with 2-words for Steph Curry",
-   "credit": "New York Post",
+   "id": "02b32359",
+   "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard",
+   "credit": "NBC News",
    "reach": 3,
-   "section": "culture",
-   "age": 1.1
-  },
-  {
-   "id": "d8606a93",
-   "title": "What you’ll gain and lose under 2027 student loan rules",
-   "credit": "Washington Post",
-   "reach": 2,
    "section": "tech",
-   "age": 15.2
+   "age": 11.9
   },
   {
-   "id": "3d0477ab",
-   "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
-   "credit": "Fox News",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.1
+   "id": "dfd11751",
+   "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+   "credit": "France 24",
+   "reach": 2,
+   "section": "international",
+   "age": 6.6
   },
   {
-   "id": "f86ab893",
-   "title": "Israel’s ‘Year of Latin America’",
-   "credit": "Commonweal",
+   "id": "2bba5b21",
+   "title": "Sudanese forced to abandon their elderly as they flee fighting in Gedaref",
+   "credit": "Africanews",
+   "reach": 2,
+   "section": "international",
+   "age": 11.3
+  },
+  {
+   "id": "beceea8c",
+   "title": "A vibrant tradition",
+   "credit": "The Critic",
    "reach": 1,
    "section": "culture",
-   "age": 3.7
+   "age": 2.2
+  },
+  {
+   "id": "b90da38f",
+   "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+   "credit": "ARTnews",
+   "reach": 1,
+   "section": "culture",
+   "age": 2.7
+  },
+  {
+   "id": "14e10f5c",
+   "title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
+   "credit": "Fortune",
+   "reach": 1,
+   "section": "tech",
+   "age": 5.1
   },
   {
    "id": "82d67aa4",
@@ -2546,7 +2572,23 @@
    "credit": "Washington Post",
    "reach": 2,
    "section": "domestic",
-   "age": 26.9
+   "age": 28.9
+  },
+  {
+   "id": "2fc1c1e5",
+   "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
+   "credit": "CBC World",
+   "reach": 1,
+   "section": "international",
+   "age": 6.6
+  },
+  {
+   "id": "ea1e9786",
+   "title": "AI Exposing Fraud, Error in Scientific Papers",
+   "credit": "RealClearPolitics",
+   "reach": 2,
+   "section": "tech",
+   "age": 38.1
   },
   {
    "id": "2a4c0f1b",
@@ -2554,23 +2596,7 @@
    "credit": "CNBC",
    "reach": 1,
    "section": "tech",
-   "age": 8.8
-  },
-  {
-   "id": "86a6edb9",
-   "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
-   "credit": "Electrek",
-   "reach": 2,
-   "section": "tech",
-   "age": 51.6
-  },
-  {
-   "id": "45fefad3",
-   "title": "SpaceX accused of training AI model on Anthropic's Claude",
-   "credit": "Semafor",
-   "reach": 2,
-   "section": "tech",
-   "age": 51.7
+   "age": 10.8
   },
   {
    "id": "2590a504",
@@ -2578,23 +2604,7 @@
    "credit": "Vox",
    "reach": 1,
    "section": "domestic",
-   "age": 14.2
-  },
-  {
-   "id": "b9a1e19b",
-   "title": "Scientists Turned Fish Cells Into Lasers",
-   "credit": "Slashdot",
-   "reach": 1,
-   "section": "tech",
-   "age": 18.2
-  },
-  {
-   "id": "a35dca1e",
-   "title": "FCC grants second approval for an orbital AI data center",
-   "credit": "Engadget",
-   "reach": 1,
-   "section": "tech",
-   "age": 22.5
+   "age": 16.2
   },
   {
    "id": "c9afdddb",
@@ -2602,7 +2612,7 @@
    "credit": "Axios",
    "reach": 1,
    "section": "domestic",
-   "age": 26.4
+   "age": 28.4
   },
   {
    "id": "48f3c7af",
@@ -2610,7 +2620,15 @@
    "credit": "Engadget",
    "reach": 1,
    "section": "tech",
-   "age": 45.1
+   "age": 47.1
+  },
+  {
+   "id": "33fe0889",
+   "title": "Read: White House declassifies intelligence documents on Iran",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.3
   },
   {
    "id": "53831b1f",
@@ -2618,7 +2636,7 @@
    "credit": "Hot Air",
    "reach": 1,
    "section": "domestic",
-   "age": 6.2
+   "age": 8.2
   },
   {
    "id": "f23be3a9",
@@ -2626,15 +2644,23 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 5.4
+   "age": 7.3
   },
   {
-   "id": "62debec1",
-   "title": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
-   "credit": "CBS News",
+   "id": "9df0ab5b",
+   "title": "The Mullahs Meet Mama: US Unleashes 'Mother of All Bombs' on Iran",
+   "credit": "RedState",
    "reach": 1,
    "section": "domestic",
-   "age": 2.0
+   "age": 1.3
+  },
+  {
+   "id": "24fcea27",
+   "title": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
+   "credit": "Axios",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.4
   },
   {
    "id": "6a0dd850",
@@ -2642,7 +2668,39 @@
    "credit": "Reason",
    "reach": 1,
    "section": "domestic",
-   "age": 3.8
+   "age": 5.8
+  },
+  {
+   "id": "62debec1",
+   "title": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
+   "credit": "CBS News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 4.0
+  },
+  {
+   "id": "86aa2cfd",
+   "title": "US, Israeli strikes on Iran will last 'several days': Newton",
+   "credit": "NewsNation",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.1
+  },
+  {
+   "id": "043be9f6",
+   "title": "The Los Angeles Flood Control System Confronts a Deluge",
+   "credit": "New York Times",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.4
+  },
+  {
+   "id": "e2ea426f",
+   "title": "Nets have finally found an identity by living and dying with the 3",
+   "credit": "New York Post",
+   "reach": 1,
+   "section": "domestic",
+   "age": 0.2
   },
   {
    "id": "42156057",
@@ -2650,7 +2708,23 @@
    "credit": "New York Times",
    "reach": 1,
    "section": "domestic",
-   "age": 3.4
+   "age": 5.4
+  },
+  {
+   "id": "aaa999f5",
+   "title": "US and Israel Reignite Iran Conflict With Wave of Attacks",
+   "credit": "Bloomberg Politics",
+   "reach": 1,
+   "section": "domestic",
+   "age": 5.4
+  },
+  {
+   "id": "3b96e2f3",
+   "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
+   "credit": "PBS NewsHour",
+   "reach": 1,
+   "section": "domestic",
+   "age": 4.6
   },
   {
    "id": "67799648",
@@ -2658,7 +2732,31 @@
    "credit": "Axios",
    "reach": 1,
    "section": "domestic",
-   "age": 5.3
+   "age": 7.3
+  },
+  {
+   "id": "71164679",
+   "title": "Incoming House Intelligence panel chair worried about ‘crazy’ Iran response after US strikes",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.0
+  },
+  {
+   "id": "d0e16919",
+   "title": "War with Iran Resumes",
+   "credit": "National Review",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.0
+  },
+  {
+   "id": "115ea117",
+   "title": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
+   "credit": "New York Times",
+   "reach": 1,
+   "section": "domestic",
+   "age": 1.2
   },
   {
    "id": "054f9140",
@@ -2666,23 +2764,23 @@
    "credit": "The Bulwark",
    "reach": 1,
    "section": "domestic",
-   "age": 3.6
+   "age": 5.5
   },
   {
-   "id": "afc7c6a5",
-   "title": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
-   "credit": "New York Times",
+   "id": "aefa3aea",
+   "title": "Hegseth: US Strikes Target Iran's Revolutionary Guard",
+   "credit": "Newsmax",
    "reach": 1,
    "section": "domestic",
-   "age": 4.1
+   "age": 3.3
   },
   {
-   "id": "9b450929",
-   "title": "A Sinkhole Opened Under a Home as Storm Battered Southern California",
-   "credit": "New York Times",
+   "id": "58db113d",
+   "title": "GOP’s Cotton, Thune jump to defend New Year’s Day strikes against Iran",
+   "credit": "The Hill",
    "reach": 1,
    "section": "domestic",
-   "age": 0.8
+   "age": 1.9
   },
   {
    "id": "b988a7ce",
@@ -2690,39 +2788,15 @@
    "credit": "Hot Air",
    "reach": 1,
    "section": "domestic",
-   "age": 4.7
+   "age": 6.7
   },
   {
    "id": "b3df66ea",
-   "title": "House Dems make it much harder to oust Jeffries as speaker",
+   "title": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
    "credit": "Axios",
    "reach": 1,
    "section": "domestic",
-   "age": 1.1
-  },
-  {
-   "id": "fcd14ec5",
-   "title": "Haaland Faces Test Over New Mexico's Energy Future",
-   "credit": "Newsmax",
-   "reach": 1,
-   "section": "domestic",
-   "age": 7.8
-  },
-  {
-   "id": "0f9f22b3",
-   "title": "Interpreting US voters’ double standards — and what good leaders should do about them",
-   "credit": "New York Post",
-   "reach": 1,
-   "section": "domestic",
-   "age": 0.3
-  },
-  {
-   "id": "8b28ac69",
-   "title": "Mamdani’s Pro-Worker Economic Development Strategy at Year One",
-   "credit": "Jacobin",
-   "reach": 1,
-   "section": "domestic",
-   "age": 12.9
+   "age": 3.2
   },
   {
    "id": "2d0089b7",
@@ -2730,7 +2804,15 @@
    "credit": "NPR",
    "reach": 1,
    "section": "domestic",
-   "age": 16.9
+   "age": 18.9
+  },
+  {
+   "id": "8b28ac69",
+   "title": "Mamdani’s Pro-Worker Economic Development Strategy at Year One",
+   "credit": "Jacobin",
+   "reach": 1,
+   "section": "domestic",
+   "age": 14.9
   },
   {
    "id": "5846dbe7",
@@ -2738,7 +2820,7 @@
    "credit": "Jacobin",
    "reach": 1,
    "section": "domestic",
-   "age": 12.9
+   "age": 14.9
   },
   {
    "id": "434338d2",
@@ -2746,15 +2828,23 @@
    "credit": "Reason",
    "reach": 1,
    "section": "domestic",
-   "age": 13.2
+   "age": 15.2
   },
   {
-   "id": "a5bf1fd3",
-   "title": "Should adults get measles vaccine? Experts say yes for some amid outbreaks",
-   "credit": "The Hill",
+   "id": "a33bc952",
+   "title": "Eisenkot Vows to Create a 'New Reality in the Middle East' as US and Israel Strike Iran",
+   "credit": "RedState",
    "reach": 1,
    "section": "domestic",
-   "age": 4.2
+   "age": 2.4
+  },
+  {
+   "id": "2b8ed178",
+   "title": "Operation Epic Fury Resumes: Hundreds of U.S., Israeli Warplanes Pound Iran as Tehran Vows ‘Crushing Response’",
+   "credit": "Breitbart",
+   "reach": 1,
+   "section": "domestic",
+   "age": 2.2
   },
   {
    "id": "74dde9d7",
@@ -2762,15 +2852,15 @@
    "credit": "CBS News",
    "reach": 1,
    "section": "domestic",
-   "age": 0.3
+   "age": 2.3
   },
   {
-   "id": "3dd58f76",
-   "title": "Live updates: Trump will address US strikes against Iran in morning briefing; Dems pledge quick action against war",
-   "credit": "The Hill",
+   "id": "4fcada9f",
+   "title": "Here's where things stand as U.S.-Iran tensions rise again",
+   "credit": "Washington Times",
    "reach": 1,
    "section": "domestic",
-   "age": 0.6
+   "age": 8.2
   },
   {
    "id": "eb51bad2",
@@ -2778,15 +2868,7 @@
    "credit": "Washington Times",
    "reach": 1,
    "section": "domestic",
-   "age": 6.8
-  },
-  {
-   "id": "c884acaf",
-   "title": "Mamdani: Preliminary findings show NYC explosion was accidental",
-   "credit": "The Hill",
-   "reach": 1,
-   "section": "domestic",
-   "age": 3.1
+   "age": 8.8
   },
   {
    "id": "a1192bb7",
@@ -2794,7 +2876,23 @@
    "credit": "Townhall",
    "reach": 1,
    "section": "domestic",
-   "age": 21.2
+   "age": 23.2
+  },
+  {
+   "id": "c884acaf",
+   "title": "Mamdani: Preliminary findings show NYC explosion was accidental",
+   "credit": "The Hill",
+   "reach": 1,
+   "section": "domestic",
+   "age": 5.1
+  },
+  {
+   "id": "5e70debe",
+   "title": "Higher education: Waving farewell to a turbulent 2026",
+   "credit": "Deseret News",
+   "reach": 1,
+   "section": "domestic",
+   "age": 17.2
   },
   {
    "id": "4bee53fd",
@@ -2802,7 +2900,7 @@
    "credit": "Breitbart",
    "reach": 1,
    "section": "domestic",
-   "age": 2.2
+   "age": 4.2
   },
   {
    "id": "b2fb8380",
@@ -2810,111 +2908,55 @@
    "credit": "Deseret News",
    "reach": 1,
    "section": "domestic",
-   "age": 0.4
+   "age": 2.4
   },
   {
-   "id": "fe31a51a",
-   "title": "Watch NYC box truck explode, blow out windows in stunning video from East Village street",
+   "id": "6473d489",
+   "title": "Two levees suddenly burst triggering catastrophic flooding, urgent rescues in California city",
    "credit": "New York Post",
    "reach": 1,
    "section": "domestic",
-   "age": 1.0
+   "age": 1.3
   },
   {
-   "id": "e412ca01",
-   "title": "These new laws took effect on January 1. Here's what they do.",
-   "credit": "CBS News",
+   "id": "a4af8564",
+   "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+   "credit": "White House",
    "reach": 1,
    "section": "domestic",
-   "age": 3.5
+   "age": 30.7
   },
   {
-   "id": "13ac2f7d",
-   "title": "Jeffries Calls for Pause on Advanced AI Models",
-   "credit": "Newsmax",
+   "id": "2b89aad2",
+   "title": "Qatar, Bahrain, UAE issue security warnings as Emirates suspends check-in temporarily",
+   "credit": "Middle East Eye",
    "reach": 1,
-   "section": "domestic",
-   "age": 3.3
+   "section": "international",
+   "age": 1.2
   },
   {
-   "id": "6d9566fb",
-   "title": "Federal panel rushes to approve projects in Trump's Washington makeover",
-   "credit": "PBS NewsHour",
+   "id": "fedcf7e3",
+   "title": "IRIB says US highway strikes 'likely a prelude to entry of terrorists' into Iran",
+   "credit": "Middle East Eye",
    "reach": 1,
-   "section": "domestic",
-   "age": 2.7
+   "section": "international",
+   "age": 1.7
   },
   {
-   "id": "c9eb7332",
-   "title": "Socialist Mayor Zohran Mamdani's New Year's Wishlist for NYC Includes a 'Safer City' for Illegal Immigrants",
-   "credit": "Breitbart",
+   "id": "59793bcb",
+   "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+   "credit": "Reuters",
    "reach": 1,
-   "section": "domestic",
-   "age": 6.0
+   "section": "international",
+   "age": 2.9
   },
   {
-   "id": "5d68191d",
-   "title": "The Top Ten (or So!) Best Movies of 2026",
-   "credit": "The Bulwark",
+   "id": "d4e9ec8c",
+   "title": "China court declares main Evergrande property unit bankrupt",
+   "credit": "Hong Kong Free Press",
    "reach": 1,
-   "section": "domestic",
-   "age": 4.9
-  },
-  {
-   "id": "60a63fc6",
-   "title": "Lawmakers Have Tried Nearly 10 Times for a Sales Tax Holiday. None Reached the Governor.",
-   "credit": "Daily Signal",
-   "reach": 1,
-   "section": "domestic",
-   "age": 13.2
-  },
-  {
-   "id": "eb9fc671",
-   "title": "The Limits of Coalition Politics",
-   "credit": "The Dispatch",
-   "reach": 1,
-   "section": "domestic",
-   "age": 9.2
-  },
-  {
-   "id": "3b9a3325",
-   "title": "From Fiona the hippo to Punch the monkey: Remembering the animals of 2026",
-   "credit": "CBS News",
-   "reach": 1,
-   "section": "domestic",
-   "age": 3.0
-  },
-  {
-   "id": "bfb7b638",
-   "title": "Friday, January 1, 2027",
-   "credit": "Washington Times",
-   "reach": 1,
-   "section": "domestic",
-   "age": 3.4
-  },
-  {
-   "id": "2d62b484",
-   "title": "Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal",
-   "credit": "Reason",
-   "reach": 1,
-   "section": "domestic",
-   "age": 5.7
-  },
-  {
-   "id": "5b883669",
-   "title": "Things I Expect to See—and Not See—in 2027",
-   "credit": "Daily Signal",
-   "reach": 1,
-   "section": "domestic",
-   "age": 11.2
-  },
-  {
-   "id": "e649e347",
-   "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
-   "credit": "PBS NewsHour",
-   "reach": 2,
-   "section": "domestic",
-   "age": 5.5
+   "section": "international",
+   "age": 0.5
   },
   {
    "id": "de262b6c",
@@ -2922,7 +2964,31 @@
    "credit": "The Spectator",
    "reach": 1,
    "section": "international",
-   "age": 3.1
+   "age": 5.1
+  },
+  {
+   "id": "2bd9eca1",
+   "title": "Highway linking two Iranian cities cut after US-Israel strikes destroy bridges",
+   "credit": "Middle East Eye",
+   "reach": 1,
+   "section": "international",
+   "age": 2.0
+  },
+  {
+   "id": "6026a484",
+   "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more",
+   "credit": "Dan Wang",
+   "reach": 1,
+   "section": "international",
+   "age": 0.5
+  },
+  {
+   "id": "2e49a0b7",
+   "title": "'They will be utterly ruined': Iran's security threatens US, Israeli interests",
+   "credit": "Middle East Eye",
+   "reach": 1,
+   "section": "international",
+   "age": 0.7
   },
   {
    "id": "6c49965b",
@@ -2930,15 +2996,7 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 2.2
-  },
-  {
-   "id": "2ba6ab50",
-   "title": "Iran experiencing 'near-total internet blackout', Netblocks says",
-   "credit": "Middle East Eye",
-   "reach": 1,
-   "section": "international",
-   "age": 1.9
+   "age": 4.2
   },
   {
    "id": "defbaec4",
@@ -2946,7 +3004,7 @@
    "credit": "Japan Times",
    "reach": 1,
    "section": "international",
-   "age": 3.2
+   "age": 5.2
   },
   {
    "id": "c7f077f6",
@@ -2954,23 +3012,15 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 1.2
+   "age": 3.2
   },
   {
-   "id": "d5948d96",
-   "title": "Iraq reports attacks on PMF headquarters and three other sites",
-   "credit": "Middle East Eye",
-   "reach": 1,
-   "section": "international",
-   "age": 0.9
-  },
-  {
-   "id": "b0a8f643",
-   "title": "U.S. drops \"Mother of All Bombs\" on Iran, official says",
+   "id": "0cd3e4ee",
+   "title": "Israel tells U.S. Khamenei was in building it \"flattened\"",
    "credit": "Axios",
    "reach": 1,
    "section": "international",
-   "age": 0.5
+   "age": 1.3
   },
   {
    "id": "2949d97b",
@@ -2978,15 +3028,7 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 0.2
-  },
-  {
-   "id": "af23a3ff",
-   "title": "IRGC launches 'first wave' of missiles and drones: 'Won't allow enemy to escape unscathed'",
-   "credit": "Middle East Eye",
-   "reach": 1,
-   "section": "international",
-   "age": 0.5
+   "age": 2.2
   },
   {
    "id": "08582edb",
@@ -2994,7 +3036,7 @@
    "credit": "AP News",
    "reach": 1,
    "section": "international",
-   "age": 3.1
+   "age": 5.1
   },
   {
    "id": "3209af8e",
@@ -3002,15 +3044,39 @@
    "credit": "South China Morning Post",
    "reach": 1,
    "section": "international",
-   "age": 0.7
+   "age": 2.7
   },
   {
-   "id": "5743beee",
-   "title": "UK advises against all but essential travel to Israel",
-   "credit": "Middle East Eye",
+   "id": "e8ceab96",
+   "title": "Facing backlash, AI data centre companies are ‘cutting cheques’ to residents",
+   "credit": "Times of India",
    "reach": 1,
    "section": "international",
-   "age": 1.2
+   "age": 0.4
+  },
+  {
+   "id": "74688e04",
+   "title": "Dubai Airport: partial and temporary closure of UAE airspace",
+   "credit": "Arab News",
+   "reach": 1,
+   "section": "international",
+   "age": 0.1
+  },
+  {
+   "id": "29895d06",
+   "title": "Britain advises against travel to Middle Eastern countries as war intensifies",
+   "credit": "Arab News",
+   "reach": 1,
+   "section": "international",
+   "age": 4.4
+  },
+  {
+   "id": "c6549cb7",
+   "title": "U.S. drops its most powerful non-nuclear weapon on Iran, report says. ‘It is probably designed more for the psychological impact’",
+   "credit": "Fortune",
+   "reach": 1,
+   "section": "international",
+   "age": 2.2
   },
   {
    "id": "1901c2b0",
@@ -3018,55 +3084,7 @@
    "credit": "Al Jazeera",
    "reach": 1,
    "section": "international",
-   "age": 3.3
-  },
-  {
-   "id": "c2c30771",
-   "title": "NISA program for children to promote early asset building",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 2.0
-  },
-  {
-   "id": "77e1a4d8",
-   "title": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says",
-   "credit": "Al-Monitor",
-   "reach": 1,
-   "section": "international",
-   "age": 0.4
-  },
-  {
-   "id": "7bdf3c1e",
-   "title": "At least 31 members of Colombian armed group killed in bombing, president says",
-   "credit": "Reuters",
-   "reach": 1,
-   "section": "international",
-   "age": 3.0
-  },
-  {
-   "id": "306068a0",
-   "title": "World that MS Dhoni stepped into: Business of building careers in Indian esports",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "international",
-   "age": 1.7
-  },
-  {
-   "id": "81748bc5",
-   "title": "South Korean voting systems exporter probed over election woes",
-   "credit": "Japan Times",
-   "reach": 1,
-   "section": "international",
-   "age": 2.3
-  },
-  {
-   "id": "ca71b021",
-   "title": "‘A giant meteor is coming our way’: will AI scupper Andy Burnham’s plans?",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "international",
-   "age": 6.4
+   "age": 5.3
   },
   {
    "id": "5cde45eb",
@@ -3077,6 +3095,78 @@
    "age": 0
   },
   {
+   "id": "c2c30771",
+   "title": "NISA program for children to promote early asset building",
+   "credit": "Japan Times",
+   "reach": 1,
+   "section": "international",
+   "age": 3.9
+  },
+  {
+   "id": "0c43de44",
+   "title": "Air India, IndiGo issues travel advisory amid fresh escalations in Middle East",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "international",
+   "age": 1.7
+  },
+  {
+   "id": "7bdf3c1e",
+   "title": "At least 31 members of Colombian armed group killed in bombing, president says",
+   "credit": "Reuters",
+   "reach": 1,
+   "section": "international",
+   "age": 5.0
+  },
+  {
+   "id": "258c9fce",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "credit": "Al Jazeera",
+   "reach": 1,
+   "section": "international",
+   "age": 3.8
+  },
+  {
+   "id": "dbbf7c0b",
+   "title": "U.S. and Israel renew widespread bombing across Iran and target Supreme Leader Khamenei. Incoming House Speaker vows bill to end war early next week",
+   "credit": "Fortune",
+   "reach": 1,
+   "section": "international",
+   "age": 2.0
+  },
+  {
+   "id": "3352252a",
+   "title": "Regional foreign ministers to meet Iranian leaders tomorrow",
+   "credit": "Dawn",
+   "reach": 1,
+   "section": "international",
+   "age": 0.2
+  },
+  {
+   "id": "6c0950ba",
+   "title": "RBI launches 4 initiatives to simplify banking: What changes for banks and customers",
+   "credit": "Times of India",
+   "reach": 1,
+   "section": "international",
+   "age": 1.3
+  },
+  {
+   "id": "ca71b021",
+   "title": "‘A giant meteor is coming our way’: will AI scupper Andy Burnham’s plans?",
+   "credit": "The Spectator",
+   "reach": 1,
+   "section": "international",
+   "age": 8.4
+  },
+  {
+   "id": "08f72f99",
+   "title": "Minister says new canals ‘remain in consideration’",
+   "credit": "Dawn",
+   "reach": 1,
+   "section": "international",
+   "age": 0.5
+  },
+  {
    "id": "a59112d0",
    "title": "SK hynix CEO warns against complacency as AI memory race heats up",
    "credit": "Korea Herald",
@@ -3085,12 +3175,28 @@
    "age": 0
   },
   {
+   "id": "2c55c965",
+   "title": "Saudi Arabia says it shot down 5 ballistic missiles; Kuwait says it is responding to threats from Iran",
+   "credit": "Times of Israel",
+   "reach": 2,
+   "section": "international",
+   "age": 2.0
+  },
+  {
+   "id": "81748bc5",
+   "title": "South Korean voting systems exporter probed over election woes",
+   "credit": "Japan Times",
+   "reach": 1,
+   "section": "international",
+   "age": 4.3
+  },
+  {
    "id": "69ce3924",
    "title": "A Page in the History Book Kazakhstan Would Have Us Forget",
    "credit": "The Diplomat",
    "reach": 1,
    "section": "international",
-   "age": 7.7
+   "age": 9.6
   },
   {
    "id": "a22593c0",
@@ -3098,47 +3204,7 @@
    "credit": "Al-Monitor",
    "reach": 1,
    "section": "international",
-   "age": 2.4
-  },
-  {
-   "id": "dbbf7c0b",
-   "title": "U.S. and Israel renew widespread bombing across Iran and target Supreme Leader Khamenei. Incoming House Speaker vows bill to end war early next week",
-   "credit": "Fortune",
-   "reach": 1,
-   "section": "international",
-   "age": 1.8
-  },
-  {
-   "id": "56647155",
-   "title": "Why some people keep switching off lights in rooms nobody is using",
-   "credit": "Times of India",
-   "reach": 1,
-   "section": "international",
-   "age": 0.7
-  },
-  {
-   "id": "debe8cc4",
-   "title": "Did Iran supply Cuba with drones? What we know about US claims",
-   "credit": "Al Jazeera",
-   "reach": 2,
-   "section": "international",
-   "age": 3.6
-  },
-  {
-   "id": "dfd11751",
-   "title": "DR Congo and rebel alliance agree to month-long ceasefire",
-   "credit": "France 24",
-   "reach": 2,
-   "section": "international",
-   "age": 4.7
-  },
-  {
-   "id": "32f47a2c",
-   "title": "Trump Cites Mysterious and Possibly Fictional Person To Praise Himself: ‘Great Job!’",
-   "credit": "Mediaite",
-   "reach": 1,
-   "section": "international",
-   "age": 2.5
+   "age": 4.4
   },
   {
    "id": "b604025d",
@@ -3146,79 +3212,23 @@
    "credit": "Arab News",
    "reach": 1,
    "section": "international",
-   "age": 5.7
+   "age": 7.7
   },
   {
-   "id": "21590bcd",
-   "title": "China finally releases 'Dune: Part 3' after sending censorship message",
-   "credit": "Fox News",
-   "reach": 2,
-   "section": "international",
-   "age": 4.1
-  },
-  {
-   "id": "71820db3",
-   "title": "Russia rang in 2027 with higher taxes, costlier iPhones, a ban on Telegram ads, and a central bank that reports suspicious transfers to the tax authorities",
-   "credit": "Meduza",
-   "reach": 1,
-   "section": "international",
-   "age": 9.0
-  },
-  {
-   "id": "da899d9f",
-   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-   "credit": "Al Jazeera",
-   "reach": 1,
-   "section": "international",
-   "age": 2.6
-  },
-  {
-   "id": "d52b56b5",
-   "title": "Home Front Command issues all-clear after Iranian missile volleys; dozens treated for minor injuries amid attacks",
-   "credit": "Times of Israel",
-   "reach": 1,
-   "section": "international",
-   "age": 1.2
-  },
-  {
-   "id": "d2955086",
-   "title": "The failures of Emmanuel Macron's presidency",
-   "credit": "Le Monde",
-   "reach": 1,
-   "section": "international",
-   "age": 1.6
-  },
-  {
-   "id": "3b96e2f3",
-   "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
-   "credit": "PBS NewsHour",
-   "reach": 1,
-   "section": "international",
-   "age": 2.6
-  },
-  {
-   "id": "bf8cf0ca",
-   "title": "Iranian media airs AI-generated video depicting assassination of Donald Trump",
-   "credit": "Arab News",
-   "reach": 2,
-   "section": "international",
-   "age": 9.5
-  },
-  {
-   "id": "2d091b80",
-   "title": "North Carolina man faces new trial over $134,748 loan secured against 150 acres",
+   "id": "2aba058d",
+   "title": "Michael Schumacher 'no longer bedridden', can move around in wheelchair",
    "credit": "Times of India",
    "reach": 1,
    "section": "international",
-   "age": 6.6
+   "age": 1.3
   },
   {
-   "id": "99320bbb",
-   "title": "Hakeem Jeffries calls for pause of advanced AI models",
-   "credit": "Financial Times",
+   "id": "32f47a2c",
+   "title": "Trump Cites Mysterious and Possibly Fictional Person To Praise Himself: ‘Great Job!’",
+   "credit": "Mediaite",
    "reach": 1,
    "section": "international",
-   "age": 10.4
+   "age": 4.5
   },
   {
    "id": "863d13b6",
@@ -3226,7 +3236,7 @@
    "credit": "Marginal Revolution",
    "reach": 1,
    "section": "tech",
-   "age": 6.0
+   "age": 8.0
   },
   {
    "id": "28aa5774",
@@ -3234,15 +3244,15 @@
    "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 1.8
+   "age": 3.8
   },
   {
-   "id": "5178acfc",
-   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "credit": "MarketWatch",
+   "id": "9687562f",
+   "title": "meta: Add a neutral \"I disagree\" flag",
+   "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 0.9
+   "age": 0.6
   },
   {
    "id": "51d23a27",
@@ -3250,15 +3260,15 @@
    "credit": "The Verge",
    "reach": 1,
    "section": "tech",
-   "age": 5.0
+   "age": 7.0
   },
   {
-   "id": "93929e21",
-   "title": "Snap's $350 million settlement includes increased protections from online predators",
-   "credit": "Engadget",
+   "id": "885ce793",
+   "title": "Passively Detecting Airplanes with Weather Radar",
+   "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 0.5
+   "age": 1.2
   },
   {
    "id": "f723aa76",
@@ -3266,15 +3276,31 @@
    "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 5.2
+   "age": 7.2
   },
   {
-   "id": "cdb5ccaa",
-   "title": "Balcony solar panels offer a new way to cut utility bills",
-   "credit": "PBS NewsHour",
+   "id": "a8a8bf55",
+   "title": "Will the AI Bubble Pop in 2027?",
+   "credit": "Slashdot",
    "reach": 1,
    "section": "tech",
-   "age": 2.8
+   "age": 0.7
+  },
+  {
+   "id": "93929e21",
+   "title": "Snap's $350 million settlement includes increased protections from online predators",
+   "credit": "Engadget",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.5
+  },
+  {
+   "id": "906786fa",
+   "title": "The Real Reason Your Hospital Won't Tell You The Price",
+   "credit": "Zero Hedge",
+   "reach": 1,
+   "section": "tech",
+   "age": 1.1
   },
   {
    "id": "5090f6b1",
@@ -3282,7 +3308,15 @@
    "credit": "TechCrunch",
    "reach": 1,
    "section": "tech",
-   "age": 9.2
+   "age": 11.2
+  },
+  {
+   "id": "cdb5ccaa",
+   "title": "Balcony solar panels offer a new way to cut utility bills",
+   "credit": "PBS NewsHour",
+   "reach": 1,
+   "section": "tech",
+   "age": 4.7
   },
   {
    "id": "685d6830",
@@ -3290,31 +3324,7 @@
    "credit": "Zero Hedge",
    "reach": 1,
    "section": "tech",
-   "age": 6.0
-  },
-  {
-   "id": "680ee0ff",
-   "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media",
-   "credit": "Associated Press",
-   "reach": 1,
-   "section": "tech",
-   "age": 0.5
-  },
-  {
-   "id": "c79e655d",
-   "title": "A Lean introduction to dependent types",
-   "credit": "Lobsters",
-   "reach": 1,
-   "section": "tech",
-   "age": 5.0
-  },
-  {
-   "id": "a37e9a71",
-   "title": "Your supply chain isn’t resilient—it’s just hiding risk on your smallest supplier’s balance sheet",
-   "credit": "Fortune",
-   "reach": 1,
-   "section": "tech",
-   "age": 4.2
+   "age": 8.0
   },
   {
    "id": "43978f9a",
@@ -3322,23 +3332,39 @@
    "credit": "Business Insider",
    "reach": 1,
    "section": "tech",
-   "age": 7.1
+   "age": 9.1
   },
   {
-   "id": "72ee512f",
-   "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+   "id": "c79e655d",
+   "title": "A Lean introduction to dependent types",
+   "credit": "Lobsters",
+   "reach": 1,
+   "section": "tech",
+   "age": 7.0
+  },
+  {
+   "id": "99320bbb",
+   "title": "Hakeem Jeffries calls for pause of advanced AI models",
+   "credit": "Financial Times",
+   "reach": 1,
+   "section": "tech",
+   "age": 12.4
+  },
+  {
+   "id": "a37e9a71",
+   "title": "Your supply chain isn’t resilient—it’s just hiding risk on your smallest supplier’s balance sheet",
    "credit": "Fortune",
    "reach": 1,
    "section": "tech",
-   "age": 3.6
+   "age": 6.2
   },
   {
-   "id": "141e9de5",
-   "title": "How to regain control of your feed if you’re sticking with social media",
-   "credit": "TechCrunch",
+   "id": "680ee0ff",
+   "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media",
+   "credit": "Associated Press",
    "reach": 1,
    "section": "tech",
-   "age": 8.2
+   "age": 2.5
   },
   {
    "id": "4fafa882",
@@ -3346,31 +3372,23 @@
    "credit": "Space.com",
    "reach": 1,
    "section": "tech",
-   "age": 9.6
+   "age": 11.6
   },
   {
-   "id": "ace45460",
-   "title": "Old School No Code Animated LED Sign",
-   "credit": "Hackaday",
+   "id": "141e9de5",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "credit": "TechCrunch",
    "reach": 1,
    "section": "tech",
-   "age": 2.2
+   "age": 10.2
   },
   {
-   "id": "14e10f5c",
-   "title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
+   "id": "72ee512f",
+   "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
    "credit": "Fortune",
    "reach": 1,
    "section": "tech",
-   "age": 3.1
-  },
-  {
-   "id": "5b4ace51",
-   "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding",
-   "credit": "GeekWire",
-   "reach": 1,
-   "section": "tech",
-   "age": 4.0
+   "age": 5.6
   },
   {
    "id": "fad64511",
@@ -3378,7 +3396,7 @@
    "credit": "Ars Technica",
    "reach": 1,
    "section": "tech",
-   "age": 7.2
+   "age": 9.1
   },
   {
    "id": "44128520",
@@ -3386,7 +3404,15 @@
    "credit": "Hackaday",
    "reach": 1,
    "section": "tech",
-   "age": 8.2
+   "age": 10.2
+  },
+  {
+   "id": "5b4ace51",
+   "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding",
+   "credit": "GeekWire",
+   "reach": 1,
+   "section": "tech",
+   "age": 6.0
   },
   {
    "id": "88b0c861",
@@ -3394,7 +3420,15 @@
    "credit": "Open Culture",
    "reach": 1,
    "section": "tech",
-   "age": 8.2
+   "age": 10.1
+  },
+  {
+   "id": "ace45460",
+   "title": "Old School No Code Animated LED Sign",
+   "credit": "Hackaday",
+   "reach": 1,
+   "section": "tech",
+   "age": 4.2
   },
   {
    "id": "69113c18",
@@ -3402,15 +3436,15 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 8.2
+   "age": 10.2
   },
   {
-   "id": "b56bceda",
-   "title": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
-   "credit": "Yahoo Finance",
+   "id": "e8b2da63",
+   "title": "Astronaut to Newsmax: Mars Landing Possible by 2038",
+   "credit": "Newsmax",
    "reach": 1,
    "section": "tech",
-   "age": 11.8
+   "age": 5.5
   },
   {
    "id": "0a9dc6b9",
@@ -3418,7 +3452,7 @@
    "credit": "Fortune",
    "reach": 1,
    "section": "tech",
-   "age": 9.7
+   "age": 11.7
   },
   {
    "id": "f0c5592b",
@@ -3426,7 +3460,7 @@
    "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 10.2
+   "age": 12.2
   },
   {
    "id": "77b58f8f",
@@ -3434,7 +3468,15 @@
    "credit": "Lobsters",
    "reach": 1,
    "section": "tech",
-   "age": 10.4
+   "age": 12.4
+  },
+  {
+   "id": "b56bceda",
+   "title": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
+   "credit": "Yahoo Finance",
+   "reach": 1,
+   "section": "tech",
+   "age": 13.8
   },
   {
    "id": "3f04a298",
@@ -3442,15 +3484,7 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 8.9
-  },
-  {
-   "id": "4db02d54",
-   "title": "Google raises Pixel 11 prices by up to $350",
-   "credit": "The Verge",
-   "reach": 1,
-   "section": "tech",
-   "age": 8.1
+   "age": 10.8
   },
   {
    "id": "1aa000e4",
@@ -3458,7 +3492,23 @@
    "credit": "CBC World",
    "reach": 1,
    "section": "tech",
-   "age": 9.8
+   "age": 11.8
+  },
+  {
+   "id": "4db02d54",
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "credit": "The Verge",
+   "reach": 1,
+   "section": "tech",
+   "age": 10.1
+  },
+  {
+   "id": "636d4ad3",
+   "title": "This State Banks Nearly Every Newborn's Blood, And Researchers Tap Two Decades Of It Without Asking",
+   "credit": "Zero Hedge",
+   "reach": 1,
+   "section": "tech",
+   "age": 2.3
   },
   {
    "id": "d1d146ea",
@@ -3466,15 +3516,7 @@
    "credit": "Yahoo Finance",
    "reach": 1,
    "section": "tech",
-   "age": 9.1
-  },
-  {
-   "id": "3629c793",
-   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-   "credit": "MarketWatch",
-   "reach": 1,
-   "section": "tech",
-   "age": 8.8
+   "age": 11.1
   },
   {
    "id": "b37f8985",
@@ -3482,47 +3524,63 @@
    "credit": "Ars Technica",
    "reach": 1,
    "section": "tech",
-   "age": 9.8
+   "age": 11.8
   },
   {
-   "id": "db64f03c",
-   "title": "One city will try a new way to catch wages up to housing costs",
-   "credit": "Business Insider",
+   "id": "3629c793",
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "credit": "MarketWatch",
    "reach": 1,
    "section": "tech",
-   "age": 4.8
+   "age": 10.8
   },
   {
-   "id": "f3d4ac3e",
-   "title": "Faster, greener AI? German scientists harness the power of light",
-   "credit": "Euronews",
+   "id": "47bc7f51",
+   "title": "The Inconvenient Truths About British Landscape",
+   "credit": "Hyperallergic",
    "reach": 1,
-   "section": "tech",
-   "age": 9.1
+   "section": "culture",
+   "age": 10.7
   },
   {
-   "id": "28fab185",
-   "title": "This Week In Security: Anacron Backdoor, Ansible Galaxy Breach, German Root Shells, MrBeast Spies",
-   "credit": "Hackaday",
+   "id": "66f317d5",
+   "title": "Revealed: rejoining Erasmus could cost nearly three times as much per person",
+   "credit": "The Critic",
    "reach": 1,
-   "section": "tech",
-   "age": 11.2
+   "section": "culture",
+   "age": 2.2
   },
   {
-   "id": "c22db868",
-   "title": "From job losses to humanoid robots: Seven things experts predict for AI in 2027",
-   "credit": "Euronews",
+   "id": "f86ab893",
+   "title": "Israel’s ‘Year of Latin America’",
+   "credit": "Commonweal",
    "reach": 1,
-   "section": "tech",
-   "age": 13.0
+   "section": "culture",
+   "age": 5.7
   },
   {
-   "id": "e4da0e86",
-   "title": "Until breathing feels good",
-   "credit": "MIT Technology Review",
+   "id": "466f6ad0",
+   "title": "Brigitte Bardot, Meghan Markle and the death of the femme fatale",
+   "credit": "The Spectator",
    "reach": 1,
-   "section": "tech",
-   "age": 16.2
+   "section": "culture",
+   "age": 0.6
+  },
+  {
+   "id": "5790483a",
+   "title": "Japan and the death penalty",
+   "credit": "The Critic",
+   "reach": 1,
+   "section": "culture",
+   "age": 2.2
+  },
+  {
+   "id": "3d0477ab",
+   "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
+   "credit": "Fox News",
+   "reach": 1,
+   "section": "culture",
+   "age": 5.1
   },
   {
    "id": "c96f4bf1",
@@ -3530,7 +3588,7 @@
    "credit": "Phys.org",
    "reach": 1,
    "section": "culture",
-   "age": 8.9
+   "age": 10.8
   },
   {
    "id": "b433959f",
@@ -3538,7 +3596,7 @@
    "credit": "Hyperallergic",
    "reach": 1,
    "section": "culture",
-   "age": 9.7
+   "age": 11.7
   },
   {
    "id": "2e390339",
@@ -3546,7 +3604,7 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 15.2
+   "age": 17.2
   },
   {
    "id": "a7cd0e41",
@@ -3554,7 +3612,7 @@
    "credit": "First Things",
    "reach": 1,
    "section": "culture",
-   "age": 16.2
+   "age": 18.2
   },
   {
    "id": "0582717c",
@@ -3562,7 +3620,7 @@
    "credit": "Chronicles",
    "reach": 1,
    "section": "culture",
-   "age": 20.0
+   "age": 22.0
   },
   {
    "id": "dd3eb087",
@@ -3570,15 +3628,7 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 15.2
-  },
-  {
-   "id": "25b3f4ac",
-   "title": "A modest proposal for a united Ireland",
-   "credit": "UnHerd",
-   "reach": 1,
-   "section": "culture",
-   "age": 2.1
+   "age": 17.2
   },
   {
    "id": "439212fe",
@@ -3586,23 +3636,23 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 27.2
+   "age": 29.2
   },
   {
-   "id": "21cc9413",
-   "title": "Why the American Right is obsessed with Cuba",
+   "id": "25b3f4ac",
+   "title": "A modest proposal for a united Ireland",
    "credit": "UnHerd",
    "reach": 1,
    "section": "culture",
-   "age": 2.1
+   "age": 4.1
   },
   {
-   "id": "d36934fa",
-   "title": "Just South of Milan, a Curated Vision of Shopping Unfolds With Fidenza Village",
-   "credit": "The Hollywood Reporter",
+   "id": "ceba8c59",
+   "title": "Hidden sanctuary of rare plants",
+   "credit": "Arab News",
    "reach": 1,
    "section": "culture",
-   "age": 7.9
+   "age": 2.6
   },
   {
    "id": "5271c6bc",
@@ -3610,7 +3660,23 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 14.2
+   "age": 16.2
+  },
+  {
+   "id": "d36934fa",
+   "title": "Just South of Milan, a Curated Vision of Shopping Unfolds With Fidenza Village",
+   "credit": "The Hollywood Reporter",
+   "reach": 1,
+   "section": "culture",
+   "age": 9.9
+  },
+  {
+   "id": "21cc9413",
+   "title": "Why the American Right is obsessed with Cuba",
+   "credit": "UnHerd",
+   "reach": 1,
+   "section": "culture",
+   "age": 4.1
   },
   {
    "id": "52c08820",
@@ -3618,23 +3684,7 @@
    "credit": "Catholic News Agency",
    "reach": 1,
    "section": "culture",
-   "age": 13.2
-  },
-  {
-   "id": "7315031f",
-   "title": "Sweat It Out in the New Year",
-   "credit": "The New Yorker",
-   "reach": 1,
-   "section": "culture",
    "age": 15.2
-  },
-  {
-   "id": "6ed7bf05",
-   "title": "Why on earth should children read ‘relatable’ literature?",
-   "credit": "The Spectator",
-   "reach": 1,
-   "section": "culture",
-   "age": 4.7
   },
   {
    "id": "9ef9f064",
@@ -3642,7 +3692,15 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 30.2
+   "age": 32.2
+  },
+  {
+   "id": "7315031f",
+   "title": "Sweat It Out in the New Year",
+   "credit": "The New Yorker",
+   "reach": 1,
+   "section": "culture",
+   "age": 17.2
   },
   {
    "id": "b596f742",
@@ -3650,7 +3708,15 @@
    "credit": "Front Porch Republic",
    "reach": 1,
    "section": "culture",
-   "age": 17.2
+   "age": 19.2
+  },
+  {
+   "id": "6ed7bf05",
+   "title": "Why on earth should children read ‘relatable’ literature?",
+   "credit": "The Spectator",
+   "reach": 1,
+   "section": "culture",
+   "age": 6.7
   },
   {
    "id": "b4b814ed",
@@ -3658,23 +3724,7 @@
    "credit": "Space.com",
    "reach": 1,
    "section": "culture",
-   "age": 10.1
-  },
-  {
-   "id": "7f96c77b",
-   "title": "Feel-Good Friday: The 5 Most Popular Feel-Good Friday Stories of 2026",
-   "credit": "RedState",
-   "reach": 1,
-   "section": "culture",
-   "age": 0.2
-  },
-  {
-   "id": "cd0f4579",
-   "title": "Box office hits post-pandemic low in December as 'Avengers: Doomsday' falls short",
-   "credit": "Korea Herald",
-   "reach": 1,
-   "section": "culture",
-   "age": 0
+   "age": 12.1
   },
   {
    "id": "0cdea99c",
@@ -3682,23 +3732,7 @@
    "credit": "First Things",
    "reach": 1,
    "section": "culture",
-   "age": 18.7
-  },
-  {
-   "id": "56c4e8aa",
-   "title": "Resolve to Read These Seven Books",
-   "credit": "The Atlantic",
-   "reach": 1,
-   "section": "culture",
-   "age": 14.2
-  },
-  {
-   "id": "504fd25a",
-   "title": "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler",
-   "credit": "Rolling Stone",
-   "reach": 1,
-   "section": "culture",
-   "age": 9.6
+   "age": 20.7
   },
   {
    "id": "d6788da3",
@@ -3706,23 +3740,39 @@
    "credit": "The Marginalian",
    "reach": 1,
    "section": "culture",
-   "age": 26.3
+   "age": 28.3
   },
   {
-   "id": "76c0a346",
-   "title": "So You Want to Get Into Romanian Cinema",
-   "credit": "Vulture",
+   "id": "56c4e8aa",
+   "title": "Resolve to Read These Seven Books",
+   "credit": "The Atlantic",
    "reach": 1,
    "section": "culture",
-   "age": 10.2
+   "age": 16.2
   },
   {
-   "id": "12792849",
-   "title": "Citing Care for Human Remains, Three UK Museums Remove Mummies From View",
-   "credit": "Hyperallergic",
+   "id": "01bbdc90",
+   "title": "Most Read War on the Rocks Articles of 2026",
+   "credit": "War on the Rocks",
    "reach": 1,
    "section": "culture",
-   "age": 10.2
+   "age": 31.9
+  },
+  {
+   "id": "504fd25a",
+   "title": "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler",
+   "credit": "Rolling Stone",
+   "reach": 1,
+   "section": "culture",
+   "age": 11.6
+  },
+  {
+   "id": "7f96c77b",
+   "title": "Feel-Good Friday: The 5 Most Popular Feel-Good Friday Stories of 2026",
+   "credit": "RedState",
+   "reach": 1,
+   "section": "culture",
+   "age": 2.2
   },
   {
    "id": "149c15e1",
@@ -3730,23 +3780,23 @@
    "credit": "Slate",
    "reach": 1,
    "section": "culture",
-   "age": 15.3
+   "age": 17.3
   },
   {
-   "id": "0b22e61f",
-   "title": "Meet Max, the Fluffy White Puppy Who Recently Joined the Pope's Household",
-   "credit": "Smithsonian",
+   "id": "76c0a346",
+   "title": "So You Want to Get Into Romanian Cinema",
+   "credit": "Vulture",
    "reach": 1,
    "section": "culture",
-   "age": 34.1
+   "age": 12.2
   },
   {
-   "id": "3b0f2a23",
-   "title": "Why wokeness will ride triumphant in 2027",
-   "credit": "UnHerd",
+   "id": "2704ec10",
+   "title": "Molly Ringwald reveals why she fled Hollywood for Paris at the height of her fame",
+   "credit": "New York Post",
    "reach": 1,
    "section": "culture",
-   "age": 2.2
+   "age": 1.3
   },
   {
    "id": "b9dc92bf",
@@ -3754,27 +3804,11 @@
    "credit": "Asia Times",
    "reach": 1,
    "section": "culture",
-   "age": 28.4
+   "age": 30.4
   },
   {
-   "id": "8c5395d0",
-   "title": "After Artists’ Investigation, Turkey Reopens Decades-Old Case of Murdered Journalist",
-   "credit": "Hyperallergic",
-   "reach": 1,
-   "section": "culture",
-   "age": 9.9
-  },
-  {
-   "id": "ccb3281d",
-   "title": "The Most Anticipated Horror Movies of 2027",
-   "credit": "The Hollywood Reporter",
-   "reach": 1,
-   "section": "culture",
-   "age": 3.2
-  },
-  {
-   "id": "9abf17d4",
-   "title": "Life According to Chris Ware",
+   "id": "12792849",
+   "title": "Citing Care for Human Remains, Three UK Museums Remove Mummies From View",
    "credit": "Hyperallergic",
    "reach": 1,
    "section": "culture",
@@ -3786,47 +3820,23 @@
    "credit": "National Catholic Register",
    "reach": 1,
    "section": "culture",
-   "age": 33.2
+   "age": 35.2
   },
   {
-   "id": "01bbdc90",
-   "title": "Most Read War on the Rocks Articles of 2026",
-   "credit": "War on the Rocks",
-   "reach": 1,
-   "section": "culture",
-   "age": 29.9
-  },
-  {
-   "id": "b12fdeb7",
-   "title": "Tainy Releasing New Album Bestia Next Week",
-   "credit": "Pitchfork",
-   "reach": 1,
-   "section": "culture",
-   "age": 6.5
-  },
-  {
-   "id": "29617c88",
-   "title": "My Favorite Story of the Year: Finding a Friend in Maria Middleton",
-   "credit": "National Catholic Register",
-   "reach": 1,
-   "section": "culture",
-   "age": 34.2
-  },
-  {
-   "id": "f8ef501f",
-   "title": "Heat goes top of BBL as Hobart suffers injury blow",
+   "id": "d8b61501",
+   "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve",
    "credit": "ABC Australia",
    "reach": 1,
    "section": "culture",
-   "age": 6.3
+   "age": 0.1
   },
   {
-   "id": "2cc4e348",
-   "title": "Remembering Richard Nixon",
-   "credit": "Chronicles",
+   "id": "abbfb570",
+   "title": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
+   "credit": "New York Times",
    "reach": 1,
    "section": "culture",
-   "age": 19.7
+   "age": 0.5
   }
  ]
 }
